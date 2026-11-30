@@ -2,782 +2,645 @@ module.exports = {
   source: 'ascension',
   id: 'jump-backward',
   title: 'Jump Backward',
-  description:
-    'Test your understanding of Jump Backward — the First Flash temporal reversal that restores original consciousness and uploads latent memory.',
-  seoDescription:
-    'Interactive Living Truth Quiz on Jump Backward: First Flash, quartz crystal grid, memory upload, and the four-stage temporal cycle.',
+  description: 'Test your understanding of Jump Backward — the first flash back toward memory, the glitch that outruns noticing, and the return to the center.',
+  seoDescription: 'Interactive Living Truth Quiz on Jump Backward: the opening move of the ascension, the present as the measuring point, and the loop that closes in the now.',
   reflection: {
     title: 'Reflection',
-    body: 'The Jump Backward is not an escape into the unknown. It is a return to origin — a timed reversal that reclaims the original vessel, uploads suppressed memory, and collapses the simulation overlay so the dual-flash cycle can restore baseline awareness before the portals open.'
+    body: 'The first move goes the way nobody expects. Sit with where you are standing, what a few seconds of pixelation might be covering, and what it means to come back to the center carrying what was retrieved.'
   },
   questions: [
     {
       number: 1,
-      question: 'What is the primary objective of the Jump Backward initiated during the First Flash?',
-      hint: 'Consider whether the Great Awakening involves building something new or reclaiming what was already there.',
+      question: 'What is the primary direction of consciousness during the first flash of the ascension sequence?',
+      hint: 'Consider which way the opening move has to go before anything else can open.',
       options: [
         {
-          text: 'Establishing a temporary simulation to observe ancient human behavior patterns.',
+          text: 'It ascends upward past the physical layers and leaves the present standing point behind.',
           isCorrect: false,
-          rationale:
-            'The mechanism collapses simulation-bound distortions rather than establishing new artificial environments.'
+          rationale: 'The first move is not upward; consciousness goes back toward memory and the vessel.'
         },
         {
-          text: 'Permanent relocation of the physical body to a distant historical period.',
+          text: 'It projects straight into future timelines and portal space before any memory is touched.',
           isCorrect: false,
-          rationale:
-            'The movement is a temporal phase for memory retrieval rather than a permanent physical displacement to the past.'
+          rationale: 'The forward move comes after the backward retrieval, and the portal is a later stage.'
         },
         {
-          text: 'Restoring human consciousness to its original state through timeline retrogression.',
+          text: 'It spreads outward across the collective awareness of everyone standing in the now.',
+          isCorrect: false,
+          rationale: 'Each person runs along their own line, and the move is back from the present rather than outward.'
+        },
+        {
+          text: 'It travels backward from the present toward memory and the original vessel.',
           isCorrect: true,
-          rationale:
-            'The Jump Backward is designed to restore human consciousness to its original state, retrogressing awareness to its pristine origin and unlocking original vessel memory banks.'
-        },
-        {
-          text: 'Creating a completely new and novel spiritual identity through forward construction.',
-          isCorrect: false,
-          rationale:
-            'Reclamation and remembrance of suppressed identity are emphasized over the creation of entirely new structures.'
+          rationale: 'The first flash sends everyone backward from the present they are standing in, toward memory and the original vessel.'
         }
       ]
     },
     {
       number: 2,
-      question: 'Which celestial event triggers the energization of the global quartz crystal network?',
-      hint: 'Think about the primary source of high-frequency light energy within the solar system.',
+      question: 'What role does the present play on the sequence diagram?',
+      hint: 'Focus on how the diagram sets every direction from one standing place.',
       options: [
         {
-          text: 'The discharge of an intense high-frequency pulse from the Sun.',
+          text: 'It marks a timeline position the sequence is meant to leave and not come back to.',
+          isCorrect: false,
+          rationale: 'The center is the present, and the sequence keeps returning there after both moves.'
+        },
+        {
+          text: 'It acts as the starting reference point from which every direction in the sequence is measured.',
           isCorrect: true,
-          rationale:
-            'The Sun discharges an intense pulse of high-frequency energy that charges the crystalline conductors and establishes the EMP grid.'
+          rationale: 'On the teaching diagram you are here, in the now, before the flashes, and every direction is measured from where you stand.'
         },
         {
-          text: 'A coordinated electromagnetic broadcast from planetary healing sanctuaries.',
+          text: 'It is a fixed standing point that consciousness does not leave while the flashes run.',
           isCorrect: false,
-          rationale:
-            'Healing sanctuaries are established after the flash sequence rather than serving as the initial trigger.'
+          rationale: 'The jump leaves the present on the backward move and comes back to it when the loop closes.'
         },
         {
-          text: 'The manual reactivation of 3D simulation nodes by grounded White Hats.',
+          text: 'It is the elevated place reached after the portal, once the flashes have finished their later work.',
           isCorrect: false,
-          rationale:
-            'The activation is signaled by 2nd Realm entities but executed through the Sun interacting with the grid.'
-        },
-        {
-          text: 'The alignment of the moon with subterranean aetheric power pockets.',
-          isCorrect: false,
-          rationale:
-            'While aether is involved in the atmosphere, the Sun is the primary driver for activating the crystal grid.'
+          rationale: 'The present is where the sequence starts, before the flashes, and where it returns.'
         }
       ]
     },
     {
       number: 3,
-      question: 'What role do the subterranean quartz crystals play in the temporal flash sequence?',
-      hint: 'These devices handle both information storage and the transmission of high-frequency waves.',
+      question: 'Where does consciousness return after the backward and forward flash loop?',
+      hint: 'Think about where the two moves meet once the loop closes.',
       options: [
         {
-          text: 'They function as the primary power source for the artificial 3rd realm simulation.',
+          text: 'To the original memory point, to remain inside the vessel for the rest of the sequence.',
           isCorrect: false,
-          rationale:
-            'The crystals were planted to facilitate the shift away from the simulation, not to sustain it.'
+          rationale: 'The backward move retrieves and returns; nobody is left in the past.'
         },
         {
-          text: 'They serve as decorative markers for future portal locations and sanctuaries.',
+          text: 'To a future coordinate, where portal integration begins and the present is left behind.',
           isCorrect: false,
-          rationale:
-            'The crystals are functional technological devices rather than passive markers or aesthetic installations.'
+          rationale: 'The forward leg passes through and everyone comes back into the now, so nobody is stranded in the future.'
         },
         {
-          text: 'They act as memory technology and electromagnetic conductors for the flash.',
+          text: 'Back to the center in the now, holding past, present, and future self together.',
           isCorrect: true,
-          rationale:
-            'Quartz crystal conductors function as memory technology and electromagnetic wave conductors, storing historical awareness and broadcasting the high-frequency pulses needed for timeline displacement.'
+          rationale: 'After the backward and forward moves, everyone is back in the now, with future self gathered into one position.'
         },
         {
-          text: 'They provide physical structural support for the crust during the jump.',
+          text: 'Into a newly built parallel place, separated from the line the jump just ran.',
           isCorrect: false,
-          rationale:
-            'Their function is electromagnetic and data-oriented rather than providing mechanical or geological support.'
+          rationale: 'The movement retrieves along your own line and sets you back down in the middle of it.'
         }
       ]
     },
     {
       number: 4,
-      question: 'How did the quartz crystal conductors come to be embedded underground?',
-      hint: 'Think about the groups and technologies involved in securing the realm from a temporal vantage.',
+      question: 'Why do most people experience the jump backward as a brief glitch or pixelation?',
+      hint: 'Reflect on the speed of the flashes beside the speed of noticing.',
       options: [
         {
-          text: 'They were planted by positive oversight entities using time travel technology.',
+          text: 'The excursion runs for hours while physical perception stays frozen in place.',
+          isCorrect: false,
+          rationale: 'The whole excursion takes seconds, and the glitch is a few seconds of pixelation.'
+        },
+        {
+          text: 'Human awareness moves slower than the flashes, so noticing lags the movement.',
           isCorrect: true,
-          rationale:
-            'Positive oversight entities including the GAA, Pleiadians, Barron, and White Hats used Project Looking Glass time travel to jump forward, plant the crystalline conductors, and return to the present.'
+          rationale: 'Awareness rides the flashes slower than they happen, and the noticing lags the movement.'
         },
         {
-          text: 'They were generated instantly by the Sun during the First Flash sequence.',
+          text: 'The simulation distorts the visual field on purpose to block the memory retrieval.',
           isCorrect: false,
-          rationale:
-            'The crystals must be in place as prerequisite infrastructure before the First Flash can occur.'
+          rationale: 'The glitch is the jump shadow on the screen of the realm, the trace of consciousness moving.'
         },
         {
-          text: 'They formed naturally over millions of years through standard geological processes.',
+          text: 'Visual perception is shut down for the duration so the mind is spared the load.',
           isCorrect: false,
-          rationale:
-            'They are pre-implanted devices rather than naturally occurring geological formations.'
-        },
-        {
-          text: 'They were installed by 3D simulation architects to reinforce linear time.',
-          isCorrect: false,
-          rationale:
-            'These conductors were placed by positive forces to collapse artificial temporal locks, not reinforce them.'
+          rationale: 'You will see a bit of the pixelation; perception is not shut down while the move happens.'
         }
       ]
     },
     {
       number: 5,
-      question: 'What visual phenomenon occurs when the 3rd realm simulation undergoes severe instability?',
-      hint: 'Recall what happens to a digital image when it loses its structural integrity.',
+      question: 'How do Jump Backward and Memory Upload relate in the ascension framework?',
+      hint: 'Separate the travel from what that travel picks up and brings back.',
       options: [
         {
-          text: 'The environment glitches and pixelates for approximately thirty seconds.',
+          text: 'They are two conflicting accounts of how a person crosses a timeline.',
+          isCorrect: false,
+          rationale: 'The jump is the travel, and Memory Upload tells what that backward move delivers into the vessel.'
+        },
+        {
+          text: 'Memory Upload runs first and prepares consciousness for the backward movement.',
+          isCorrect: false,
+          rationale: 'The jump is the opening move, and the upload is what the backward leg delivers.'
+        },
+        {
+          text: 'Memory Upload is the pixelation itself, the visible trace the jump leaves on the screen of the realm.',
+          isCorrect: false,
+          rationale: 'The glitch is the pixelation, while Memory Upload is the telling of what the backward move delivers.'
+        },
+        {
+          text: 'Jump Backward is the travel, while Memory Upload is what that travel delivers into the vessel.',
           isCorrect: true,
-          rationale:
-            'For approximately thirty seconds the visual field and physical environment glitch out and pixelate, marking the collapse of artificial timeline overlays as the realm realigns with the 2nd Realm.'
-        },
-        {
-          text: 'A thick, dark fog covers the ground to hide the movement of vessels.',
-          isCorrect: false,
-          rationale:
-            'The process involves high-frequency light saturation rather than the introduction of obscuring fog.'
-        },
-        {
-          text: 'The sky turns a deep crystalline blue with no visible sun or stars.',
-          isCorrect: false,
-          rationale:
-            'The primary structural response is pixelation and glitching of the visual field and physical environment.'
-        },
-        {
-          text: 'Objects begin to duplicate rapidly until the Second Flash is complete.',
-          isCorrect: false,
-          rationale:
-            'The instability manifests as a breakdown of the visual field rather than the duplication of physical matter.'
+          rationale: 'What the backward move delivers, the upload of memory into the vessel, is Memory Upload telling; the jump itself is the travel.'
         }
       ]
     },
     {
       number: 6,
-      question: 'During Stage 2 of the flash sequence, what happens to consciousness?',
-      hint: "This stage involves the specific retrogression mentioned in the core revelations.",
+      question: 'True or False: Consciousness inches backward through the years, reviewing each historical milestone in order.',
+      hint: 'Look at whether the backward move is described as a passage or a displacement.',
       options: [
         {
-          text: 'It moves backward to engage the original vessel and unlock memories.',
+          text: 'True',
+          isCorrect: false,
+          rationale: 'The backward move does not review the years one milestone at a time; it goes all the way in a displacement.'
+        },
+        {
+          text: 'False',
           isCorrect: true,
-          rationale:
-            'Stage 2 is the First Flash Jump Backward: awareness is propelled backward along the timeline, reconnects with the original vessel, and accesses stored historical awareness.'
-        },
-        {
-          text: 'It is permanently uploaded into a digital server for safe keeping.',
-          isCorrect: false,
-          rationale:
-            'The upload is into consciousness from memory banks, not into an external digital storage system.'
-        },
-        {
-          text: 'It enters a state of deep sleep to wait for portal activation.',
-          isCorrect: false,
-          rationale:
-            'This stage is characterized by intense temporal movement and memory retrieval rather than dormancy.'
-        },
-        {
-          text: 'It merges with all other souls to create a single collective mind.',
-          isCorrect: false,
-          rationale:
-            'The focus is on reclaiming individual suppressed identity and personal vessel recalibration.'
+          rationale: 'Consciousness does not inch backward through the years; the move is a displacement rather than a passage.'
         }
       ]
     },
     {
       number: 7,
-      question: 'What is the function of Stage 3 in the temporal flash cycle?',
-      hint: "This stage follows the backward impulse to bring retrieved information into the 'now'.",
+      question: 'What keeps people from being left in the past during the first flash?',
+      hint: 'Look at the circuit made when the backward move is joined to the forward move.',
       options: [
         {
-          text: 'Propelling consciousness forward into the present with uploaded data.',
+          text: 'The second flash completes the loop, bringing consciousness forward and back to the center.',
           isCorrect: true,
-          rationale:
-            'Stage 3 is the Second Flash Jump Forward: consciousness is propelled forward into the present/future state, carrying uploaded memories and vessel recalibrations into real-time awareness.'
+          rationale: 'The backward jump is the out-leg of a loop, and after the first flash and the second, everyone is back in the center.'
         },
         {
-          text: 'The final opening of planetary portals for immediate soul ascension.',
+          text: 'A copy of the self stays in the future and pulls the traveling part home.',
           isCorrect: false,
-          rationale:
-            'Portal openings occur during the final flash of Stage 4, not during the forward return of Stage 3.'
+          rationale: 'The whole self runs along its own line and is set back down in the middle, whole.'
         },
         {
-          text: 'The deployment of Space Force craft to supervise remaining populations.',
+          text: 'A second portal holds the physical body so consciousness cannot slip loose.',
           isCorrect: false,
-          rationale:
-            'Supervision and sanctuary establishment are broader outcomes rather than the mechanical function of Stage 3.'
+          rationale: 'The return is the geometry of the loop, and the portal is a later stage built on ground the jump reclaims.'
         },
         {
-          text: 'A reset of the global quartz grid to prepare for a secondary jump.',
+          text: 'The simulation resets anyone who remains on the backward side too long.',
           isCorrect: false,
-          rationale: 'Stage 3 is a progression of the current cycle rather than a reset for a new one.'
+          rationale: 'The return is the second move of the sequence, and nobody is left in the past.'
         }
       ]
     },
     {
       number: 8,
-      question:
-        'Which group is specifically mentioned as part of the positive oversight involved in the crystal placement?',
-      hint: 'Look for an acronym representing an alliance of ancient or galactic entities.',
+      question: 'What doctrinal point is settled by opening the ascension with a backward move?',
+      hint: 'Ask whether the event is aimed at a new place or at something already behind you.',
       options: [
         {
-          text: 'The Aetheric Restoration Society, a civilian research body charged with rebuilding atmospheric plasma after the flash.',
-          isCorrect: false,
-          rationale:
-            'That name is not used; the placement is credited to the GAA, Pleiadians, Barron, and White Hats.'
-        },
-        {
-          text: 'The 3D Simulation Engineers, the original architects of the linear overlay now being collapsed.',
-          isCorrect: false,
-          rationale:
-            'Those entities would be associated with the artificial overlays being collapsed, not the restoration team.'
-        },
-        {
-          text: 'The Galactic Ancestral Alliance (GAA), one of the positive oversight groups that planted the crystal nodes.',
+          text: 'Ascension reclaims somewhere old, the ground behind, rather than constructing a new place to go.',
           isCorrect: true,
-          rationale:
-            'The Galactic Ancestral Alliance (GAA) is one of the positive oversight entities that used time travel to plant the crystalline nodes, along with Pleiadians, Barron, and White Hats.'
+          rationale: 'The first move settles the kind of event this is: a recovery of somewhere old, and the backward jump reclaims first.'
         },
         {
-          text: 'The Solar Pulse Command, an unnamed ET unit said to fire the Sun independently of 2nd Realm supervisors.',
+          text: 'Ascension depends on tools inside the current simulation to push consciousness ahead.',
           isCorrect: false,
-          rationale:
-            'ET command structures help signal the Sun, but Solar Pulse Command is not a named group.'
+          rationale: 'The jump is a movement of consciousness along its own line, and nothing new is constructed.'
+        },
+        {
+          text: 'Ascension is a departure from the present into a place the sequence has not stood in.',
+          isCorrect: false,
+          rationale: 'It is not an escape to somewhere new; everyone ends where they stand, in the now.'
+        },
+        {
+          text: 'Ascension clears the past away so the present self can lift without that weight.',
+          isCorrect: false,
+          rationale: 'The backward move retrieves memory and the vessel, and the one who returns is carrying what that leg picked up.'
         }
       ]
     },
     {
       number: 9,
-      question: "What does the phrase 'no sol escapes' refer to in the context of the flash?",
-      hint: 'This relates to the security of soul signatures during the transition between dimensions.',
+      question: 'Why is the jump backward treated as nearly impossible to resist or intercept?',
+      hint: 'Consider what a movement this short leaves for anyone to brace against.',
       options: [
         {
-          text: 'The prevention of sunlight from reaching the lower layers of the grid.',
+          text: 'It sits behind an energetic seal that blocks anything from the outside reaching in during those seconds.',
           isCorrect: false,
-          rationale:
-            'The Sun is the source of the energy; the phrase refers to containment of soul signatures, not solar rays.'
+          rationale: 'The security is the speed: a movement in seconds, noticed as it ends, with nothing to intercept.'
         },
         {
-          text: 'The total coverage of the realm by a stabilizing EMP grid.',
+          text: 'It switches thought off for the length of the flash so no reaction can form.',
+          isCorrect: false,
+          rationale: 'Noticing still happens, but it lags the movement, and by then the retrieval is already done.'
+        },
+        {
+          text: 'Its speed finishes the retrieval before awareness can meet it, argue with it, or brace.',
           isCorrect: true,
-          rationale:
-            'The solar-aether reaction charges the quartz crystals and establishes a global EMP grid that completely covers the realm and secures all localized soul signatures — no sol escapes.'
+          rationale: 'By the time the flicker registers, the retrieval is already done and everyone is back in the center.'
         },
         {
-          text: 'The inability of negative entities to leave the planetary simulation.',
+          text: 'It runs while the person is asleep, so waking attention is not in the room.',
           isCorrect: false,
-          rationale:
-            'While it impacts control structures, the phrase specifically refers to securing every soul signature within the grid.'
-        },
-        {
-          text: 'The permanent locking of the timeline to prevent further time travel.',
-          isCorrect: false,
-          rationale:
-            'The grid facilitates a specific temporal shift rather than locking the timeline permanently.'
+          rationale: 'The jump starts from the present you are standing in, and the sign most will catch is the glitch.'
         }
       ]
     },
     {
       number: 10,
-      question: 'What is required to charge the quartz crystals?',
-      hint: 'This process involves a specific reaction between solar energy and a substance in the air.',
+      question: 'What everyday feeling is named as a miniature of the timeline jump?',
+      hint: 'Think of a common moment when something shows through and is recognized just after.',
       options: [
         {
-          text: 'The interaction between high-frequency solar pulses and atmospheric aether.',
+          text: 'Time dilation, a stretch in which a wait slows and no timeline shows through.',
+          isCorrect: false,
+          rationale: 'The miniature named here is a recognition just after the moment, not a slowing of a wait.'
+        },
+        {
+          text: 'Lucid dreaming, a night scene the dreamer steers without a flicker in the waking realm around them.',
+          isCorrect: false,
+          rationale: 'The parallel is a brief showing-through of the timeline, recognized a half-step after it happens.'
+        },
+        {
+          text: 'Déjà vu, the timeline showing through for a moment and recognized just after it happens.',
           isCorrect: true,
-          rationale:
-            'The Sun discharges an intense pulse of high-frequency energy that interacts with newly generated aether in the atmosphere, and that reaction charges the quartz crystals.'
+          rationale: 'The jump carries the same signature déjà vu carries in miniature: the timeline showing through for a moment.'
         },
         {
-          text: 'The physical vibration of every human vessel singing in resonance.',
+          text: 'Sensory deprivation, a quieting of the senses with no flicker of the realm underneath.',
           isCorrect: false,
-          rationale:
-            'Resonance is a result of the process, but the mechanical charge comes from solar and aetheric interaction.'
-        },
-        {
-          text: 'The drainage of energy from the collapsing 3D simulation framework.',
-          isCorrect: false,
-          rationale:
-            'The energy comes from higher-dimensional sources (the Sun and aether), not the collapsing simulation.'
-        },
-        {
-          text: 'The manual injection of plasma crystalline energy by 2nd Realm specialists.',
-          isCorrect: false,
-          rationale:
-            '2nd Realm entities signal the activation, but the charging process is a reaction involving the Sun and aether.'
+          rationale: 'The trace people catch is a glitch, and the miniature of that recognition is déjà vu.'
         }
       ]
     },
     {
       number: 11,
-      question: 'What is the consequence of the Jump Backward for negative control structures?',
-      hint: 'Think about what happens to an artificial constraint when its environment is flooded with high frequencies.',
+      question: 'What has to be in place before forward integration or the portal can proceed?',
+      hint: 'Recall what the later stages are said to stand on.',
       options: [
         {
-          text: 'They are neutralized as artificial timeline overlays and locks dissolve.',
+          text: 'Every future coordinate mapped and agreed by the person before the first flash.',
+          isCorrect: false,
+          rationale: 'The sequence is built with the jump as its first step, and the later stages stand on what that jump reclaims.'
+        },
+        {
+          text: 'The pixelation settled into a stable picture before anyone is allowed to move.',
+          isCorrect: false,
+          rationale: 'The pixelation is the trace during the seconds of the move, not a condition that has to be fixed first.'
+        },
+        {
+          text: 'The body already changed into light before the backward move is allowed to run.',
+          isCorrect: false,
+          rationale: 'The ground reclaimed first is memory and the vessel, and the portal builds on that ground.'
+        },
+        {
+          text: 'The ground of original memory reclaimed by the backward jump, or there is nothing whole to lift.',
           isCorrect: true,
-          rationale:
-            'The Jump Backward neutralizes negative timeline manipulation and artificial control structures; high-frequency saturation dissolves artificial temporal locks and collapses artificial timeline overlays.'
-        },
-        {
-          text: 'They are granted their own separate timeline to continue existence.',
-          isCorrect: false,
-          rationale:
-            'The mechanism collapses simulation-bound distortions rather than accommodating them with new timelines.'
-        },
-        {
-          text: 'They are preserved in crystalline memory for future judicial review.',
-          isCorrect: false,
-          rationale:
-            'The focus is on the neutralization and collapse of these structures rather than their preservation.'
-        },
-        {
-          text: 'They are integrated into the 2nd Realm to provide historical contrast.',
-          isCorrect: false,
-          rationale:
-            'The 2nd Realm represents the baseline conditions that the 3D simulation failed to match.'
+          rationale: 'Every later stage builds on ground the backward jump reclaims first, or there is no one whole enough to lift.'
         }
       ]
     },
     {
       number: 12,
-      question: "What is the 'Memory Upload' defined as within this temporal framework?",
-      hint: 'This is a process of reclamation that happens automatically during the flashes.',
+      question: 'How is the relationship between the First Flash and the Second Flash described?',
+      hint: 'Find the bodily rhythm used for a move out and a move back.',
       options: [
         {
-          text: 'The creation of fake memories to help humans cope with the 2nd Realm.',
+          text: 'Like two opposing forces that cancel one another and leave the present unchanged.',
           isCorrect: false,
-          rationale: "The upload consists of original and historical awareness, not fabricated narratives."
+          rationale: 'They pair as back, then forward, then center, and the one who returns is carrying what was retrieved.'
         },
         {
-          text: 'The transfer of human memories into a global crystalline computer system.',
+          text: 'Like a cause followed by an unplanned effect the sequence did not include.',
           isCorrect: false,
-          rationale:
-            'The data moves from the crystals into consciousness, not from humans into a computer.'
+          rationale: 'The second flash is the return through forward, the other half of the same excursion.'
         },
         {
-          text: 'The automated transmission of historical awareness and vessel data.',
+          text: 'Like an out-breath pairing with an in-breath.',
           isCorrect: true,
-          rationale:
-            'Memory Upload is the automated transmission of suppressed historical awareness and original vessel data into consciousness during the temporal flash sequence.'
+          rationale: 'Jump Backward is the movement inside the First Flash, and it pairs with the Second Flash the way an out-breath pairs with an in-breath.'
         },
         {
-          text: 'The manual study of ancient texts by those who survive the Third Flash.',
+          text: 'Like a main command kept in reserve beside a backup plan.',
           isCorrect: false,
-          rationale:
-            'The upload is an automated energetic transmission occurring during the flash sequence.'
+          rationale: 'Both flashes belong to the one sequence The Three Flashes holds, back then forward then center.'
         }
       ]
     },
     {
       number: 13,
-      question: "In the context of 'Timeline Alignment,' which states of the self are converged?",
-      hint: 'Alignment bridges the entire spectrum of the self across the timeline.',
+      question: 'What state of the self does the backward jump reach?',
+      hint: 'Consider the point before the simulation edits, the point the rest of the sequence needs.',
       options: [
         {
-          text: 'The original vessel and the current simulated 3D vessel only.',
+          text: 'A future identity freed from the body and waiting past the present.',
           isCorrect: false,
-          rationale: 'The alignment includes the future self-state as part of the convergence.'
+          rationale: 'The direction of the first flash is memory, back to the vessel, not a future identity.'
         },
         {
-          text: 'The physical, mental, and digital self-states.',
-          isCorrect: false,
-          rationale:
-            'The alignment is temporal (relating to time) rather than focusing on digital components.'
-        },
-        {
-          text: 'The conscious mind and the subconscious collective only.',
-          isCorrect: false,
-          rationale:
-            'While awareness is restored, the technical alignment refers to temporal continuum states.'
-        },
-        {
-          text: 'The past, present, and future self-states.',
+          text: 'The original vessel and the self before the simulation edits, reached all the way.',
           isCorrect: true,
-          rationale:
-            'Timeline Alignment is the precise convergence of past, present, and future self-states triggered by the dual backward and forward flash actions.'
+          rationale: 'The jump goes back to the origin point the rest of the sequence needs: the original vessel and everything stored of who you were.'
+        },
+        {
+          text: 'A handful of emotional highlights taken from the most recent years.',
+          isCorrect: false,
+          rationale: 'The past self is not visited in part; the move reaches all the way.'
+        },
+        {
+          text: 'An awareness lifted off every form, with the vessel left behind.',
+          isCorrect: false,
+          rationale: 'The destination is the original vessel and the memory stored of who you were.'
         }
       ]
     },
     {
       number: 14,
-      question: 'How is the 3D Realm Simulation described in its relationship to the flash?',
-      hint: 'Consider the vibration level and the ultimate fate of this environment during the shift.',
+      question: 'True or False: For seconds, the visual field and the physical environment flicker as consciousness moves underneath them.',
+      hint: 'Look at what the realm looks like from inside while the move is underway.',
       options: [
         {
-          text: 'It is a necessary evolutionary step that must be integrated into the 2nd Realm.',
-          isCorrect: false,
-          rationale:
-            'The simulation is a constraint to be collapsed rather than an essential part of the higher dimensional state.'
-        },
-        {
-          text: 'It is a high-vibrational classroom designed to teach soul-level patience.',
-          isCorrect: false,
-          rationale:
-            'It is a constrained, low-vibrational environment that must be bypassed.'
-        },
-        {
-          text: 'It is the only reality that can exist without the quartz crystal network.',
-          isCorrect: false,
-          rationale:
-            'The simulation is the artificial distortion that is removed to restore alignment with higher states.'
-        },
-        {
-          text: 'It is a low-vibrational overlay that pixelates and collapses during saturation.',
+          text: 'True',
           isCorrect: true,
-          rationale:
-            'The 3D Realm Simulation is a constrained, low-vibrational overlay that pixelates and collapses during the flash sequence because it cannot maintain structural integrity under high-frequency saturation.'
+          rationale: 'For seconds, the visual field and the physical environment flicker as consciousness moves underneath them.'
+        },
+        {
+          text: 'False',
+          isCorrect: false,
+          rationale: 'That flicker and pixelation is the perceptible trace of the move, sized in seconds.'
         }
       ]
     },
     {
       number: 15,
-      question: 'What occurs during Stage 4, the final phase of the flash sequence?',
-      hint: "This stage is associated with the actual ascension and planetary restoration.",
+      question: 'Why is the backward movement called an excursion rather than a departure?',
+      hint: 'Focus on whether the point of the move is to leave or to come back carrying something.',
       options: [
         {
-          text: 'The pixelation and glitching of the 3D environmental simulation.',
+          text: 'Because an outside party has to grant permission before the move can start.',
           isCorrect: false,
-          rationale:
-            'Glitching occurs during the transition between the Jump Backward and forward return, prior to the final portal opening.'
+          rationale: 'The jump is the opening move of the flash sequence, and it runs without a grant from outside.'
         },
         {
-          text: 'The generation of a massive portal and establishment of healing sanctuaries.',
+          text: 'Because consciousness leaves the vessel in part and keeps a remainder of itself behind.',
+          isCorrect: false,
+          rationale: 'The past self is not visited in part, and the one who returns is set down whole.'
+        },
+        {
+          text: 'Because it exists to retrieve and return home to the present, not to relocate.',
           isCorrect: true,
-          rationale:
-            'Stage 4 is the Third Flash: a final flash generates a massive planetary portal, allowing resonating souls to ascend while establishing global healing sanctuaries for remaining populations.'
+          rationale: 'The movement exists to retrieve, not to relocate, and everyone ends where they stand.'
         },
         {
-          text: 'The first activation of the solar pulse to begin the grid saturation.',
+          text: 'Because the span crossed is too small to count as leaving.',
           isCorrect: false,
-          rationale: 'Grid saturation is the very first stage of the sequence, not the final one.'
-        },
-        {
-          text: 'The initial jump backward to reconnect with the original physical vessel.',
-          isCorrect: false,
-          rationale:
-            'The backward jump is Stage 2, occurring well before the portal opening.'
+          rationale: 'The jump is not measured in distance; the difference is that it retrieves and returns.'
         }
       ]
     },
     {
       number: 16,
-      question:
-        'How does the Jump Backward prove that temporal architecture is not a rigid linear progression?',
-      hint: 'Think about what is required to reach the past timelines described.',
+      question: 'What happens on the forward leg after the first flash?',
+      hint: 'Track the second flash from the past point toward what comes next.',
       options: [
         {
-          text: 'By allowing every individual to choose their own favorite historical era.',
+          text: 'The past coordinates are sealed so the line just visited cannot be touched again after the return.',
           isCorrect: false,
-          rationale:
-            'The jump is a structured restoration of origin, not an open-ended choice of historical periods.'
+          rationale: 'The past has already been reached, and the forward leg carries what that reach retrieved.'
         },
         {
-          text: 'By demonstrating that past timelines remain accessible when energized correctly.',
+          text: 'The retrieved memory is filed in an outside archive and the self returns empty.',
+          isCorrect: false,
+          rationale: 'The memories download-upload on the way, and the one who returns is carrying what the backward leg retrieved.'
+        },
+        {
+          text: 'Consciousness stops in the future and builds a new body there before coming home.',
+          isCorrect: false,
+          rationale: 'Nothing new is constructed; the second flash comes forward and everyone comes back into the now.'
+        },
+        {
+          text: 'Consciousness comes forward from past toward future, with the memories moving on the way.',
           isCorrect: true,
-          rationale:
-            'The Jump Backward proves that past timelines remain fully accessible when energized by appropriate electromagnetic and aetheric frequencies, showing time as a navigable continuum.'
-        },
-        {
-          text: 'By showing that the future can be deleted without affecting the present.',
-          isCorrect: false,
-          rationale:
-            'The process bridges past, present, and future rather than deleting segments of the timeline.'
-        },
-        {
-          text: 'By proving that only the present moment exists in a crystalline field.',
-          isCorrect: false,
-          rationale:
-            "The jump specifically utilizes the accessibility of the past, contradicting the idea that only the 'now' exists."
+          rationale: 'The second flash comes forward, from past to future, the memories download-upload on the way, and then everyone comes back into the now.'
         }
       ]
     },
     {
       number: 17,
-      question: 'What determines whether a soul moves directly into supervising craft during the Third Flash?',
-      hint: 'This is a matter of resonance and internal energetic signature.',
+      question: 'Which coordinates of the self are gathered at the center?',
+      hint: 'Count the temporal faces of one life that meet in that one position.',
       options: [
         {
-          text: 'Having successfully avoided the pixelation glitch in the previous stage.',
+          text: 'Alternate versions of the self drawn from lines other than your own.',
           isCorrect: false,
-          rationale:
-            'The glitch is a global environmental instability that affects the realm, not a test for individuals.'
+          rationale: 'The jump runs you along your own line, and past, present, and future self on that line are yours.'
         },
         {
-          text: 'Holding the ancient vibrational frequency reclaimed during the dual flashes.',
+          text: 'The present self and the future self, with the past self left where the jump found it.',
+          isCorrect: false,
+          rationale: 'The center gathers past, present, and future self into one position, so the past self is included.'
+        },
+        {
+          text: 'The unedited past self standing in place of the present self.',
+          isCorrect: false,
+          rationale: 'The past self is retrieved and gathered with the present, not swapped in for it.'
+        },
+        {
+          text: 'The past self, the present self, and the future self together in one position.',
           isCorrect: true,
-          rationale:
-            'Souls holding the ancient vibrational frequency move directly from timeline re-integration to physical elevation into supervising craft stationed above the realm.'
-        },
-        {
-          text: 'Possessing a physical key provided by the Galactic Ancestral Alliance.',
-          isCorrect: false,
-          rationale:
-            'The ascension is based on vibrational frequency and internal recalibration rather than physical keys.'
-        },
-        {
-          text: 'Being chosen by the White Hats for their service in the 3D simulation.',
-          isCorrect: false,
-          rationale:
-            'The shift is an energetic resonance process rather than a selection based on specific 3D deeds.'
+          rationale: 'Everyone returns to the center with past, present and future self gathered into one position.'
         }
       ]
     },
     {
       number: 18,
-      question: "What is the relationship between 'original vessels' and 'crystalline memory banks'?",
-      hint: 'Consider how the crystals act as a backup or blueprint for human identity.',
+      question: 'How are backward and forward defined on the teaching diagram?',
+      hint: 'Recall where memory and what comes next sit relative to the place you stand.',
       options: [
         {
-          text: 'Vessels are discarded once the memory banks are fully uploaded.',
+          text: 'Backward points toward lower planes, and forward points toward cosmic dimensions.',
           isCorrect: false,
-          rationale: 'The process reconnects consciousness with the vessel rather than discarding it.'
+          rationale: 'Back means from here toward what came before, and forward means toward what comes next.'
         },
         {
-          text: 'Vessel parameters and signatures are recorded and stored within the crystals.',
+          text: 'Backward points to the birth of the universe, and forward points to the end of time.',
+          isCorrect: false,
+          rationale: 'The geometry is a there-and-back drawn across a single life, measured from the present now.'
+        },
+        {
+          text: 'Forward points at the memory upload, and backward points at the portal entry.',
+          isCorrect: false,
+          rationale: 'Backward is toward memory, and the portal is a later stage after the jump has reclaimed its ground.'
+        },
+        {
+          text: 'Backward points toward memory behind, and forward points past the present toward what comes next.',
           isCorrect: true,
-          rationale:
-            'Consciousness and physical vessels are bound to precise frequency signatures recorded within crystalline memory banks, and the Jump Backward guarantees that no essential memory or vessel parameter is lost.'
-        },
-        {
-          text: 'Memory banks are only accessible if the vessel is in a 3D state.',
-          isCorrect: false,
-          rationale:
-            'The upload happens as part of the shift out of the 3D state into higher alignment.'
-        },
-        {
-          text: 'Crystals are used to physically build new vessels for the 2nd Realm.',
-          isCorrect: false,
-          rationale:
-            "The vessels are original and reclaimed through memory, not newly built from crystal."
+          rationale: 'Back means from here, toward what came before, and forward means from there, past here, toward what comes next.'
         }
       ]
     },
     {
       number: 19,
-      question: "What is the significance of the automated timer for the crystal network?",
-      hint: 'This mechanism ensures the infrastructure is ready just before the Sun discharges.',
+      question: 'True or False: Skipping the backward jump still leaves a whole self ready to integrate and lift.',
+      hint: 'Look at what the later stages are said to lose if the first move is skipped.',
       options: [
         {
-          text: 'It counts down the seconds until the Sun is permanently extinguished.',
+          text: 'True',
           isCorrect: false,
-          rationale: 'The timer is for the emergence of the grid, not for the destruction of the Sun.'
+          rationale: 'The forward integration and the portal stand on ground the backward jump reclaims first.'
         },
         {
-          text: "It regulates the 30-second pixelation period to ensure it doesn't last longer.",
-          isCorrect: false,
-          rationale:
-            'The pixelation is a result of structural instability, while the timer relates to the physical emergence of the crystals.'
-        },
-        {
-          text: 'It tracks how long a soul has been trapped in the 3rd realm simulation.',
-          isCorrect: false,
-          rationale:
-            'The timer is a mechanical component of the crystalline deployment technology.'
-        },
-        {
-          text: 'It causes the pre-implanted crystals to emerge from the earth at the designated phase.',
+          text: 'False',
           isCorrect: true,
-          rationale:
-            'After the crystals were planted, forces returned to the present, allowing the crystals to emerge from the earth on an automated timer during the designated phase.'
+          rationale: 'Skip the jump, and there is nothing to integrate and no one whole enough to lift.'
         }
       ]
     },
     {
       number: 20,
-      question:
-        "Which of these is a result of the 'Jump Backward' sequence for populations remaining on Earth?",
-      hint: 'Consider what foundation is laid for future healing and global restoration.',
+      question: 'True or False: The loop closes in the now for the whole realm at once, so no one is left behind in their own past.',
+      hint: 'Look at who the closing of the loop is said to include.',
       options: [
         {
-          text: 'The immediate requirement to begin another cycle of linear evolution.',
-          isCorrect: false,
-          rationale:
-            'The flash eliminates the need for lengthy cycles by compressing recovery into momentary events.'
-        },
-        {
-          text: 'A permanent loss of all memories acquired during the 3D simulation.',
-          isCorrect: false,
-          rationale:
-            'The process is about integration and reclamation, not the total erasure of recent experience.'
-        },
-        {
-          text: 'The physical transformation into a purely aetheric, non-physical being.',
-          isCorrect: false,
-          rationale:
-            'The process reconnects consciousness with an original physical vessel, a continued physical though recalibrated state.'
-        },
-        {
-          text: 'The stabilization of the timeline providing a foundation for restoration.',
+          text: 'True',
           isCorrect: true,
-          rationale:
-            'For populations remaining on Earth after portal activation, the timeline stabilization accomplished during the dual flashes provides the foundation for planetary restoration.'
+          rationale: 'The loop closes in the now for the whole realm at once, and no one is left behind in their own past.'
+        },
+        {
+          text: 'False',
+          isCorrect: false,
+          rationale: 'The backward move is safe by design: it goes back for what was lost, and the loop brings everyone back.'
         }
       ]
     },
     {
       number: 21,
-      question: 'The flash sequence is described as having how many specific stages of activity?',
-      hint: "Check the Detailed Mechanics section for the numbered list of sequential events.",
+      question: 'What sets the backward move apart from travel across a distance?',
+      hint: 'Think about what the jump is measured against instead of miles or minutes.',
       options: [
         {
-          text: 'Four stages, from grid saturation to portal openings.',
+          text: 'It depends on portal gates placed at particular coordinates in the realm.',
+          isCorrect: false,
+          rationale: 'The jump is measured against the one point everyone occupies, now, along their own line.'
+        },
+        {
+          text: 'It crosses geographical places rather than positions on a life.',
+          isCorrect: false,
+          rationale: 'The move is along your own timeline, a there-and-back drawn across a single life.'
+        },
+        {
+          text: 'It needs a vehicle to carry consciousness while the transit is underway.',
+          isCorrect: false,
+          rationale: 'The move is a displacement of consciousness, and it is not measured as a passage across distance.'
+        },
+        {
+          text: 'It is a displacement along your own line, measured from now rather than as a distance traveled.',
           isCorrect: true,
-          rationale:
-            'The Four Sequential Flashes run as Stage 1 Grid Saturation and Initial Discharge, Stage 2 The First Flash Jump Backward, Stage 3 The Second Flash Jump Forward, and Stage 4 The Third Flash Portal Openings.'
-        },
-        {
-          text: 'Two stages, consisting only of the backward and forward jumps.',
-          isCorrect: false,
-          rationale:
-            'While the dual-flash is central, the grid saturation and portal opening are listed as distinct stages.'
-        },
-        {
-          text: 'Six stages, including a preliminary cleansing and a final trial.',
-          isCorrect: false,
-          rationale: 'The mechanics outline a four-stage process for the flash sequence.'
-        },
-        {
-          text: "Three stages, matching the 'bing, bing, bing' energetic sounds.",
-          isCorrect: false,
-          rationale:
-            'The sounds describe the rapid flashes, but the detailed mechanics categorize the events into four stages.'
+          rationale: 'The jump is not measured in distance or duration; it is a displacement rather than a passage, measured against the one point everyone actually occupies.'
         }
       ]
     },
     {
       number: 22,
-      question: 'What is the core revelation regarding human evolution?',
-      hint: 'Does the process move toward something new, or back toward something original?',
+      question: 'What is the name for the seconds of pixelation while the simulation flickers?',
+      hint: 'Find the term tied to the visible flicker as the move finishes.',
       options: [
         {
-          text: 'It is fundamentally an act of remembrance and reclamation.',
+          text: 'The Portal',
+          isCorrect: false,
+          rationale: 'The portal is a later stage that builds on ground the backward jump reclaims first.'
+        },
+        {
+          text: 'The Glitch',
           isCorrect: true,
-          rationale:
-            'Human evolution is fundamentally an act of remembrance and reclamation rather than novel construction: consciousness must retrogress to its pristine state before advancing.'
+          rationale: 'The Glitch is the seconds of pixelation visible during the jump, the simulation flickering as consciousness moves.'
         },
         {
-          text: 'It is dependent on the total destruction of all crystalline memory.',
+          text: 'The Excursion',
           isCorrect: false,
-          rationale:
-            'Crystalline memory is the key tool used to facilitate evolution through reclamation.'
+          rationale: 'The excursion is the there-and-back itself, and the glitch is its shadow on the screen.'
         },
         {
-          text: 'It is a slow, multi-generational process of biological improvement.',
+          text: 'The Overlay',
           isCorrect: false,
-          rationale:
-            'The flash sequence compresses centuries of spiritual recovery into momentary flashes, bypassing slow evolution.'
-        },
-        {
-          text: 'It is an artificial program installed by the 2nd Realm supervisors.',
-          isCorrect: false,
-          rationale:
-            'The remembrance is of a pristine origin state that predates the artificial programs of the simulation.'
+          rationale: 'The overlay is what the jump goes back behind, to who everyone was before it.'
         }
       ]
     },
     {
       number: 23,
-      question: 'What happens to the visual field during the 30-second transition between jumps?',
-      hint: 'Think of the visual effect of a failing digital simulation.',
+      question: 'How much of the past self does the backward jump visit?',
+      hint: 'Ask whether the retrieval stops at a fragment or reaches the origin the sequence needs.',
       options: [
         {
-          text: 'It shows a fast-forwarded montage of all future historical events.',
+          text: 'Selected bright memories from childhood, and the rest left unvisited on that line.',
           isCorrect: false,
-          rationale:
-            'The transition is characterized by structural failure (pixelation) rather than a specific visual narrative.'
+          rationale: 'The past self is not visited in part; the move reaches all the way to the origin point.'
         },
         {
-          text: 'The environment glitches out and pixelates as artificial overlays collapse.',
+          text: 'The recent stretch just behind the current year, and no further.',
+          isCorrect: false,
+          rationale: 'The jump goes back to the vessel and the self before the simulation edits, not a recent slice.'
+        },
+        {
+          text: 'A scattered sample of lifetime events, chosen as the move runs.',
+          isCorrect: false,
+          rationale: 'The destination is the origin point the rest of the sequence needs, reached all the way.'
+        },
+        {
+          text: 'The past self in full, back to the origin point the rest of the sequence needs.',
           isCorrect: true,
-          rationale:
-            'During the transition between the Jump Backward and forward return, the visual field and physical environment glitch out and pixelate for approximately thirty seconds as artificial timeline overlays collapse.'
-        },
-        {
-          text: 'It becomes perfectly clear and infinitely distant for all observers.',
-          isCorrect: false,
-          rationale:
-            'The transition is marked by severe instability and fragmentation rather than sudden clarity.'
-        },
-        {
-          text: 'It remains unchanged because the jump only affects the inner mind.',
-          isCorrect: false,
-          rationale:
-            'The instability affects the visual field and physical environment, showing it is not just internal.'
+          rationale: 'It reaches all the way: the past self is not visited in part, and the jump goes back to the origin point the rest of the sequence needs.'
         }
       ]
     },
     {
       number: 24,
-      question: 'Who signals the activation of the Sun once the crystals are exposed?',
-      hint: 'Identify the groups mentioned as supervisors signaling the solar pulse.',
+      question: 'Why is the backward move an inner retrieval rather than a find from outside?',
+      hint: 'Reflect on whose line is being run, and whether anything new is built.',
       options: [
         {
-          text: 'The White Hats using localized electromagnetic broadcasting towers.',
-          isCorrect: false,
-          rationale:
-            "The Sun's activation is a high-level command from ET and 2nd Realm structures."
-        },
-        {
-          text: 'Supervisor entities from the 2nd Realm and ET command structures.',
+          text: 'It picks up what was always yours, gathered along your own line.',
           isCorrect: true,
-          rationale:
-            'Once the crystals are exposed, supervisor entities from the 2nd Realm and ET command structures signal the activation of the Sun.'
+          rationale: 'Everyone is sent back along their own line and gathers what was always theirs, and nothing new is constructed.'
         },
         {
-          text: 'The unified collective of human souls grounded in the simulation.',
+          text: 'It builds fresh memory structures to stand in for a damaged past.',
           isCorrect: false,
-          rationale:
-            'The activation is signaled by external supervisor entities rather than the grounded population.'
+          rationale: 'Nothing new is constructed; the jump gathers what was already on your own line.'
         },
         {
-          text: 'A computer program within the Project Looking Glass servers.',
+          text: 'It draws the material from planetary archives outside the personal line.',
           isCorrect: false,
-          rationale:
-            'While Looking Glass was used for placement, the activation signal comes from conscious supervisor entities.'
+          rationale: 'The retrieval runs along your own timeline, to the original vessel and everything stored of who you were.'
+        },
+        {
+          text: 'It takes in a broadcast sent from outside during the flash.',
+          isCorrect: false,
+          rationale: 'The jump picks up what was always on your line, and Memory Upload tells that delivery into the vessel.'
         }
       ]
     },
     {
       number: 25,
-      question: 'What is the end goal for the global sanctuaries?',
-      hint: 'Focus on the intended outcome for the human heart and mind following the shift.',
+      question: 'Which of these is NOT part of the jump backward excursion?',
+      hint: 'Look through the backward move, the return, and the visible trace.',
       options: [
         {
-          text: 'To serve as museums for the discarded 3D realm technology.',
+          text: 'A move that sends consciousness back from the present toward memory and the original vessel.',
           isCorrect: false,
-          rationale:
-            'The sanctuaries are active healing centers for people, not passive storage for old tech.'
+          rationale: 'That is the first flash, the opening move, so it belongs to the excursion.'
         },
         {
-          text: 'To house the quartz crystals once they are removed from the earth.',
+          text: 'A move that brings everyone forward again and sets them back down in the center of the now.',
           isCorrect: false,
-          rationale:
-            "The crystals function in place; sanctuaries are for the remaining populations to heal."
+          rationale: 'The second flash comes forward and everyone comes back into the now, so this belongs to the loop.'
         },
         {
-          text: 'To train a new army to defend the realm against future simulations.',
+          text: 'A move whose trace is seconds of pixelation while the simulation flickers underneath.',
           isCorrect: false,
-          rationale: 'The purpose is restorative and healing, not focused on military training.'
+          rationale: 'That pixelation is the glitch, the perceptible trace of the jump, so it belongs with the move.'
         },
         {
-          text: 'To heal remaining personal and collective traumas in a safe environment.',
+          text: 'A move that leaves consciousness stranded in the future until a later portal opens.',
           isCorrect: true,
-          rationale:
-            'Under GAA, Space Force, and 2nd Realm supervision, global sanctuaries utilize newly established aetheric frequencies to heal remaining personal and collective traumas in a safe, controlled environment.'
+          rationale: 'Nobody is stranded in the future; after the first flash and the second, everyone is back in the center.'
         }
       ]
     }
