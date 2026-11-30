@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "breakdown",
+      "topicId": "travel-is-frequency",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Travel Is Frequency",
+      "description": "Travel Is Frequency is the principle that movement between locations is a frequency shift across stacked overlay cells, held inside a timed corridor of rendered filler rather than the crossing of physical miles.",
+      "topic_image": "images/breakdown/travel-is-frequency.webp",
+      "path": "dive/breakdown/travel-is-frequency.html",
+      "added": "2026-11-30T06:23:34-07:00"
+    },
+    {
       "sourceId": "ascension",
       "topicId": "kai-activation",
       "series": "The Long-Awaited Ascension Process",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/project-blue-beam.webp",
       "path": "dive/breakdown/project-blue-beam.html",
       "added": "2026-11-24T22:03:34-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "ai-war-theatre",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "A.I. War Theatre",
-      "description": "The A.I. War Theatre is an automated, scripted simulation of global conflict that runs the final fear cycle before the Great Split, with every side of the screen steered by the same artificial intelligence framework.",
-      "topic_image": "images/breakdown/ai-war-theatre.webp",
-      "path": "dive/breakdown/ai-war-theatre.html",
-      "added": "2026-11-22T01:43:56-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "travel-is-frequency",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Travel Is Frequency",
+      "description": "Travel Is Frequency is the principle that movement between locations is a frequency shift across stacked overlay cells, held inside a timed corridor of rendered filler rather than the crossing of physical miles.",
+      "topic_image": "images/breakdown/travel-is-frequency.webp",
+      "path": "dive/breakdown/travel-is-frequency.html",
+      "added": "2026-11-30T06:23:34-07:00"
+    },
     {
       "sourceId": "ascension",
       "topicId": "kai-activation",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/scripted-virus.webp",
       "path": "dive/breakdown/scripted-virus.html",
       "added": "2026-11-27T22:40:46-07:00"
-    },
-    {
-      "sourceId": "ascension",
-      "topicId": "implanted-conductors",
-      "series": "The Long-Awaited Ascension Process",
-      "title": "Implanted Conductors",
-      "description": "Quartz crystals implanted under the third realm hold memory and, on a timer, come out of the ground together so the ascension portal can open.",
-      "topic_image": "images/ascension/implanted-conductors-2.webp",
-      "path": "dive/ascension/implanted-conductors.html",
-      "added": "2026-11-27T09:28:27-07:00"
     }
   ],
   "featured": [

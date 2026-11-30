@@ -440,10 +440,10 @@
         {
           "id": "travel-is-frequency",
           "title": "Travel Is Frequency",
-          "description": "Travel Is Frequency",
-          "topic_image": "images/breakdown/placeholder.webp",
-          "is_placeholder": true,
-          "added": "2026-10-14",
+          "description": "Travel Is Frequency is the principle that movement between locations is a frequency shift across stacked overlay cells, held inside a timed corridor of rendered filler rather than the crossing of physical miles.",
+          "topic_image": "images/breakdown/travel-is-frequency.webp",
+          "is_placeholder": false,
+          "added": "2026-11-30T06:23:34-07:00",
           "subtopics": [
             {
               "id": "communication-cables",
