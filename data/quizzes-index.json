@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T07:43:09.428Z",
-  "total": 386,
+  "generatedAt": "2026-11-30T10:09:31.445Z",
+  "total": 387,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 114
+      "count": 115
     },
     {
       "id": "ascension",
@@ -3620,6 +3620,21 @@
       "key": "breakdown/soul-reweaving",
       "topicImage": "images/breakdown/soul-reweaving.webp",
       "order": 90
+    },
+    {
+      "id": "sound-to-light",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Sound to Light",
+      "subtitle": "Test your understanding of Sound to Light — how consciousness folds vibration into light, vision, and crystallized matter.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/sound-to-light.html",
+      "diveHref": "dive/breakdown/sound-to-light.html",
+      "key": "breakdown/sound-to-light",
+      "topicImage": "images/breakdown/sound-to-light.webp",
+      "order": 49
     },
     {
       "id": "source-bridge",

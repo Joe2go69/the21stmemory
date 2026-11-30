@@ -1300,9 +1300,9 @@
       "sourceId": "breakdown",
       "topicId": "sound-to-light",
       "path": "/dive/breakdown/sound-to-light.html",
-      "live": false,
+      "live": true,
       "title": "Sound to Light",
-      "added": "2026-10-14"
+      "added": "2026-11-30T02:57:25-07:00"
     },
     {
       "sourceId": "breakdown",
