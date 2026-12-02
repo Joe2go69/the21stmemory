@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T01:56:47.250Z",
-  "total": 389,
+  "generatedAt": "2026-12-02T03:45:29.133Z",
+  "total": 390,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 117
+      "count": 118
     },
     {
       "id": "ascension",
@@ -3545,6 +3545,21 @@
       "key": "breakdown/second-realm",
       "topicImage": "images/breakdown/second-realm.webp",
       "order": 48
+    },
+    {
+      "id": "seven-overlay-bands",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Seven Overlay Bands",
+      "subtitle": "Test your understanding of Seven Overlay Bands — one crystalline membrane of awareness, seven tones of a single chord, where distance is a frequency illusion.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/seven-overlay-bands.html",
+      "diveHref": "dive/breakdown/seven-overlay-bands.html",
+      "key": "breakdown/seven-overlay-bands",
+      "topicImage": "images/breakdown/seven-overlay-bands.webp",
+      "order": 52
     },
     {
       "id": "sharp-edge",
