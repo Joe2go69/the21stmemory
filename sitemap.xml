@@ -855,13 +855,6 @@
   </url>
 
   <url>
-    <loc>https://21stmemory.com/quiz/ascension/dna-strand.html</loc>
-    <lastmod>2026-11-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
-  </url>
-
-  <url>
     <loc>https://21stmemory.com/quiz/ascension/do-not-react.html</loc>
     <lastmod>2026-11-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -4377,7 +4370,7 @@
 
   <url>
     <loc>https://21stmemory.com/dive/ascension/dna-strand.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5509,6 +5502,12 @@
   </url>
   <url>
     <loc>https://21stmemory.com/quiz/ascension/healing-and-ascension.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://21stmemory.com/quiz/ascension/dna-strand.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>

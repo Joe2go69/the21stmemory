@@ -2,6 +2,16 @@
   "recent": [
     {
       "sourceId": "ascension",
+      "topicId": "dna-strand",
+      "series": "The Long-Awaited Ascension Process",
+      "title": "DNA Strand",
+      "description": "A DNA strand is already embedded in everyone who will lift, and the strand, resonance, and the right vibration are one readiness.",
+      "topic_image": "images/ascension/dna-strand.webp",
+      "path": "dive/ascension/dna-strand.html",
+      "added": "2026-12-01T18:44:00-07:00"
+    },
+    {
+      "sourceId": "ascension",
       "topicId": "healing-and-ascension",
       "series": "The Long-Awaited Ascension Process",
       "title": "Healing and Ascension",
@@ -109,19 +119,19 @@
       "topic_image": "images/ascension/implanted-conductors-2.webp",
       "path": "dive/ascension/implanted-conductors.html",
       "added": "2026-11-27T09:28:27-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "digital-id-script",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Digital ID Script",
-      "description": "An orchestrated theatrical exposure that presents centralized digital tracking and financial containment in an overt, non-functional state so the public can reject the cage.",
-      "topic_image": "images/breakdown/digital-id-script.webp",
-      "path": "dive/breakdown/digital-id-script.html",
-      "added": "2026-11-27T06:29:36-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "ascension",
+      "topicId": "dna-strand",
+      "series": "The Long-Awaited Ascension Process",
+      "title": "DNA Strand",
+      "description": "A DNA strand is already embedded in everyone who will lift, and the strand, resonance, and the right vibration are one readiness.",
+      "topic_image": "images/ascension/dna-strand.webp",
+      "path": "dive/ascension/dna-strand.html",
+      "added": "2026-12-01T18:44:00-07:00"
+    },
     {
       "sourceId": "ascension",
       "topicId": "healing-and-ascension",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/travel-is-frequency.webp",
       "path": "dive/breakdown/travel-is-frequency.html",
       "added": "2026-11-30T06:23:34-07:00"
-    },
-    {
-      "sourceId": "ascension",
-      "topicId": "kai-activation",
-      "series": "The Long-Awaited Ascension Process",
-      "title": "Kai Activation",
-      "description": "The Kai Activation is the word Kai gives from inside the realm, sending the Andromedans and Pleiadians to activate the sun so the boom hits the crystals and the grid begins.",
-      "topic_image": "images/ascension/kai-activation.webp",
-      "path": "dive/ascension/kai-activation.html",
-      "added": "2026-11-30T05:07:34-07:00"
     }
   ],
   "featured": [
