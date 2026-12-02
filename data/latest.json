@@ -2,6 +2,16 @@
   "recent": [
     {
       "sourceId": "ascension",
+      "topicId": "unified-reality",
+      "series": "The Long-Awaited Ascension Process",
+      "title": "Unified Reality",
+      "description": "Unified Reality is the end-state: what stands when the flashes are done and the process has stopped moving.",
+      "topic_image": "images/ascension/unified-reality.webp",
+      "path": "dive/ascension/unified-reality.html",
+      "added": "2026-12-02T06:19:00-07:00"
+    },
+    {
+      "sourceId": "ascension",
       "topicId": "organizational-alliances",
       "series": "The Long-Awaited Ascension Process",
       "title": "Organizational Alliances",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/sound-to-light.webp",
       "path": "dive/breakdown/sound-to-light.html",
       "added": "2026-11-30T02:57:25-07:00"
-    },
-    {
-      "sourceId": "ascension",
-      "topicId": "ground-placement",
-      "series": "The Long-Awaited Ascension Process",
-      "title": "Ground Placement",
-      "description": "Ground Placement is where the quartz conductors sit under the third realm, spaced so everyone stands between them and they rise together on their timer.",
-      "topic_image": "images/ascension/ground-placement.webp",
-      "path": "dive/ascension/ground-placement.html",
-      "added": "2026-11-28T00:33:57-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "ascension",
+      "topicId": "unified-reality",
+      "series": "The Long-Awaited Ascension Process",
+      "title": "Unified Reality",
+      "description": "Unified Reality is the end-state: what stands when the flashes are done and the process has stopped moving.",
+      "topic_image": "images/ascension/unified-reality.webp",
+      "path": "dive/ascension/unified-reality.html",
+      "added": "2026-12-02T06:19:00-07:00"
+    },
     {
       "sourceId": "ascension",
       "topicId": "organizational-alliances",
@@ -171,16 +181,6 @@
       "topic_image": "images/ascension/jump-backward.webp",
       "path": "dive/ascension/jump-backward.html",
       "added": "2026-11-30T11:20:00-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "communication-cables",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Communication Cables",
-      "description": "Communication cables are the dense physical mask of corridor stabilizers, laid as undersea glass-filament lines, that anchor data exchange and the illusion of distance between overlay clusters.",
-      "topic_image": "images/breakdown/communication-cables.webp",
-      "path": "dive/breakdown/communication-cables.html",
-      "added": "2026-11-30T10:20:55-07:00"
     }
   ],
   "featured": [
