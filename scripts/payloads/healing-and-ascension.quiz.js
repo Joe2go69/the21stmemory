@@ -2,657 +2,645 @@ module.exports = {
   source: 'ascension',
   id: 'healing-and-ascension',
   title: 'Healing and Ascension',
-  description:
-    'Test your understanding of Healing and Ascension — quartz grids, the three-flash sequence, portal lift, and continental healing sanctuaries that restore every soul.',
-  seoDescription:
-    'Interactive Living Truth Quiz on Healing and Ascension: the EMP grid, three-flash memory sequence, dual-path restoration, and guaranteed collective integration.',
+  description: 'Test your understanding of Healing and Ascension — the split into homecoming and healing, the sanctuaries, and the pace of restoration.',
+  seoDescription: 'Interactive Living Truth Quiz on Healing and Ascension: frequency, stained sols, cloaked sanctuaries, and the road with two entrances.',
   reflection: {
     title: 'Reflection',
-    body: 'Ascension is not a prize for a few. Every soul is restored — some through the portal, others through continental healing — and the frequency you hold now is the work that anchors the opening.'
+    body: 'The split is a sorting by resonance, and each path fits the soul on it. The resonating go home. Everyone else is met with rest and care until ready. What is taken in now is trauma that does not have to be healed then.'
   },
   questions: [
     {
       number: 1,
-      question: 'What is the primary definition of Ascension within the planetary evolutionary process?',
-      hint: 'Think about what is being reclaimed and restored during this evolutionary event.',
+      question: 'What is the fundamental outcome of the split when the ascension event occurs?',
+      hint: 'Think about what both groups reach, rather than a verdict of saved and damned.',
       options: [
         {
-          text: 'The abandonment of the physical body so consciousness can exist as purely energetic form in the aether.',
-          isCorrect: false,
-          rationale: 'Ascension restores original physical vessels rather than abandoning the body for a purely non-physical state.'
-        },
-        {
-          text: 'The mandatory reclamation of lost memory uploads and restoration of original physical vessels.',
+          text: 'Humanity divides into two paths that both end in wholeness, homecoming for resonating sols and healing for the others.',
           isCorrect: true,
-          rationale: 'Ascension is the universal evolutionary event where human souls reclaim lost memory uploads, restore original physical vessels, and return to an aligned, balanced state.'
+          rationale: 'The split is not a division into saved and damned. It opens two paths that both end in wholeness.'
         },
         {
-          text: 'The migration of human consciousness into a synthetic simulation managed by galactic forces.',
+          text: 'Higher entities select a chosen fraction for healing and leave the rest inside the overlay.',
           isCorrect: false,
-          rationale: 'Ascension collapses the 3rd realm simulation and realigns with the original 2nd Realm rather than entering a new synthetic one.'
+          rationale: 'Frequency does the sorting, and both paths end in wholeness rather than leaving a remainder in the overlay.'
         },
         {
-          text: 'A selective event where only a specific group of enlightened individuals escapes the physical realm.',
+          text: 'An external tribunal sorts humans into a saved group and a condemned group.',
           isCorrect: false,
-          rationale: 'Ascension is an inevitable process designed for every human soul rather than an exclusive privilege for a select few.'
+          rationale: 'Nobody is sorted by an external judge, and the split is not a division into saved and damned.'
+        },
+        {
+          text: 'Resonating sols lift away while sols who are not resonating cease to exist.',
+          isCorrect: false,
+          rationale: 'No one dies, and no human soul is abandoned when the resonating leave on the homecoming path.'
         }
       ]
     },
     {
       number: 2,
-      question: 'How are the Quartz Crystals that construct the EMP Grid placed within the Earth?',
-      hint: 'Consider the role of temporal technology in anchoring the physical matrix.',
+      question: 'What mechanism determines whether a soul enters the homecoming path or the healing path?',
+      hint: 'Think about what a soul has chosen to resonate with, and where that leads.',
       options: [
         {
-          text: 'They were naturally formed over millions of years through geological pressure beneath the crust.',
-          isCorrect: false,
-          rationale: 'The crystals were implanted via time-travel technology rather than formed through natural geological processes.'
-        },
-        {
-          text: 'They are grown in local laboratories and then distributed worldwide by the Space Force.',
-          isCorrect: false,
-          rationale: 'The crystals have a temporal origin involving time-jump seeding, not modern industrial manufacturing.'
-        },
-        {
-          text: 'They were delivered by physical transportation craft during the initial Scare Events.',
-          isCorrect: false,
-          rationale: 'The crystals are already buried and emerge on a timer, preceding the solar flashes rather than arriving with Scare Event craft.'
-        },
-        {
-          text: 'They were planted using Project Looking Glass technology and time travel.',
+          text: 'The frequency a soul has built from what it has chosen to resonate with.',
           isCorrect: true,
-          rationale: 'Positive forces used Project Looking Glass technology to jump into the future, embed quartz crystals across the planet, and return to the present.'
+          rationale: 'The split is by frequency, and frequency follows choice, because frequency is the accumulated result of what a soul has chosen to resonate with.'
+        },
+        {
+          text: 'An automated sorting protocol run by the overlay once the flashes finish their work in seconds.',
+          isCorrect: false,
+          rationale: 'The flashes do their work in seconds, but the split itself is a sorting by resonance, executed by frequency itself.'
+        },
+        {
+          text: 'A decree from the extraterrestrial monitors watching the stained population.',
+          isCorrect: false,
+          rationale: 'The stained remain under heavy extraterrestrial monitoring, but that watch does not assign the path.'
+        },
+        {
+          text: 'A count of archive truths written down before the fracture arrives.',
+          isCorrect: false,
+          rationale: 'Truth taken in beforehand changes how fast healing goes, while the path itself follows frequency.'
         }
       ]
     },
     {
       number: 3,
-      question: 'Which specific organization oversees the post-flash healing protocols alongside 2nd Realm ETs and Space Force?',
-      hint: 'Look for the name of the authoritative alliance representing the ancestors.',
+      question: 'Which statement accurately describes the Homecoming Path?',
+      hint: 'Contrast a return to original worlds with a stay spent on restoration.',
       options: [
         {
-          text: 'The United Galactic Federation directs post-flash healing and governs the new lands.',
-          isCorrect: false,
-          rationale: 'The United Galactic Federation is not the organization that oversees post-flash healing protocols alongside 2nd Realm ETs and Space Force.'
-        },
-        {
-          text: 'The Pleiadian High Council manages sanctuary operations and post-flash land governance.',
-          isCorrect: false,
-          rationale: 'Pleiadians are mentioned as benevolent 2nd Realm ETs, but the overarching governing alliance is the Galactic Ancestral Alliance.'
-        },
-        {
-          text: 'The Galactic Ancestral Alliance (GAA) oversees new lands and manages post-flash healing protocols.',
+          text: 'A reunion out of the Known Lands, back to original worlds and families.',
           isCorrect: true,
-          rationale: 'The Galactic Ancestral Alliance (GAA), alongside 2nd Realm ETs and Space Force, oversees new lands and manages post-flash healing protocols.'
+          rationale: 'For the resonating it is not a healing path but a reunion, back to the original worlds and families.'
         },
         {
-          text: 'The Resonating Army Command issues healing orders and administers continental sanctuary law.',
+          text: 'A long restorative stay in cloaked domes until parasite inversion is reversed and a later lift is allowed.',
           isCorrect: false,
-          rationale: 'The Resonating Army is the global collective of conscious individuals anchoring frequency, not the governing body of the sanctuaries.'
+          rationale: 'Guided care in the sanctuaries is the healing path, while resonating sols leave on a reunion instead.'
+        },
+        {
+          text: 'A holding stage where Arcturians keep resonating sols until fresh orders arrive from Mars.',
+          isCorrect: false,
+          rationale: 'Arcturians help in healing realms such as Mars and Venus, while this path leaves the Known Lands.'
+        },
+        {
+          text: 'A healing stay that repairs inversion before anyone may step out of the Known Lands.',
+          isCorrect: false,
+          rationale: 'Resonating sols are removed first on a reunion, and that path is not a healing path.'
         }
       ]
     },
     {
       number: 4,
-      question: 'What powers the realm-wide EMP Grid once the Quartz Crystals have surfaced?',
-      hint: 'Identify the external cosmic energy and the fundamental elemental substance involved.',
+      question: 'What defines the state of a stained soul during the split?',
+      hint: 'Separate an inflicted condition from a closing judgment on the soul.',
       options: [
         {
-          text: 'Solar flash activity and evolving Aether charge the crystals and form the realm-wide EMP Grid.',
+          text: 'A condition of being caught and inverted by parasites, rather than a verdict.',
           isCorrect: true,
-          rationale: 'Embedded Quartz Crystals rise on a timer to construct a realm-wide EMP Grid powered by solar flash activity and evolving Aether.'
+          rationale: 'Stained sols are human souls caught and inverted by the parasites, and stained is a condition, not a verdict.'
         },
         {
-          text: 'The collective emotional energy of the Resonating Army supplies the grid after the crystals surface.',
+          text: 'An inborn flaw in human sparks that still bars them from the higher paths after the sanctuaries finish.',
           isCorrect: false,
-          rationale: 'The Resonating Army anchors the high-frequency vibration to initiate the process, but the technical power source is solar flash activity and evolving Aether.'
+          rationale: 'The ones who came are true human souls and sparks, caught and inverted, and the healing path exists for them.'
         },
         {
-          text: 'Geothermal energy from the Earth\'s core is routed through the crystals to power the EMP Grid.',
+          text: 'A closing verdict that bars the soul from the higher paths.',
           isCorrect: false,
-          rationale: 'The grid relies on solar flash activity and evolving Aether rather than internal planetary heat.'
+          rationale: 'Stained is a condition, not a verdict, and the healing path leads to the same higher paths later.'
         },
         {
-          text: 'Plasma engines on the waiting transportation ships feed energy down into the surfaced crystal grid.',
+          text: 'A refusal of every sanctuary, made by souls who already knew the overlay and rejected care.',
           isCorrect: false,
-          rationale: 'Transportation ships wait above the realm for portal lift; the grid itself is a solar-aetheric reaction with the quartz crystals.'
+          rationale: 'Stained describes souls caught and inverted by parasites, including people who researched nothing and laughed instead.'
         }
       ]
     },
     {
       number: 5,
-      question: 'During the Three-Flash Sequence, what occurs during the first flash (Back)?',
-      hint: 'The name of the flash suggests the direction consciousness travels along the timeline.',
+      question: 'How does the See-It-To-Heal mechanism accomplish restorative healing?',
+      hint: 'Think about what functions as the medicine before any lift.',
       options: [
         {
-          text: 'The 3rd realm simulation collapses and the realm realigns with the original 2nd Realm.',
-          isCorrect: false,
-          rationale: 'The simulation glitch and realignment occur during the temporal transition, not as the primary mechanism of the first flash.'
-        },
-        {
-          text: 'The central portal opens to allow high-vibrational souls to ascend into waiting craft.',
-          isCorrect: false,
-          rationale: 'The portal opening is the result of the third flash, not the first.'
-        },
-        {
-          text: 'Consciousness is propelled forward to integrate future versions of the self into the present.',
-          isCorrect: false,
-          rationale: 'Moving forward to integrate past, present, and future selves is the function of the second flash.'
-        },
-        {
-          text: 'Consciousness moves backward to trigger a download of historical memories and restore the physical vessel.',
+          text: 'Souls witness what was done to them and what the realm actually is, and that seeing is the medicine that lets the lift follow.',
           isCorrect: true,
-          rationale: 'The 1st Flash (Back) sends consciousness backward along the timeline, triggering a massive download and upload of historical memories to restore the original Physical Vessel.'
+          rationale: 'The broken have to see what was done to them, and the truth witnessed directly is the medicine, after which the lift can follow.'
+        },
+        {
+          text: 'Broken sols pay an energetic penalty matched to how little they studied the overlay before the flashes.',
+          isCorrect: false,
+          rationale: 'Healing is not punishment, and no one is harmed, executed, bossed around, or coerced.'
+        },
+        {
+          text: 'External fields do the seeing for the soul and reverse the inversion while awareness stays shut.',
+          isCorrect: false,
+          rationale: 'The cure is seeing what was done, not a field that restores the soul while awareness stays shut.'
+        },
+        {
+          text: 'Overlay memories are cleared so the soul can rest without meeting what was done.',
+          isCorrect: false,
+          rationale: 'The medicine is the truth witnessed directly, what was done and what the realm actually is.'
         }
       ]
     },
     {
       number: 6,
-      question: 'What is the primary function of the continental Healing Sanctuaries?',
-      hint: 'Focus on the psychological and emotional needs of those remaining on the ground.',
+      question: 'What is the structural nature of the Healing Sanctuaries?',
+      hint: 'Picture where positive frequency can gather, and what those places must not be mistaken for.',
       options: [
         {
-          text: 'To serve as military bases for the Space Force to defend the planet after the flashes.',
-          isCorrect: false,
-          rationale: 'The sanctuaries are benevolent land bases for trauma healing and behavioral realignment, not military installations.'
-        },
-        {
-          text: 'To isolate low-vibrational individuals so they cannot interfere with the restored 2nd Realm.',
-          isCorrect: false,
-          rationale: 'The goal is rehabilitation and peaceful integration into the restored 2nd realm, not permanent isolation or exclusion.'
-        },
-        {
-          text: 'To provide trauma resolution and behavioral realignment for un-ascended individuals.',
+          text: 'Cloaked domes formed wherever positive frequency can gather.',
           isCorrect: true,
-          rationale: 'Healing Sanctuaries are continental land bases established to assist un-ascended individuals with trauma resolution, emotional realignment, and behavioral balance under benevolent galactic supervision.'
+          rationale: 'They are domes cloaked in crystalline invisibility, formed wherever positive frequency can gather.'
         },
         {
-          text: 'To house individuals who have already ascended so they can receive further training.',
+          text: 'Fortified bunkers built to hold off residual parasite forces after the overlay comes apart.',
           isCorrect: false,
-          rationale: 'High-vibrational souls enter waiting transportation craft through the portal; sanctuaries are for those who remain on Earth.'
+          rationale: 'The places are hidden, calm, and frequency-held, not fortified posts against a leftover fight.'
+        },
+        {
+          text: 'Urban hospitals staffed by surviving governments inside the old cities of the Known Lands.',
+          isCorrect: false,
+          rationale: 'The sanctuaries must not be pictured as hospitals, and governments have no interference in the care.'
+        },
+        {
+          text: 'Quarantine pens that keep stained sols away from the rest of the Great Dome until a formal discharge.',
+          isCorrect: false,
+          rationale: 'Healing ends in a door, not a discharge, and the path stays open onto the same higher paths.'
         }
       ]
     },
     {
       number: 7,
-      question: 'How does the 3rd Realm simulation react during the temporal transition of the flashes?',
-      hint: 'Think about the visual signs of a failing computer program or artificial construct.',
+      question: 'What specific responsibility do giants hold within the network of healing sanctuaries?',
+      hint: 'Match these supervisors with the domes under the surface, not the ocean or the planets.',
       options: [
         {
-          text: 'It instantly dissolves into pure light without any visible transition or delay.',
-          isCorrect: false,
-          rationale: 'The transition involves a several-second glitch and pixilation effect as the artificial dome collapses, not an instant dissolve.'
-        },
-        {
-          text: 'It glitches and pixilates as the artificial dome collapses and realigns with the 2nd Realm.',
+          text: 'They supervise the inner-earth domes they created.',
           isCorrect: true,
-          rationale: 'During the temporal transition, the 3rd realm simulation glitches and pixilates for several seconds, collapsing the artificial dome and returning the realm into alignment with the 2nd realm.'
+          rationale: 'Giants supervise the inner-earth domes they created, while other sanctuaries are staffed by family.'
         },
         {
-          text: 'It expands outward until the simulation encompasses the entire surrounding galaxy.',
+          text: 'They run the frequency pods that restore people inside the ocean sanctuaries after the split.',
           isCorrect: false,
-          rationale: 'The simulation does not expand; it undergoes collapse and realignment with the original 2nd realm.'
+          rationale: 'Ocean sanctuaries are where frequency pods restore, while giant supervision belongs to the inner-earth domes.'
         },
         {
-          text: 'It becomes permanently frozen in a state of suspended animation after the flashes.',
+          text: 'They ferry stained sols out to Mars.',
           isCorrect: false,
-          rationale: 'The glitch lasts several seconds and leads to realignment, not a permanent freeze of the simulation.'
+          rationale: 'Mars and Venus are healing realms helped by Arcturians and Andromedans, not a ferry run by giants.'
+        },
+        {
+          text: 'They watch non-player characters pixelate as the overlay they were part of comes apart.',
+          isCorrect: false,
+          rationale: 'Non-player characters pixelate with the overlay, and that dissolution is not the giants assigned work.'
         }
       ]
     },
     {
       number: 8,
-      question: 'What determines whether a soul enters the Portal or stays for the Ground-Based Healing pathway?',
-      hint: 'Consider the internal quality that anchors the portal opening.',
+      question: 'How do Mars and Venus function within the broader ascension framework?',
+      hint: 'Name the helper families tied to these two planets as places of care.',
       options: [
         {
-          text: 'Their vibrational frequency and adherence to the ancient resonance of love and empathy.',
+          text: 'As healing realms where Arcturians and Andromedans are there to help.',
           isCorrect: true,
-          rationale: 'The portal separates individuals based on vibrational frequency and internal state: souls who have activated their embedded DNA strands and maintained the ancient vibration of love, empathy, and kindness are drawn upward through the portal.'
+          rationale: 'Mars and Venus serve as healing realms too, with Arcturians and Andromedans there to help.'
         },
         {
-          text: 'A lottery system managed jointly by the Space Force and the Galactic Ancestral Alliance.',
+          text: 'As staging grounds where new physical overlays are built for sols who leave the sanctuaries early.',
           isCorrect: false,
-          rationale: 'Separation is based on vibrational frequency and internal state, not a lottery or administrative assignment.'
+          rationale: 'These planets serve as healing realms, and the work there is restoration rather than a new overlay.'
         },
         {
-          text: 'Their physical proximity to the central portal location at the moment it opens.',
+          text: 'As exile lands for sols who refuse a cloaked dome.',
           isCorrect: false,
-          rationale: 'The opening of the portal separates individuals based on vibrational frequency and internal state, not physical location.'
+          rationale: 'Mars and Venus serve as healing realms with help on hand, not as exile for anyone who declines a dome.'
         },
         {
-          text: 'The amount of intellectual knowledge they have acquired about the Galactic Ancestral Alliance.',
+          text: 'As defense posts that watch for parasite incursions while the fracture is underway.',
           isCorrect: false,
-          rationale: 'Portal lift depends on activated DNA strands and the ancient vibration of love, empathy, and kindness, not intellectual study.'
+          rationale: 'The character of these realms is hidden, calm, and frequency-held care, with Arcturians and Andromedans there to help.'
         }
       ]
     },
     {
       number: 9,
-      question: 'Which of the following is a core operational protocol of the Healing Sanctuaries?',
-      hint: 'Look for the method that balances emotional needs with peaceful oversight.',
+      question: 'What happens to non-player characters when the event fracture occurs?',
+      hint: 'Separate overlay constructs from the human souls counted on both paths.',
       options: [
         {
-          text: 'Establishment of a merit-based social hierarchy for souls who complete rehabilitation.',
-          isCorrect: false,
-          rationale: 'Competitive structures and artificial hierarchies are dismantled to bring all humans into balance as one.'
-        },
-        {
-          text: 'Targeted emotional resolution and non-violent benevolent control without coercive punishment.',
+          text: 'They pixelate with the overlay they were part of and take no place on either path.',
           isCorrect: true,
-          rationale: 'Primary protocols include Targeted Emotional Resolution for psychological distortions and Non-Violent Benevolent Control, with all operations maintained under calm, supportive guidance and no coercive punishment.'
+          rationale: 'The non-player characters pixelate with the overlay they were part of, and are no part of either path.'
         },
         {
-          text: 'Use of corrective force to ensure compliance with galactic laws inside the sanctuaries.',
+          text: 'They stay in the overlay under heavy extraterrestrial monitoring until a sanctuary can receive them.',
           isCorrect: false,
-          rationale: 'No individuals are harmed, executed, bossed around, or subjected to coercive punishment; operations stay calm and supportive.'
+          rationale: 'Heavy monitoring is for the stained who remain, while non-player characters are no part of either path.'
         },
         {
-          text: 'Re-education through intensive labor so remaining souls can contribute to the new 2nd Realm.',
+          text: 'They receive a later choice between homecoming and a healing realm.',
           isCorrect: false,
-          rationale: 'Profit motives and exploitation are eliminated; the sanctuaries focus on trauma healing, behavioral realignment, and supportive guidance.'
+          rationale: 'Choice and frequency belong to souls, and non-player characters were part of the overlay rather than either path.'
+        },
+        {
+          text: 'They are placed in domes so a human spark can be grown where none was present.',
+          isCorrect: false,
+          rationale: 'What remains on both paths is human souls, and non-player characters pixelate with the overlay.'
         }
       ]
     },
     {
       number: 10,
-      question: "The Resonating Army's primary duty during the transition is to:",
-      hint: 'Focus on the internal discipline required to maintain a specific energy level.',
+      question: 'What primary operational instruction is given to ground workers assisting broken souls during the split?',
+      hint: 'Think about the posture asked of people standing with the broken at that moment.',
       options: [
         {
-          text: 'Operate the Project Looking Glass technology to keep the timeline stable through the flashes.',
-          isCorrect: false,
-          rationale: 'Project Looking Glass was used to seed the crystals as an unalterable process; the Resonating Army\'s duty is vibrational, not operating that technology.'
-        },
-        {
-          text: 'Maintain absolute non-reaction to 3D provocations to anchor the high frequency.',
+          text: 'Stay calm, practice non-reaction, and do your best while standing with people at their worst moment.',
           isCorrect: true,
-          rationale: 'Members of the Resonating Army must maintain absolute non-reaction to 3D low-vibrational attacks, provocations, or turn-coat behavior, preserving the high frequency required to anchor the portal opening.'
+          rationale: 'The preparations stress non-reaction and calm, and the instruction is simply to do your best, because everyone will be okay after anyway.'
         },
         {
-          text: 'Educate the public in advance on the coming Scare Events and visible extraterrestrial craft.',
+          text: 'Debate skeptics on the spot until they accept a full account of the fracture and the two paths.',
           isCorrect: false,
-          rationale: 'Scare Events test vibrational stability and unite humanity, but the Resonating Army\'s specific duty is absolute non-reaction and holding the high-frequency ancient vibration of love and empathy.'
+          rationale: 'The instruction beside the broken is to do your best in calm, not to win an argument about the event.'
         },
         {
-          text: 'Physically defend the Quartz Crystals from negative forces once the crystals surface.',
+          text: 'Hold security lines against parasite remnants.',
           isCorrect: false,
-          rationale: 'The sequence is an unalterable automated process that negative forces cannot halt; the Army\'s duty is holding frequency, not physical defense of the crystals.'
+          rationale: 'The people doing the lifting-adjacent work are told to do their best, with non-reaction and calm.'
+        },
+        {
+          text: 'Carry as many stained sols as possible down into the inner-earth domes by hand.',
+          isCorrect: false,
+          rationale: 'Giants supervise the inner-earth domes, while ground workers are asked to do their best in front of the broken.'
         }
       ]
     },
     {
       number: 11,
-      question: "What is the role of the 'Scare Events' that occur prior to portal activation?",
-      hint: 'Consider the psychological and collective effect of these major global occurrences.',
+      question: 'Why do resonating souls experience near-instantaneous healing compared to stained souls?',
+      hint: 'Compare preparation taken in before the event with a seeing that arrives afterward.',
       options: [
         {
-          text: 'To punish those who have resisted the message of restoration before the portal opens.',
-          isCorrect: false,
-          rationale: 'The process is non-punitive and benevolent, aiming for trauma healing and restoration of all souls without harm or death.'
-        },
-        {
-          text: 'To distract humanity while the Galactic Ancestral Alliance constructs the healing sanctuaries.',
-          isCorrect: false,
-          rationale: 'Healing Sanctuaries are post-flash continental land bases; Scare Events test vibrational stability and unite humanity before portal activation.'
-        },
-        {
-          text: 'To test vibrational stability and unite humanity through visible ET presentation.',
+          text: 'Absorbing the truth beforehand turns a traumatic seeing into recognition, so the resonating army is healed in no time after having paid attention.',
           isCorrect: true,
-          rationale: 'Prior to portal activation, humanity will experience four major Scare Events, including an alien presentation featuring visible extraterrestrial craft, designed to test vibrational stability and unite humanity.'
+          rationale: 'The resonating army is healed in no time, having paid attention, because absorbing the truth beforehand makes that healing fast.'
         },
         {
-          text: 'To clear the atmosphere so the EMP grid can activate without interference from weather.',
+          text: 'They carry an inborn immunity to inversion that stained sols inside the parasite overlay do not share.',
           isCorrect: false,
-          rationale: 'Atmospheric and energetic change is driven by solar flash activity and evolving Aether interacting with the quartz crystals, not by the Scare Events.'
+          rationale: 'The speed comes from having paid attention, not from an inborn immunity the stained lack.'
+        },
+        {
+          text: 'Helper families restore the resonating group first and leave stained sols waiting until sanctuaries have room.',
+          isCorrect: false,
+          rationale: 'There is no rank among the healed, and the fast healing follows attention paid before the event.'
+        },
+        {
+          text: 'They are excused from seeing what was done, under a dispensation the stained do not receive.',
+          isCorrect: false,
+          rationale: 'Attention turns a traumatic seeing into recognition, rather than excusing the resonating from seeing.'
         }
       ]
     },
     {
       number: 12,
-      question: 'In the restored 2nd Realm, how are status and profit motives handled?',
-      hint: 'Think about the shift away from competitive 3D social structures.',
+      question: 'Why does no soul end up on the wrong path after the event?',
+      hint: 'Think about where frequency settles, rather than a judge or a monitor assigning seats.',
       options: [
         {
-          text: 'They are completely dismantled and replaced by coordinated care and unity.',
+          text: 'Frequency guides each soul to the place where that frequency is most content.',
           isCorrect: true,
-          rationale: 'Post-ascension societal structure eliminates profit-seeking, personal aggrandizement, and competitive status, replacing them with coordinated continental care and mutual support.'
+          rationale: 'Frequency guides each soul to where it is most content, which means nobody ends up on the wrong path.'
         },
         {
-          text: 'They are transformed into a digital credit system managed by the Space Force.',
+          text: 'An external judge reads the life record and assigns the path that matches a formal verdict.',
           isCorrect: false,
-          rationale: 'Profit-seeking and monetary exploitation are eliminated entirely rather than converted into a new currency format.'
+          rationale: 'Nobody is sorted by an external judge, because frequency itself carries each soul to where it is most content.'
         },
         {
-          text: 'They are reserved only for the highest-vibrational leaders who went through the portal.',
+          text: 'Extraterrestrial monitors place each soul by hand.',
           isCorrect: false,
-          rationale: 'Artificial hierarchies and status lists are dismantled for everyone, bringing all humans into balance as one.'
+          rationale: 'Monitors watch the stained who remain, while the path is the place where frequency is most content.'
         },
         {
-          text: 'They are maintained only inside Healing Sanctuaries to encourage personal growth and effort.',
+          text: 'The two paths are the same stay under different names, so the landing place does not matter.',
           isCorrect: false,
-          rationale: 'The sanctuaries dismantle competitive 3D structures such as monetary exploitation, status lists, and artificial hierarchies rather than using them as incentives.'
+          rationale: 'One path is a reunion out of the Known Lands and the other is guided care, and each path fits the soul on it.'
         }
       ]
     },
     {
       number: 13,
-      question: 'What is the relationship between the human Pineal Gland and the Aether during Ascension?',
-      hint: 'Look for how the internal organ and the external atmosphere work together.',
+      question: 'What specialized restoration mechanism is utilized within ocean sanctuaries?',
+      hint: 'Name the device tied to the ocean sanctuaries in particular.',
       options: [
         {
-          text: 'The Pineal Gland remains dormant until the surrounding Aether is fully depleted.',
-          isCorrect: false,
-          rationale: 'Aether evolves in step with human pineal glands and physical vessels; the process is collaboration and upgrade, not depletion.'
-        },
-        {
-          text: 'The Pineal Gland produces synthetic aether internally to shield the organs from the flashes.',
-          isCorrect: false,
-          rationale: 'Aether is the fundamental elemental substance and frequency atmosphere that the pineal gland collaborates with during transformation, not a synthetic product of the gland.'
-        },
-        {
-          text: 'The Aether evolves in step with the Pineal Gland to facilitate physical upgrades.',
+          text: 'Frequency pods that restore people in the ocean sanctuaries.',
           isCorrect: true,
-          rationale: 'Aether evolves in step with human pineal glands and physical vessels, and higher density states are physical upgrades in local aether that collaborate directly with the human Pineal Gland, internal organs, and physical vessel.'
+          rationale: 'Among the healing places are ocean sanctuaries where frequency pods restore.'
         },
         {
-          text: 'The Aether is a toxic atmospheric substance that the Pineal Gland must continuously filter out.',
+          text: 'Immersion tanks that wash parasite remnants out of the physical body before any seeing begins.',
           isCorrect: false,
-          rationale: 'Aether is the fundamental elemental substance and frequency atmosphere that evolves in harmony with the body during spiritual transformation.'
+          rationale: 'Ocean care is frequency pods that restore, not a bodily wash staged before the seeing.'
+        },
+        {
+          text: 'Crystal arrays that giants move from the inner earth out into the sea.',
+          isCorrect: false,
+          rationale: 'Giants supervise the inner-earth domes they created, while the ocean sanctuaries use frequency pods.'
+        },
+        {
+          text: 'Memory chambers, looked after by Pleiadian families, that clear the overlay from recall.',
+          isCorrect: false,
+          rationale: 'Pleiadian families look after etheric dome realms, and the ocean mechanism is frequency pods that restore.'
         }
       ]
     },
     {
       number: 14,
-      question: 'Which specific element acts as a conductor for memory technology and historical data?',
-      hint: 'Recall the mineral buried underground that emerges on a synchronized timer.',
+      question: 'Why is the separation during the event understood as mercy?',
+      hint: 'Read the separation as the way rescue arrives for people who are not ready to lift.',
       options: [
         {
-          text: 'Synthetic fiber optics carry the memory bank data across the surfaced planetary grid.',
-          isCorrect: false,
-          rationale: 'Memory technology uses implanted quartz crystals and plasma crystalline structures, not man-made fiber optics.'
-        },
-        {
-          text: 'Atmospheric nitrogen stores historical memories until the solar flashes release them.',
-          isCorrect: false,
-          rationale: 'Nitrogen is not the conductor or memory technology of the ascension sequence; quartz crystals retain that information.'
-        },
-        {
-          text: 'Quartz Crystals function as conductors and memory technology that retain historical data.',
+          text: 'It is how rescue reaches people who cannot yet rescue themselves.',
           isCorrect: true,
-          rationale: 'Implanted quartz crystals function as conductors and memory technology, retaining information in a manner similar to water and Plasma Crystalline structures.'
+          rationale: 'The separation is actually its mercy, because it is how the rescue reaches the people who cannot yet rescue themselves.'
         },
         {
-          text: 'Gold and silver deposits conduct the memory uploads once the EMP Grid is fully charged.',
+          text: 'It pens parasite constructs inside the overlay so they can be broken apart away from human sparks.',
           isCorrect: false,
-          rationale: 'Though conductive in ordinary physics, gold and silver are not the time-travel-implanted conductors used for ascension memory technology.'
+          rationale: 'The mercy is rescue for people who cannot yet rescue themselves, not a hunt aimed at parasite constructs.'
+        },
+        {
+          text: 'It gives earthly leaders time to set the Known Lands in order.',
+          isCorrect: false,
+          rationale: 'Governments, police, and military have no interference, and the mercy is guided rescue for the unprepared.'
+        },
+        {
+          text: 'It keeps stained sols from carrying inversion onto the homecoming path like a contagion.',
+          isCorrect: false,
+          rationale: 'Each path fits the soul on it, and the separation is how rescue reaches people who cannot yet rescue themselves.'
         }
       ]
     },
     {
       number: 15,
-      question: 'What ensures that the Ascension process cannot be halted by negative forces?',
-      hint: "Think about the 'unalterable' foundation established via Project Looking Glass.",
+      question: 'How does trauma differ for stained souls compared with resonating souls?',
+      hint: 'Contrast a seeing prepared in advance with a seeing that arrives after the event.',
       options: [
         {
-          text: 'It was anchored as an automated process through time-travel technology rather than a plan.',
+          text: 'Stained sols heal slower because their seeing has to happen all at once after the fact, so they endure more trauma along the way.',
           isCorrect: true,
-          rationale: 'The sequence was anchored using Project Looking Glass technology as a process rather than a plan, creating an unalterable, automated process that cannot be interrupted or halted by negative forces.'
+          rationale: 'The stained heal slower because their seeing has to happen all at once, after the fact, and taking longer is allowed.'
         },
         {
-          text: 'Constant physical patrol by the Space Force keeps negative forces away from the crystal grid.',
+          text: 'Resonating sols carry the trauma for years while stained sols finish during the seconds of the flashes.',
           isCorrect: false,
-          rationale: 'Space Force helps oversee post-flash healing, but the unalterable nature of the sequence comes from its time-travel foundation as a process rather than a plan.'
+          rationale: 'The resonating are healed in no time after paying attention, while the stained heal slower after the fact.'
         },
         {
-          text: 'The overwhelming number of individuals in the Resonating Army blocks any attempt to stop it.',
+          text: 'Stained sols skip the trauma by resting in cloaked domes before the truth is seen.',
           isCorrect: false,
-          rationale: 'The Resonating Army anchors the high frequency needed to initiate the portal, but technical immunity to interruption comes from temporal seeding as an automated process.'
+          rationale: 'Their seeing has to happen all at once, after the fact, which is why the stained heal slower.'
         },
         {
-          text: 'A peace treaty signed between the Galactic Ancestral Alliance and remaining negative entities.',
+          text: 'Resonating sols bear more trauma because they stand with the broken during the fracture.',
           isCorrect: false,
-          rationale: '3D exploitation is dismantled through the sequence itself; the process is unalterable because it was established as a process rather than a negotiated plan.'
+          rationale: 'Attention beforehand turns a traumatic seeing into recognition, so the resonating are healed in no time.'
         }
       ]
     },
     {
       number: 16,
-      question: 'What happens during the third flash of the solar sequence?',
-      hint: 'This is the final stage that creates the entryway for high-vibrational souls.',
+      question: 'Which off-world helper groups look after the etheric healing dome realms?',
+      hint: 'Three star families are named together as the keepers of those etheric realms.',
       options: [
         {
-          text: 'Historical memories are downloaded into the human pineal gland from the crystal grid.',
-          isCorrect: false,
-          rationale: 'Memory download and upload of historical memories occur during the 1st Flash (Back), not the third.'
-        },
-        {
-          text: 'The sun emits a continuous bright light to charge the crystals with stored memory bank data.',
-          isCorrect: false,
-          rationale: 'That continuous bright light is the Initial Charge that precedes the three-flash sequence, not the third flash itself.'
-        },
-        {
-          text: 'A massive plasma crystalline portal opens across the realm.',
+          text: 'Families from the Pleiades, Arcturus, and Andromeda.',
           isCorrect: true,
-          rationale: 'The 3rd Flash (Portal Opening) triggers the emergence of a massive plasma crystalline portal spanning the realm.'
+          rationale: 'Etheric healing dome realms are looked after by our families from the Pleiades, Arcturus and Andromeda.'
         },
         {
-          text: 'The Quartz Crystals begin their ascent from underground on the synchronized timer.',
+          text: 'A planetary council stationed on Mars and kept apart from the dome realms.',
           isCorrect: false,
-          rationale: 'The crystals surface automatically on a timer and must already be charged before the three-flash sequence, including the third flash, can occur.'
+          rationale: 'Mars is a healing realm with Arcturians and Andromedans there to help, while the etheric domes are looked after by the star families.'
+        },
+        {
+          text: 'Reclaimed parasite factions working under the giants who built the inner-earth domes.',
+          isCorrect: false,
+          rationale: 'Giants supervise the inner-earth domes they created, and the etheric realms are looked after by star families.'
+        },
+        {
+          text: 'Human ground workers who finished an early lift and now staff the etheric domes.',
+          isCorrect: false,
+          rationale: 'Ground workers do their best in front of the broken, while star families look after the etheric healing dome realms.'
         }
       ]
     },
     {
       number: 17,
-      question: 'Which benevolent ET civilizations provide the building materials for the ascension reaction?',
-      hint: 'Identify the two specific 2nd Realm ET groups mentioned as benevolent supporters.',
+      question: 'In the sequence of restoration for a stained soul, what follows the seeing of the truth?',
+      hint: 'Follow the cure past the seeing, to the relocation named in plain words.',
       options: [
         {
-          text: 'Alpha Centaurian engineers supply the high-conductor materials used in the reaction.',
-          isCorrect: false,
-          rationale: 'The high-conductor building materials are characteristic of Pleiadian and Andromedan civilizations, not Alpha Centaurian engineers.'
-        },
-        {
-          text: 'Orion and Sirius groups furnish the elemental conductors that drive the four-element synthesis.',
-          isCorrect: false,
-          rationale: 'Orion and Sirius groups are not the civilizations whose high-conductor building materials drive the ascension reaction.'
-        },
-        {
-          text: 'Pleiadian and Andromedan civilizations, whose high-conductor building materials drive the reaction.',
+          text: 'Healing completes, and then the lift known as the zap to Kansas.',
           isCorrect: true,
-          rationale: 'Physical and energetic reactions driving ascension use high-conductor building materials characteristic of Pleiadian and Andromedan civilizations, working through the Four Elements of earth, water, plasma, and aether.'
+          rationale: 'See it, heal, and then zap to Kansas: once the truth is seen, the lift can follow.'
         },
         {
-          text: 'Arcturian and Lyran alliances deliver the crystalline hardware used to open the portal.',
+          text: 'Assignment to a lasting non-soul post somewhere inside the Great Dome, with no further path offered.',
           isCorrect: false,
-          rationale: 'Benevolent 2nd Realm ETs named for these materials and governance are Pleiadians and Andromedans, not Arcturian and Lyran alliances.'
+          rationale: 'Human souls step into the higher paths when ready, either joining the lifted later or continuing elsewhere in the Great Dome.'
+        },
+        {
+          text: 'A quarantine term in the inner-earth domes once the cure is done.',
+          isCorrect: false,
+          rationale: 'The domes are where rest and seeing happen, and healing ends in a door rather than a term served afterward.'
+        },
+        {
+          text: 'A return to the overlay under police, military, or government direction.',
+          isCorrect: false,
+          rationale: 'There is no interference from governments, police, or military, and the lift follows the seeing.'
         }
       ]
     },
     {
       number: 18,
-      question: 'True or False: Ascension is an exclusive privilege that only some human souls will experience.',
-      hint: "Consider the 'Universal Ascension Guarantee' mentioned in the core revelations.",
+      question: 'Why can the ascension event no longer be used effectively as a threat?',
+      hint: 'Ask what the hardest outcome actually is for someone who was not prepared.',
       options: [
         {
-          text: 'True',
-          isCorrect: false,
-          rationale: 'Ascension is not an exclusive privilege for a select few; 100% of human souls achieve restoration through portal lift or structured continental healing.'
+          text: 'The worst outcome for the unprepared is rest, care, and a later door into the same higher paths, so the event cannot be preached as a threat.',
+          isCorrect: true,
+          rationale: 'If the worst outcome for the unprepared is rest and care, with a later door into the same higher paths, the event cannot be preached as a threat.'
         },
         {
-          text: 'False',
-          isCorrect: true,
-          rationale: 'Ascension is an inevitable process designed for every human soul. Every individual undergoes vessel restoration and memory reclamation, ensuring that no soul is permanently abandoned or destroyed.'
+          text: 'Parasite entities are changed into positive frequency and then help staff the sanctuaries.',
+          isCorrect: false,
+          rationale: 'The fear loses its leverage because the unprepared receive rest and care, not because parasites are recruited as staff.'
+        },
+        {
+          text: 'Death is removed both for human souls and for the non-player characters of the overlay.',
+          isCorrect: false,
+          rationale: 'No one dies among human souls, while non-player characters pixelate with the overlay and are no part of either path.'
+        },
+        {
+          text: 'The overlay is rebuilt in its old form after a short period of healing.',
+          isCorrect: false,
+          rationale: 'Non-player characters pixelate with the overlay, and the unprepared go to care rather than back into a restored overlay.'
         }
       ]
     },
     {
       number: 19,
-      question: 'What occurs during the 2nd Flash (Forward) in the sequence?',
-      hint: 'Think about the integration of different temporal versions of the self.',
+      question: 'What is the direct practical benefit of taking in the archive before the event?',
+      hint: 'Connect what is taken in now with the trauma that would otherwise wait until afterward.',
       options: [
         {
-          text: 'Consciousness integrates the past, present, and future selves in complete balance.',
+          text: 'Every truth taken in now is trauma that does not have to be healed then.',
           isCorrect: true,
-          rationale: 'The 2nd Flash (Forward) propels consciousness forward to integrate past, present, and future selves, reuniting memory and physical form in complete balance.'
+          rationale: 'The practical case for the archive is that every truth taken in now is trauma that does not have to be healed then.'
         },
         {
-          text: 'The soul is sent back along the timeline to correct historical mistakes in the 3rd realm.',
+          text: 'Archive study grants a post supervising the inner-earth domes beside the giants who created them.',
           isCorrect: false,
-          rationale: 'Sending consciousness backward along the timeline is the function of the 1st Flash (Back), not the second.'
+          rationale: 'Giants supervise the domes they created, while study beforehand turns later seeing into recognition.'
         },
         {
-          text: 'The Galactic Ancestral Alliance takes physical control of the continents during that flash.',
+          text: 'Prior study lets a soul step around the flashes.',
           isCorrect: false,
-          rationale: 'GAA governance of new lands and healing protocols follows the sequence; the 2nd Flash is a temporal mechanism that integrates past, present, and future selves.'
+          rationale: 'The flashes do their work in seconds for the realm, while prior attention changes the trauma of the seeing.'
         },
         {
-          text: 'The physical vessel is destroyed so the spirit can be released into the waiting portal.',
+          text: 'Early study locks a placement on Mars or Venus beside the Andromedan helpers.',
           isCorrect: false,
-          rationale: 'The process restores the original Physical Vessel and reunites memory and physical form; it does not destroy the vessel.'
+          rationale: 'Mars and Venus are healing realms for those not fully resonating, while prior truth reduces the trauma healed later.'
         }
       ]
     },
     {
       number: 20,
-      question: "What characterizes the physical state of 'higher density' in the new realm?",
-      hint: "It is not a 'spirit-only' realm; it involves the body and the local atmosphere.",
+      question: 'What structural fact means no true human soul is lost during the event?',
+      hint: 'Look at who remains on the two paths, and what is promised about each human soul.',
       options: [
         {
-          text: 'A purely abstract spiritual dimension that has no remaining physical form or organs.',
-          isCorrect: false,
-          rationale: 'Higher density states are not abstract spiritual dimensions, but physical upgrades in local aether that collaborate with the Pineal Gland, internal organs, and physical vessel.'
-        },
-        {
-          text: 'A digital environment where consciousness is uploaded into a cloud managed by the GAA.',
-          isCorrect: false,
-          rationale: 'The transformation involves physical upgrades in local aether collaborating with human organs and the physical vessel, not a digital upload.'
-        },
-        {
-          text: 'A state of existence where the four elements are no longer required for the body to function.',
-          isCorrect: false,
-          rationale: 'The ascension reaction is produced through the interplay of the Four Elements — earth, water, plasma, and aether — rather than by leaving them behind.'
-        },
-        {
-          text: 'Physical upgrades in local Aether that collaborate with the body\'s organs.',
+          text: 'Human souls remain accounted for on both paths and are guided into care when they are not yet resonating.',
           isCorrect: true,
-          rationale: 'Higher density states are not abstract spiritual dimensions, but physical upgrades in local aether that collaborate directly with the human Pineal Gland, internal organs, and physical vessel.'
+          rationale: 'No human soul is abandoned, and on both paths the human souls are accounted for, every one of them accounted for.'
+        },
+        {
+          text: 'Non-player characters stay behind to cushion stained sols while the overlay they were part of comes apart.',
+          isCorrect: false,
+          rationale: 'Non-player characters pixelate with the overlay, while human souls are the ones accounted for on both paths.'
+        },
+        {
+          text: 'Parasites later undo the inversion and hand the sparks back.',
+          isCorrect: false,
+          rationale: 'Parasites are what caught and inverted the souls, while guidance and care are what meet those not yet resonating.'
+        },
+        {
+          text: 'Governments, police, and military shield whoever remains inside the Known Lands.',
+          isCorrect: false,
+          rationale: 'There is no interference from governments, police, or military, and human souls are guided rather than left to those institutions.'
         }
       ]
     },
     {
       number: 21,
-      question: 'True or False: The Healing Sanctuaries use coercive punishment to correct behavioral distortions like greed and lying.',
-      hint: 'Recall the operational protocols regarding harm and force.',
+      question: 'Which of these is NOT a setting where the healing is carried out?',
+      hint: 'Three of these are places of rest held in positive frequency, and one is a picture the account refuses.',
       options: [
         {
-          text: 'True',
-          isCorrect: false,
-          rationale: 'No individuals are harmed, executed, bossed around, or subjected to coercive punishment; sanctuary operations use calm, supportive guidance.'
+          text: 'Hospitals staffed by governments, police, or military.',
+          isCorrect: true,
+          rationale: 'Not in hospitals. The sanctuaries must not be pictured that way, and there is no interference from governments, police, or military.'
         },
         {
-          text: 'False',
-          isCorrect: true,
-          rationale: 'Healing Sanctuaries operate under Non-Violent Benevolent Control. No individuals are subjected to coercive punishment; all operations are maintained under calm, supportive guidance while targeted programs address distortions such as trauma, compulsive lying, jealousy, greed, selfishness, and hostility.'
+          text: 'Crystalline domes in the inner earth, which the giants supervise because they created those domes.',
+          isCorrect: false,
+          rationale: 'Giants supervise the inner-earth domes they created, so those domes are a real setting of the healing.'
+        },
+        {
+          text: 'Ocean sanctuaries where frequency pods restore people who are not yet ready for the higher paths.',
+          isCorrect: false,
+          rationale: 'Ocean sanctuaries where frequency pods restore are named among the places positive frequency can gather.'
+        },
+        {
+          text: 'Etheric healing dome realms looked after by families from the Pleiades, Arcturus, and Andromeda.',
+          isCorrect: false,
+          rationale: 'Those etheric healing dome realms are looked after by our families from the Pleiades, Arcturus and Andromeda.'
         }
       ]
     },
     {
       number: 22,
-      question: 'Which elemental substances collaborate to produce the physical and energetic reactions driving ascension?',
-      hint: 'Identify the four key elements that include both traditional concepts and higher-frequency substances.',
+      question: 'True or False: The stained remain under heavy extraterrestrial monitoring and are not left alone in the doom and gloom.',
+      hint: 'Think about the stained population just after the resonating have left the Known Lands.',
       options: [
         {
-          text: 'Solid, liquid, gas, and plasma as the four classical states of ordinary matter.',
-          isCorrect: false,
-          rationale: 'The Four Elements driving ascension are earth, water, plasma, and aether — aether is the critical fourth component, not standard gas.'
-        },
-        {
-          text: 'Oxygen, carbon, hydrogen, and nitrogen as the chemical basis of 3D biology.',
-          isCorrect: false,
-          rationale: 'Those are ordinary chemical elements; the Four Elements listed for the ascension reaction are earth, water, plasma, and aether.'
-        },
-        {
-          text: 'Earth, Water, Plasma, and Aether working together as the Four Elements of the reaction.',
+          text: 'True',
           isCorrect: true,
-          rationale: 'The physical and energetic reactions driving ascension are produced through the interplay of the Four Elements (earth, water, plasma, and aether).'
+          rationale: 'The stained remain under heavy extraterrestrial monitoring, not left alone in the doom and gloom.'
         },
         {
-          text: 'Crystalline quartz, solar light, magnetism, and gravity as the four activation forces.',
+          text: 'False',
           isCorrect: false,
-          rationale: 'Quartz, solar activity, and related forces participate in the grid, but the Four Elements specifically listed are earth, water, plasma, and aether.'
+          rationale: 'They are not abandoned in the overlay. They remain, not left alone in the doom and gloom.'
         }
       ]
     },
     {
       number: 23,
-      question: 'What is the ultimate goal for the 100% of human souls involved in the process?',
-      hint: "Think about the 'Guaranteed Collective Integration' described in the strategic implications.",
+      question: 'True or False: A soul may leave a healing sanctuary when supervising families score the restoration high enough to exit.',
+      hint: 'Ask who can tell that a stay in the sanctuary has reached its door.',
       options: [
         {
-          text: 'To achieve full memory reclamation, vessel restoration, and peaceful integration.',
+          text: 'True',
+          isCorrect: false,
+          rationale: 'Supervising families give care, but the soul itself knows when it is ready, and nobody is kept in.'
+        },
+        {
+          text: 'False',
           isCorrect: true,
-          rationale: 'The dual-path mechanism ensures that whether through immediate portal lift or structured continental healing, 100% of human souls achieve full memory reclamation, vessel restoration, and peaceful integration into the restored 2nd realm.'
-        },
-        {
-          text: 'To be recycled into new 3rd Realm simulations for further incarnational learning.',
-          isCorrect: false,
-          rationale: 'The 3rd realm simulation collapses and realigns with the original 2nd Realm; souls are not recycled into new 3D simulations.'
-        },
-        {
-          text: 'To eventually leave the restored 2nd Realm and explore other universes as independent travelers.',
-          isCorrect: false,
-          rationale: 'The guaranteed outcome is peaceful integration into the restored 2nd realm through memory reclamation and vessel restoration, not departure into other universes.'
-        },
-        {
-          text: 'To compete for leadership positions within the Galactic Ancestral Alliance after the flashes.',
-          isCorrect: false,
-          rationale: 'The new structure eliminates competitive status, personal aggrandizement, and hierarchy in favor of coordinated continental care and unity.'
+          rationale: 'Healing ends in a door, not a discharge, and the soul itself knows when it is ready to step into the higher paths.'
         }
       ]
     },
     {
       number: 24,
-      question: "What is the 'Initial Charge' that begins the solar event?",
-      hint: 'Focus on the first physical interaction between the sun and the surfaced crystals.',
+      question: 'True or False: The healing path and the homecoming path are one road with two entrances.',
+      hint: 'Look at how a stay in healing meets the path the resonating already took.',
       options: [
         {
-          text: 'A psychic message broadcast simultaneously to every member of the Resonating Army.',
-          isCorrect: false,
-          rationale: 'The Resonating Army anchors frequency, but the Initial Charge is a continuous bright light from the sun that charges the quartz crystals.'
-        },
-        {
-          text: 'The surfacing of the quartz crystals from beneath the Earth\'s crust on the synchronized timer.',
-          isCorrect: false,
-          rationale: 'The crystals surface automatically on a timer first; the Initial Charge is the sun\'s continuous bright light that then charges those crystals with stored memory bank data and aetheric energy.'
-        },
-        {
-          text: 'A worldwide blackout caused by the EMP Grid discharging through the planetary power network.',
-          isCorrect: false,
-          rationale: 'The Initial Charge is characterized by continuous bright light charging the crystals, not a blackout; the EMP Grid is a positive-frequency construction.'
-        },
-        {
-          text: 'A continuous bright light from the sun that charges crystals with memory data.',
+          text: 'True',
           isCorrect: true,
-          rationale: 'The Initial Charge is the sun emitting a continuous bright light that fully charges the quartz crystals with stored memory bank data and aetheric energy before the three flashes begin.'
+          rationale: 'The healing path and the homecoming path are one road with two entrances.'
+        },
+        {
+          text: 'False',
+          isCorrect: false,
+          rationale: 'No wall stands between them. They are one road with two entrances, and the healing path leads to the same higher paths later.'
         }
       ]
     },
     {
       number: 25,
-      question: 'True or False: The Galactic Ancestral Alliance works alongside the Space Force to manage the transition.',
-      hint: 'Look at the list of benevolent entities managing the post-flash protocols.',
+      question: 'True or False: Healing sanctuaries discharge groups on a fixed schedule once the resonating army has reached the original worlds.',
+      hint: 'Check whether time in a sanctuary is a deadline or a pace the soul sets.',
       options: [
         {
           text: 'True',
-          isCorrect: true,
-          rationale: 'The Galactic Ancestral Alliance (GAA), alongside 2nd Realm ETs and Space Force, oversees new lands and manages post-flash healing protocols. Post-ascension Earth is actively supervised by the GAA, Space Force, and benevolent 2nd Realm ETs.'
+          isCorrect: false,
+          rationale: 'The resonating leave first, but stained sols are not on a clock. They heal at their own pace, and taking longer is allowed.'
         },
         {
           text: 'False',
-          isCorrect: false,
-          rationale: 'Space Force is explicitly listed with the Galactic Ancestral Alliance and 2nd Realm ETs as collaborating supervision of the post-ascension Earth and healing sanctuaries.'
+          isCorrect: true,
+          rationale: 'They rest and heal at their own pace, with no deadline, and taking longer is allowed.'
         }
       ]
     }
