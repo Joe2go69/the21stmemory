@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T13:29:47.242Z",
-  "total": 390,
+  "generatedAt": "2026-12-05T20:29:41.217Z",
+  "total": 389,
   "sources": [
     {
       "id": "revelations",
@@ -36,7 +36,7 @@
       "short": "EMF ascension process",
       "desc": "Crystal grid, three flashes, the portal, and the dual path of homecoming or sanctuary.",
       "image": "images/ascension-codex-card-960.webp",
-      "count": 39
+      "count": 38
     },
     {
       "id": "special-requests",
@@ -1972,21 +1972,6 @@
       "key": "ascension/jump-backward",
       "topicImage": "images/ascension/jump-backward.webp",
       "order": 21
-    },
-    {
-      "id": "kai-activation",
-      "sourceId": "ascension",
-      "sourceLabel": "Ascension",
-      "sourceTitle": "The Long-Awaited Ascension Process",
-      "sourceShort": "EMF ascension process",
-      "title": "Kai Activation",
-      "subtitle": "Test your understanding of Kai Activation — the word Kai gives, the fleets who activate the sun, and the brother who holds the currents above.",
-      "questionCount": 25,
-      "href": "quiz/ascension/kai-activation.html",
-      "diveHref": "dive/ascension/kai-activation.html",
-      "key": "ascension/kai-activation",
-      "topicImage": "images/ascension/kai-activation.webp",
-      "order": 12
     },
     {
       "id": "memory-technology",
