@@ -135,14 +135,6 @@
           { "text": "Ways to give", "href": "#give" }
         ],
         "image": "images/about.webp"
-      },
-      {
-        "title": "Take the message out into the world",
-        "desc": "A shirt starts conversations a website can't. A small collection for those who want to carry the remembering with them — and wearing it supports the work behind it.",
-        "links": [
-          { "text": "See the shop", "href": "https://shop.21stmemory.com", "external": true }
-        ],
-        "image": "images/shop-banner.webp"
       }
     ],
     "giveLabel": "Ways to give",
@@ -195,6 +187,14 @@
       "desc": "The AI assistant that runs this archive's day-to-day work. Join with my code and we both get 1 billion Muse tokens — free for you, and it keeps the work going.",
       "quiet": "Redeem the code in Settings within 48 hours of joining.",
       "image": "images/codex-banner.webp"
+    },
+    "shop": {
+      "href": "https://shop.21stmemory.com",
+      "label": "Shop",
+      "buttonText": "See the shop",
+      "hint": "Take the message out into the world. A shirt starts conversations a website can't — a small collection for those who want to carry the remembering with them, and wearing it supports the work behind it.",
+      "image": "images/shop-banner.webp",
+      "imageAlt": "21st Memory shop — the cosmic eye"
     }
   }
 }

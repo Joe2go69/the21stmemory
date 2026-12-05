@@ -241,6 +241,7 @@ function renderSupportPage(footerData, options = {}) {
   const gofundme = s.gofundme;
   const paypal = s.paypal;
   const starlink = s.starlink;
+  const shop = s.shop;
   const btcAddress = s.bitcoinAddress || '';
   const btcDisplay = truncateMiddle(btcAddress, 12, 8);
   const bitcoinHint = s.bitcoinHint || 'Direct. No platform in the middle.';
@@ -411,6 +412,21 @@ function renderSupportPage(footerData, options = {}) {
           </article>`
     : '';
 
+  const shopMedia = cardMedia(shop?.image);
+  const shopCard = shop
+    ? `<article class="support-give-card memory-card static-card support-give-card--shop${shopMedia ? ' has-media' : ''}">
+            ${shopMedia}
+            <span class="support-give-icon support-give-icon--globe" aria-hidden="true">${SITE_ICON_SVGS.globe}</span>
+            <span class="support-give-label">${shop.label || 'Shop'}</span>
+            <p class="support-give-desc">${shop.hint}</p>
+            ${giveActions(`<div class="support-give-actions">
+                <a href="${shop.href}" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                  <span>${shop.buttonText || 'See the shop'}</span>
+                </a>
+              </div>`)}
+          </article>`
+    : '';
+
   const resolverHTML = resolver
     ? `\n        <p class="support-resolver" role="note">${resolver}</p>`
     : '';
@@ -435,6 +451,7 @@ function renderSupportPage(footerData, options = {}) {
           ${starlinkCard}
           ${btcCard}
           ${museCard}
+          ${shopCard}
         </div>
         <p class="support-give-referral-note">Starlink and Muse are referral links; we both get a credit.</p>
         ${renderSupportNote(noteParts)}
