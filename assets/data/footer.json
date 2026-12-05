@@ -34,10 +34,6 @@
       "href": "support.html"
     },
     {
-      "text": "Shop",
-      "href": "shop.html"
-    },
-    {
       "text": "Oracle",
       "href": "index.html#oracle"
     },
@@ -139,6 +135,14 @@
           { "text": "Ways to give", "href": "#give" }
         ],
         "image": "images/about.webp"
+      },
+      {
+        "title": "Take the message out into the world",
+        "desc": "A shirt starts conversations a website can't. A small collection for those who want to carry the remembering with them — and wearing it supports the work behind it.",
+        "links": [
+          { "text": "See the shop", "href": "https://shop.21stmemory.com", "external": true }
+        ],
+        "image": "images/shop/cosmic-eye-poster.jpg"
       }
     ],
     "giveLabel": "Ways to give",
