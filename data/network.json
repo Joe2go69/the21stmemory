@@ -18,9 +18,7 @@
    "description": "Main interactive chat and live transmissions from the source.",
    "action": "Join Channel",
    "icon": "chat",
-   "href": "https://t.me/loveandlight16",
-   "featured": true,
-   "priority": 2
+   "href": "https://t.me/loveandlight16"
   },
   {
    "section": "telegram",
