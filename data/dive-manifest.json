@@ -2210,6 +2210,14 @@
     },
     {
       "sourceId": "ascension",
+      "topicId": "et-activation",
+      "path": "/dive/ascension/et-activation.html",
+      "live": false,
+      "title": "ET Activation",
+      "added": "2026-12-05T13:36:00-07:00"
+    },
+    {
+      "sourceId": "ascension",
       "topicId": "bright-light-charge",
       "path": "/dive/ascension/bright-light-charge.html",
       "live": true,
