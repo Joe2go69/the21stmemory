@@ -641,6 +641,19 @@ function quizCtaLabel(title) {
   return `Take the ${t} Quiz`;
 }
 
+function telegramAside() {
+  return `
+  <aside class="dive-continue content-card static-card p-6 md:p-8 mt-8" aria-label="Free downloads on Telegram">
+    <h2 class="dive-continue__title">Take it with you</h2>
+    <p class="dive-continue__lead">
+      Every video, slide deck and infographic from this archive is in the 21st Memory Telegram channel — free to download, nothing locked.
+    </p>
+    <div class="dive-continue__actions">
+      <a href="https://t.me/The_21st_Memory" target="_blank" rel="noopener noreferrer" class="btn-primary dive-continue__btn">Join the Telegram</a>
+    </div>
+  </aside>`;
+}
+
 function renderContinueLearning({ sourceId, quiz, lastUpdated, assetBase = ASSET_BASE, hideQuizCta = false }) {
   const quizHref = quiz?.href ? withAsset(String(quiz.href).replace(/^\//, '')) : '';
   let quizBlock = '';
@@ -669,6 +682,7 @@ function renderContinueLearning({ sourceId, quiz, lastUpdated, assetBase = ASSET
       ${lastUpdated ? `<span class="dive-continue__updated"> · Updated ${escapeHtml(formatHeroDate(lastUpdated))}</span>` : ''}
     </p>
   </aside>
+  ${telegramAside()}
   <p class="dive-support-note">This topic is free to share. <a href="${assetBase}support.html" class="text-link">Support the archive →</a></p>`;
 }
 
@@ -678,7 +692,8 @@ function renderStubActions({ sourceId, assetBase = ASSET_BASE }) {
     <a href="${assetBase}series-${encodeURIComponent(sourceId)}.html#explore-topics" class="btn-primary dive-continue__btn">Browse ready topics</a>
     <a href="${assetBase}quizzes.html" class="btn-secondary dive-continue__btn">Living Truth Quizzes</a>
     <a href="${assetBase}network.html" class="btn-secondary dive-continue__btn">Thalon Thor Network</a>
-  </div>`;
+  </div>
+  ${telegramAside()}`;
 }
 
 function renderParticleFacade(rawTitle, posterUrl) {
