@@ -13,12 +13,37 @@
   },
   {
    "section": "telegram",
-   "label": "LIVE COMMUNITY",
-   "title": "Christian21 Channel",
-   "description": "Main interactive chat and live transmissions from the source.",
+   "label": "AI ARCHIVE",
+   "title": "21st Memory",
+   "description": "AI-enhanced interpretations, decodings, and community connection.",
    "action": "Join Channel",
-   "icon": "chat",
-   "href": "https://t.me/loveandlight16"
+   "icon": "sparkles",
+   "href": "https://t.me/The_21st_Memory",
+   "badge": "This archive",
+   "featured": true,
+   "priority": 2
+  },
+  {
+   "section": "telegram",
+   "label": "LEON SINCLAIR",
+   "title": "Leon's Synopsis",
+   "description": "Official summaries, deep-dive breakdowns, and videos by Leon Sinclair.",
+   "action": "Join Channel",
+   "icon": "book",
+   "href": "https://t.me/leonsynopsis",
+   "featured": true,
+   "priority": 3
+  },
+  {
+   "section": "telegram",
+   "label": "VELMA",
+   "title": "Velma Shorts",
+   "description": "Short videos featuring Velma's insights and transmissions.",
+   "action": "Join Channel",
+   "icon": "mobile",
+   "href": "https://t.me/velmashorts",
+   "featured": true,
+   "priority": 4
   },
   {
    "section": "telegram",
@@ -49,37 +74,12 @@
   },
   {
    "section": "telegram",
-   "label": "LEON SINCLAIR",
-   "title": "Leon's Synopsis",
-   "description": "Official summaries, deep-dive breakdowns, and videos by Leon Sinclair.",
+   "label": "LIVE COMMUNITY",
+   "title": "Christian21 Channel",
+   "description": "Main interactive chat and live transmissions from the source.",
    "action": "Join Channel",
-   "icon": "book",
-   "href": "https://t.me/leonsynopsis",
-   "featured": true,
-   "priority": 3
-  },
-  {
-   "section": "telegram",
-   "label": "VELMA",
-   "title": "Velma Shorts",
-   "description": "Short videos featuring Velma's insights and transmissions.",
-   "action": "Join Channel",
-   "icon": "mobile",
-   "href": "https://t.me/velmashorts",
-   "featured": true,
-   "priority": 4
-  },
-  {
-   "section": "telegram",
-   "label": "AI ARCHIVE",
-   "title": "21st Memory",
-   "description": "AI-enhanced interpretations, decodings, and community connection.",
-   "action": "Join Channel",
-   "icon": "sparkles",
-   "href": "https://t.me/The_21st_Memory",
-   "badge": "This archive",
-   "featured": true,
-   "priority": 2
+   "icon": "chat",
+   "href": "https://t.me/loveandlight16"
   },
   {
    "section": "rumble",
