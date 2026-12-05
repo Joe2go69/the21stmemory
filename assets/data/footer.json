@@ -111,6 +111,15 @@
     "fundsLabel": "Ways to support",
     "funds": [
       {
+        "title": "Show up",
+        "desc": "Telegram and the Network. Remembering is easier together.",
+        "links": [
+          { "text": "Join the Telegram", "href": "https://t.me/The_21st_Memory", "external": true },
+          { "text": "Network", "href": "network.html" }
+        ],
+        "image": "images/oracle-banner.webp"
+      },
+      {
         "title": "The best help is free",
         "desc": "Share a page with someone who’s ready for it. That matters as much as any gift.",
         "links": [
@@ -118,15 +127,6 @@
           { "text": "Open Codex", "href": "codex.html" }
         ],
         "image": "images/codex-banner.webp"
-      },
-      {
-        "title": "Show up",
-        "desc": "Telegram and the Network. Remembering is easier together.",
-        "links": [
-          { "text": "Telegram", "href": "https://t.me/The_21st_Memory", "external": true },
-          { "text": "Network", "href": "network.html" }
-        ],
-        "image": "images/oracle-banner.webp"
       },
       {
         "title": "Support the work",
@@ -142,7 +142,7 @@
         "links": [
           { "text": "See the shop", "href": "https://shop.21stmemory.com", "external": true }
         ],
-        "image": "images/shop/cosmic-eye-poster.jpg"
+        "image": "images/shop-banner.webp"
       }
     ],
     "giveLabel": "Ways to give",
