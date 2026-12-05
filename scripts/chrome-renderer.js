@@ -413,13 +413,21 @@ function renderSupportPage(footerData, options = {}) {
     : '';
 
   const shopMedia = cardMedia(shop?.image);
+  const shopQrSrc = shop?.qrImage ? withBasePath(shop.qrImage, basePath) : '';
+  const shopQr = qrPlate(
+    shopQrSrc,
+    shop?.qrAlt || 'Shop QR code for the 21st Memory store',
+    720,
+    720
+  );
   const shopCard = shop
-    ? `<article class="support-give-card memory-card static-card support-give-card--shop${shopMedia ? ' has-media' : ''}">
+    ? `<article class="support-give-card memory-card static-card support-give-card--shop${shopMedia ? ' has-media' : ''}${shopQrSrc ? ' support-give-card--qr' : ''}">
             ${shopMedia}
             <span class="support-give-icon support-give-icon--globe" aria-hidden="true">${SITE_ICON_SVGS.globe}</span>
             <span class="support-give-label">${shop.label || 'Shop'}</span>
             <p class="support-give-desc">${shop.hint}</p>
-            ${giveActions(`<div class="support-give-actions">
+            ${giveActions(`${shopQr}
+              <div class="support-give-actions">
                 <a href="${shop.href}" target="_blank" rel="noopener noreferrer" class="btn-primary">
                   <span>${shop.buttonText || 'See the shop'}</span>
                 </a>

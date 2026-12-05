@@ -112,7 +112,7 @@
     "funds": [
       {
         "title": "Show up",
-        "desc": "Telegram and the Network. Remembering is easier together.",
+        "desc": "Every video, deck and infographic is in the Telegram channel — free to download. Remembering is easier together.",
         "links": [
           { "text": "Join the Telegram", "href": "https://t.me/The_21st_Memory", "external": true },
           { "text": "Network", "href": "network.html" }
@@ -194,7 +194,9 @@
       "buttonText": "See the shop",
       "hint": "Take the message out into the world. A shirt starts conversations a website can't — a small collection for those who want to carry the remembering with them, and wearing it supports the work behind it.",
       "image": "images/shop-banner.webp",
-      "imageAlt": "21st Memory shop — the cosmic eye"
+      "imageAlt": "21st Memory shop — the cosmic eye",
+      "qrImage": "assets/images/shop-qr.png",
+      "qrAlt": "Shop QR code for the 21st Memory store"
     }
   }
 }
