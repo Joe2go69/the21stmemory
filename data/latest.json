@@ -2,6 +2,16 @@
   "recent": [
     {
       "sourceId": "breakdown",
+      "topicId": "inter-dimensional-anchors",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Inter-dimensional Anchors",
+      "description": "Inter-dimensional Anchors are higher-frequency spheres, invisible to 3D eyes, that hold the portals between overlays and keep positive layers from fracturing.",
+      "topic_image": "images/breakdown/inter-dimensional-anchors.webp",
+      "path": "dive/breakdown/inter-dimensional-anchors.html",
+      "added": "2026-12-06T18:57:50-07:00"
+    },
+    {
+      "sourceId": "breakdown",
       "topicId": "projection-dome-tech",
       "series": "Mega Breakdown Board Notes & Highlights",
       "title": "Projection Dome Tech",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/travel-is-frequency.webp",
       "path": "dive/breakdown/travel-is-frequency.html",
       "added": "2026-11-30T06:23:34-07:00"
-    },
-    {
-      "sourceId": "ascension",
-      "topicId": "crystalline-storage",
-      "series": "The Long-Awaited Ascension Process",
-      "title": "Crystalline Storage",
-      "description": "Crystalline Storage is the memory bank of the realm: the crystals themselves, in the implanted ground network and the crystalline mountains, holding every life intact until it is returned.",
-      "topic_image": "images/ascension/crystalline-storage.webp",
-      "path": "dive/ascension/crystalline-storage.html",
-      "added": "2026-11-30T04:09:12-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "inter-dimensional-anchors",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Inter-dimensional Anchors",
+      "description": "Inter-dimensional Anchors are higher-frequency spheres, invisible to 3D eyes, that hold the portals between overlays and keep positive layers from fracturing.",
+      "topic_image": "images/breakdown/inter-dimensional-anchors.webp",
+      "path": "dive/breakdown/inter-dimensional-anchors.html",
+      "added": "2026-12-06T18:57:50-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "projection-dome-tech",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/seven-overlay-bands.webp",
       "path": "dive/breakdown/seven-overlay-bands.html",
       "added": "2026-12-01T20:39:04-07:00"
-    },
-    {
-      "sourceId": "ascension",
-      "topicId": "dna-strand",
-      "series": "The Long-Awaited Ascension Process",
-      "title": "DNA Strand",
-      "description": "A DNA strand is already embedded in everyone who will lift, and the strand, resonance, and the right vibration are one readiness.",
-      "topic_image": "images/ascension/dna-strand.webp",
-      "path": "dive/ascension/dna-strand.html",
-      "added": "2026-12-01T18:44:00-07:00"
     }
   ],
   "featured": [
