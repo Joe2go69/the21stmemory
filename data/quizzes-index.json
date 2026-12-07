@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T02:32:50.389Z",
-  "total": 389,
+  "generatedAt": "2026-12-07T01:06:11.696Z",
+  "total": 390,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 118
+      "count": 119
     },
     {
       "id": "ascension",
@@ -3365,6 +3365,21 @@
       "key": "breakdown/project-blue-beam",
       "topicImage": "images/breakdown/project-blue-beam.webp",
       "order": 32
+    },
+    {
+      "id": "projection-dome-tech",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Projection Dome Tech",
+      "subtitle": "Test your understanding of Projection Dome Tech — cloaking fields, crystalline amplifiers, the Anakim plane, and the harmonic release of hidden cities.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/projection-dome-tech.html",
+      "diveHref": "dive/breakdown/projection-dome-tech.html",
+      "key": "breakdown/projection-dome-tech",
+      "topicImage": "images/breakdown/projection-dome-tech.webp",
+      "order": 53
     },
     {
       "id": "rainbow-fractals",
