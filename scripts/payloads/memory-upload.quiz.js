@@ -8,7 +8,7 @@ module.exports = {
     'Interactive Living Truth Quiz on Memory Upload: quartz conductors, EMP grid, First Flash retrieval, and original vessel restoration.',
   reflection: {
     title: 'Reflection',
-    body: 'Memory Upload is not new information being installed. It is the return of what was already encoded — soul history, original vessel, and uncorrupted identity — retrieved through quartz, solar EMP, and the backward-then-forward flash cycle.'
+    body: 'Memory Upload is not new information being installed. It is the return of what was already encoded — sol history, original vessel, and uncorrupted identity — retrieved through quartz, solar EMP, and the backward-then-forward flash cycle.'
   },
   questions: [
     {
@@ -113,7 +113,7 @@ module.exports = {
           text: 'The formation of an EMP Grid that locks transmission fields across the entire realm.',
           isCorrect: true,
           rationale:
-            'The EMP Grid is the planet-wide electromagnetic pulse network that locks transmission fields across the entire realm so no soul escapes the frequency field.'
+            'The EMP Grid is the planet-wide electromagnetic pulse network that locks transmission fields across the entire realm so no sol escapes the frequency field.'
         },
         {
           text: 'The physical presence of GAA stewards in every city to manually facilitate the upload.',
@@ -122,7 +122,7 @@ module.exports = {
             'While monitored by the GAA, the process is automated via the subterranean crystal grid and solar interaction.'
         },
         {
-          text: 'The individual choice of each soul to accept the transmission via conscious intent.',
+          text: 'The individual choice of each sol to accept the transmission via conscious intent.',
           isCorrect: false,
           rationale:
             'The process is a systematic planetary event triggered by solar pulses rather than an opt-in individual choice.'
@@ -141,7 +141,7 @@ module.exports = {
       hint: 'Identify the direction consciousness moves to find its original vessel blueprint.',
       options: [
         {
-          text: "Higher-dimensional entities review the soul's history before granting access to data.",
+          text: "Higher-dimensional entities review the sol's history before granting access to data.",
           isCorrect: false,
           rationale:
             'The process is a technological and frequency-driven mechanism of retrieval rather than a judgmental review.'
@@ -308,7 +308,7 @@ module.exports = {
             'The First Flash serves as the initial temporal trigger that backward-initiates this data retrieval across the realm.'
         },
         {
-          text: 'It identifies which souls are ready for transition based on their heart frequency.',
+          text: 'It identifies which sols are ready for transition based on their heart frequency.',
           isCorrect: false,
           rationale:
             'The flash is a universal temporal trigger for the data retrieval process across the entire realm.'
@@ -339,10 +339,10 @@ module.exports = {
             "Equitization refers to equal access to one's own truth and identity rather than forced social uniformity."
         },
         {
-          text: 'It establishes consciousness equitization by delivering total recall to every soul.',
+          text: 'It establishes consciousness equitization by delivering total recall to every sol.',
           isCorrect: true,
           rationale:
-            'Universal memory restoration establishes complete consciousness equitization by delivering total recall to every soul across the planet, eradicating artificial social hierarchies and spiritual elitism.'
+            'Universal memory restoration establishes complete consciousness equitization by delivering total recall to every sol across the planet, eradicating artificial social hierarchies and spiritual elitism.'
         },
         {
           text: 'It removes the physical differences between humans that lead to social competition.',
@@ -407,7 +407,7 @@ module.exports = {
             'The forward movement refers to consciousness mechanics on the timeline, not planetary physics.'
         },
         {
-          text: 'The projection of the soul into a future timeline to observe potential outcomes.',
+          text: 'The projection of the sol into a future timeline to observe potential outcomes.',
           isCorrect: false,
           rationale:
             'The forward movement is for downloading retrieved memories into the present, not for future observation.'
@@ -441,7 +441,7 @@ module.exports = {
           text: 'It bypasses their memory retrieval to prevent them from being overwhelmed by truth.',
           isCorrect: false,
           rationale:
-            'Every soul receives full memory restoration; the post-transition care handles the psychological integration.'
+            'Every sol receives full memory restoration; the post-transition care handles the psychological integration.'
         }
       ]
     },
@@ -750,10 +750,10 @@ module.exports = {
             'The vessel is described as a biological and energetic embodiment rather than a mechanical one.'
         },
         {
-          text: 'To act as a universal body that all souls share collectively after the upload.',
+          text: 'To act as a universal body that all sols share collectively after the upload.',
           isCorrect: false,
           rationale:
-            'Each individual retrieves their own specific original vessel blueprint and soul history.'
+            'Each individual retrieves their own specific original vessel blueprint and sol history.'
         },
         {
           text: 'To process higher frequencies and expanded awareness in a pristine state.',

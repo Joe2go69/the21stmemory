@@ -101,10 +101,10 @@ module.exports = {
       hint: 'Identify the high-energy state that charges the global grid and portal systems.',
       options: [
         {
-          text: 'A high-energy Plasma Crystalline field that powers portal dynamics and memory banks.',
+          text: 'A high-energy Plasma Crystalline field that powers portal dynamics and charges the memory banks the crystals themselves hold.',
           isCorrect: true,
           rationale:
-            'The pulses interact with Quartz Crystal conductors, synthesizing a Plasma Crystalline field that charges global memory banks and powers realm-wide portal dynamics.'
+            'The pulses interact with Quartz Crystal conductors, synthesizing a Plasma Crystalline field that charges the memory banks the crystals themselves hold and powers realm-wide portal dynamics.'
         },
         {
           text: 'A specialized gaseous oxygen layer that supports new biological growth in the 3rd realm.',
@@ -175,7 +175,7 @@ module.exports = {
         {
           text: 'It serves as a storage device for future memories until the second solar flash occurs.',
           isCorrect: false,
-          rationale: 'Memory is stored in the global memory banks and downloaded into the vessel, where the gland assists in the integration.'
+          rationale: 'Memory is stored in the memory banks the crystals hold and downloaded into the vessel, where the gland assists in the integration.'
         }
       ]
     },
@@ -185,15 +185,15 @@ module.exports = {
       hint: 'Look for the strategic goal regarding containment and planetary stability.',
       options: [
         {
-          text: 'The relocation of underground memory banks to the surface for public accessibility.',
+          text: 'The relocation of the memory banks the crystals hold to the surface for public accessibility.',
           isCorrect: false,
           rationale: 'While the grid charges the memory banks, its primary strategic outcome is field retention and stabilization.'
         },
         {
-          text: 'The complete containment of energy, ensuring no soul escapes during multidimensional recalibration.',
+          text: 'The complete containment of energy, ensuring no sol escapes during multidimensional recalibration.',
           isCorrect: true,
           rationale:
-            'The establishment of the EMP Grid ensures complete energetic containment, guaranteeing that no soul escapes during multidimensional recalibration.'
+            'The establishment of the EMP Grid ensures complete energetic containment, guaranteeing that no sol escapes during multidimensional recalibration.'
         },
         {
           text: 'The neutralization of all electrical devices to revert the realm to a pre-industrial state.',

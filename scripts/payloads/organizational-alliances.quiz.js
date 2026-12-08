@@ -27,7 +27,7 @@ module.exports = {
       options: [
         { text: 'They supervise the inner-earth domes, because they are the ones with the technology there.', isCorrect: true, rationale: 'The giants supervise what they built, and the inner-earth domes run under giant supervision because the giants are the ones with all the technology there.' },
         { text: 'They command surface space units beside the U.S. Space Force during public operations.', isCorrect: false, rationale: 'Space Force is the terrestrial arm. The giants supervise what they built.' },
-        { text: 'They monitor stained souls inside 2nd Realm medical and restoration facilities.', isCorrect: false, rationale: 'The long watch and the healing realms belong to the 2nd Realm peoples.' },
+        { text: 'They monitor stained sols inside 2nd Realm medical and restoration facilities.', isCorrect: false, rationale: 'The long watch and the healing realms belong to the 2nd Realm peoples.' },
         { text: 'They manage timeline coordination across distant star systems and other realms.', isCorrect: false, rationale: 'Coordination across realms, peoples and timelines is the control the G.A.A. holds.' }
       ]
     },
@@ -72,7 +72,7 @@ module.exports = {
         { text: 'Providing the visible military backing on the ground during public operations.', isCorrect: false, rationale: 'That terrestrial arm is Space Force, beside the G.A.A. at the top of the visible layer.' },
         { text: 'Holding control across realms, peoples, and timelines.', isCorrect: true, rationale: 'The G.A.A. holds control: coordination across realms, peoples and timelines.' },
         { text: 'Directing the physical architecture of the domes inside subterranean facilities.', isCorrect: false, rationale: 'The inner-earth domes run under giant supervision.' },
-        { text: 'Giving medical care directly to stained souls inside restoration chambers.', isCorrect: false, rationale: 'The healing realms are staffed by the 2nd Realm peoples.' }
+        { text: 'Giving medical care directly to stained sols inside restoration chambers.', isCorrect: false, rationale: 'The healing realms are staffed by the 2nd Realm peoples.' }
       ]
     },
     {
@@ -122,7 +122,7 @@ module.exports = {
     {
       number: 11,
       question: 'Who remains to hold stability in the realm once the old control overlay falls?',
-      hint: 'Think about who the telling says is left in the world.',
+      hint: 'Think about who is left in the world.',
       options: [
         { text: 'The public, the Earth Alliance, the military, the G.A.A., and Space Force.', isCorrect: true, rationale: 'When the overlay falls, all there is left is the public, the Earth Alliance, the military, and all of us outside, G.A.A. and Space Force. The replacement is already standing in the room.' },
         { text: 'Independent civilian councils formed after the military units have disbanded and left their posts.', isCorrect: false, rationale: 'The military and Space Force remain. There is no one else left, and the military is part of who is left.' },
@@ -143,7 +143,7 @@ module.exports = {
     },
     {
       number: 13,
-      question: 'What is the strategic objective of maintaining monitoring over stained souls during the overlay transition?',
+      question: 'What is the strategic objective of maintaining monitoring over stained sols during the overlay transition?',
       hint: 'Think about care, and about not leaving people alone in the overlay.',
       options: [
         { text: 'To keep them under watch and supported toward healing rather than left alone in the overlay.', isCorrect: true, rationale: 'The 2nd Realm peoples keep the stained under monitoring rather than leaving them alone in the overlay, and they staff the healing realms.' },
@@ -260,11 +260,11 @@ module.exports = {
     },
     {
       number: 24,
-      question: 'True or False: Healed souls are free to journey elsewhere in the Great Dome.',
+      question: 'True or False: Healed sols are free to journey elsewhere in the Great Dome.',
       hint: 'Think about what is open to them once the healing realms have done their work.',
       options: [
-        { text: 'True', isCorrect: true, rationale: 'Its healed souls are already free to journey elsewhere in the Great Dome.' },
-        { text: 'False', isCorrect: false, rationale: 'Healed souls are already free to journey elsewhere in the Great Dome. They are not kept in the domes.' }
+        { text: 'True', isCorrect: true, rationale: 'Its healed sols are already free to journey elsewhere in the Great Dome.' },
+        { text: 'False', isCorrect: false, rationale: 'Healed sols are already free to journey elsewhere in the Great Dome. They are not kept in the domes.' }
       ]
     },
     {

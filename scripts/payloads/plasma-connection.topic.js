@@ -34,14 +34,14 @@ module.exports = {
   report: `# Plasma Connection
 
 ## Overview
-The Plasma Connection represents a foundational mechanism of advanced energy and data synthesis, where plasma crystalline structures emerge through the direct interaction of new aether and pre-implanted quartz crystals. Within the framework of memory technology, quartz crystals serve as essential conductors, utilizing their capacity to hold and transmit memory in a manner analogous to water, plasma, and crystalline elements. The Plasma Connection enables these diverse, positive elements to combine, facilitating the formation of a planetary EMP grid and eventually a massive portal that spans the entire 3rd Realm. This conductive and plasma-based state is central to the retrieval and integration of historical and future consciousness.
+The Plasma Connection represents a foundational mechanism of advanced energy and data synthesis, where plasma crystalline structures emerge through the direct interaction of new aether and pre-implanted quartz crystals. Within the framework of memory technology, quartz crystals serve as essential conductors, utilizing their capacity to hold and transmit memory in a manner analogous to water, plasma, and crystalline substance. The Plasma Connection enables these diverse, positive conductors to combine, facilitating the formation of a planetary EMP grid and eventually a massive portal that spans the entire 3rd Realm. This conductive and plasma-based state is central to the retrieval and integration of historical and future consciousness.
 
 ## Key Terminology
 - **Plasma Crystalline** — The advanced energetic state formed when the new aether interacts and blends with activated quartz crystals, laying the foundation for portal creation.
 - **Memory Technology** — The conductive framework centered on quartz crystals, which hold and transfer complex memories in a fluid, high-vibrational state similar to water and plasma.
 - **Quartz Crystal** — High-quality conductive structures implanted under the earth via time travel, acting as the main physical conductors and receivers for the memory-tech system.
 - **New Aether** — The high-vibrational frequency and free-energy field created collectively to fuel the ascension, which acts as the reactive agent for activating the crystals.
-- **EMP Grid** — A magnetic pulse field formed across the whole realm when the activated sun's positive frequencies hit the quartz crystals, sealing the space so no soul escapes.
+- **EMP Grid** — A magnetic pulse field formed across the whole realm when the activated sun's positive frequencies hit the quartz crystals, sealing the space so no sol escapes.
 
 ## Core Revelations
 The primary revelation of the Plasma Connection is that physical matter and memory are not separate, but are bound together by conductive elements. Crystals hold memory as a living substance, just like water and plasma. When the grid is fully active, this connection allows the download and upload of original memories directly into the human vessel, repairing historical distortions.
@@ -76,6 +76,6 @@ The physical structure of the 3rd Realm is designed to glitch and pixelate as th
 ## Strategic Implications
 The completion of the Plasma Connection has profound strategic consequences for the governance and healing of the realm. It marks the definitive end of the awakening phase, transitioning the population from passive realization into active physical evolution.
 
-Strategically, the resulting plasma crystalline portal allows for the evacuation and transformation of high-vibrational souls. For those who remain on the transformed earth, the high frequencies of the plasma grid persist, providing continuous healing energies. Under the supervision of ET forces from the 2nd Realm, backed by the Galactic Ancestral Alliance and the Space Force, extensive healing sanctuaries will be established to address and process psychological and vibrational traumas, organizing a highly controlled but safe and non-punitive transition where no one gets hurt or dies.
+Strategically, the resulting plasma crystalline portal allows for the evacuation and transformation of high-vibrational sols. For those who remain on the transformed earth, the high frequencies of the plasma grid persist, providing continuous healing energies. Under the supervision of ET forces from the 2nd Realm, backed by the Galactic Ancestral Alliance and the Space Force, extensive healing sanctuaries will be established to address and process psychological and vibrational traumas, organizing a highly controlled but safe and non-punitive transition where no one gets hurt or dies.
 `
 };

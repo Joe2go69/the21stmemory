@@ -120,25 +120,25 @@
           "label": "A",
           "text": "A liquid thermal compound that distributes solar heat evenly.",
           "isCorrect": false,
-          "rationale": "Not what the report says. The pulses interact with Quartz Crystal conductors, charging the grid from which, at the third flash, a Plasma Crystalline field forms, charging global memory banks and powering realm-wide portal dynamics."
+          "rationale": "Not what the report says. The pulses interact with Quartz Crystal conductors, charging the grid from which, at the third flash, a Plasma Crystalline field forms, charging the memory banks the crystals themselves hold and powering realm-wide portal dynamics."
         },
         {
           "label": "B",
           "text": "A specialized gaseous oxygen layer that supports new biological growth.",
           "isCorrect": false,
-          "rationale": "Not what the report says. The pulses interact with Quartz Crystal conductors, charging the grid from which, at the third flash, a Plasma Crystalline field forms, charging global memory banks and powering realm-wide portal dynamics."
+          "rationale": "Not what the report says. The pulses interact with Quartz Crystal conductors, charging the grid from which, at the third flash, a Plasma Crystalline field forms, charging the memory banks the crystals themselves hold and powering realm-wide portal dynamics."
         },
         {
           "label": "C",
-          "text": "A high-energy Plasma Crystalline field that powers portal dynamics and memory banks.",
+          "text": "A high-energy Plasma Crystalline field that powers portal dynamics and charges the memory banks the crystals themselves hold.",
           "isCorrect": true,
-          "rationale": "The pulses interact with Quartz Crystal conductors, charging the grid from which, at the third flash, a Plasma Crystalline field forms, charging global memory banks and powering realm-wide portal dynamics."
+          "rationale": "The pulses interact with Quartz Crystal conductors, charging the grid from which, at the third flash, a Plasma Crystalline field forms, charging the memory banks the crystals themselves hold and powering realm-wide portal dynamics."
         },
         {
           "label": "D",
           "text": "A dense metallic shielding that protects the core of the planet.",
           "isCorrect": false,
-          "rationale": "Not what the report says. The pulses interact with Quartz Crystal conductors, charging the grid from which, at the third flash, a Plasma Crystalline field forms, charging global memory banks and powering realm-wide portal dynamics."
+          "rationale": "Not what the report says. The pulses interact with Quartz Crystal conductors, charging the grid from which, at the third flash, a Plasma Crystalline field forms, charging the memory banks the crystals themselves hold and powering realm-wide portal dynamics."
         }
       ],
       "hint": "Recall the term the report uses for the result of this reaction.",
@@ -232,7 +232,7 @@
         },
         {
           "label": "D",
-          "text": "The moving of the underground memory banks to the surface for public use.",
+          "text": "The moving of the memory banks the crystals hold to the surface for public use.",
           "isCorrect": false,
           "rationale": "Not what the report says. The establishment of the EMP Grid ensures complete energetic containment, guaranteeing that no sol escapes during multidimensional recalibration."
         }
@@ -370,13 +370,13 @@
     },
     {
       "number": 12,
-      "question": "What does the aetheric reaction charge the underground memory banks with?",
+      "question": "What does the aetheric reaction charge the memory banks the crystals hold with?",
       "options": [
         {
           "label": "A",
           "text": "Historical and multidimensional memory uploads.",
           "isCorrect": true,
-          "rationale": "By transmitting positive electromagnetic frequencies into the implanted crystal networks, the aetheric reaction charges underground memory banks with historical and multidimensional memory uploads."
+          "rationale": "By transmitting positive electromagnetic frequencies into the implanted crystal networks, the aetheric reaction charges the memory banks the crystals hold with historical and multidimensional memory uploads."
         },
         {
           "label": "B",

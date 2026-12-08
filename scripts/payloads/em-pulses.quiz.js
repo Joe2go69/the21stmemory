@@ -143,10 +143,10 @@ module.exports = {
       hint: "Look for the concept of 'no sol escapes' and the security of all entities.",
       options: [
         {
-          text: 'It ensures total containment so that no individual soul escapes or is lost during the energetic shift.',
+          text: 'It ensures total containment so that no individual sol escapes or is lost during the energetic shift.',
           isCorrect: true,
           rationale:
-            'The EMP Grid ensures total containment and protection across the realm, so no individual soul can escape or be lost during the energetic shift.'
+            'The EMP Grid ensures total containment and protection across the realm, so no individual sol can escape or be lost during the energetic shift.'
         },
         {
           text: 'It provides an infinite supply of electricity to power the existing infrastructure of the third realm.',
@@ -327,13 +327,13 @@ module.exports = {
     {
       number: 11,
       question: 'Which extraterrestrial collectives are explicitly named as supervisors of the solar activation process?',
-      hint: 'Recall the groups mentioned in association with the entity Kai and the operational charge.',
+      hint: 'Recall the groups mentioned in association with the brother and the operational charge.',
       options: [
         {
           text: 'Pleiadian and Andromedan fleets operating under the Galactic Ancestral Alliance.',
           isCorrect: true,
           rationale:
-            'Celestial supervisors including Kai alongside Pleiadian and Andromedan fleets direct the operational charge, with the Galactic Ancestral Alliance supervising solar activation.'
+            'Celestial supervisors including the brother alongside Pleiadian and Andromedan fleets direct the operational charge, with the Galactic Ancestral Alliance supervising solar activation.'
         },
         {
           text: 'Alpha Centaurian engineers who developed the subterranean quartz timing mechanisms.',
@@ -574,32 +574,32 @@ module.exports = {
     },
     {
       number: 19,
-      question: 'What role does Kai play in the process of solar activation?',
+      question: 'What role do the celestial supervisors play in the process of solar activation?',
       hint: "Identify this figure's position within the hierarchy of those triggering the sun.",
       options: [
         {
           text: 'He is the primary human diplomat tasked with explaining the transition to the 3D population.',
           isCorrect: false,
           rationale:
-            'Kai is a celestial supervisor involved in the energetic charge, not a human diplomat.'
+            'The celestial supervisors are involved in the energetic charge, not human diplomats.'
         },
         {
           text: 'He is the commander of the global healing sanctuaries established on the continents.',
           isCorrect: false,
           rationale:
-            "The sanctuaries are established by GAA personnel; Kai's role is higher-level solar supervision."
+            "The sanctuaries are established by GAA personnel; the celestial supervisors' role is the operational charge, not sanctuary command."
         },
         {
           text: 'He is the lead engineer responsible for the calibration of Project Looking Glass.',
           isCorrect: false,
           rationale:
-            'While he is a supervisor, his role is centered on the solar activation charge rather than engineering.'
+            'While they are supervisors, their role is centered on the solar activation charge rather than engineering.'
         },
         {
-          text: 'He is one of the celestial supervisors who directs the operational charge into the Sun.',
+          text: 'They direct the operational charge into the Sun.',
           isCorrect: true,
           rationale:
-            'Celestial supervisors, including entities such as Kai alongside Pleiadian and Andromedan fleets, direct an operational charge into the Sun.'
+            'Celestial supervisors, including Pleiadian and Andromedan fleets, direct an operational charge into the Sun.'
         }
       ]
     },
@@ -720,7 +720,7 @@ module.exports = {
             "Beings arrive with 'intact awareness' during the second flash rather than being asleep."
         },
         {
-          text: 'They are duplicated into the second realm to ensure a backup exists for each soul.',
+          text: 'They are duplicated into the second realm to ensure a backup exists for each sol.',
           isCorrect: false,
           rationale:
             'The transition involves the actual vessel being restored and moved, not duplicated.'

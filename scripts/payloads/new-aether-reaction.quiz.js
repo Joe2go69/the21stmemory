@@ -78,9 +78,9 @@ module.exports = {
           rationale: 'Their primary function is electromagnetic and data-related rather than being a mechanical stabilizer for the crust.'
         },
         {
-          text: 'They convert ambient sound waves into light energy to power the ascension portal for unaligned souls.',
+          text: 'They convert ambient sound waves into light energy to power the ascension portal for unaligned sols.',
           isCorrect: false,
-          rationale: 'The crystals react to solar E.M. pulses and New Aether, not sound waves, and the portal is for aligned souls.'
+          rationale: 'The crystals react to solar E.M. pulses and New Aether, not sound waves, and the portal is for aligned sols.'
         },
         {
           text: 'They emerge from the earth to absorb solar charges and emit a synchronized electromagnetic pulse.',
@@ -119,7 +119,7 @@ module.exports = {
         {
           text: 'The immediate teleportation of all living entities to the sanctuaries managed by the Space Force.',
           isCorrect: false,
-          rationale: 'The synthesis prepares the environment and the portal; the movement of souls follows the specific flash sequence.'
+          rationale: 'The synthesis prepares the environment and the portal; the movement of sols follows the specific flash sequence.'
         }
       ]
     },
@@ -135,7 +135,7 @@ module.exports = {
             'Dimensional density levels are fundamentally upgrades of aethers that dynamically collaborate with the physical vessel, pineal gland, and organic systems throughout the transformation.'
         },
         {
-          text: 'As the removal of the human soul from the organic body to be placed in a digital crystalline vessel.',
+          text: 'As the removal of the human sol from the organic body to be placed in a digital crystalline vessel.',
           isCorrect: false,
           rationale: 'The transformation involves the collaboration and restoration of the physical organic vessel rather than its abandonment.'
         },
@@ -159,7 +159,7 @@ module.exports = {
         {
           text: 'It was used to scan the current timeline to identify individuals who were ready for immediate portal entry.',
           isCorrect: false,
-          rationale: 'The technology was used for physical preparation of the realm\'s infrastructure rather than individual soul scanning.'
+          rationale: 'The technology was used for physical preparation of the realm\'s infrastructure rather than individual sol scanning.'
         },
         {
           text: 'It allowed positive forces to jump into future timelines to plant the subterranean Quartz Crystals.',
@@ -210,7 +210,7 @@ module.exports = {
     {
       number: 8,
       question: 'What is the primary purpose of the EMP Grid deployed across the 3rd Realm?',
-      hint: 'Look for the goal related to realm-wide synchronization and soul participation.',
+      hint: 'Look for the goal related to realm-wide synchronization and sol participation.',
       options: [
         {
           text: 'To generate a localized magnetic field that protects the healing sanctuaries from the solar flash.',
@@ -220,7 +220,7 @@ module.exports = {
         {
           text: 'To disable the weaponry and communication systems of the counter-forces and negative entities.',
           isCorrect: false,
-          rationale: 'While it may affect technology, its primary purpose is the synchronization of all souls within the realm.'
+          rationale: 'While it may affect technology, its primary purpose is the synchronization of all sols within the realm.'
         },
         {
           text: 'To transmit the memory bank data from the quartz crystals directly into the digital internet cloud.',
@@ -228,10 +228,10 @@ module.exports = {
           rationale: 'The memory upload is directed into the restored human vessels and the planetary field, not a simulation\'s cloud.'
         },
         {
-          text: 'To lock the entire realm into frequency synchronization, ensuring every soul undergoes the transformation.',
+          text: 'To lock the entire realm into frequency synchronization, ensuring every sol undergoes the transformation.',
           isCorrect: true,
           rationale:
-            'This magnetic pulse locks the entire realm into frequency synchronization, ensuring that no soul escapes the transformation.'
+            'This magnetic pulse locks the entire realm into frequency synchronization, ensuring that no sol escapes the transformation.'
         }
       ]
     },
@@ -259,7 +259,7 @@ module.exports = {
         {
           text: 'They are dissolved into the plasma crystalline field to be recycled into new aetheric energy.',
           isCorrect: false,
-          rationale: 'Individuals are treated as souls requiring recovery and correction, not as fuel for the energetic field.'
+          rationale: 'Individuals are treated as sols requiring recovery and correction, not as fuel for the energetic field.'
         }
       ]
     },
@@ -313,7 +313,7 @@ module.exports = {
           rationale: 'Pixelation is the result of the environmental collapse, not the specific mechanism for memory integration.'
         },
         {
-          text: 'The 3rd Flash, which primarily focuses on the opening of the portal for soul ascension.',
+          text: 'The 3rd Flash, which primarily focuses on the opening of the portal for sol ascension.',
           isCorrect: false,
           rationale: 'The 3rd flash is the culmination that opens the portal; the memory upload is part of the 2nd flash.'
         }
@@ -549,7 +549,7 @@ module.exports = {
       hint: 'Consider what happens to consciousness during the timeline jumps in the flash sequence.',
       options: [
         {
-          text: 'To be uploaded into the original vessels of souls during the flash sequence.',
+          text: 'To be uploaded into the original vessels of sols during the flash sequence.',
           isCorrect: true,
           rationale:
             'The crystals store memory bank data and the 2nd Flash downloads complete memory uploads directly into the restored original vessel.'
@@ -661,7 +661,7 @@ module.exports = {
       hint: 'Consider the condition of the individuals who are directed to these facilities.',
       options: [
         {
-          text: 'To provide comprehensive trauma recovery and behavioral correction for unaligned souls.',
+          text: 'To provide comprehensive trauma recovery and behavioral correction for unaligned sols.',
           isCorrect: true,
           rationale:
             'Individuals unable to ascend immediately remain in structured healing sanctuaries directed by the Galactic Ancestral Alliance (GAA) and Space Force, receiving comprehensive trauma recovery and behavioral correction.'
@@ -679,7 +679,7 @@ module.exports = {
         {
           text: 'To research the biological effects of the solar flash on the human genome.',
           isCorrect: false,
-          rationale: 'The focus is on recovery and rehabilitation for souls rather than purely academic research.'
+          rationale: 'The focus is on recovery and rehabilitation for sols rather than purely academic research.'
         }
       ]
     },
@@ -695,7 +695,7 @@ module.exports = {
             'Post-flash operations are managed by a coalition consisting of the Galactic Ancestral Alliance (GAA), Space Force, and supervisory extraterrestrial teams from the 2nd Realm, who oversee newly accessible lands.'
         },
         {
-          text: 'By the souls who ascended first through the portal, returning as planetary governors.',
+          text: 'By the sols who ascended first through the portal, returning as planetary governors.',
           isCorrect: false,
           rationale: 'The oversight is provided by established cosmic entities and the specialized Space Force units.'
         },

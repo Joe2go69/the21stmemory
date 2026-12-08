@@ -530,9 +530,9 @@
       "options": [
         {
           "label": "A",
-          "text": "They are bound together by conductive elements and are not separate.",
+          "text": "They are bound together by conductors and are not separate.",
           "isCorrect": true,
-          "rationale": "Physical matter and memory are not separate, but are bound together by conductive elements."
+          "rationale": "Physical matter and memory are not separate, but are bound together by conductors."
         },
         {
           "label": "B",

@@ -3,7 +3,7 @@ module.exports = {
   id: 'solar-activation',
   title: 'Solar Activation',
   description:
-    'Test your understanding of Solar Activation — Kai’s ignition, the charging light, the EMP grid, and the three flashes.',
+    'Test your understanding of Solar Activation — the solar ignition, the charging light, the EMP grid, and the three flashes.',
   seoDescription:
     'Interactive Living Truth Quiz on Solar Activation: the operational sun, quartz array, EMP grid, three flashes, and the celestial portal.',
   reflection: {
@@ -45,10 +45,10 @@ module.exports = {
       hint: 'Identify the specific leader associated with the Pleiadian fleet.',
       options: [
         {
-          text: 'A Pleiadian commander named Kai who authorizes the ignition of the sun.',
+          text: 'The brother, who authorizes the ignition of the sun.',
           isCorrect: true,
           rationale:
-            'The final trigger—referred to as the "BOOM"—is delivered by a specific Pleiadian commander, Kai, who authorizes the ignition of the sun.'
+            'The final trigger—referred to as the "BOOM"—is delivered by the brother, who authorizes the ignition of the sun.'
         },
         {
           text: 'An Andromedan strategist tasked with monitoring the frequency layer of the new aether.',
@@ -182,10 +182,10 @@ module.exports = {
     {
       number: 7,
       question: "During the 'First Flash,' what specific change occurs for the individual consciousness?",
-      hint: 'Consider the direction of the memory shift and its effect on the soul’s vessel.',
+      hint: 'Consider the direction of the memory shift and its effect on the sol’s vessel.',
       options: [
         {
-          text: 'The soul is merged with all other consciousnesses to form a single collective mind.',
+          text: 'The sol is merged with all other consciousnesses to form a single collective mind.',
           isCorrect: false,
           rationale: 'The first flash works on individual ancestral memory and original-vessel alignment.'
         },
@@ -195,10 +195,10 @@ module.exports = {
           rationale: 'The first flash is the backward memory shift, not a future projection.'
         },
         {
-          text: 'A comprehensive Upload of Ancestral Memory aligns the soul with its original vessel.',
+          text: 'A comprehensive Upload of Ancestral Memory aligns the sol with its original vessel.',
           isCorrect: true,
           rationale:
-            'The First Flash shifts consciousness backward, triggering a comprehensive Upload of Ancestral Memory and aligning the soul with its original, pre-simulation physical vessel.'
+            'The First Flash shifts consciousness backward, triggering a comprehensive Upload of Ancestral Memory and aligning the sol with its original, pre-simulation physical vessel.'
         },
         {
           text: 'The consciousness is immediately transported to a waiting Pleiadian vessel for safety.',
@@ -216,7 +216,7 @@ module.exports = {
           text: 'To project consciousness forward, integrating the past, present, and future selves.',
           isCorrect: true,
           rationale:
-            'The Second Flash projects consciousness forward, integrating the past, present, and future selves, then returning all souls to the present moment.'
+            'The Second Flash projects consciousness forward, integrating the past, present, and future selves, then returning all sols to the present moment.'
         },
         {
           text: 'To generate a final burst of heat that allows the celestial portal to open for transport.',
@@ -229,9 +229,9 @@ module.exports = {
           rationale: 'The process integrates timeline selves; it does not delete the current experience.'
         },
         {
-          text: 'To separate souls based on their vibration level before the portal event begins.',
+          text: 'To separate sols based on their vibration level before the portal event begins.',
           isCorrect: false,
-          rationale: 'Integration happens first. Transport of high-vibration souls follows the portal opening.'
+          rationale: 'Integration happens first. Transport of high-vibration sols follows the portal opening.'
         }
       ]
     },
@@ -293,14 +293,14 @@ module.exports = {
     },
     {
       number: 11,
-      question: 'The physical transport of high-vibration souls is facilitated by which waiting vessels?',
+      question: 'The physical transport of high-vibration sols is facilitated by which waiting vessels?',
       hint: 'Identify the specific extraterrestrial groups providing the transportation.',
       options: [
         {
           text: 'Advanced transportation ships belonging to the Pleiadians and Andromedans.',
           isCorrect: true,
           rationale:
-            'High-vibration souls are lifted through the portal into advanced transportation ships belonging to the Pleiadians and Andromedans waiting above the realm.'
+            'High-vibration sols are lifted through the portal into advanced transportation ships belonging to the Pleiadians and Andromedans waiting above the realm.'
         },
         {
           text: 'Ancient stone vessels that are reactivated by the solar E.M. Pulses.',
@@ -540,7 +540,7 @@ module.exports = {
       hint: 'Think about how these crystals help the grid handle complex human data.',
       options: [
         {
-          text: 'It functions as a GPS system for the transportation ships to find high-vibration souls.',
+          text: 'It functions as a GPS system for the transportation ships to find high-vibration sols.',
           isCorrect: false,
           rationale: 'Memory tech is conduction and memory interfacing, not a ship navigation system.'
         },
@@ -592,7 +592,7 @@ module.exports = {
     },
     {
       number: 22,
-      question: 'During the timeline integration, where are all souls returned after the forward and backward shifts?',
+      question: 'During the timeline integration, where are all sols returned after the forward and backward shifts?',
       hint: "Look for the specific 'point' in time where the integration concludes.",
       options: [
         {
@@ -609,12 +609,12 @@ module.exports = {
           text: 'To the center — the present moment — with their memories and vessels fully intact.',
           isCorrect: true,
           rationale:
-            'After the dual-directional shift, all souls are returned to the center—the present moment—with their memories and vessels fully intact.'
+            'After the dual-directional shift, all sols are returned to the center—the present moment—with their memories and vessels fully intact.'
         },
         {
           text: 'To a collective dream state where they wait for the healing sanctuaries to open.',
           isCorrect: false,
-          rationale: 'Souls return to physical vessels in the present moment with full memory, not a dream wait-state.'
+          rationale: 'Sols return to physical vessels in the present moment with full memory, not a dream wait-state.'
         }
       ]
     },
@@ -635,7 +635,7 @@ module.exports = {
             'The simulation’s failure lets the realm collapse its artificial timeline, jumping back to align directly with the organic structure of the Second Realm.'
         },
         {
-          text: 'It branches off into millions of separate realities for each individual soul.',
+          text: 'It branches off into millions of separate realities for each individual sol.',
           isCorrect: false,
           rationale: 'The move is alignment with one organic structure — the Second Realm — not splintering realities.'
         },
@@ -648,7 +648,7 @@ module.exports = {
     },
     {
       number: 24,
-      question: "The EMP Grid ensures that no soul is unaccounted for. What does this imply about the containment field?",
+      question: "The EMP Grid ensures that no sol is unaccounted for. What does this imply about the containment field?",
       hint: 'Consider the reach and purpose of the energy field blanket.',
       options: [
         {
@@ -657,10 +657,10 @@ module.exports = {
           rationale: 'Containment is for every consciousness already in the realm during the shift.'
         },
         {
-          text: 'The grid envelops, processes, and aligns every consciousness, leaving no soul unaccounted for.',
+          text: 'The grid envelops, processes, and aligns every consciousness, leaving no sol unaccounted for.',
           isCorrect: true,
           rationale:
-            'The EMP Grid is an absolute physical and energetic containment field so every consciousness is fully enveloped, processed, and aligned, leaving no soul unaccounted for or lost.'
+            'The EMP Grid is an absolute physical and energetic containment field so every consciousness is fully enveloped, processed, and aligned, leaving no sol unaccounted for or lost.'
         },
         {
           text: 'The grid prevents anyone from leaving the planet during the activation process.',

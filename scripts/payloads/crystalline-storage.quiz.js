@@ -619,13 +619,13 @@ module.exports = {
     },
     {
       number: 25,
-      question: 'True or False: In the Revelations telling, the ranges are named as the Akashic memory banks of each world.',
+      question: 'True or False: The ranges are the Akashic memory banks of each world.',
       hint: 'Look at how the mountains are tied to the Revelations account of true mountains.',
       options: [
         {
           text: 'True',
           isCorrect: true,
-          rationale: 'The felled giant trees and the true mountains are distinguished, and the ranges are named as the Akashic memory banks of each world.'
+          rationale: 'The felled giant trees and the true mountains are distinguished, and the ranges are the Akashic memory banks of each world.'
         },
         {
           text: 'False',

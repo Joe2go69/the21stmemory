@@ -25,7 +25,7 @@ module.exports = {
 
 ## Overview
 
-Positive Frequencies are what the new aether is. In the telling's own equation, the sun's flash reacting to the new aether is positive frequencies — the new ones, already around everyone now, and they are good. The pulses that carry them are a mechanism, and the mechanism has its own page. This page is the frequencies as a held vibration. The resonating sols around this world hold the same frequency the aether carries, and that holding is the human half of the ascension field. It is also the target. Everything running among us toward the end — the attacks, the low-vibrational noise, the people turning — was put in place to break that vibration. It cannot be broken. The vibration is too high, the awakening phase that built it has already ended, and the discipline of the ones holding it is simple: do not react.
+Positive Frequencies are what the new aether is. The sun's flash reacting to the new aether is positive frequencies — the new ones, already around everyone now, and they are good. The pulses that carry them are a mechanism, and the mechanism has its own page. This page is the frequencies as a held vibration. The resonating sols around this world hold the same frequency the aether carries, and that holding is the human half of the ascension field. It is also the target. Everything running among us toward the end — the attacks, the low-vibrational noise, the people turning — was put in place to break that vibration. It cannot be broken. The vibration is too high, the awakening phase that built it has already ended, and the discipline of the ones holding it is simple: do not react.
 
 ## Key Terminology
 
@@ -64,7 +64,7 @@ Do not react. We cannot react; we do not give them a reaction. The instruction i
 
 ## Broader Context and Interconnections
 
-Positive Frequencies are the meeting point of the process's two halves. On the sky side, they are the new aether's substance — the field Solar Activation fires into and the grid forms from. On the ground side, they are the Resonating Army's own note, the frequency by which the Army fact-checks what it hears between its ears and knows its time has come. The conduct of the holders in full — the turn-coats, the test, the refusal — is the Do Not React teaching, and this page is its foundation: the discipline exists because the frequency is real, held, and worth an entire endgame strategy aimed at breaking it. Kai's word, when it comes, will not land in a silent realm. It will land in a realm already humming at the frequency the activation needs, held there by the people the noise could not move.
+Positive Frequencies are the meeting point of the process's two halves. On the sky side, they are the new aether's substance — the field Solar Activation fires into and the grid forms from. On the ground side, they are the Resonating Army's own note, the frequency by which the Army fact-checks what it hears between its ears and knows its time has come. The conduct of the holders in full — the turn-coats, the test, the refusal — is the Do Not React teaching, and this page is its foundation: the discipline exists because the frequency is real, held, and worth an entire endgame strategy aimed at breaking it. The brother's word, when it comes, will not land in a silent realm. It will land in a realm already humming at the frequency the activation needs, held there by the people the noise could not move.
 
 ## Strategic Implications
 

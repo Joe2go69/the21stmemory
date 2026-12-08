@@ -34,7 +34,7 @@ Unified Reality is the end-state — what stands when the flashes are done and t
 ## Key Terminology
 - **Unified Reality** — The restored end-state: one reality, the 3rd realm simulation become the same as the 2nd realm, the domes become one, separation ended.
 - **Aether Upgrade** — What a "density" actually is: not a place or a floor in a stack, but an upgrade of the aether itself. Evolving is the medium evolving with you.
-- **The Density Ladder** — The human shorthand — 3D, 4D, 5D and the rest — kept only as shorthand. The telling cancels it as a structure: no, no, no — they are upgrades of aethers.
+- **The Density Ladder** — The human shorthand — 3D, 4D, 5D and the rest — kept only as shorthand. Cancelled as a structure: no, no, no — they are upgrades of aethers.
 - **Memory Flood Complete** — The end-state of the self: no more fragments, no more amnesia. Past, present and future self held together in the now.
 - **Hands On** — The character of the restored realm: physical, tangible, workable — the same world, made real again, not a misty elsewhere.
 

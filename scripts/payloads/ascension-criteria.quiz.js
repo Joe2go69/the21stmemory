@@ -8,7 +8,7 @@ module.exports = {
     'Interactive Living Truth Quiz on Ascension Criteria: vibrational resonance, the ancient vibration, 3rd Flash Portal transit, Healing Sanctuaries, and the Resonating Army.',
   reflection: {
     title: 'Reflection',
-    body: 'Immediate portal transit is a frequency match, not a prize. Hold the ancient vibration of love, empathy, and kindness, refuse low-vibrational 3D reactivity, and remember that every soul still reaches unified balance — either through the 3rd Flash Portal or through Healing Sanctuaries.'
+    body: 'Immediate portal transit is a frequency match, not a prize. Hold the ancient vibration of love, empathy, and kindness, refuse low-vibrational 3D reactivity, and remember that every sol still reaches unified balance — either through the 3rd Flash Portal or through Healing Sanctuaries.'
   },
   questions: [
     {
@@ -80,7 +80,7 @@ module.exports = {
       hint: 'Think about the sequence of internal updates, starting with what you used to know.',
       options: [
         {
-          text: 'The creation of the continental healing sanctuaries for non-qualifying souls.',
+          text: 'The creation of the continental healing sanctuaries for non-qualifying sols.',
           isCorrect: false,
           rationale:
             'Healing Sanctuaries are part of the post-collapse restructuring after the 3rd Flash sequence completes.'
@@ -98,7 +98,7 @@ module.exports = {
             'Vessel restoration is the function of the 2nd Flash (Vessel Restoration Forward), not the 1st Flash.'
         },
         {
-          text: 'The complete upload of historical and soul memories back to the individual.',
+          text: 'The complete upload of historical and sol memories back to the individual.',
           isCorrect: true,
           rationale:
             'Candidates undergo the 1st Flash (Memory Upload Back), restoring historical memory prior to the portal opening.'
@@ -127,13 +127,13 @@ module.exports = {
           text: 'They remain in the decaying 3rd realm to face permanent abandonment.',
           isCorrect: false,
           rationale:
-            'Non-qualification carries no permanent abandonment; the 3rd realm simulation collapses and every soul ultimately ascends.'
+            'Non-qualification carries no permanent abandonment; the 3rd realm simulation collapses and every sol ultimately ascends.'
         },
         {
-          text: 'They undergo immediate physical dissolution to prepare for soul recycling.',
+          text: 'They undergo immediate physical dissolution to prepare for sol recycling.',
           isCorrect: false,
           rationale:
-            'Non-qualifying souls are preserved without harm, pain, or death, focusing on healing rather than destruction.'
+            'Non-qualifying sols are preserved without harm, pain, or death, focusing on healing rather than destruction.'
         }
       ]
     },
@@ -257,7 +257,7 @@ module.exports = {
           text: 'The 2nd Realm Transport Vessels, used to drop the crystal nodes into the crust.',
           isCorrect: false,
           rationale:
-            'Transport vessels lift resonated souls during portal transit; they are not the temporal placement tool for the grid.'
+            'Transport vessels lift resonated sols during portal transit; they are not the temporal placement tool for the grid.'
         }
       ]
     },
@@ -532,7 +532,7 @@ module.exports = {
           text: 'Structured yet non-coercive, ensuring no harm, pain, or death occurs.',
           isCorrect: true,
           rationale:
-            'Oversight is structured yet non-coercive, ensuring that no individual is bossed around, pushed down, harmed, or killed. Non-qualifying souls are preserved without harm, pain, or death.'
+            'Oversight is structured yet non-coercive, ensuring that no individual is bossed around, pushed down, harmed, or killed. Non-qualifying sols are preserved without harm, pain, or death.'
         },
         {
           text: 'Strictly hierarchical and monitored by military-style Space Force guards.',
@@ -591,7 +591,7 @@ module.exports = {
             'Portal transit and vessel lift are parts of the 3rd Flash event, the final step in the sequence.'
         },
         {
-          text: 'The evacuation of non-qualifying souls into the 2nd Realm sanctuaries.',
+          text: 'The evacuation of non-qualifying sols into the 2nd Realm sanctuaries.',
           isCorrect: false,
           rationale:
             'Sanctuary distribution happens after the 3rd Flash and the collapse of the 3rd realm simulation.'
@@ -659,7 +659,7 @@ module.exports = {
             'The 1st Flash is Memory Upload Back; the plasma crystalline matrix comes when the Quartz Crystal Grid charges fully.'
         },
         {
-          text: 'After the non-qualifying souls have been settled into their sanctuaries.',
+          text: 'After the non-qualifying sols have been settled into their sanctuaries.',
           isCorrect: false,
           rationale:
             'The crystalline matrix is part of the ascension transit mechanism, which precedes sanctuary settlement.'
@@ -731,13 +731,13 @@ module.exports = {
     {
       number: 24,
       question: 'What is the ultimate goal for all humanity, including non-qualifiers?',
-      hint: "The cosmic architecture ensures 'unified balance' for every soul.",
+      hint: "The cosmic architecture ensures 'unified balance' for every sol.",
       options: [
         {
           text: 'The achievement of full ascension into unified balance.',
           isCorrect: true,
           rationale:
-            'The cosmic architecture ensures that every soul ultimately ascends. Through healing, non-qualifying souls ultimately achieve full ascension into unified balance.'
+            'The cosmic architecture ensures that every sol ultimately ascends. Through healing, non-qualifying sols ultimately achieve full ascension into unified balance.'
         },
         {
           text: 'The permanent maintenance of the 2nd realm trauma sanctuaries.',
@@ -761,7 +761,7 @@ module.exports = {
     },
     {
       number: 25,
-      question: 'Who directly operates the transport vessels that lift resonated souls?',
+      question: 'Who directly operates the transport vessels that lift resonated sols?',
       hint: 'Identify the specific ET groups mentioned in the context of transport vessels.',
       options: [
         {

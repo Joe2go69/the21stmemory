@@ -38,7 +38,7 @@ module.exports = {
           text: 'The mechanical compression of tectonic plates against memory-tech devices.',
           isCorrect: false,
           rationale:
-            'Mechanical pressure is a geological process, whereas this formation is an energetic synthesis of frequency and crystalline elements.'
+            'Mechanical pressure is a geological process, whereas this formation is an energetic synthesis of frequency and krystalline substance.'
         }
       ]
     },
@@ -162,7 +162,7 @@ module.exports = {
           text: 'A planetary EMP grid forms to seal the space and stabilize free energy.',
           isCorrect: true,
           rationale:
-            'The charging process forms a planetary EMP grid, sealing the space so no soul escapes and creating a stable field where free energy flows.'
+            'The charging process forms a planetary EMP grid, sealing the space so no sol escapes and creating a stable field where free energy flows.'
         }
       ]
     },
@@ -395,10 +395,10 @@ module.exports = {
             'The first flash handles memory regression; the portal facilitates the forward transition to a new state.'
         },
         {
-          text: 'They are lifted up through the portal for transportation as high-vibrational souls.',
+          text: 'They are lifted up through the portal for transportation as high-vibrational sols.',
           isCorrect: true,
           rationale:
-            'Those residing at the correct frequency and vibration are lifted up through the portal for transportation, allowing the evacuation and transformation of high-vibrational souls.'
+            'Those residing at the correct frequency and vibration are lifted up through the portal for transportation, allowing the evacuation and transformation of high-vibrational sols.'
         },
         {
           text: 'The center of the sun to merge with the solar consciousness directly.',
@@ -509,7 +509,7 @@ module.exports = {
     },
     {
       number: 17,
-      question: "In the Plasma Connection, how is the 'no soul escapes' state achieved?",
+      question: "In the Plasma Connection, how is the 'no sol escapes' state achieved?",
       hint: 'Look for the specific magnetic field created during the crystal charging process.',
       options: [
         {
@@ -562,10 +562,10 @@ module.exports = {
             'Memory is viewed as a living substance and a fundamental part of the technology, not a byproduct of decay.'
         },
         {
-          text: 'They are bound together by conductive elements and are not separate.',
+          text: 'They are bound together by conductors and are not separate.',
           isCorrect: true,
           rationale:
-            'Physical matter and memory are not separate, but are bound together by conductive elements.'
+            'Physical matter and memory are not separate, but are bound together by conductors.'
         }
       ]
     },

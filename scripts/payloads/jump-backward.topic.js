@@ -51,7 +51,7 @@ The jump starts from a named position: the present. The teaching lays the sequen
 
 ### The Backward Move
 
-The first flash goes back. Its direction is memory: back along your own timeline to the original vessel and everything stored of who you were. What the backward move delivers — the upload of memory into the vessel — is Memory Upload's telling; the jump itself is the travel. Consciousness does not inch backward through the years. It goes, the way the whole sequence goes: boom — first flash back — vessel; this is where you have got to go. The backward move is instantaneous in the way the flashes are instantaneous, a displacement rather than a passage, and it reaches all the way: the past self is not visited in part. The jump goes back to the origin point the rest of the sequence needs — the vessel, the memory, the self before the simulation's edits.
+The first flash goes back. Its direction is memory: back along your own timeline to the original vessel and everything stored of who you were. What the backward move delivers — the upload of memory into the vessel — belongs to Memory Upload; the jump itself is the travel. Consciousness does not inch backward through the years. It goes, the way the whole sequence goes: boom — first flash back — vessel; this is where you have got to go. The backward move is instantaneous in the way the flashes are instantaneous, a displacement rather than a passage, and it reaches all the way: the past self is not visited in part. The jump goes back to the origin point the rest of the sequence needs — the vessel, the memory, the self before the simulation's edits.
 
 ### The Return Through Forward
 

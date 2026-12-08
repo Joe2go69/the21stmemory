@@ -106,32 +106,32 @@ module.exports = {
     },
     {
       number: 4,
-      question: 'What is the specific function of the entity known as Kai in the restoration process?',
+      question: 'What is the specific function of the brother in the restoration process?',
       hint: 'Focus on the specific individual responsible for the solar sequence start.',
       options: [
         {
           text: 'Commanding the exo-atmospheric branch of the Space Force.',
           isCorrect: false,
           rationale:
-            'Space Force maintains security, but specific off-world operatives like Kai focus on higher-density energetic mechanics.'
+            'Space Force maintains security, but specific off-world operatives like the brother focus on higher-density energetic mechanics.'
         },
         {
           text: 'Facilitating communication between humans and Andromedans.',
           isCorrect: false,
           rationale:
-            'While ET Support involves collaboration, Kai\'s primary task is technical activation rather than diplomatic translation.'
+            'While ET Support involves collaboration, The brother\'s primary task is technical activation rather than diplomatic translation.'
         },
         {
           text: 'Managing the administrative logistics of the Healing Sanctuaries.',
           isCorrect: false,
           rationale:
-            'Administrative management is handled by 2nd Realm Supervisors, while Kai\'s role is specifically tied to the energetic trigger.'
+            'Administrative management is handled by 2nd Realm Supervisors, while the brother\'s role is specifically tied to the energetic trigger.'
         },
         {
           text: 'Serving as the primary trigger for solar and portal activation.',
           isCorrect: true,
           rationale:
-            'Kai fulfills a specialized operational role as the catalyst for the energetic sequence required to open the primary portal.'
+            'The brother fulfills a specialized operational role as the catalyst for the energetic sequence required to open the primary portal.'
         }
       ]
     },
@@ -168,14 +168,14 @@ module.exports = {
     },
     {
       number: 6,
-      question: 'Which group represents the grounded collective of human souls aligned with off-world forces?',
+      question: 'Which group represents the grounded collective of human sols aligned with off-world forces?',
       hint: 'This group is defined by their vibration rather than their military rank.',
       options: [
         {
-          text: 'The White Hat Coalition, an institutional surface alliance rather than a soul-based grounding collective.',
+          text: 'The White Hat Coalition, an institutional surface alliance rather than a sol-based grounding collective.',
           isCorrect: false,
           rationale:
-            'The White Hats are an institutional surface alliance, whereas the soul-based grounding collective has a specific title.'
+            'The White Hats are an institutional surface alliance, whereas the sol-based grounding collective has a specific title.'
         },
         {
           text: 'The Frequency Guardians, a surface order tasked with policing planetary vibration by rank.',
@@ -190,7 +190,7 @@ module.exports = {
             'While they operate on the surface, the specific term refers to their resonant alignment with the incoming higher frequencies.'
         },
         {
-          text: 'The Resonating Army, the grounded collective of high-vibrational human souls aligned with off-world oversight.',
+          text: 'The Resonating Army, the grounded collective of high-vibrational human sols aligned with off-world oversight.',
           isCorrect: true,
           rationale:
             'This collective grounds higher-density aethers by maintaining the ancient vibrational frequencies of empathy and love.'
@@ -314,10 +314,10 @@ module.exports = {
             'Barron is specifically identified as the operative using Pleiadian-origin tech for temporal movements and grid setup.'
         },
         {
-          text: 'Kai leverages Pleiadian origin technology to execute temporal deployment operations.',
+          text: 'The Earth Alliance, who uses Pleiadian technology to coordinate the surface teams.',
           isCorrect: false,
           rationale:
-            'Kai is responsible for the solar activation trigger, while Barron manages the temporal deployment aspects.'
+            'The Earth Alliance coordinates the surface teams, while Barron manages the temporal deployment aspects.'
         }
       ]
     },
@@ -330,7 +330,7 @@ module.exports = {
           text: 'Operating the solar trigger for the triple-flash sequence.',
           isCorrect: false,
           rationale:
-            'The solar trigger is handled by specialized operatives like Kai before the Supervisors take over societal management.'
+            'The solar trigger is handled by the brother before the Supervisors take over societal management.'
         },
         {
           text: 'Administering societal stability and trauma rehabilitation.',
@@ -386,25 +386,25 @@ module.exports = {
     {
       number: 13,
       question: 'What is the primary function of the celestial ships stationed outside the portal?',
-      hint: 'Think about the destination of souls after their work on the surface is complete.',
+      hint: 'Think about the destination of sols after their work on the surface is complete.',
       options: [
         {
-          text: 'Transferring souls who have fulfilled their contracts to homeworlds.',
+          text: 'Transferring sols who have fulfilled their contracts to homeworlds.',
           isCorrect: true,
           rationale:
-            'When the portal is energized, these vessels receive aligned souls and transport them to regions like Pleiades or Andromeda.'
+            'When the portal is energized, these vessels receive aligned sols and transport them to regions like Pleiades or Andromeda.'
         },
         {
           text: 'Providing temporary housing for the Galactic Ancestral Alliance.',
           isCorrect: false,
           rationale:
-            'While they house personnel, their primary operational function is the transfer of souls during the portal opening.'
+            'While they house personnel, their primary operational function is the transfer of sols during the portal opening.'
         },
         {
           text: 'Acting as a defense perimeter against rogue asteroid impacts.',
           isCorrect: false,
           rationale:
-            'The ships have a specific spiritual and transport role related to soul contracts rather than just physical defense.'
+            'The ships have a specific spiritual and transport role related to sol contracts rather than just physical defense.'
         },
         {
           text: 'Broadcasting the frequencies needed to maintain the 3D simulation.',
@@ -414,39 +414,9 @@ module.exports = {
         }
       ]
     },
+
     {
       number: 14,
-      question: "What is the 'All Hands On' protocol in the context of the Healing Sanctuaries?",
-      hint: 'This term relates to the delivery of frequency therapies to those in need.',
-      options: [
-        {
-          text: 'A security alert involving the immediate mobilization of Space Force.',
-          isCorrect: false,
-          rationale:
-            'This protocol focuses on specialized therapy and trauma resolution rather than military or security mobilization.'
-        },
-        {
-          text: 'The final command for all ships to enter the earth\'s atmosphere.',
-          isCorrect: false,
-          rationale:
-            'The protocol specifically refers to the internal management of population restoration in the sanctuaries.'
-        },
-        {
-          text: 'A collaborative effort between ET specialists and human teams.',
-          isCorrect: true,
-          rationale:
-            'This protocol ensures that every soul receives tailored therapies through the joint work of off-world and ground personnel.'
-        },
-        {
-          text: 'A mandate requiring all humans to work in the crystal mines.',
-          isCorrect: false,
-          rationale:
-            'The protocol is rehabilitative and non-coercive, focusing on healing rather than forced labor or resource extraction.'
-        }
-      ]
-    },
-    {
-      number: 15,
       question: 'The transition process relies on the shift from artificial 3D simulations back into what frequency?',
       hint: 'The target frequency shares its name with the title of the ET Supervisors.',
       options: [
@@ -477,7 +447,7 @@ module.exports = {
       ]
     },
     {
-      number: 16,
+      number: 15,
       question: 'What specifically enables the seamless adaptation of the human vessel to higher-density aethers?',
       hint: 'Consider the biological center often associated with spiritual vision and frequency reception.',
       options: [
@@ -508,8 +478,8 @@ module.exports = {
       ]
     },
     {
-      number: 17,
-      question: 'What does the triple-flash sequence accomplish for the human soul?',
+      number: 16,
+      question: 'What does the triple-flash sequence accomplish for the human sol?',
       hint: 'The sequence targets the past, the future, and the current moment simultaneously.',
       options: [
         {
@@ -519,7 +489,7 @@ module.exports = {
             'The implanted crystals emerge on schedule to facilitate the triple-flash sequence across past, future, and present.'
         },
         {
-          text: 'Cleansing the soul of all physical desires and attachments.',
+          text: 'Cleansing the sol of all physical desires and attachments.',
           isCorrect: false,
           rationale:
             'While it aids evolution, its primary mechanical function is the unification of temporal aspects and grounding.'
@@ -539,7 +509,7 @@ module.exports = {
       ]
     },
     {
-      number: 18,
+      number: 17,
       question: "Why is the transition described as following 'inviolable mechanics' rather than 'fallible strategies'?",
       hint: 'Consider the difference between a plan that people must follow and a machine that is already running.',
       options: [
@@ -570,7 +540,7 @@ module.exports = {
       ]
     },
     {
-      number: 19,
+      number: 18,
       question: 'True or False: The administrative framework of the post-flash era utilizes military oppression to maintain order.',
       hint: 'The post-flash framework forbids harm, military oppression, and arbitrary authority.',
       options: [
@@ -579,7 +549,7 @@ module.exports = {
       ]
     },
     {
-      number: 20,
+      number: 19,
       question: 'Which specific off-world groups are mentioned as directing the grid activation procedures?',
       hint: 'Focus on the two civilizations explicitly named as directing logistics.',
       options: [
@@ -610,7 +580,7 @@ module.exports = {
       ]
     },
     {
-      number: 21,
+      number: 20,
       question: 'What is the primary role of the Space Force in this operational framework?',
       hint: 'Consider the relationship between the surface military branch and the off-world supervisors.',
       options: [
@@ -641,7 +611,7 @@ module.exports = {
       ]
     },
     {
-      number: 22,
+      number: 21,
       question: 'What does the emergence of subterranean crystals on automated timers signify?',
       hint: 'Think about whether this event is a random occurrence or a scheduled deployment.',
       options: [
@@ -672,7 +642,7 @@ module.exports = {
       ]
     },
     {
-      number: 23,
+      number: 22,
       question: 'What is the ultimate result guaranteed by the ET Support master plan?',
       hint: 'The goal is a balanced state that encompasses multiple dimensions of existence.',
       options: [
@@ -695,7 +665,7 @@ module.exports = {
             'The transition moves beyond 3D simulation into the higher-frequency reality of the 2nd Realm.'
         },
         {
-          text: 'The total destruction of the physical Earth to free the souls.',
+          text: 'The total destruction of the physical Earth to free the sols.',
           isCorrect: false,
           rationale:
             'The mission is one of restoration and stabilization of the planetary vessel, not its destruction.'
@@ -703,7 +673,7 @@ module.exports = {
       ]
     },
     {
-      number: 24,
+      number: 23,
       question: 'Which operative serves as the primary trigger for portal initiation?',
       hint: 'This individual\'s name is associated with the spark that starts the sequence.',
       options: [
@@ -717,38 +687,38 @@ module.exports = {
           text: 'Barron triggers portal initiation using Pleiadian temporal deployment tech.',
           isCorrect: false,
           rationale:
-            'Barron handles the temporal technology for crystal implantation, whereas Kai is the trigger for the event itself.'
+            'Barron handles the temporal technology for crystal implantation, whereas the brother is the trigger for the event itself.'
         },
         {
           text: 'The GAA Commander personally fires the solar and portal activation sequence.',
           isCorrect: false,
           rationale:
-            'While the GAA oversees the mission, the specific role of the trigger is attributed to the entity Kai.'
+            'While the GAA oversees the mission, the specific role of the trigger is attributed to the brother.'
         },
         {
-          text: 'Kai serves as the primary operational trigger for solar activation and portal initiation.',
+          text: 'The brother serves as the primary operational trigger for solar activation and portal initiation.',
           isCorrect: true,
           rationale:
-            'Kai is the designated entity for triggering both the solar activation and the opening of the primary portal.'
+            'The brother is the designated entity for triggering both the solar activation and the opening of the primary portal.'
         }
       ]
     },
     {
-      number: 25,
+      number: 24,
       question: 'What does benevolent off-world intelligence guarantee during the energetic transition?',
       hint: 'The master plan is restorative: nobody is abandoned or destroyed as the realm shifts frequency.',
       options: [
         {
-          text: 'No soul is left behind or destroyed during the transition.',
+          text: 'No sol is left behind or destroyed during the transition.',
           isCorrect: true,
           rationale:
-            'The master plan guarantees that no soul is left behind or destroyed during the energetic transition.'
+            'The master plan guarantees that no sol is left behind or destroyed during the energetic transition.'
         },
         {
           text: 'Only awakened surface operatives will survive the solar flashes.',
           isCorrect: false,
           rationale:
-            'The mission restores the full population; unawakened souls are guided to Healing Sanctuaries rather than discarded.'
+            'The mission restores the full population; unawakened sols are guided to Healing Sanctuaries rather than discarded.'
         },
         {
           text: 'Negative factions will be annihilated before the first solar flash.',
@@ -760,7 +730,7 @@ module.exports = {
           text: 'Surface populations must evacuate Earth before the portal opens.',
           isCorrect: false,
           rationale:
-            'The planetary vessel is restored in place; aligned souls may transfer after fulfilling contracts, not via mass evacuation.'
+            'The planetary vessel is restored in place; aligned sols may transfer after fulfilling contracts, not via mass evacuation.'
         }
       ]
     }

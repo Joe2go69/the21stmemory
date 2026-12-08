@@ -8,7 +8,7 @@ module.exports = {
     'Interactive Living Truth Quiz on Bright Light Charge: sustained illumination, subterranean quartz, plasma crystalline, EMP containment, and the three flashes.',
   reflection: {
     title: 'Reflection',
-    body: 'The Bright Light Charge is the pre-charge that makes the flashes survivable. The grid locks first so no soul is lost, then memory returns, then the portal opens. High-vibrational resonance and ancient DNA markers determine portal passage; everyone else is held in supervised sanctuaries for healing, not harm.'
+    body: 'The Bright Light Charge is the pre-charge that makes the flashes survivable. The grid locks first so no sol is lost, then memory returns, then the portal opens. High-vibrational resonance and ancient DNA markers determine portal passage; everyone else is held in supervised sanctuaries for healing, not harm.'
   },
   questions: [
     {
@@ -101,7 +101,7 @@ module.exports = {
     {
       number: 4,
       question: 'What is the specific role of the EMP grid during the transition phase?',
-      hint: 'Think about the necessity of maintaining the integrity of the soul matrix during a reality shift.',
+      hint: 'Think about the necessity of maintaining the integrity of the sol matrix during a reality shift.',
       options: [
         {
           text: 'It provides the thrust necessary to move the entire planet into a different solar system orbit.',
@@ -111,7 +111,7 @@ module.exports = {
         {
           text: 'It disables all terrestrial electronics to ensure that the population focuses solely on the sky.',
           isCorrect: false,
-          rationale: 'While it is an electromagnetic pulse grid, its function is soul containment rather than simple electronic interference.'
+          rationale: 'While it is an electromagnetic pulse grid, its function is sol containment rather than simple electronic interference.'
         },
         {
           text: 'It creates a protective shield against solar radiation to prevent physical harm to biological life.',
@@ -148,7 +148,7 @@ module.exports = {
             'The first flash initiates a rapid regression along the personal timeline, reconnecting consciousness with the original vessel and retrieving foundational memory archives.'
         },
         {
-          text: 'The immediate physical transportation of all high-vibrational souls into the higher dimensional craft.',
+          text: 'The immediate physical transportation of all high-vibrational sols into the higher dimensional craft.',
           isCorrect: false,
           rationale: 'Physical transportation and portal completion occur during the final stages of the tri-flash sequence.'
         }
@@ -358,7 +358,7 @@ module.exports = {
     {
       number: 13,
       question: 'What does the Third Flash accomplish in the sequence of solar activation?',
-      hint: 'Consider the final step required for souls to transition to the higher transportation craft.',
+      hint: 'Consider the final step required for sols to transition to the higher transportation craft.',
       options: [
         {
           text: 'It seals the subterranean crystals back into the earth to protect them for the next cycle.',
@@ -477,10 +477,10 @@ module.exports = {
           rationale: 'While Space Force is involved in post-charge oversight, ET commanders trigger the solar core.'
         },
         {
-          text: 'Commanders such as Kai and alliance supervisors from the Pleiades and Andromeda.',
+          text: 'Commanders such as alliance supervisors from the Pleiades and Andromeda.',
           isCorrect: true,
           rationale:
-            'The process initiates when extraterrestrial commanders, such as Kai and alliance supervisors from the Pleiades and Andromeda, trigger the solar core.'
+            'The process initiates when extraterrestrial commanders, such as alliance supervisors from the Pleiades and Andromeda, trigger the solar core.'
         },
         {
           text: 'Autonomous AI systems stationed on the moon that monitor the realm\'s frequency levels.',
@@ -670,7 +670,7 @@ module.exports = {
         {
           text: 'Their geographical proximity to the nearest quartz crystal conductor.',
           isCorrect: false,
-          rationale: 'The grid covers the entire realm, so location is not the determining factor for the soul\'s path.'
+          rationale: 'The grid covers the entire realm, so location is not the determining factor for the sol\'s path.'
         },
         {
           text: 'Their maintenance of high-vibrational resonance and possession of ancient DNA markers.',
@@ -693,20 +693,20 @@ module.exports = {
     {
       number: 25,
       question:
-        'True or False: The EMP grid\'s primary function is to lock the realm\'s energetic matrix to prevent soul loss.',
+        'True or False: The EMP grid\'s primary function is to lock the realm\'s energetic matrix to prevent sol loss.',
       hint: 'Recall the strategic implications of the grid for soul consciousness.',
       options: [
         {
           text: 'True',
           isCorrect: true,
           rationale:
-            'The EMP grid is formed by energized quartz crystals across the realm to prevent any soul matrix from escaping during transition, so no soul consciousness is lost or displaced.'
+            'The EMP grid is formed by energized quartz crystals across the realm to prevent any sol matrix from escaping during transition, so no soul consciousness is lost or displaced.'
         },
         {
           text: 'False',
           isCorrect: false,
           rationale:
-            'The grid prevents any soul matrix from escaping or being lost during transition; containment is its named function.'
+            'The grid prevents any sol matrix from escaping or being lost during transition; containment is its named function.'
         }
       ]
     }

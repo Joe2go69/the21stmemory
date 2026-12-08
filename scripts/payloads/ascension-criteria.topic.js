@@ -19,7 +19,7 @@ module.exports = {
       title: '3rd Flash Portal Transit',
       embed_url: 'https://rumble.com/embed/v7d9k72/?pub=4p0ieu',
       description:
-        '3rd Flash Portal Transit — qualified souls lift through the portal into Pleiadian and Andromedan transport vessels.'
+        '3rd Flash Portal Transit — qualified sols lift through the portal into Pleiadian and Andromedan transport vessels.'
     },
     {
       title: 'The three flashes of planetary ascension',
@@ -37,7 +37,7 @@ The Ascension Criteria govern the precise vibrational and energetic threshold re
 - **Ascension Criteria** — The specific vibrational, emotional, and frequency threshold required for immediate portal elevation during the planetary flash sequence.
 - **Ancient Vibration** — The primordial frequency state rooted in pure love, empathy, and kindness that acts as the qualifying energetic signal for portal transit.
 - **Right Vibration** — The stabilized, high-frequency state maintained by individuals who refuse to engage with low-vibrational 3D distortions, low-frequency attacks, or emotional reactivity.
-- **3rd Flash Portal** — The grand cosmic gateway activated by extraterrestrial operational devices and solar flash mechanics through which resonated souls are lifted into transportation vessels.
+- **3rd Flash Portal** — The grand cosmic gateway activated by extraterrestrial operational devices and solar flash mechanics through which resonated sols are lifted into transportation vessels.
 - **Resonating Army** — The network of conscious individuals who maintain high vibrational frequency, anchor the new aether, and assist in controlling the energetic moment of the 3rd realm.
 - **Healing Sanctuaries** — Continental trauma recovery facilities established post-collapse to rehabilitate individuals suffering from behavioral distortions, ego traps, and emotional trauma.
 - **Galactic Ancestral Alliance (GAA)** — The supervisory extraterrestrial organization that works alongside Space Force and 2nd Realm ETs to oversee planetary restoration and human healing.
@@ -47,7 +47,7 @@ The Ascension Criteria govern the precise vibrational and energetic threshold re
 ## Core Revelations
 The fundamental revelation regarding ascension criteria is that vibrational resonance—not superficial intellectual knowledge, dogma, or socio-economic standing—is the sole determinant of immediate portal passage. The awakening phase concluded prior to the final flash sequence, meaning that qualification is grounded in an individual's lived emotional frequency and refusal to absorb low-vibrational 3D provocation. Those who succumb to turn-coat dynamics, internet attacks, greed, or emotional warfare demonstrate a frequency mismatch that prevents immediate elevation through the portal.
 
-Furthermore, non-qualification during the initial portal lift carries no punitive consequence or permanent loss. The cosmic architecture ensures that every soul ultimately ascends. While qualified souls pass directly through the portal to reunite with their higher identity and fulfill their internal emptiness, non-qualifying souls are preserved without harm, pain, or death. They enter a compulsory yet benevolent healing phase designed to systematically eliminate trauma, compulsive behavior, and egoic distortions, bringing all humanity back into unified balance.
+Furthermore, non-qualification during the initial portal lift carries no punitive consequence or permanent loss. The cosmic architecture ensures that every sol ultimately ascends. While qualified sols pass directly through the portal to reunite with their higher identity and fulfill their internal emptiness, non-qualifying sols are preserved without harm, pain, or death. They enter a compulsory yet benevolent healing phase designed to systematically eliminate trauma, compulsive behavior, and egoic distortions, bringing all humanity back into unified balance.
 
 ## Detailed Mechanics and Key Elements
 ### The Vibrational Qualification Process
@@ -56,8 +56,8 @@ Qualifying for immediate portal ascension relies on specific energetic mechanics
 ### Portal Transit and Physical Elevation
 Upon the completion of the flash sequence, the Quartz Crystal Grid charges fully, creating a planetary plasma crystalline matrix and triggering the appearance of the 3rd Flash Portal. Individuals meeting the ascension criteria experience direct physical and energetic elevation through the portal. Located above the portal are vast transport vessels managed by Pleiadian, Andromedan, and associated high-density ET fleets. This transit fulfills the deep spiritual emptiness experienced within 3D density, returning the individual to their original realm state and advanced functionality.
 
-### Post-Collapse Healing Mechanics for Non-Qualifying Souls
-For individuals who do not meet the frequency threshold at the time of the 3rd Flash, the planetary environment transitions into a dedicated global healing framework. The artificially constrained 3rd realm simulation pixelates and glitches out, collapsing into the expanded reality of the 2nd Realm. Non-ascending populations are distributed across specialized continental sanctuaries tailored to specific behavioral and psychological distortions, including trauma, compulsive lying, evil intent, jealousy, selfishness, and greed. Healing operations are directed by ETs from the 2nd Realm, backed by the Space Force, the GAA, and designated trusted allies. Oversight is structured yet non-coercive, ensuring that no individual is bossed around, pushed down, harmed, or killed. Through energetic treatment and trauma release, non-qualifying souls systematically heal their emotional distortions, receive vessel and memory updates, and ultimately achieve full ascension into unified balance.
+### Post-Collapse Healing Mechanics for Non-Qualifying Sols
+For individuals who do not meet the frequency threshold at the time of the 3rd Flash, the planetary environment transitions into a dedicated global healing framework. The artificially constrained 3rd realm simulation pixelates and glitches out, collapsing into the expanded reality of the 2nd Realm. Non-ascending populations are distributed across specialized continental sanctuaries tailored to specific behavioral and psychological distortions, including trauma, compulsive lying, evil intent, jealousy, selfishness, and greed. Healing operations are directed by ETs from the 2nd Realm, backed by the Space Force, the GAA, and designated trusted allies. Oversight is structured yet non-coercive, ensuring that no individual is bossed around, pushed down, harmed, or killed. Through energetic treatment and trauma release, non-qualifying sols systematically heal their emotional distortions, receive vessel and memory updates, and ultimately achieve full ascension into unified balance.
 
 ## Broader Context and Interconnections
 Ascension criteria operate as an integral component within the broader timeline technology and cosmic restructuring effort. The entire mechanism is enabled by the strategic placement of implanted quartz crystals placed around the realm via time-travel operations utilizing Project Looking Glass. When the sun is activated by ET commands, solar electromagnetic pulses react with the new aether and charge the crystal nodes, generating the EMP grid that holds the entire realm in energetic stasis during the flash sequence.

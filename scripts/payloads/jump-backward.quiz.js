@@ -135,12 +135,12 @@ module.exports = {
         {
           text: 'Memory Upload is the pixelation itself, the visible trace the jump leaves on the screen of the realm.',
           isCorrect: false,
-          rationale: 'The glitch is the pixelation, while Memory Upload is the telling of what the backward move delivers.'
+          rationale: 'The glitch is the pixelation, while Memory Upload is what the backward move delivers.'
         },
         {
           text: 'Jump Backward is the travel, while Memory Upload is what that travel delivers into the vessel.',
           isCorrect: true,
-          rationale: 'What the backward move delivers, the upload of memory into the vessel, is Memory Upload telling; the jump itself is the travel.'
+          rationale: 'What the backward move delivers, the upload of memory into the vessel, belongs to Memory Upload; the jump itself is the travel.'
         }
       ]
     },

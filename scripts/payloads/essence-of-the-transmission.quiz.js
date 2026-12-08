@@ -53,10 +53,10 @@ module.exports = {
           text: 'The hidden agenda mandate used by the parasitic entities to control human choice.',
           isCorrect: false,
           rationale:
-            'This refers to the actions of the control matrix rather than the safety protocols of the incoming soul mission.'
+            'This refers to the actions of the control matrix rather than the safety protocols of the incoming sol mission.'
         },
         {
-          text: 'The amnesia directive which forces souls to forget their origin through trauma.',
+          text: 'The amnesia directive which forces sols to forget their origin through trauma.',
           isCorrect: false,
           rationale:
             'While amnesia is a factor, it is not the specific name of the operational protocol for mission security.'
@@ -71,7 +71,7 @@ module.exports = {
           text: 'The clueless protocol designed to prevent mission compromise within dense conditions.',
           isCorrect: true,
           rationale:
-            'Keeping the avatar unaware of the full scope prevents the corruption or compromise of the soul mission by the matrix.'
+            'Keeping the avatar unaware of the full scope prevents the corruption or compromise of the sol mission by the matrix.'
         }
       ]
     },
@@ -122,13 +122,13 @@ module.exports = {
           text: 'They are temporary psychological states that will be replaced by purely digital processing.',
           isCorrect: false,
           rationale:
-            'These attributes are permanent features of the soul blueprint that remain intact beneath physical downgrades.'
+            'These attributes are permanent features of the sol blueprint that remain intact beneath physical downgrades.'
         },
         {
-          text: "They are artificial programs installed by the matrix to simulate a soul's presence.",
+          text: "They are artificial programs installed by the matrix to simulate a sol's presence.",
           isCorrect: false,
           rationale:
-            'These traits belong to the true soul; it is the NPCs and holographic inserts that lack this specific hardware.'
+            'These traits belong to the true sol; it is the NPCs and holographic inserts that lack this specific hardware.'
         },
         {
           text: 'They are evolutionary adaptations developed to improve social survival in the terrarium.',
@@ -153,13 +153,13 @@ module.exports = {
           text: 'To act as genetic bridges between the Taran ancestors and modern human vessels.',
           isCorrect: false,
           rationale:
-            'NPCs are distinct from the soul-bearing lineage, lacking the empathetic hardware found in true spiritual beings.'
+            'NPCs are distinct from the sol-bearing lineage, lacking the empathetic hardware found in true spiritual beings.'
         },
         {
           text: 'To function as environmental stock-fillers that maintain the illusion of public consensus.',
           isCorrect: true,
           rationale:
-            'These entities reinforce social conformity and absorb the attention of true souls by mimicking human behavior.'
+            'These entities reinforce social conformity and absorb the attention of true sols by mimicking human behavior.'
         },
         {
           text: 'To serve as the primary leadership class that directs the evolution of the species.',
@@ -250,7 +250,7 @@ module.exports = {
             'The system captures sovereignty by converting it into collateral for corporate debt.'
         },
         {
-          text: 'It provides the necessary verification for souls to access their pre-birth memories.',
+          text: 'It provides the necessary verification for sols to access their pre-birth memories.',
           isCorrect: false,
           rationale:
             'The legal system is designed to suppress and replace spiritual identity with a corporate fiction.'
@@ -337,10 +337,10 @@ module.exports = {
             'The Anakim act as interventions against the control system rather than maintaining its synthetic overlays.'
         },
         {
-          text: 'The 4,000 ancient souls who manage the simulation from their ark-pods.',
+          text: 'The 4,000 ancient sols who manage the simulation from their ark-pods.',
           isCorrect: false,
           rationale:
-            'These souls are mission participants, not the operators of the synthetic projection networks.'
+            'These sols are mission participants, not the operators of the synthetic projection networks.'
         },
         {
           text: 'The Taran human descendants who use their nine-strand DNA to project avatars.',
@@ -461,10 +461,10 @@ module.exports = {
             "The 'orphan' narrative is a manufactured story to cover their true origins as gestated clones."
         },
         {
-          text: 'They represent the high-density souls who have just completed their mission insertion.',
+          text: 'They represent the high-density sols who have just completed their mission insertion.',
           isCorrect: false,
           rationale:
-            'Mission insertion souls are typically born through the standard cycle rather than introduced as mass populations.'
+            'Mission insertion sols are typically born through the standard cycle rather than introduced as mass populations.'
         },
         {
           text: 'They are migrants from neighboring world cells who bypassed the ice barriers.',
@@ -516,7 +516,7 @@ module.exports = {
       number: 17,
       question:
         'What is the primary role of the 12 Proximal Sols in the creation of individual intelligence?',
-      hint: "Their work involves the 'expansion' of the soul's foundational framework.",
+      hint: "Their work involves the 'expansion' of the sol's foundational framework.",
       options: [
         {
           text: 'They serve as the guardians of the ice barriers at the edge of the realm.',
@@ -531,7 +531,7 @@ module.exports = {
             'The Sols are part of the original creation, whereas financial systems are a parasitic inversion.'
         },
         {
-          text: 'They expanded the soul framework into four thousand unique architectures.',
+          text: 'They expanded the sol framework into four thousand unique architectures.',
           isCorrect: true,
           rationale:
             'These Sols initiated the emergence of individual intelligence from innocent creation.'
@@ -539,7 +539,7 @@ module.exports = {
         {
           text: 'They engineered the first solid-state electronics found in the Roswell wreckage.',
           isCorrect: false,
-          rationale: 'The Sols created the soul framework eons before the current technological era.'
+          rationale: 'The Sols created the sol framework eons before the current technological era.'
         }
       ]
     },
@@ -580,7 +580,7 @@ module.exports = {
       hint: "It is described as a 'visual rendering' for a specific type of 'interface'.",
       options: [
         {
-          text: 'The visual rendering of a non-physical communication interface with soul family.',
+          text: 'The visual rendering of a non-physical communication interface with sol family.',
           isCorrect: true,
           rationale:
             'The image is how the brain translates direct assistance from off-world spiritual architectures.'
@@ -623,7 +623,7 @@ module.exports = {
             'Manufactured events such as world fairs erase ornate architectural evidence from public memory.'
         },
         {
-          text: 'They act as recruiting stations for mission insertion souls to find their avatars.',
+          text: 'They act as recruiting stations for mission insertion sols to find their avatars.',
           isCorrect: false,
           rationale:
             'Mission insertion is a spiritual process that does not require public fairs or matrix institutions.'
@@ -659,7 +659,7 @@ module.exports = {
             'Coordinated conflicts and industrial health treatments are used to trigger this liquidation process.'
         },
         {
-          text: 'The bond is archived in the star forts to preserve the historical record of the soul.',
+          text: 'The bond is archived in the star forts to preserve the historical record of the sol.',
           isCorrect: false,
           rationale:
             'Star forts are energy structures; the legal system uses digital and paper registries for financial exploitation.'
@@ -712,7 +712,7 @@ module.exports = {
           text: 'It is engineered to consume conscious bandwidth and prevent internal spiritual reflection.',
           isCorrect: true,
           rationale:
-            "By keeping the consciousness 'noisy,' the system prevents the soul from achieving the calm required for memory activation."
+            "By keeping the consciousness 'noisy,' the system prevents the sol from achieving the calm required for memory activation."
         }
       ]
     },
@@ -731,7 +731,7 @@ module.exports = {
           text: 'It remains secured in stasis above the realm while steering lower-density avatars.',
           isCorrect: true,
           rationale:
-            'This protocol protects the primary soul essence while allowing it to experience the simulation.'
+            'This protocol protects the primary sol essence while allowing it to experience the simulation.'
         },
         {
           text: 'It rotates between the 178 world cells to ensure data coverage of the entire plane.',

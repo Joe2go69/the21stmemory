@@ -6,7 +6,7 @@ module.exports = {
   seoDescription: 'Interactive Living Truth Quiz on Scare Events: the four scripted tests, date-watching, the Reagan threat narrative, and the lift fleet.',
   reflection: {
     title: 'Reflection',
-    body: 'Scare Events are four scripted fear filters before the crystal rise. The sky fleet is a misdirection, and the lift fleet waits above the portal for resonating souls.'
+    body: 'Scare Events are four scripted fear filters before the crystal rise. The sky fleet is a misdirection, and the lift fleet waits above the portal for resonating sols.'
   },
   questions: [
     {
@@ -335,7 +335,7 @@ module.exports = {
     },
     {
       number: 13,
-      question: 'What qualifies souls for elevation by the lift fleet through the portal?',
+      question: 'What qualifies sols for elevation by the lift fleet through the portal?',
       hint: 'Look for the strand and the vibration the fleet is described as carrying.',
       options: [
         {
@@ -344,9 +344,9 @@ module.exports = {
           rationale: 'Date-watching is discarded, and it is not the qualification for elevation.'
         },
         {
-          text: 'Souls with the embedded ancient DNA strand and an elevated vibration.',
+          text: 'Sols with the embedded ancient DNA strand and an elevated vibration.',
           isCorrect: true,
-          rationale: 'The fleet transports souls possessing the embedded ancient DNA strand and elevated vibration.'
+          rationale: 'The fleet transports sols possessing the embedded ancient DNA strand and elevated vibration.'
         },
         {
           text: 'Staying physically underground the whole time the vessels are visible.',
@@ -356,7 +356,7 @@ module.exports = {
         {
           text: 'Taking a direct part in the Project Looking Glass operations themselves.',
           isCorrect: false,
-          rationale: 'Those operations were carried out by positive entities in the implant missions, not required of every soul.'
+          rationale: 'Those operations were carried out by positive entities in the implant missions, not required of every sol.'
         }
       ]
     },
@@ -508,7 +508,7 @@ module.exports = {
         {
           text: 'A lasting stay underground beside the quartz conductors.',
           isCorrect: false,
-          rationale: 'The conductors rise, and the elevated souls go through the portal rather than remaining below.'
+          rationale: 'The conductors rise, and the elevated sols go through the portal rather than remaining below.'
         },
         {
           text: 'Homecoming and the transition out of 3D density.',

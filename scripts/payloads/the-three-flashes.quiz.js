@@ -119,7 +119,7 @@ module.exports = {
             "The portal exists outside the simulation's code and is a catalyst for its complete removal and replacement."
         },
         {
-          text: 'The simulation remains intact but enters a state of perpetual energetic hibernation for remaining souls.',
+          text: 'The simulation remains intact but enters a state of perpetual energetic hibernation for remaining sols.',
           isCorrect: false,
           rationale:
             'The transition is transformative and dissolutive rather than a state of suspension or preservation of the old system.'
@@ -280,7 +280,7 @@ module.exports = {
           text: 'They are reassigned to a different third-density simulation to repeat the growth cycle from the beginning.',
           isCorrect: false,
           rationale:
-            'The process is a universal cosmic restoration where no soul is abandoned to a repetitive simulation loop.'
+            'The process is a universal cosmic restoration where no sol is abandoned to a repetitive simulation loop.'
         },
         {
           text: 'They are moved to subterranean bunkers to wait for the Second Realm to fully stabilize without external help.',
@@ -390,7 +390,7 @@ module.exports = {
     },
     {
       number: 13,
-      question: 'Which vibrational characteristics prevent a soul from passing through the Third Flash portal?',
+      question: 'Which vibrational characteristics prevent a sol from passing through the Third Flash portal?',
       hint: "Look at the 'Bifurcation of Outcomes' for the traits of those who stay on the surface.",
       options: [
         {
@@ -451,7 +451,7 @@ module.exports = {
     },
     {
       number: 15,
-      question: "How does the EMP Grid ensure that no soul is 'lost or abandoned' during the transition?",
+      question: "How does the EMP Grid ensure that no sol is 'lost or abandoned' during the transition?",
       hint: "Consider the 'inescapable nature' and 'total energetic coverage' of the network.",
       options: [
         {
@@ -464,19 +464,19 @@ module.exports = {
           text: 'It creates an inescapable electromagnetic envelope that covers the entire realm completely.',
           isCorrect: true,
           rationale:
-            'The electromagnetic grid covers the whole realm completely, creating a magnetic pulse envelope from which no soul escapes, so every entity within the realm undergoes transformation.'
+            'The electromagnetic grid covers the whole realm completely, creating a magnetic pulse envelope from which no sol escapes, so every entity within the realm undergoes transformation.'
         },
         {
-          text: 'It tracks the location of every soul and teleports them to a single central location.',
+          text: 'It tracks the location of every sol and teleports them to a single central location.',
           isCorrect: false,
           rationale:
             'The grid provides energetic coverage for transformation, but individuals are distributed across different continents or vessels.'
         },
         {
-          text: 'It neutralizes all harmful technology so that souls can find their own way to the portal.',
+          text: 'It neutralizes all harmful technology so that sols can find their own way to the portal.',
           isCorrect: false,
           rationale:
-            'The process is automated and orchestrated by the flashes; it does not rely on souls finding their own way to a physical location.'
+            'The process is automated and orchestrated by the flashes; it does not rely on sols finding their own way to a physical location.'
         }
       ]
     },
@@ -566,7 +566,7 @@ module.exports = {
       number: 19,
       question:
         'True or False: Elevation through the portal involves the physical transport of individuals to off-world destinations and alliance vessels.',
-      hint: "Check the 'Elevated Resonated Souls' section under bifurcation of outcomes.",
+      hint: "Check the 'Elevated Resonated Sols' section under bifurcation of outcomes.",
       options: [
         {
           text: 'True',
@@ -606,10 +606,10 @@ module.exports = {
             'While the grid is automated, the healing and supervision are provided by conscious alliance personnel.'
         },
         {
-          text: 'A committee of elevated souls who return through the portal to assist.',
+          text: 'A committee of elevated sols who return through the portal to assist.',
           isCorrect: false,
           rationale:
-            'The elevated souls enter their dimensional homecoming; the GAA and Space Force remain to guide the surface population.'
+            'The elevated sols enter their dimensional homecoming; the GAA and Space Force remain to guide the surface population.'
         }
       ]
     },
@@ -677,7 +677,7 @@ module.exports = {
     },
     {
       number: 23,
-      question: 'Where are the unresonated or traumatized souls distributed after the simulation dissolves?',
+      question: 'Where are the unresonated or traumatized sols distributed after the simulation dissolves?',
       hint: "Look for where 'healing sanctuaries' are located.",
       options: [
         {
@@ -690,7 +690,7 @@ module.exports = {
           text: 'They are temporarily placed on the alliance vessels until the surface is safe.',
           isCorrect: false,
           rationale:
-            'Alliance vessels receive the elevated souls; the remaining population remains on the realigned surface.'
+            'Alliance vessels receive the elevated sols; the remaining population remains on the realigned surface.'
         },
         {
           text: 'Across newly opened continents into specialized healing sanctuaries.',
@@ -712,10 +712,10 @@ module.exports = {
       hint: 'Look for the definition of the template that replaces the dissolved simulation.',
       options: [
         {
-          text: 'A distant solar system where resonated souls are transported after the Third Flash.',
+          text: 'A distant solar system where resonated sols are transported after the Third Flash.',
           isCorrect: false,
           rationale:
-            'While souls go to off-world destinations, the Second Realm is what the planetary plane itself realigns with.'
+            'While sols go to off-world destinations, the Second Realm is what the planetary plane itself realigns with.'
         },
         {
           text: 'The name of the flagship vessel belonging to the Pleiadian alliance.',
@@ -729,7 +729,7 @@ module.exports = {
             'The sequence realigns the third-density simulation with the natural template of the Second Realm, dissolving the artificial architecture into that expansive template.'
         },
         {
-          text: 'A temporary virtual reality used to transition souls between dimensions.',
+          text: 'A temporary virtual reality used to transition sols between dimensions.',
           isCorrect: false,
           rationale:
             'It is the natural template, contrasting with the artificial third-density simulation.'

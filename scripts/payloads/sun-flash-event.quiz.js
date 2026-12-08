@@ -122,10 +122,10 @@ module.exports = {
             'The grid facilitates the Three-Flash Sequence, but direct data transmission is handled via the memory technology and flash pulses.'
         },
         {
-          text: 'To create a dense magnetic seal that ensures no soul escapes the activation field.',
+          text: 'To create a dense magnetic seal that ensures no sol escapes the activation field.',
           isCorrect: true,
           rationale:
-            'The magnetic pulse seals the environment, ensuring that no soul escapes the activation field, and creates complete energetic containment.'
+            'The magnetic pulse seals the environment, ensuring that no sol escapes the activation field, and creates complete energetic containment.'
         },
         {
           text: 'To provide a protective barrier against solar radiation that would otherwise destroy organic tissue.',
@@ -183,7 +183,7 @@ module.exports = {
             'The ignition light is a precursor that fills the sky before the distinct three-flash sequence begins.'
         },
         {
-          text: 'The distribution of unascended souls into localized continental healing sanctuaries.',
+          text: 'The distribution of unascended sols into localized continental healing sanctuaries.',
           isCorrect: false,
           rationale:
             'Sorting into sanctuaries is a post-event protocol that follows the final portal manifestation.'
@@ -238,7 +238,7 @@ module.exports = {
             'Memory Tech is crystalline storage architecture capable of retaining consciousness records, elemental codes, and original organic vessel blueprints.'
         },
         {
-          text: 'A software program used by the GAA to track the frequency of all souls.',
+          text: 'A software program used by the GAA to track the frequency of all sols.',
           isCorrect: false,
           rationale:
             'Memory tech refers to the physical crystalline architecture used to restore original states, not tracking software.'
@@ -258,7 +258,7 @@ module.exports = {
     },
     {
       number: 9,
-      question: 'Which group is responsible for supervising unascended souls in Healing Sanctuaries?',
+      question: 'Which group is responsible for supervising unascended sols in Healing Sanctuaries?',
       hint: 'Identify the alliance of ancestral and tactical forces mentioned for post-flash operations.',
       options: [
         {
@@ -314,7 +314,7 @@ module.exports = {
           text: 'They are phased out of existence as the artificial simulation collapses completely.',
           isCorrect: false,
           rationale:
-            'Only the simulation collapses; the souls and vessels are preserved and moved to a state of healing.'
+            'Only the simulation collapses; the sols and vessels are preserved and moved to a state of healing.'
         }
       ]
     },
@@ -454,7 +454,7 @@ module.exports = {
             'Entities anchoring the ancient vibration of love and empathy, carrying an active embedded DNA strand, are levitated up through the open portal.'
         },
         {
-          text: 'Souls must pass a series of trials before being allowed to enter the portal.',
+          text: 'Sols must pass a series of trials before being allowed to enter the portal.',
           isCorrect: false,
           rationale:
             'The trials are the process of maintaining vibration beforehand; the flash itself is the automated sorting mechanism.'
@@ -573,7 +573,7 @@ module.exports = {
           text: 'They focus on trauma integration and recovery rather than judgment or destruction.',
           isCorrect: true,
           rationale:
-            'Unascended souls undergo structured, non-punitive trauma integration under extraterrestrial supervision without experiencing physical death.'
+            'Unascended sols undergo structured, non-punitive trauma integration under extraterrestrial supervision without experiencing physical death.'
         },
         {
           text: 'They are temporary waiting areas before a second Sun Flash event occurs.',

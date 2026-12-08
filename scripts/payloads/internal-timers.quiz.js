@@ -56,7 +56,7 @@ module.exports = {
         {
           text: 'The Galactic Ancestral Alliance therapeutic rehabilitation protocol.',
           isCorrect: false,
-          rationale: 'This protocol is used for healing and transitioning souls rather than for temporal engineering or crystal placement.'
+          rationale: 'This protocol is used for healing and transitioning sols rather than for temporal engineering or crystal placement.'
         },
         {
           text: 'The automated physical emergence sequence of the mineral network.',
@@ -169,7 +169,7 @@ module.exports = {
         {
           text: 'The alignment of the individual with their future self via temporal waves.',
           isCorrect: true,
-          rationale: 'The Second Flash projects a forward-facing temporal wave, aligning the individual with their future self and merging past, present, and future aspects of the soul.'
+          rationale: 'The Second Flash projects a forward-facing temporal wave, aligning the individual with their future self and merging past, present, and future aspects of the sol.'
         }
       ]
     },
@@ -213,7 +213,7 @@ module.exports = {
         {
           text: 'It is the solar trigger that emits highly charged frequencies.',
           isCorrect: true,
-          rationale: 'The crystals bridge Earth with atmospheric Aether and the solar trigger (Fire), which emits highly charged positive electromagnetic frequencies and E.M. pulses.'
+          rationale: 'The crystals bridge Earth with the solar trigger (Fire), working with air, water, and consciousness — the fifth element — to hold the realm in balance; Fire emits highly charged positive electromagnetic frequencies and E.M. pulses.'
         },
         {
           text: 'It represents the subterranean heat that pushes the crystals upward.',
@@ -256,7 +256,7 @@ module.exports = {
     },
     {
       number: 10,
-      question: 'Where are souls taken if their vibrational frequency is below the portal\'s threshold?',
+      question: 'Where are sols taken if their vibrational frequency is below the portal\'s threshold?',
       hint: 'Think about the compassionate alternative for those not yet ready for the portal.',
       options: [
         {
@@ -272,7 +272,7 @@ module.exports = {
         {
           text: 'They are returned to the temporal planting phase via Looking Glass.',
           isCorrect: false,
-          rationale: 'The planting phase is a historical event for crystal placement, not a destination for soul rehabilitation.'
+          rationale: 'The planting phase is a historical event for crystal placement, not a destination for sol rehabilitation.'
         },
         {
           text: 'They are transitioned to healing sanctuaries for rehabilitation.',
@@ -319,7 +319,7 @@ module.exports = {
           rationale: 'The First Flash (Memory Reclamation) discharges a massive backward-facing temporal current, initiating an immediate download and upload of ancestral and universal memory.'
         },
         {
-          text: 'The unification of the soul with its future aspects.',
+          text: 'The unification of the sol with its future aspects.',
           isCorrect: false,
           rationale: 'Future aspect alignment is the specific function of the Second Flash, not the first.'
         }
@@ -327,7 +327,7 @@ module.exports = {
     },
     {
       number: 13,
-      question: 'Which entities oversee the healing sanctuaries for souls below the portal\'s threshold?',
+      question: 'Which entities oversee the healing sanctuaries for sols below the portal\'s threshold?',
       hint: 'Identify the alliance of positive forces mentioned in the context of transition and rehabilitation.',
       options: [
         {
@@ -400,7 +400,7 @@ module.exports = {
           rationale: 'Zero hour refers to the timer\'s completion rather than a change in the sun\'s baseline light emission.'
         },
         {
-          text: 'The time required for a soul to achieve vibrational alignment.',
+          text: 'The time required for a sol to achieve vibrational alignment.',
           isCorrect: false,
           rationale: 'Zero Hour is a fixed technological trigger for the grid, while alignment is an individual frequency threshold.'
         }
@@ -441,7 +441,7 @@ module.exports = {
         {
           text: 'Individual consciousness is merged into a single collective mind.',
           isCorrect: false,
-          rationale: 'The second flash aligns individuals with their own past and future selves, maintaining individual soul structure.'
+          rationale: 'The second flash aligns individuals with their own past and future selves, maintaining individual sol structure.'
         },
         {
           text: 'The 3rd Realm becomes a permanent prison for all consciousness.',
@@ -456,7 +456,7 @@ module.exports = {
         {
           text: 'Adversarial forces are unable to leave the solar system after the flash.',
           isCorrect: false,
-          rationale: 'The phrase refers to the energetic containment of the transition process for all souls within the realm.'
+          rationale: 'The phrase refers to the energetic containment of the transition process for all sols within the realm.'
         }
       ]
     },
@@ -543,7 +543,7 @@ module.exports = {
     },
     {
       number: 21,
-      question: 'True or False: The Galactic Ancestral Alliance uses the First Flash to judge which souls enter the portal.',
+      question: 'True or False: The Galactic Ancestral Alliance uses the First Flash to judge which sols enter the portal.',
       hint: 'Differentiate between an automated energetic threshold and a judgmental process.',
       options: [
         {
@@ -574,7 +574,7 @@ module.exports = {
           rationale: 'The First Flash discharges a massive backward-facing temporal current to restore ancestral and universal memory and reconnect the individual to their original vessel.'
         },
         {
-          text: 'Forward, to align the soul with its future vessel.',
+          text: 'Forward, to align the sol with its future vessel.',
           isCorrect: false,
           rationale: 'The forward-facing wave is associated with the Second Flash, not the first.'
         },
@@ -587,7 +587,7 @@ module.exports = {
     },
     {
       number: 23,
-      question: 'What is the ultimate goal of merging past, present, and future soul aspects?',
+      question: 'What is the ultimate goal of merging past, present, and future sol aspects?',
       hint: 'Consider the benefit of being \'unified\' before passing through a colossal gateway.',
       options: [
         {
@@ -598,7 +598,7 @@ module.exports = {
         {
           text: 'To structurally stabilize and unify the individual vessel.',
           isCorrect: true,
-          rationale: 'By merging past, present, and future aspects of the soul, the vessel becomes structurally stabilized and unified.'
+          rationale: 'By merging past, present, and future aspects of the sol, the vessel becomes structurally stabilized and unified.'
         },
         {
           text: 'To allow the internal timers to reset for another cycle.',

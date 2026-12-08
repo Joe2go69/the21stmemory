@@ -40,12 +40,12 @@ module.exports = {
   report: `# Memory Technology
 
 ## Overview
-Memory Technology is an advanced consciousness-restoration system that acts as the primary mechanism for reclaiming lost histories and spiritual identity within the larger framework of Quartz Crystal Technology. In this architecture, memory is not a digital construct but a physical and energetic substance that is stored, preserved, and conducted. The primary hardware of this technology consists of high-vibrational quartz crystals that function as planetary conductors. These conductors hold memory in a manner similar to water, plasma, and crystalline elements. Spaced out strategically across the 3rd realm, these crystals serve as the physical anchoring nodes for a process designed to restore humanity’s original consciousness and return them to their source.
+Memory Technology is an advanced consciousness-restoration system that acts as the primary mechanism for reclaiming lost histories and spiritual identity within the larger framework of Quartz Crystal Technology. In this architecture, memory is not a digital construct but a physical and energetic substance that is stored, preserved, and conducted. The primary hardware of this technology consists of high-vibrational quartz crystals that function as planetary conductors. These conductors hold memory in a manner similar to water, plasma and krystalline. Spaced out strategically across the 3rd realm, these crystals serve as the physical anchoring nodes for a process designed to restore humanity’s original consciousness and return them to their source.
 
 ## Key Terminology
 - **Memory Technology** — The advanced energetic framework that utilizes quartz crystal conductors to store, process, and restore original consciousness data and biological memory to a vessel.
-- **Quartz Crystal** — A physical, high-vibrational conductor material that holds memory like water, plasma, and crystalline elements, acting as the bedrock for the planetary electromagnetic grid and portal activation.
-- **EMP Grid** — A dense, planetary-scale magnetic pulse network formed when the implanted quartz crystals are charged by solar flashes, ensuring that no soul escapes the containment area and stabilizing the transition.
+- **Quartz Crystal** — A physical, high-vibrational conductor material that holds memory like water, plasma and krystalline, acting as the bedrock for the planetary electromagnetic grid and portal activation.
+- **EMP Grid** — A dense, planetary-scale magnetic pulse network formed when the implanted quartz crystals are charged by solar flashes, ensuring that no sol escapes the containment area and stabilizing the transition.
 - **First Flash** — The initial energetic pulse directed backward along the timeline to initiate the retrieval of historical memories and reconnect beings to their past existence.
 - **Second Flash** — The subsequent energetic pulse directed forward along the timeline that completes the upload of original memories and vessel structures to the individual.
 - **Third Flash** — The final solar activation pulse that opens the ascension portal, enabling those of the correct resonant frequency to ascend.
@@ -61,13 +61,13 @@ These crystals were placed through a highly sophisticated operational interventi
 ### The Solar Charging Sequence and Planetary Grid
 The initiation of the memory restoration sequence is driven by external cosmic forces acting upon the planetary sphere.
 
-**Solar Activation:** Under the direction of a cosmic brother named Kai, extraterrestrial forces from the 2nd realm—including the Pleiadians and Andromedans—will activate the sun.
+**Solar Activation:** Under the direction of a cosmic brother, extraterrestrial forces from the 2nd realm—including the Pleiadians and Andromedans—will activate the sun.
 
 **Crystalline Charging:** The initial phase of this activation manifests not as a sudden flash, but as a massive, sustained bright light that charges the newly emerged quartz crystals. This solar charge activates the crystals and prepares them for the massive energetic output required for the restoration process.
 
 **Grid Formation:** The positive frequencies and electromagnetic pulses emitted by the activated sun react directly with the new aether and the newly emerged quartz crystals. This reaction forms a planetary-scale EMP grid, also referred to as a magnetic pulse grid.
 
-**Consciousness Containment:** The newly formed grid blankets the entirety of the 3rd realm, establishing a complete electromagnetic seal that ensures "no soul escapes" the transition zone. Simultaneously, the grid begins charging the physical crystals with the raw data stored in the memory bank.
+**Consciousness Containment:** The newly formed grid blankets the entirety of the 3rd realm, establishing a complete electromagnetic seal that ensures "no sol escapes" the transition zone. Simultaneously, the grid begins charging the physical crystals with the raw data stored in the memory bank.
 
 ### The Three-Flash Crystalline Sequence
 Once the planetary grid is fully established and stabilized, the quartz crystals execute three distinct multi-dimensional flashes that systematically realign the time-space coordinates of every inhabitant:
@@ -88,6 +88,6 @@ The activation of Memory Technology on Earth represents a grand synthesis of the
 ## Strategic Implications
 The deployment of Memory Technology has critical strategic implications for the final stages of the planetary liberation plan. Because the quartz crystal grid was implanted as a hardcoded process rather than a conceptual plan, it is entirely immune to interference or sabotage by negative forces. Plans can be disrupted or halted, but a physical, timer-based process must run to its absolute completion. The inevitable emergence of the crystals from the earth represents the definitive end of the planetary simulation.
 
-Furthermore, the activation of the grid signals the formal end of the planetary awakening phase. Those who have successfully raised their vibrational frequencies to resonate with the ancient vibration will ascend immediately through the portal. For individuals who remain trapped in low-vibrational states, compulsive lying, or toxic behaviors, escape is impossible due to the containment of the EMP grid. However, the process remains benevolent: these individuals are not destroyed but are instead distributed across specialized healing sanctuaries situated on different continents. Under the direct supervision of the Galactic Ancestral Alliance (GAA), the Space Force, and 2nd-realm ETs, these sanctuaries will systematically treat and resolve planetary trauma, ensuring that every soul is eventually healed and brought into alignment with the new reality.
+Furthermore, the activation of the grid signals the formal end of the planetary awakening phase. Those who have successfully raised their vibrational frequencies to resonate with the ancient vibration will ascend immediately through the portal. For individuals who remain trapped in low-vibrational states, compulsive lying, or toxic behaviors, escape is impossible due to the containment of the EMP grid. However, the process remains benevolent: these individuals are not destroyed but are instead distributed across specialized healing sanctuaries situated on different continents. Under the direct supervision of the Galactic Ancestral Alliance (GAA), the Space Force, and 2nd-realm ETs, these sanctuaries will systematically treat and resolve planetary trauma, ensuring that every sol is eventually healed and brought into alignment with the new reality.
 `
 };

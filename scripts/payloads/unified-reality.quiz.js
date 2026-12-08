@@ -49,7 +49,7 @@ module.exports = {
         {
           text: 'As progressive upgrades of the underlying aether medium rather than separate physical locations.',
           isCorrect: true,
-          rationale: 'The telling cancels the ladder as a structure: they are upgrades of aethers, and evolving is the medium evolving with you.'
+          rationale: 'The ladder is cancelled as a structure: they are upgrades of aethers, and evolving is the medium evolving with you.'
         },
         {
           text: 'As distinct parallel universes that merge through cosmic portal crossings and then stack into separate floors.',
@@ -378,7 +378,7 @@ module.exports = {
           rationale: 'The families that waited outside the separation are inside the same reality as the healed.'
         },
         {
-          text: 'One ladder of stacked floors that a soul climbs out of this world.',
+          text: 'One ladder of stacked floors that a sol climbs out of this world.',
           isCorrect: true,
           rationale: 'The same event that makes the self one makes the domes one. A ladder of stacked floors is the picture that is canceled.'
         }
@@ -503,19 +503,19 @@ module.exports = {
           rationale: 'Portal Transition tells the crossing. The ladder is not kept as a rule for who may pass.'
         },
         {
-          text: 'It is validated as a literal staircase that souls must climb, floor by floor, leaving this world for a higher one.',
+          text: 'It is validated as a literal staircase that sols must climb, floor by floor, leaving this world for a higher one.',
           isCorrect: false,
           rationale: 'There are no stacked dimensions to climb. The destination is this world with its medium upgraded.'
         },
         {
           text: 'It is canceled as a literal structure and understood merely as human shorthand for aether upgrades.',
           isCorrect: true,
-          rationale: 'The density ladder is kept as shorthand, and the telling cancels it as a structure: they are upgrades of aethers.'
+          rationale: 'The density ladder is kept as shorthand, and it is cancelled as a structure: they are upgrades of aethers.'
         },
         {
-          text: 'It is expanded from seven named layers to twelve distinct dimensional layers, and a soul still has to climb them in order.',
+          text: 'It is expanded from seven named layers to twelve distinct dimensional layers, and a sol still has to climb them in order.',
           isCorrect: false,
-          rationale: 'Adding more floors would keep the ladder. The telling cancels that structure.'
+          rationale: 'Adding more floors would keep the ladder. That structure is cancelled.'
         }
       ]
     },

@@ -28,7 +28,7 @@ module.exports = {
       title: 'Solar activation and the EMP grid',
       embed_url: 'https://rumble.com/embed/v7d5cls/?pub=4p0ieu',
       description:
-        'Solar activation and the EMP grid — the closed-loop EMP Grid charges crystal memory banks, saturates the atmosphere, and contains every soul for the shift.'
+        'Solar activation and the EMP grid — the closed-loop EMP Grid charges crystal memory banks, saturates the atmosphere, and contains every sol for the shift.'
     },
     {
       title: 'The Architecture of Safe Passage',
@@ -54,11 +54,11 @@ An electromagnetic pulse (E.M. Pulse) is a high-frequency, positive energetic di
 ## Core Revelations
 Solar activation is an orchestrated cosmic process wherein extraterrestrial guardians command the solar flash to ignite the planetary transition. The primary mechanism of this transition relies on E.M. Pulses, which are generated as solar bursts strike the newly established atmospheric aether. These positive electromagnetic frequencies are specifically tuned to resonate with underground quartz crystals, creating an instantaneous realm-wide energetic circuit.
 
-The creation of the EMP Grid ensures total containment and protection across the realm, establishing an environment where no individual soul can escape or be lost during the energetic shift. As the electromagnetic grid saturates the atmosphere, it energizes the quartz memory banks, unlocking stored historical data and broadcasting high-frequency resonance directly into human consciousness. This process overrides lower-density matrix constructs, forces the physical simulation to glitch and pixelate, and aligns all internal vessels with original cosmic templates.
+The creation of the EMP Grid ensures total containment and protection across the realm, establishing an environment where no individual sol can escape or be lost during the energetic shift. As the electromagnetic grid saturates the atmosphere, it energizes the quartz memory banks, unlocking stored historical data and broadcasting high-frequency resonance directly into human consciousness. This process overrides lower-density matrix constructs, forces the physical simulation to glitch and pixelate, and aligns all internal vessels with original cosmic templates.
 
 ## Detailed Mechanics and Key Elements
 ### Solar Ignition and Aether Reaction
-The initiation of solar activation begins when celestial supervisors, including entities such as Kai alongside Pleiadian and Andromedan fleets, direct an operational charge into the Sun. The Sun responds with an intense burst of light that floods the upper atmosphere. This light encounters the new aether—an upgraded environmental medium accumulated by high-vibrational human resonance. The collision between solar light and the new aether converts raw radiant energy into positive-frequency E.M. Pulses that saturate the entire realm.
+The initiation of solar activation begins when celestial supervisors, including entities such as the brother alongside Pleiadian and Andromedan fleets, direct an operational charge into the Sun. The Sun responds with an intense burst of light that floods the upper atmosphere. This light encounters the new aether—an upgraded environmental medium accumulated by high-vibrational human resonance. The collision between solar light and the new aether converts raw radiant energy into positive-frequency E.M. Pulses that saturate the entire realm.
 
 ### Subterranean Quartz Coupling and EMP Grid Deployment
 Prior to solar activation, advanced positive forces utilized Project Looking Glass technology to execute time-travel preparation. Operatives jumped forward to the period immediately preceding the Great Awakening to plant millions of quartz crystals deep within the earth before returning to the present timeline. Set on an automated energetic timer, these quartz crystals emerge from the ground across the 3rd realm at the exact moment of solar ignition.

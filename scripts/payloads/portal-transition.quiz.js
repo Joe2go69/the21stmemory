@@ -8,7 +8,7 @@ module.exports = {
     'Interactive Living Truth Quiz on Portal Transition: plasma crystalline aperture, quartz grid, three flashes, EMP field, and vibrational homecoming.',
   reflection: {
     title: 'Reflection',
-    body: 'The portal opens on a cosmic timer for souls who hold the ancient vibration of love, empathy, and kindness. Remain calm through the scare events. Unready souls are not abandoned; they are restored in supervised healing sanctuaries so all consciousness is guided home.'
+    body: 'The portal opens on a cosmic timer for sols who hold the ancient vibration of love, empathy, and kindness. Remain calm through the scare events. Unready sols are not abandoned; they are restored in supervised healing sanctuaries so all consciousness is guided home.'
   },
   questions: [
     {
@@ -27,7 +27,7 @@ module.exports = {
           text: 'It acts as a digital backup system designed to preserve the data of the collapsing 3D simulation.',
           isCorrect: false,
           rationale:
-            'While it involves memory retrieval, its primary role is the physical and energetic relocation of souls rather than data preservation.'
+            'While it involves memory retrieval, its primary role is the physical and energetic relocation of sols rather than data preservation.'
         },
         {
           text: 'It functions as a permanent architectural structure that allows for continuous travel between densities.',
@@ -36,10 +36,10 @@ module.exports = {
             'The portal is not a continuous existence; it is triggered by a precise cosmic timer once specific vibrational thresholds are met.'
         },
         {
-          text: 'It serves as the definitive gateway mechanism for resonating souls to exit the simulated 3rd Realm.',
+          text: 'It serves as the definitive gateway mechanism for resonating sols to exit the simulated 3rd Realm.',
           isCorrect: true,
           rationale:
-            'This mechanism acts as the multidimensional energetic bridge allowing qualified resonating souls to reunite with origin vessels and higher-density realms.'
+            'This mechanism acts as the multidimensional energetic bridge allowing qualified resonating sols to reunite with origin vessels and higher-density realms.'
         }
       ]
     },
@@ -117,7 +117,7 @@ module.exports = {
             'Transformation and body preparation are aspects of the second stage, focusing on forward data downloads.'
         },
         {
-          text: 'The portal fully opens and begins the process of levitating souls into the waiting extraction craft.',
+          text: 'The portal fully opens and begins the process of levitating sols into the waiting extraction craft.',
           isCorrect: false,
           rationale:
             'The portal opening is the final step of the sequence, occurring only after memory and vessel integration.'
@@ -126,7 +126,7 @@ module.exports = {
           text: 'The simulation matrix is deleted, leaving a blank void where the 3rd Realm used to exist.',
           isCorrect: false,
           rationale:
-            "The first flash is internal to the soul's memory retrieval rather than a destructive event for the physical matrix."
+            "The first flash is internal to the sol's memory retrieval rather than a destructive event for the physical matrix."
         },
         {
           text: 'Consciousness is pulled backward to access original memory banks and reconnect to the vessel blueprint.',
@@ -157,7 +157,7 @@ module.exports = {
           text: 'It disables all terrestrial communication systems to prevent the spread of misinformation and panic.',
           isCorrect: false,
           rationale:
-            "While it might affect electronics, its primary cosmic function is stabilization of the soul's energetic environment."
+            "While it might affect electronics, its primary cosmic function is stabilization of the sol's energetic environment."
         },
         {
           text: 'It stabilizes the energy field and ensures no sol escapes the ascension process during the shift.',
@@ -169,7 +169,7 @@ module.exports = {
     },
     {
       number: 6,
-      question: "Which quality is mandatory for a soul to be classified as 'resonating' and pass through the portal?",
+      question: "Which quality is mandatory for a sol to be classified as 'resonating' and pass through the portal?",
       hint: 'Focus on the internal emotional and spiritual frequency required.',
       options: [
         {
@@ -182,7 +182,7 @@ module.exports = {
           text: 'The activation of an ancient vibration characterized by genuine love, empathy, and kindness.',
           isCorrect: true,
           rationale:
-            'Resonating souls possess an activated ancient vibration of love, empathy, and kindness required to pass through the portal.'
+            'Resonating sols possess an activated ancient vibration of love, empathy, and kindness required to pass through the portal.'
         },
         {
           text: 'The ability to visually perceive the pixelation of the sky dome before the final collapse.',
@@ -201,7 +201,7 @@ module.exports = {
     {
       number: 7,
       question: 'What happens to individuals who do not currently match the frequency required for the portal?',
-      hint: 'Recall the principle that no soul is left behind.',
+      hint: 'Recall the principle that no sol is left behind.',
       options: [
         {
           text: 'They are instantly recycled into a new lower-vibrational 3D matrix on a different planet.',
@@ -219,13 +219,13 @@ module.exports = {
           text: 'They remain in the collapsing 3rd Realm simulation until it is completely deleted and reset.',
           isCorrect: false,
           rationale:
-            'The simulation undergoes a structural change, and unready souls are moved to specific centers rather than left in a void.'
+            'The simulation undergoes a structural change, and unready sols are moved to specific centers rather than left in a void.'
         },
         {
           text: 'They are moved to supervised planetary healing sanctuaries to resolve internal traumas and distortions.',
           isCorrect: true,
           rationale:
-            'No soul is left behind; unready individuals remain in supervised planetary healing sanctuaries to resolve internal traumas and lower-vibrational distortions.'
+            'No sol is left behind; unready individuals remain in supervised planetary healing sanctuaries to resolve internal traumas and lower-vibrational distortions.'
         }
       ]
     },
@@ -324,13 +324,13 @@ module.exports = {
     {
       number: 11,
       question: 'Which group is specifically mentioned as providing the fleet of transportation ships above the portal?',
-      hint: 'Identify the allied off-world groups that receive ascending souls.',
+      hint: 'Identify the allied off-world groups that receive ascending sols.',
       options: [
         {
           text: 'A massive fleet of off-world transportation ships provided by allied ET groups.',
           isCorrect: true,
           rationale:
-            'Situated directly above the portal aperture is a massive fleet of off-world transportation ships provided by allied ET groups, serving as the extraction fleet to receive ascending souls.'
+            'Situated directly above the portal aperture is a massive fleet of off-world transportation ships provided by allied ET groups, serving as the extraction fleet to receive ascending sols.'
         },
         {
           text: "A specialized division of the 3rd Realm's terrestrial international air forces.",
@@ -361,7 +361,7 @@ module.exports = {
           text: 'To maintain internal frequency by avoiding low-vibrational conflicts and external provocations.',
           isCorrect: true,
           rationale:
-            'Engaging in low-vibrational 3D conflicts, arguments, or cynicism actively undermines an individual\'s readiness, so resonating souls must avoid reacting to external provocations.'
+            'Engaging in low-vibrational 3D conflicts, arguments, or cynicism actively undermines an individual\'s readiness, so resonating sols must avoid reacting to external provocations.'
         },
         {
           text: 'To attempt to build private portal technology using local crystalline resources.',
@@ -373,7 +373,7 @@ module.exports = {
           text: 'To stockpile physical resources and secure subterranean shelters for the upcoming solar event.',
           isCorrect: false,
           rationale:
-            "The transition is an energetic and vibrational process where physical hoarding is irrelevant to the soul's exit."
+            "The transition is an energetic and vibrational process where physical hoarding is irrelevant to the sol's exit."
         },
         {
           text: 'To organize large-scale protests against the local governance to accelerate the matrix collapse.',
@@ -417,7 +417,7 @@ module.exports = {
     {
       number: 14,
       question: "The term 'The Homecoming' refers to which specific process?",
-      hint: "Think about what is being returned to the soul.",
+      hint: "Think about what is being returned to the sol.",
       options: [
         {
           text: 'The grand collective return where consciousness reunites with its original vessel and higher-density state.',
@@ -457,7 +457,7 @@ module.exports = {
             'On a predetermined timer following the completion of four global scare events, these crystals emerge from the ground across all continents.'
         },
         {
-          text: 'The collective chanting and meditation of resonating souls reaching a critical mass.',
+          text: 'The collective chanting and meditation of resonating sols reaching a critical mass.',
           isCorrect: false,
           rationale:
             'While internal resonance is key for passage, the mechanical emergence is triggered by an external cosmic clock.'
@@ -541,7 +541,7 @@ module.exports = {
             'The transition marks the end of the old 3D structures, replaced by higher-density and allied oversight.'
         },
         {
-          text: 'A council of anonymous resonating souls who successfully passed through the portal.',
+          text: 'A council of anonymous resonating sols who successfully passed through the portal.',
           isCorrect: false,
           rationale:
             'Those who pass through the portal return home; those supervising the healing are the specific groups named above.'
@@ -621,13 +621,13 @@ module.exports = {
             'The portal transition offers the absolute assurance of collective restoration, where fear is eliminated, physical death is transcended, and all consciousness is safely guided home.'
         },
         {
-          text: 'It views death as a necessary reset for souls who cannot manage the frequency of the aether.',
+          text: 'It views death as a necessary reset for sols who cannot manage the frequency of the aether.',
           isCorrect: false,
           rationale:
-            "Unready souls are sent to healing sanctuaries for rehabilitation, not subjected to a reset through death."
+            "Unready sols are sent to healing sanctuaries for rehabilitation, not subjected to a reset through death."
         },
         {
-          text: 'It requires the shedding of the physical body before the soul can pass through the plasma crystalline.',
+          text: 'It requires the shedding of the physical body before the sol can pass through the plasma crystalline.',
           isCorrect: false,
           rationale:
             'The second flash actually restores and prepares the vessel for elevation rather than discarding it.'
@@ -657,7 +657,7 @@ module.exports = {
             'As the artificial overlay dissolves, the environment reverts to the organic state of the 2nd Realm, uniting physical matter with higher aetheric densities.'
         },
         {
-          text: 'The 2nd Realm acts as a temporary holding area for souls who fail to pass the first flash.',
+          text: 'The 2nd Realm acts as a temporary holding area for sols who fail to pass the first flash.',
           isCorrect: false,
           rationale:
             'The healing sanctuaries are the holding areas; the 2nd Realm is the organic environment revealed by the collapse.'
@@ -679,7 +679,7 @@ module.exports = {
           text: 'Carrying lower-vibrational distortions, traumas, or a lack of selfless resonance.',
           isCorrect: true,
           rationale:
-            'The portal operates under strict vibrational filtering; entrance is restricted to souls who embody the ancient vibration and selfless resonance, while unready individuals resolve lower-vibrational distortions in healing sanctuaries.'
+            'The portal operates under strict vibrational filtering; entrance is restricted to sols who embody the ancient vibration and selfless resonance, while unready individuals resolve lower-vibrational distortions in healing sanctuaries.'
         },
         {
           text: 'Failing to locate the specific geographical coordinates of the quartz crystal nodes.',
@@ -719,7 +719,7 @@ module.exports = {
             'While there are three flashes, the pixelation collapse is a very brief, 30-second anomaly.'
         },
         {
-          text: 'Several days, until all resonating souls have been extracted.',
+          text: 'Several days, until all resonating sols have been extracted.',
           isCorrect: false,
           rationale:
             "The extraction takes place once the portal opens, but the glitch itself is a short momentary collapse."

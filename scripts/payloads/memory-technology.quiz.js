@@ -71,7 +71,7 @@ module.exports = {
           text: 'As a physical and energetic substance stored within crystalline conductors.',
           isCorrect: true,
           rationale:
-            'Memory is not a digital construct but a physical and energetic substance that is stored, preserved, and conducted, held like water, plasma, and crystalline elements.'
+            'Memory is not a digital construct but a physical and energetic substance that is stored, preserved, and conducted, held like water, plasma and krystalline.'
         }
       ]
     },
@@ -85,7 +85,7 @@ module.exports = {
           text: 'Metallic alloy rods distributed across the planetary magnetic poles.',
           isCorrect: false,
           rationale:
-            'The system specifically utilizes crystalline elements rather than metallic or industrial alloys.'
+            'The system specifically utilizes crystalline conductors rather than metallic or industrial alloys.'
         },
         {
           text: 'Organic neural networks harvested from the original biological vessels.',
@@ -173,7 +173,7 @@ module.exports = {
       number: 6,
       question:
         'What is the primary function of the planetary-scale EMP grid formed during the solar charge?',
-      hint: "Think about the phrase 'no soul escapes' in the context of the transition zone.",
+      hint: "Think about the phrase 'no sol escapes' in the context of the transition zone.",
       options: [
         {
           text: 'To disrupt the communication networks of the Galactic Ancestral Alliance.',
@@ -188,10 +188,10 @@ module.exports = {
             'Gravity is not the primary concern of the EMP grid, which focuses on consciousness containment and data charging.'
         },
         {
-          text: 'To ensure that no soul escapes the transition zone during the activation.',
+          text: 'To ensure that no sol escapes the transition zone during the activation.',
           isCorrect: true,
           rationale:
-            'The grid blankets the entirety of the 3rd realm, establishing a complete electromagnetic seal that ensures no soul escapes the transition zone.'
+            'The grid blankets the entirety of the 3rd realm, establishing a complete electromagnetic seal that ensures no sol escapes the transition zone.'
         },
         {
           text: 'To permanently erase the memories of the current 3rd realm inhabitants.',
@@ -214,10 +214,10 @@ module.exports = {
             "The activation comes from external cosmic forces outside the artificial simulation's control."
         },
         {
-          text: 'Kai and extraterrestrial forces including Pleiadians and Andromedans.',
+          text: 'The brother and extraterrestrial forces including Pleiadians and Andromedans.',
           isCorrect: true,
           rationale:
-            'Under the direction of a cosmic brother named Kai, extraterrestrial forces from the 2nd realm — including the Pleiadians and Andromedans — will activate the sun.'
+            'Under the direction of a cosmic brother, extraterrestrial forces from the 2nd realm — including the Pleiadians and Andromedans — will activate the sun.'
         },
         {
           text: 'The negative factions attempting to disrupt the Great Awakening timeline.',
@@ -236,7 +236,7 @@ module.exports = {
     {
       number: 8,
       question: 'The First Flash of the crystalline sequence directs consciousness in which direction?',
-      hint: 'The sequence begins by looking at where the soul has been before it can move to where it is going.',
+      hint: 'The sequence begins by looking at where the sol has been before it can move to where it is going.',
       options: [
         {
           text: 'Inward toward the core of the planetary crystalline grid.',
@@ -273,7 +273,7 @@ module.exports = {
             'During the Second Flash the actual memory upload occurs, integrating the complete memory files and biological blueprint of the original vessel into the individual.'
         },
         {
-          text: 'The establishment of healing sanctuaries for the low-vibrational souls.',
+          text: 'The establishment of healing sanctuaries for the low-vibrational sols.',
           isCorrect: false,
           rationale:
             'Sanctuaries are used after the process for those who do not ascend through the portal.'
@@ -324,7 +324,7 @@ module.exports = {
     {
       number: 11,
       question: 'What occurs during the Third Flash of the crystalline sequence?',
-      hint: 'This is the final step that facilitates the movement of souls to the waiting ships.',
+      hint: 'This is the final step that facilitates the movement of sols to the waiting ships.',
       options: [
         {
           text: 'The backward movement of consciousness to resolve ancestral trauma.',
@@ -370,7 +370,7 @@ module.exports = {
             'The original vessel is the primary biological envelope possessed prior to entering the simulation.'
         },
         {
-          text: 'The current physical body occupied by a soul in the 3rd realm.',
+          text: 'The current physical body occupied by a sol in the 3rd realm.',
           isCorrect: false,
           rationale:
             'The current form is a temporary or simulated state compared to the original high-vibrational form.'

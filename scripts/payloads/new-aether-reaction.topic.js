@@ -19,7 +19,7 @@ module.exports = {
       title: 'The New Aether Reaction',
       embed_url: 'https://rumble.com/embed/v7d54c4/?pub=4p0ieu',
       description:
-        'The New Aether Reaction — solar E.M. pulses couple with New Aether, charge quartz, and lock the EMP grid so no soul escapes.'
+        'The New Aether Reaction — solar E.M. pulses couple with New Aether, charge quartz, and lock the EMP grid so no sol escapes.'
     },
     {
       title: 'The Solar Flash and Subterranean Quartz Grid',
@@ -31,7 +31,7 @@ module.exports = {
   report: `# New Aether Reaction
 
 ## Overview
-The New Aether Reaction represents the foundational energetic transformation triggered when solar illumination engages an upgraded cosmic field created specifically for planetary ascension. This upgraded field, known as New Aether, provides abundant free energy and serves as the primary medium through which elevated frequencies propagate across the realm. When solar activation is initiated by extraterrestrial oversight, incoming Electromagnetic Pulses (E.M. Pulses) and high-frequency light react instantly with the surrounding New Aether. This reaction charges subterranean Quartz Crystals, causing them to project a realm-encompassing EMP Grid across the 3rd Realm. This magnetic pulse locks the entire realm into frequency synchronization, ensuring that no soul escapes the transformation. Dimensional density levels—spanning 3D, 4D, 5D, 6D, and 7D—are fundamentally upgrades of aethers that dynamically collaborate with the physical vessel, pineal gland, and organic systems throughout the transformation.
+The New Aether Reaction represents the foundational energetic transformation triggered when solar illumination engages an upgraded cosmic field created specifically for planetary ascension. This upgraded field, known as New Aether, provides abundant free energy and serves as the primary medium through which elevated frequencies propagate across the realm. When solar activation is initiated by extraterrestrial oversight, incoming Electromagnetic Pulses (E.M. Pulses) and high-frequency light react instantly with the surrounding New Aether. This reaction charges subterranean Quartz Crystals, causing them to project a realm-encompassing EMP Grid across the 3rd Realm. This magnetic pulse locks the entire realm into frequency synchronization, ensuring that no sol escapes the transformation. Dimensional density levels—spanning 3D, 4D, 5D, 6D, and 7D—are fundamentally upgrades of aethers that dynamically collaborate with the physical vessel, pineal gland, and organic systems throughout the transformation.
 
 ## Key Terminology
 - **New Aether** — An upgraded cosmic frequency field and high-vibrational energetic substance generated to provide free energy and mediate planetary transformation.
@@ -45,7 +45,7 @@ The New Aether Reaction represents the foundational energetic transformation tri
 ## Core Revelations
 The creation of New Aether is a deliberate preparatory achievement designed to store high frequencies and supply unlimited energy during the awakening sequence. When solar activation is triggered by Pleiadian and Andromedan fleets, the sun releases positive frequencies that pair directly with this stored New Aether. This pairing generates rapid electromagnetic pulses that energize subterranean conductors.
 
-The fusion of New Aether and energized Quartz Crystals converts atmospheric energy into plasma crystalline. This conversion stabilizes the environmental atmosphere and generates the massive ascension Portal through which aligned souls are lifted.
+The fusion of New Aether and energized Quartz Crystals converts atmospheric energy into plasma crystalline. This conversion stabilizes the environmental atmosphere and generates the massive ascension Portal through which aligned sols are lifted.
 
 Dimensional evolution is governed by upgrades of aethers rather than abstract spatial jumps. As consciousness ascends, the aetheric field shifts density, actively interacting with human anatomy, organic systems, and the pineal gland to restore baseline health and higher perception.
 
@@ -56,7 +56,7 @@ Subterranean Quartz Crystals act as automated memory tech implanted across the 3
 Solar activation begins when extraterrestrial guidance initiates a powerful discharge of bright light from the sun. This solar flash releases concentrated E.M. Pulses that immediately couple with the New Aether present in the atmosphere. The resulting energetic coupling amplifies regional frequencies and sends rapid pulses throughout the entire realm.
 
 ### Subterranean Crystal Activation and EMP Grid Deployment
-Automated timers trigger pre-implanted Quartz Crystals to rise from beneath the earth's surface across the 3rd Realm. Upon exposure to the New Aether Reaction, these crystal conductors absorb the incoming solar charges and store memory bank data. The energized crystals then emit a synchronized magnetic pulse that forms an EMP Grid over the entire realm, locking all physical space into a secure transformational container where no soul escapes.
+Automated timers trigger pre-implanted Quartz Crystals to rise from beneath the earth's surface across the 3rd Realm. Upon exposure to the New Aether Reaction, these crystal conductors absorb the incoming solar charges and store memory bank data. The energized crystals then emit a synchronized magnetic pulse that forms an EMP Grid over the entire realm, locking all physical space into a secure transformational container where no sol escapes.
 
 ### The Three-Flash Timeline Sequence
 The New Aether Reaction powers a precise three-flash operational sequence:
@@ -67,7 +67,7 @@ The New Aether Reaction powers a precise three-flash operational sequence:
 
 **2nd Flash (Future Timeline Jump):** The energetic wave propels consciousness forward into future coordinates, downloading complete memory uploads directly into the restored original vessel.
 
-**3rd Flash (Portal Open):** The synthesis of aetheric energy activates the central Portal, allowing vibrating souls to ascend to waiting fleets while unaligned individuals enter localized healing facilities.
+**3rd Flash (Portal Open):** The synthesis of aetheric energy activates the central Portal, allowing vibrating sols to ascend to waiting fleets while unaligned individuals enter localized healing facilities.
 
 ### Atmospheric Conversion to Plasma Crystalline
 As high-frequency pulses saturate the environment, the continuous reaction between New Aether and charged Quartz Crystals converts ambient air into plasma crystalline. Sustained by the balance of the Four Elements, this plasma state forms the physical and energetic groundwork for atmospheric restructuring, pixelating the old simulation within thirty seconds.

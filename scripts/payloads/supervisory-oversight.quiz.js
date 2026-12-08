@@ -107,37 +107,6 @@ module.exports = {
     },
     {
       number: 4,
-      question: "How is the 'All Hands On' Directive defined in operational terms?",
-      hint: 'Consider the scale of involvement required across different agencies.',
-      options: [
-        {
-          text: 'A military protocol for the immediate suppression of all civilian movements.',
-          isCorrect: false,
-          rationale:
-            'The oversight prohibits aggressive coercion and focuses on supportive care.'
-        },
-        {
-          text: 'A voluntary program where individuals choose their level of participation in healing.',
-          isCorrect: false,
-          rationale:
-            'The directive is an operational requirement for the governing agencies to ensure no one is left without oversight.'
-        },
-        {
-          text: 'A mandate requiring every citizen to labor in the construction of new infrastructure.',
-          isCorrect: false,
-          rationale:
-            'The directive refers to agency involvement and coverage rather than forced civilian labor.'
-        },
-        {
-          text: 'The requirement for total, multi-agency involvement to ensure full territorial coverage.',
-          isCorrect: true,
-          rationale:
-            'This operational requirement ensures full territorial coverage and individualized care across all populations.'
-        }
-      ]
-    },
-    {
-      number: 5,
       question: 'What is the primary function of Healing Sanctuaries?',
       hint: 'Focus on the rehabilitative purpose of these continental facilities.',
       options: [
@@ -168,7 +137,7 @@ module.exports = {
       ]
     },
     {
-      number: 6,
+      number: 5,
       question: 'In what way do White Hats collaborate with cosmic forces?',
       hint: 'Consider their role in the logistics of the transition period.',
       options: [
@@ -199,7 +168,7 @@ module.exports = {
       ]
     },
     {
-      number: 7,
+      number: 6,
       question: "What characterizes 'compassionate control' within the supervisory framework?",
       hint: 'Think about the balance between authority and the well-being of the individual.',
       options: [
@@ -230,7 +199,7 @@ module.exports = {
       ]
     },
     {
-      number: 8,
+      number: 7,
       question: 'Which terrestrial entity serves as the primary operational backing for physical infrastructure?',
       hint: 'Identify the specific military branch mentioned as a collaborator with cosmic forces.',
       options: [
@@ -261,7 +230,7 @@ module.exports = {
       ]
     },
     {
-      number: 9,
+      number: 8,
       question: 'How does the system address low-vibrational behaviors like greed and envy?',
       hint: 'Reflect on how the oversight views negative personality traits.',
       options: [
@@ -292,7 +261,7 @@ module.exports = {
       ]
     },
     {
-      number: 10,
+      number: 9,
       question: 'What is prohibited regarding the treatment of populations under supervision?',
       hint: 'Think about the ethical boundaries that govern supervisor-resident interactions.',
       options: [
@@ -323,7 +292,7 @@ module.exports = {
       ]
     },
     {
-      number: 11,
+      number: 10,
       question: 'How is population distribution managed across the New Known Lands?',
       hint: 'Consider why individuals are moved to different geographical regions.',
       options: [
@@ -354,7 +323,7 @@ module.exports = {
       ]
     },
     {
-      number: 12,
+      number: 11,
       question: 'What mechanism ensures that destructive behaviors do not escalate into conflict?',
       hint: 'Look for the method used to handle negative energy before it becomes a problem.',
       options: [
@@ -385,7 +354,7 @@ module.exports = {
       ]
     },
     {
-      number: 13,
+      number: 12,
       question: 'How does Supervisory Oversight relate to the planetary energy grid?',
       hint: 'Consider the connection between individual healing and the state of the planet.',
       options: [
@@ -416,7 +385,7 @@ module.exports = {
       ]
     },
     {
-      number: 14,
+      number: 13,
       question: 'What replaces competition-driven systems under the new governance?',
       hint: 'Look for the value that takes the place of traditional economic or political rivalry.',
       options: [
@@ -447,7 +416,7 @@ module.exports = {
       ]
     },
     {
-      number: 15,
+      number: 14,
       question: 'What is the ultimate result of the Supervisory Oversight framework?',
       hint: 'Think about the final state humanity is expected to achieve.',
       options: [
@@ -478,7 +447,7 @@ module.exports = {
       ]
     },
     {
-      number: 16,
+      number: 15,
       question: 'Which specific groups provide the physical security and management of landmasses?',
       hint: 'Identify the groups working on the terrestrial plane to maintain order.',
       options: [
@@ -509,7 +478,7 @@ module.exports = {
       ]
     },
     {
-      number: 17,
+      number: 16,
       question:
         'True or False: Supervisory Oversight is a form of tyrannical rule intended to control the population.',
       hint: 'Evaluate the stated nature of this administrative system.',
@@ -529,7 +498,7 @@ module.exports = {
       ]
     },
     {
-      number: 18,
+      number: 17,
       question: 'What happens to individuals who remain on the physical plane while others ascend?',
       hint: 'Consider the commitment made to those who require further healing.',
       options: [
@@ -560,7 +529,7 @@ module.exports = {
       ]
     },
     {
-      number: 19,
+      number: 18,
       question: 'How do individuals release historical conditioning within the sanctuaries?',
       hint: 'Look for the method involving environmental frequencies.',
       options: [
@@ -591,7 +560,7 @@ module.exports = {
       ]
     },
     {
-      number: 20,
+      number: 19,
       question: 'What determines which continental sanctuary an individual is assigned to?',
       hint: "Think about how the 'sector allocation' is organized.",
       options: [
@@ -622,7 +591,7 @@ module.exports = {
       ]
     },
     {
-      number: 21,
+      number: 20,
       question: "What is the role of 'ET from the Second Realm' in this governance?",
       hint: 'Focus on the level of density and the lineages mentioned.',
       options: [
@@ -653,7 +622,7 @@ module.exports = {
       ]
     },
     {
-      number: 22,
+      number: 21,
       question:
         "True or False: Under Supervisory Oversight, individuals may be 'bossed around' or subjected to violence if they disrupt order.",
       hint: 'Recall the specific safety guarantees mentioned for supervised populations.',
@@ -673,7 +642,7 @@ module.exports = {
       ]
     },
     {
-      number: 23,
+      number: 22,
       question: 'How are volatile behaviors managed by the supervisory staff?',
       hint: 'Consider the demeanor and training of the staff.',
       options: [
@@ -704,7 +673,7 @@ module.exports = {
       ]
     },
     {
-      number: 24,
+      number: 23,
       question: 'What does the framework do with economic exploitation and political corruption?',
       hint: 'Think about the strategic implications for the future of society.',
       options: [
@@ -735,7 +704,7 @@ module.exports = {
       ]
     },
     {
-      number: 25,
+      number: 24,
       question: "What is the significance of the 'New Known Lands' in this context?",
       hint: 'Define the geographic scope of the supervisory jurisdiction.',
       options: [

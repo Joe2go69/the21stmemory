@@ -213,7 +213,7 @@ module.exports = {
             'This charging phase ensures the crystals have the necessary information to transmit during the three-flash sequence.'
         },
         {
-          text: 'The light serves to blind any remaining negative entities so they cannot interfere with the soul departure process.',
+          text: 'The light serves to blind any remaining negative entities so they cannot interfere with the sol departure process.',
           isCorrect: false,
           rationale:
             'The focus of the energetic sequence is memory restoration and realm transition rather than tactical blinding of entities.'
@@ -284,10 +284,10 @@ module.exports = {
           text: 'To shield the ascending entities from the high-intensity radiation emitted by the Sun during the solar flash.',
           isCorrect: false,
           rationale:
-            'The solar flash is a frequency-based trigger, and the seal is focused on soul containment rather than radiation shielding.'
+            'The solar flash is a frequency-based trigger, and the seal is focused on sol containment rather than radiation shielding.'
         },
         {
-          text: 'To prevent any souls from escaping the realm until the full restoration and ascension process is completed.',
+          text: 'To prevent any sols from escaping the realm until the full restoration and ascension process is completed.',
           isCorrect: true,
           rationale:
             'This seal ensures that the entire collective undergoes the memory upload and transition without premature departures.'
@@ -296,7 +296,7 @@ module.exports = {
     },
     {
       number: 10,
-      question: 'Which specific operator is identified as the lead for initiating the solar flash upon receiving the signal?',
+      question: 'Which forces are identified as the leads for initiating the solar flash upon receiving the signal?',
       hint: 'Identify the individual associated with solar activation rather than grid timing.',
       options: [
         {
@@ -306,10 +306,10 @@ module.exports = {
             'The activation is a response to a signal by high-level operators rather than a purely automated solar function.'
         },
         {
-          text: 'Kai is the Pleiadian lead who activates the Sun to emit the specific electromagnetic pulses for the flash.',
+          text: 'Pleiadian leads among the positive ET forces activate the Sun to emit the specific electromagnetic pulses for the flash.',
           isCorrect: true,
           rationale:
-            'Kai is the operator who triggers the solar interaction with the Aether to emit the electromagnetic pulses.'
+            'Pleiadian leads among the positive ET forces trigger the solar interaction with the Aether to emit the electromagnetic pulses.'
         },
         {
           text: 'The Galactic Ancestral Alliance collective acts as a unified mind to trigger the solar flash simultaneously.',
@@ -399,7 +399,7 @@ module.exports = {
             'The focus of the GAA post-flash is on healing and stabilization rather than the dismantling of the crystalline grid.'
         },
         {
-          text: 'They manage the transition of souls into the 4th and 5th Realms through the secondary portal networks.',
+          text: 'They manage the transition of sols into the 4th and 5th Realms through the secondary portal networks.',
           isCorrect: false,
           rationale:
             'The immediate transition is from the 3rd Realm to the 2nd Realm via the central portal.'
@@ -607,10 +607,10 @@ module.exports = {
       hint: 'Look for a combination involving the sun, the crystalline grid, and the new high-frequency atmosphere.',
       options: [
         {
-          text: 'It engages earth, air, fire/sun, and water/aether alongside crystalline technology to re-establish universal harmony.',
+          text: 'It engages earth, air, fire, water, and consciousness alongside crystalline technology to re-establish universal harmony.',
           isCorrect: true,
           rationale:
-            'The overall execution engages all Four Elements (earth, air, fire/sun, and water/aether) alongside crystalline technology to re-establish universal harmony and balance.'
+            'The overall execution engages all Five Elements (earth, air, fire, water, and consciousness) alongside crystalline technology to re-establish universal harmony and balance.'
         },
         {
           text: 'It requires the sacrifice of the four elemental densities to fuel the central portal for the transition to the 2nd Realm.',
@@ -622,7 +622,7 @@ module.exports = {
           text: 'It uses fire to cleanse the air, earth to ground the water, and wind to move the crystalline energy.',
           isCorrect: false,
           rationale:
-            'The four elements are engaged as earth, air, fire/sun, and water/aether alongside crystalline technology, not as a cleansing cycle of fire, earth, and wind.'
+            'The five elements are engaged as earth, air, fire, water, and consciousness alongside crystalline technology, not as a cleansing cycle of fire, earth, and wind.'
         },
         {
           text: 'It transmutes the physical elements of the 3rd Realm into their pure atomic forms through a high-energy vacuum.',
@@ -678,7 +678,7 @@ module.exports = {
           text: "He manages the energy levels of the New Aether to ensure the solar pulse does not damage the planet's crust.",
           isCorrect: false,
           rationale:
-            "The solar activation is handled by Kai, while Barron's expertise is focused on the crystalline grid surfacing."
+            "The solar activation is handled by the brother, while Barron's expertise is focused on the crystalline grid surfacing."
         },
         {
           text: "He oversees the Galactic Ancestral Alliance's communications with the human population during the glitch phase.",
@@ -734,7 +734,7 @@ module.exports = {
           text: 'Individuals who do not match the resonance of the flash will be permanently trapped in the pixelated state.',
           isCorrect: false,
           rationale:
-            'The seal ensures no soul escapes, and the healing sanctuaries are provided to help those who need stabilization.'
+            'The seal ensures no sol escapes, and the healing sanctuaries are provided to help those who need stabilization.'
         },
         {
           text: 'The original vessels restored by the flash cannot be modified or changed once the portal has closed.',

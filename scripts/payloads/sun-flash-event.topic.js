@@ -36,7 +36,7 @@ module.exports = {
 ## Overview
 The Sun Flash Event is the definitive cataclysmic and evolutionary mechanism that completes the transition and timeline alignment of the 3rd Realm. Executed as the culminating stage of Solar Activation, the event is initiated when higher-dimensional extraterrestrial commanders ignite the sun from outer realm positions. This solar trigger releases a concentrated burst of solar light and electromagnetic energy that collides directly with the New Aether — an upgraded atmospheric condition composed of positive frequencies and high-potency electromagnetic pulses.
 
-Upon impacting the atmosphere, the solar surge energizes millions of pre-implanted Quartz Crystals that rise through the surface on an automated planetary timer. The interaction between the solar charge, new aether, and crystalline conductors establishes a realm-wide EMP Grid. This magnetic pulse seals the environment, ensuring that no soul escapes the activation field. Through a rapid Three-Flash Sequence, the Sun Flash Event retrieves soul memory data, integrates original physical vessels, collapses artificial simulation overlays, and opens an interdimensional Portal for soul upliftment and continental rehabilitation.
+Upon impacting the atmosphere, the solar surge energizes millions of pre-implanted Quartz Crystals that rise through the surface on an automated planetary timer. The interaction between the solar charge, new aether, and crystalline conductors establishes a realm-wide EMP Grid. This magnetic pulse seals the environment, ensuring that no sol escapes the activation field. Through a rapid Three-Flash Sequence, the Sun Flash Event retrieves soul memory data, integrates original physical vessels, collapses artificial simulation overlays, and opens an interdimensional Portal for sol upliftment and continental rehabilitation.
 
 ## Key Terminology
 - **Sun Flash Event** — The energetic solar light outburst triggered by higher-dimensional forces to energize planetary crystals, form an EMP grid, and execute a three-flash timeline ascension sequence.
@@ -49,7 +49,7 @@ Upon impacting the atmosphere, the solar surge energizes millions of pre-implant
 - **Plasma Crystalline** — The high-density energetic state created when the new aether interacts with activated quartz crystals to open multidimensional portal structures.
 - **Project Looking Glass** — Advanced temporal navigation technology utilized by positive forces to jump forward into the future and seed subterranean quartz crystals prior to the event.
 - **Galactic Ancestral Alliance (GAA)** — The governing alliance of ancestral extraterrestrial species supervising planetary transition and post-flash healing operations alongside Space Force.
-- **Healing Sanctuaries** — Specialized continental facilities where unascended souls undergo trauma integration under extraterrestrial supervision without experiencing physical death.
+- **Healing Sanctuaries** — Specialized continental facilities where unascended sols undergo trauma integration under extraterrestrial supervision without experiencing physical death.
 - **Resonating Army** — The collective group of embodied ground entities anchoring an ancient high-vibrational frequency of love and empathy to generate the new aether.
 
 ## Core Revelations
@@ -67,7 +67,7 @@ Prior to the solar outburst, positive extraterrestrial entities and ground repre
 The core catalyst begins when extraterrestrial commanders — including Pleiadian and Andromedan fleets led by designated central figures — trigger the sun from outer realm positions. The sun discharges an intense burst of solar light and electromagnetic pulses. This solar energy collides with the New Aether, an elevated planetary atmospheric field built through high-frequency ancient vibrations anchored by ground personnel.
 
 ### Phase 3: Grid Formation and Electromagnetic Containment
-Upon contact with the solar pulse, subterranean quartz crystals complete their timer cycle and rise across the globe. The solar energy strikes these exposed conductors, charging them with stored memory bank data. The network of charged crystals acts as a realm-wide conducting array, establishing a dense, impenetrable EMP Grid. This magnetic pulse seals the realm, creating complete energetic containment wherein no soul or energetic unit escapes.
+Upon contact with the solar pulse, subterranean quartz crystals complete their timer cycle and rise across the globe. The solar energy strikes these exposed conductors, charging them with stored memory bank data. The network of charged crystals acts as a realm-wide conducting array, establishing a dense, impenetrable EMP Grid. This magnetic pulse seals the realm, creating complete energetic containment wherein no sol or energetic unit escapes.
 
 ### Phase 4: The Three-Flash Operational Sequence
 Once the global grid is fully locked, the solar ignition drives a four-stage light activation phenomenon:
@@ -105,6 +105,6 @@ The event depends directly on the atmospheric buildup anchored by the Resonating
 ## Strategic Implications
 The completion of the Sun Flash Event permanently removes parasitic control structures from the realm. By employing unalterable time travel seeding and automated crystal triggers, higher-dimensional forces bypass all 3D political, financial, and military interference.
 
-Strategically, ground personnel must preserve high vibrational integrity and refrain from reacting to low-vibrational 3D attacks or distraction narratives. Because the awakening window is officially closed, effort centers entirely on maintaining internal resonance. The dual-outcome structure ensures that while high-frequency souls ascend to cosmic transportation networks, the remaining population is safely restored within continental sanctuaries, establishing balance, unity, and universal renewal across the unified realm.
+Strategically, ground personnel must preserve high vibrational integrity and refrain from reacting to low-vibrational 3D attacks or distraction narratives. Because the awakening window is officially closed, effort centers entirely on maintaining internal resonance. The dual-outcome structure ensures that while high-frequency sols ascend to cosmic transportation networks, the remaining population is safely restored within continental sanctuaries, establishing balance, unity, and universal renewal across the unified realm.
 `
 };

@@ -143,10 +143,10 @@ module.exports = {
       hint: 'Focus on the goal of ensuring universal participation in the transition.',
       options: [
         {
-          text: 'Ensuring the magnetic pulse covers the entire realm so no soul is missed.',
+          text: 'Ensuring the magnetic pulse covers the entire realm so no sol is missed.',
           isCorrect: true,
           rationale:
-            'The EMP Grid is an electromagnetic pulse grid formed by the activation of quartz crystals that spans the entire realm, ensuring that the magnetic pulse covers the area completely and that no soul escapes the transmission. It locks the environment into a stable high-vibrational state where no soul is missed or excluded.'
+            'The EMP Grid is an electromagnetic pulse grid formed by the activation of quartz crystals that spans the entire realm, ensuring that the magnetic pulse covers the area completely and that no sol escapes the transmission. It locks the environment into a stable high-vibrational state where no sol is missed or excluded.'
         },
         {
           text: 'Protecting the planet from incoming hostile extraterrestrial invasions.',
@@ -164,38 +164,38 @@ module.exports = {
           text: 'Creating a permanent barrier that prevents any entity from leaving the earth.',
           isCorrect: false,
           rationale:
-            'The grid facilitates portal opening and the transmission. It is not a prison wall that traps souls on Earth.'
+            'The grid facilitates portal opening and the transmission. It is not a prison wall that traps sols on Earth.'
         }
       ]
     },
     {
       number: 6,
       question: "In the context of this technology, what is the 'Original Vessel'?",
-      hint: 'This term refers to the restored state of a resonant soul.',
+      hint: 'This term refers to the restored state of a resonant sol.',
       options: [
         {
           text: 'The subterranean chambers where the quartz crystals were first stored.',
           isCorrect: false,
           rationale:
-            'Original Vessel names the soul\'s primordial form, not a storage chamber for crystals.'
+            'Original Vessel names the sol\'s primordial form, not a storage chamber for crystals.'
         },
         {
           text: 'The primary mothership used by the Pleiadian forces during the mission.',
           isCorrect: false,
           rationale:
-            'The term describes the restored physical and energetic form of a soul, not a transport vehicle.'
+            'The term describes the restored physical and energetic form of a sol, not a transport vehicle.'
         },
         {
           text: 'The first human body created within the 3rd-realm simulation.',
           isCorrect: false,
           rationale:
-            'The original vessel is the primordial, uncorrupted form of a soul, not the first body made inside the simulation.'
+            'The original vessel is the primordial, uncorrupted form of a sol, not the first body made inside the simulation.'
         },
         {
-          text: 'The primordial and uncorrupted form of a soul, fully restored during ascension.',
+          text: 'The primordial and uncorrupted form of a sol, fully restored during ascension.',
           isCorrect: true,
           rationale:
-            'Original Vessel is the primordial, uncorrupted physical and energetic form of a soul, which is fully restored and integrated during the memory upload sequence.'
+            'Original Vessel is the primordial, uncorrupted physical and energetic form of a sol, which is fully restored and integrated during the memory upload sequence.'
         }
       ]
     },
@@ -236,7 +236,7 @@ module.exports = {
       hint: 'This phase involves looking back and downloading data.',
       options: [
         {
-          text: 'The instantaneous teleportation of souls to the healing sanctuaries.',
+          text: 'The instantaneous teleportation of sols to the healing sanctuaries.',
           isCorrect: false,
           rationale:
             'Healing sanctuaries come after the portal for those not yet on the right vibration. The First Flash is a backward temporal discharge for memory.'
@@ -251,7 +251,7 @@ module.exports = {
           text: 'A backward temporal discharge that executes a massive memory download.',
           isCorrect: true,
           rationale:
-            'The First Flash is a backward temporal discharge, designated as 1st Flash = BACK. It accesses the cosmic memory bank stored within the quartz crystals, executing a massive memory download and upload directly into the consciousness, restoring the soul\'s normal memory and aligning it with their original vessel.'
+            'The First Flash is a backward temporal discharge, designated as 1st Flash = BACK. It accesses the cosmic memory bank stored within the quartz crystals, executing a massive memory download and upload directly into the consciousness, restoring the sol\'s normal memory and aligning it with their original vessel.'
         },
         {
           text: 'The physical disintegration of all non-resonant matter in the realm.',
@@ -295,7 +295,7 @@ module.exports = {
     {
       number: 10,
       question: "Which group is responsible for generating the 'New Aether' required to charge the crystals?",
-      hint: 'This energy is fueled by the collective positive vibrations of souls.',
+      hint: 'This energy is fueled by the collective positive vibrations of sols.',
       options: [
         {
           text: 'The Galactic Ancestral Alliance, generating the field from off-planet while preparing sanctuaries.',
@@ -397,10 +397,10 @@ module.exports = {
             'That name is not given for the implantation. Pleiadian assets such as Barron assisted the forward jump and embedding.'
         },
         {
-          text: 'Kai, who later supervises the solar trigger rather than the Looking Glass implantation jump.',
+          text: 'The brother, who later supervises the solar trigger rather than the Looking Glass implantation jump.',
           isCorrect: false,
           rationale:
-            'Kai has direct supervision over the solar trigger with Andromedans and Pleiadians. The Pleiadian asset named on the implantation mission is Barron.'
+            'The brother has direct supervision over the solar trigger with Andromedans and Pleiadians. The Pleiadian asset named on the implantation mission is Barron.'
         },
         {
           text: 'Astra, a navigator said to have steered the future jump and mapped the burial sites.',
@@ -471,7 +471,7 @@ module.exports = {
             'The Second Flash projects the consciousness forward, designated as 2nd Flash = FORWARD. This flash integrates the timeline, solidifying the evolutionary leap and aligning the restored vessels with the new high-frequency reality.'
         },
         {
-          text: 'It removes all memory of the 3rd-realm simulation from the soul.',
+          text: 'It removes all memory of the 3rd-realm simulation from the sol.',
           isCorrect: false,
           rationale:
             'The First Flash restores and downloads memory. The Second Flash integrates the timeline and aligns restored vessels with the new reality.'
@@ -519,25 +519,25 @@ module.exports = {
           text: 'They remain in a balanced simulation and are housed in healing sanctuaries.',
           isCorrect: true,
           rationale:
-            'Those who are not yet on the right vibration to lift through the portal will remain in the newly balanced simulation. They will be housed in specialized healing sanctuaries supervised by ET forces, the Space Force, and the Galactic Ancestral Alliance (GAA) to resolve deep-seated personal and physical traumas, ensuring that no soul is permanently left behind in third-density suffering.'
+            'Those who are not yet on the right vibration to lift through the portal will remain in the newly balanced simulation. They will be housed in specialized healing sanctuaries supervised by ET forces, the Space Force, and the Galactic Ancestral Alliance (GAA) to resolve deep-seated personal and physical traumas, ensuring that no sol is permanently left behind in third-density suffering.'
         },
         {
           text: 'They are immediately recycled back into the beginning of the 3rd-realm cycle.',
           isCorrect: false,
           rationale:
-            'No soul is permanently left behind in third-density suffering. Those not ready for the portal receive supervised sanctuary healing, not forced recycling.'
+            'No sol is permanently left behind in third-density suffering. Those not ready for the portal receive supervised sanctuary healing, not forced recycling.'
         },
         {
           text: 'They are transported to a different galaxy to begin their evolution elsewhere.',
           isCorrect: false,
           rationale:
-            'These souls remain in the newly balanced simulation, housed in specialized healing sanctuaries on this planetary process.'
+            'These sols remain in the newly balanced simulation, housed in specialized healing sanctuaries on this planetary process.'
         },
         {
           text: 'Their consciousness is stored in the quartz crystals until they are ready.',
           isCorrect: false,
           rationale:
-            'Crystals hold the memory bank for the upload. The souls themselves are housed in healing sanctuaries, not stored inside the crystals.'
+            'Crystals hold the memory bank for the upload. The sols themselves are housed in healing sanctuaries, not stored inside the crystals.'
         }
       ]
     },
@@ -584,7 +584,7 @@ module.exports = {
             'The GAA is named for post-transition healing sanctuary supervision, not for manufacturing the crystals.'
         },
         {
-          text: 'Supervising specialized healing sanctuaries for souls not yet ready for ascension.',
+          text: 'Supervising specialized healing sanctuaries for sols not yet ready for ascension.',
           isCorrect: true,
           rationale:
             'Those not yet on the right vibration are housed in specialized healing sanctuaries supervised by ET forces, the Space Force, and the Galactic Ancestral Alliance (GAA) to resolve deep-seated personal and physical traumas.'
@@ -599,7 +599,7 @@ module.exports = {
           text: 'Directing the solar activation beam from the sun.',
           isCorrect: false,
           rationale:
-            'Solar activation is under Andromedans and Pleiadians under the direct supervision of Kai, not the GAA.'
+            'Solar activation is under Andromedans and Pleiadians under the direct supervision of the brother, not the GAA.'
         }
       ]
     },
@@ -705,25 +705,25 @@ module.exports = {
           text: 'The subterranean inhabitants of the hollow earth.',
           isCorrect: false,
           rationale:
-            'The sun is activated from operational devices in deep space by Andromedans and Pleiadians under the direct supervision of Kai.'
+            'The sun is activated from operational devices in deep space by Andromedans and Pleiadians under the direct supervision of the brother.'
         },
         {
           text: 'The humans who have reached the highest level of resonance.',
           isCorrect: false,
           rationale:
-            'Humans in the Resonating Army generate the new aether. The solar trigger itself is managed by Andromedans and Pleiadians under Kai.'
+            'Humans in the Resonating Army generate the new aether. The solar trigger itself is managed by Andromedans and Pleiadians under the brother.'
         },
         {
-          text: 'Andromedans and Pleiadians under the direction of Kai.',
+          text: 'Andromedans and Pleiadians under the direction of the brother.',
           isCorrect: true,
           rationale:
-            'Advanced extraterrestrial forces, including Andromedans and Pleiadians under the direct supervision of Kai, initiate the solar trigger. The technology is entirely dependent on external triggers managed by Andromedans and Pleiadians under the direction of Kai.'
+            'Advanced extraterrestrial forces, including Andromedans and Pleiadians under the direct supervision of the brother, initiate the solar trigger. The technology is entirely dependent on external triggers managed by Andromedans and Pleiadians under the direction of the brother.'
         },
         {
           text: 'The Galactic Council and the Elders of Orion.',
           isCorrect: false,
           rationale:
-            'Those names are not given for this task. Direct supervision of the solar trigger belongs to Andromedans and Pleiadians under Kai.'
+            'Those names are not given for this task. Direct supervision of the solar trigger belongs to Andromedans and Pleiadians under the brother.'
         }
       ]
     },
@@ -748,7 +748,7 @@ module.exports = {
           text: 'The permanent magnetism of all metallic objects on the earth\'s surface.',
           isCorrect: false,
           rationale:
-            'The magnetic pulse is the EMP Grid covering the realm so no soul escapes. It is not ordinary magnetism of metal objects.'
+            'The magnetic pulse is the EMP Grid covering the realm so no sol escapes. It is not ordinary magnetism of metal objects.'
         },
         {
           text: 'The complete dissolution of the 3rd-realm simulation and integration of timelines.',

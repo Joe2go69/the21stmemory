@@ -24,7 +24,7 @@ module.exports = {
   report: `# DNA Strand
 
 ## Overview
-There is a DNA strand embedded in everyone who will lift. When the portal activates, everyone down here who has had that DNA strand embedded in them — all those who are resonated, all those on the right vibration, all around the world — is lifted out of here, to the transportation waiting above. The strand is named in a single breath with resonance and the right vibration, because in the telling they are one state of readiness described three ways. The strand is a marker, not a mechanism.
+There is a DNA strand embedded in everyone who will lift. When the portal activates, everyone down here who has had that DNA strand embedded in them — all those who are resonated, all those on the right vibration, all around the world — is lifted out of here, to the transportation waiting above. The strand is named in a single breath with resonance and the right vibration, because they are one state of readiness described three ways. The strand is a marker, not a mechanism.
 
 ## Key Terminology
 - **DNA Strand** — The strand embedded in those who will lift. Its presence, resonance, and the right vibration are named together as the one qualification for the lift.

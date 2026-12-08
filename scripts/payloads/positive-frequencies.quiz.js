@@ -220,7 +220,7 @@ module.exports = {
     },
     {
       number: 20,
-      question: 'What does the word from Kai land in, when it comes?',
+      question: 'What does the brother\'s word land in, when it comes?',
       hint: 'Think about whether the realm is quiet or already on the note.',
       options: [
         { text: 'A silent realm with the vibration gone out of it before the word arrives.', isCorrect: false, rationale: 'The word does not land in a silent realm.' },

@@ -81,9 +81,9 @@ module.exports = {
           rationale: 'Convergence eliminates fragmentation and anomalies to establish one unified baseline reality.'
         },
         {
-          text: 'The separation of the soul from the physical vessel for portal entry.',
+          text: 'The separation of the sol from the physical vessel for portal entry.',
           isCorrect: false,
-          rationale: 'Timeline convergence actually integrates the soul and vessel rather than separating them.'
+          rationale: 'Timeline convergence actually integrates the sol and vessel rather than separating them.'
         },
         {
           text: 'The expansion of the temporal loop to include more historical data.',
@@ -233,7 +233,7 @@ module.exports = {
       hint: "Recall the vector designated as '1st Flash = Back'.",
       options: [
         {
-          text: 'To open the dimensional gateway for immediate soul departure.',
+          text: 'To open the dimensional gateway for immediate sol departure.',
           isCorrect: false,
           rationale: 'Gateway opening is the specific function of the Third Flash, the final pulse.'
         },
@@ -287,9 +287,9 @@ module.exports = {
       hint: 'Identify the final step that allows for transportation to occur.',
       options: [
         {
-          text: 'It establishes the dimensional gateway for soul ascension.',
+          text: 'It establishes the dimensional gateway for sol ascension.',
           isCorrect: true,
-          rationale: 'The Third Flash is the portal-opening pulse that enables resonated souls to enter transport craft.'
+          rationale: 'The Third Flash is the portal-opening pulse that enables resonated sols to enter transport craft.'
         },
         {
           text: 'It recalibrates the quartz crystals for a new temporal loop.',
@@ -310,13 +310,13 @@ module.exports = {
     },
     {
       number: 12,
-      question: "What happens to souls who do not resonate with the Third Flash's frequency?",
+      question: "What happens to sols who do not resonate with the Third Flash's frequency?",
       hint: 'Focus on the inclusive nature of the transition for those needing more healing.',
       options: [
         {
           text: 'They are permanently removed from the planetary timeline.',
           isCorrect: false,
-          rationale: 'The framework ensures no soul is abandoned or permanently harmed during the transition.'
+          rationale: 'The framework ensures no sol is abandoned or permanently harmed during the transition.'
         },
         {
           text: 'They are immediately returned to the previous 3D simulation.',
@@ -326,12 +326,12 @@ module.exports = {
         {
           text: 'They are placed in a state of suspended animation indefinitely.',
           isCorrect: false,
-          rationale: 'These souls participate in active recovery systems managed by the GAA and Space Force.'
+          rationale: 'These sols participate in active recovery systems managed by the GAA and Space Force.'
         },
         {
           text: 'They remain on the restored earth for structured healing.',
           isCorrect: true,
-          rationale: 'Non-resonating souls undergo trauma processing in specialized continental sanctuaries.'
+          rationale: 'Non-resonating sols undergo trauma processing in specialized continental sanctuaries.'
         }
       ]
     },
@@ -341,14 +341,14 @@ module.exports = {
       hint: "Look for the description regarding the completeness of the grid's reach.",
       options: [
         {
-          text: 'A total realm shield from which no soul can escape.',
+          text: 'A total realm shield from which no sol can escape.',
           isCorrect: true,
           rationale: 'The EMP grid ensures every individual undergoes the mandatory memory and vessel restoration.'
         },
         {
           text: 'A localized shield protecting only the high-vibrational soul groups.',
           isCorrect: false,
-          rationale: 'The grid is a global mechanism that ensures total realm coverage for all souls.'
+          rationale: 'The grid is a global mechanism that ensures total realm coverage for all sols.'
         },
         {
           text: 'A temporary field that fluctuates based on solar wind patterns.',
@@ -503,7 +503,7 @@ module.exports = {
       hint: 'Connect the functions of the first and second flashes into a single process.',
       options: [
         {
-          text: 'A method for souls to travel back and forth between realms at will.',
+          text: 'A method for sols to travel back and forth between realms at will.',
           isCorrect: false,
           rationale: 'The loop refers to the temporal restoration of memory within the transition sequence.'
         },
@@ -532,7 +532,7 @@ module.exports = {
         {
           text: 'Earth Space Force and second-realm extraterrestrials.',
           isCorrect: true,
-          rationale: 'This coalition provides structured guidance and support for souls processing trauma.'
+          rationale: 'This coalition provides structured guidance and support for sols processing trauma.'
         },
         {
           text: 'Automated crystalline systems without living supervision.',
@@ -675,7 +675,7 @@ module.exports = {
           rationale: 'The solar burst signals the flash sequence; the healing phase begins after the flashes are complete.'
         },
         {
-          text: 'It destroys the transport craft of the non-resonated souls.',
+          text: 'It destroys the transport craft of the non-resonated sols.',
           isCorrect: false,
           rationale: 'The solar burst is a positive catalyst for transition, not a destructive force for craft.'
         },

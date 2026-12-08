@@ -6,7 +6,7 @@ module.exports = {
   seoDescription: 'Interactive Living Truth Quiz on Healing and Ascension: frequency, stained sols, cloaked sanctuaries, and the road with two entrances.',
   reflection: {
     title: 'Reflection',
-    body: 'The split is a sorting by resonance, and each path fits the soul on it. The resonating go home. Everyone else is met with rest and care until ready. What is taken in now is trauma that does not have to be healed then.'
+    body: 'The split is a sorting by resonance, and each path fits the sol on it. The resonating go home. Everyone else is met with rest and care until ready. What is taken in now is trauma that does not have to be healed then.'
   },
   questions: [
     {
@@ -32,19 +32,19 @@ module.exports = {
         {
           text: 'Resonating sols lift away while sols who are not resonating cease to exist.',
           isCorrect: false,
-          rationale: 'No one dies, and no human soul is abandoned when the resonating leave on the homecoming path.'
+          rationale: 'No one dies, and no human sol is abandoned when the resonating leave on the homecoming path.'
         }
       ]
     },
     {
       number: 2,
-      question: 'What mechanism determines whether a soul enters the homecoming path or the healing path?',
-      hint: 'Think about what a soul has chosen to resonate with, and where that leads.',
+      question: 'What mechanism determines whether a sol enters the homecoming path or the healing path?',
+      hint: 'Think about what a sol has chosen to resonate with, and where that leads.',
       options: [
         {
-          text: 'The frequency a soul has built from what it has chosen to resonate with.',
+          text: 'The frequency a sol has built from what it has chosen to resonate with.',
           isCorrect: true,
-          rationale: 'The split is by frequency, and frequency follows choice, because frequency is the accumulated result of what a soul has chosen to resonate with.'
+          rationale: 'The split is by frequency, and frequency follows choice, because frequency is the accumulated result of what a sol has chosen to resonate with.'
         },
         {
           text: 'An automated sorting protocol run by the overlay once the flashes finish their work in seconds.',
@@ -92,28 +92,28 @@ module.exports = {
     },
     {
       number: 4,
-      question: 'What defines the state of a stained soul during the split?',
-      hint: 'Separate an inflicted condition from a closing judgment on the soul.',
+      question: 'What defines the state of a stained sol during the split?',
+      hint: 'Separate an inflicted condition from a closing judgment on the sol.',
       options: [
         {
           text: 'A condition of being caught and inverted by parasites, rather than a verdict.',
           isCorrect: true,
-          rationale: 'Stained sols are human souls caught and inverted by the parasites, and stained is a condition, not a verdict.'
+          rationale: 'Stained sols are human sols caught and inverted by the parasites, and stained is a condition, not a verdict.'
         },
         {
           text: 'An inborn flaw in human sparks that still bars them from the higher paths after the sanctuaries finish.',
           isCorrect: false,
-          rationale: 'The ones who came are true human souls and sparks, caught and inverted, and the healing path exists for them.'
+          rationale: 'The ones who came are true human sols and sparks, caught and inverted, and the healing path exists for them.'
         },
         {
-          text: 'A closing verdict that bars the soul from the higher paths.',
+          text: 'A closing verdict that bars the sol from the higher paths.',
           isCorrect: false,
           rationale: 'Stained is a condition, not a verdict, and the healing path leads to the same higher paths later.'
         },
         {
-          text: 'A refusal of every sanctuary, made by souls who already knew the overlay and rejected care.',
+          text: 'A refusal of every sanctuary, made by sols who already knew the overlay and rejected care.',
           isCorrect: false,
-          rationale: 'Stained describes souls caught and inverted by parasites, including people who researched nothing and laughed instead.'
+          rationale: 'Stained describes sols caught and inverted by parasites, including people who researched nothing and laughed instead.'
         }
       ]
     },
@@ -123,7 +123,7 @@ module.exports = {
       hint: 'Think about what functions as the medicine before any lift.',
       options: [
         {
-          text: 'Souls witness what was done to them and what the realm actually is, and that seeing is the medicine that lets the lift follow.',
+          text: 'Sols witness what was done to them and what the realm actually is, and that seeing is the medicine that lets the lift follow.',
           isCorrect: true,
           rationale: 'The broken have to see what was done to them, and the truth witnessed directly is the medicine, after which the lift can follow.'
         },
@@ -133,12 +133,12 @@ module.exports = {
           rationale: 'Healing is not punishment, and no one is harmed, executed, bossed around, or coerced.'
         },
         {
-          text: 'External fields do the seeing for the soul and reverse the inversion while awareness stays shut.',
+          text: 'External fields do the seeing for the sol and reverse the inversion while awareness stays shut.',
           isCorrect: false,
-          rationale: 'The cure is seeing what was done, not a field that restores the soul while awareness stays shut.'
+          rationale: 'The cure is seeing what was done, not a field that restores the sol while awareness stays shut.'
         },
         {
-          text: 'Overlay memories are cleared so the soul can rest without meeting what was done.',
+          text: 'Overlay memories are cleared so the sol can rest without meeting what was done.',
           isCorrect: false,
           rationale: 'The medicine is the truth witnessed directly, what was done and what the realm actually is.'
         }
@@ -228,7 +228,7 @@ module.exports = {
     {
       number: 9,
       question: 'What happens to non-player characters when the event fracture occurs?',
-      hint: 'Separate overlay constructs from the human souls counted on both paths.',
+      hint: 'Separate overlay constructs from the human sols counted on both paths.',
       options: [
         {
           text: 'They pixelate with the overlay they were part of and take no place on either path.',
@@ -243,18 +243,18 @@ module.exports = {
         {
           text: 'They receive a later choice between homecoming and a healing realm.',
           isCorrect: false,
-          rationale: 'Choice and frequency belong to souls, and non-player characters were part of the overlay rather than either path.'
+          rationale: 'Choice and frequency belong to sols, and non-player characters were part of the overlay rather than either path.'
         },
         {
           text: 'They are placed in domes so a human spark can be grown where none was present.',
           isCorrect: false,
-          rationale: 'What remains on both paths is human souls, and non-player characters pixelate with the overlay.'
+          rationale: 'What remains on both paths is human sols, and non-player characters pixelate with the overlay.'
         }
       ]
     },
     {
       number: 10,
-      question: 'What primary operational instruction is given to ground workers assisting broken souls during the split?',
+      question: 'What primary operational instruction is given to ground workers assisting broken sols during the split?',
       hint: 'Think about the posture asked of people standing with the broken at that moment.',
       options: [
         {
@@ -281,7 +281,7 @@ module.exports = {
     },
     {
       number: 11,
-      question: 'Why do resonating souls experience near-instantaneous healing compared to stained souls?',
+      question: 'Why do resonating sols experience near-instantaneous healing compared to stained sols?',
       hint: 'Compare preparation taken in before the event with a seeing that arrives afterward.',
       options: [
         {
@@ -308,28 +308,28 @@ module.exports = {
     },
     {
       number: 12,
-      question: 'Why does no soul end up on the wrong path after the event?',
+      question: 'Why does no sol end up on the wrong path after the event?',
       hint: 'Think about where frequency settles, rather than a judge or a monitor assigning seats.',
       options: [
         {
-          text: 'Frequency guides each soul to the place where that frequency is most content.',
+          text: 'Frequency guides each sol to the place where that frequency is most content.',
           isCorrect: true,
-          rationale: 'Frequency guides each soul to where it is most content, which means nobody ends up on the wrong path.'
+          rationale: 'Frequency guides each sol to where it is most content, which means nobody ends up on the wrong path.'
         },
         {
           text: 'An external judge reads the life record and assigns the path that matches a formal verdict.',
           isCorrect: false,
-          rationale: 'Nobody is sorted by an external judge, because frequency itself carries each soul to where it is most content.'
+          rationale: 'Nobody is sorted by an external judge, because frequency itself carries each sol to where it is most content.'
         },
         {
-          text: 'Extraterrestrial monitors place each soul by hand.',
+          text: 'Extraterrestrial monitors place each sol by hand.',
           isCorrect: false,
           rationale: 'Monitors watch the stained who remain, while the path is the place where frequency is most content.'
         },
         {
           text: 'The two paths are the same stay under different names, so the landing place does not matter.',
           isCorrect: false,
-          rationale: 'One path is a reunion out of the Known Lands and the other is guided care, and each path fits the soul on it.'
+          rationale: 'One path is a reunion out of the Known Lands and the other is guided care, and each path fits the sol on it.'
         }
       ]
     },
@@ -383,13 +383,13 @@ module.exports = {
         {
           text: 'It keeps stained sols from carrying inversion onto the homecoming path like a contagion.',
           isCorrect: false,
-          rationale: 'Each path fits the soul on it, and the separation is how rescue reaches people who cannot yet rescue themselves.'
+          rationale: 'Each path fits the sol on it, and the separation is how rescue reaches people who cannot yet rescue themselves.'
         }
       ]
     },
     {
       number: 15,
-      question: 'How does trauma differ for stained souls compared with resonating souls?',
+      question: 'How does trauma differ for stained sols compared with resonating sols?',
       hint: 'Contrast a seeing prepared in advance with a seeing that arrives after the event.',
       options: [
         {
@@ -443,7 +443,7 @@ module.exports = {
     },
     {
       number: 17,
-      question: 'In the sequence of restoration for a stained soul, what follows the seeing of the truth?',
+      question: 'In the sequence of restoration for a stained sol, what follows the seeing of the truth?',
       hint: 'Follow the cure past the seeing, to the relocation named in plain words.',
       options: [
         {
@@ -452,9 +452,9 @@ module.exports = {
           rationale: 'See it, heal, and then zap to Kansas: once the truth is seen, the lift can follow.'
         },
         {
-          text: 'Assignment to a lasting non-soul post somewhere inside the Great Dome, with no further path offered.',
+          text: 'Assignment to a lasting non-sol post somewhere inside the Great Dome, with no further path offered.',
           isCorrect: false,
-          rationale: 'Human souls step into the higher paths when ready, either joining the lifted later or continuing elsewhere in the Great Dome.'
+          rationale: 'Human sols step into the higher paths when ready, either joining the lifted later or continuing elsewhere in the Great Dome.'
         },
         {
           text: 'A quarantine term in the inner-earth domes once the cure is done.',
@@ -484,9 +484,9 @@ module.exports = {
           rationale: 'The fear loses its leverage because the unprepared receive rest and care, not because parasites are recruited as staff.'
         },
         {
-          text: 'Death is removed both for human souls and for the non-player characters of the overlay.',
+          text: 'Death is removed both for human sols and for the non-player characters of the overlay.',
           isCorrect: false,
-          rationale: 'No one dies among human souls, while non-player characters pixelate with the overlay and are no part of either path.'
+          rationale: 'No one dies among human sols, while non-player characters pixelate with the overlay and are no part of either path.'
         },
         {
           text: 'The overlay is rebuilt in its old form after a short period of healing.',
@@ -511,7 +511,7 @@ module.exports = {
           rationale: 'Giants supervise the domes they created, while study beforehand turns later seeing into recognition.'
         },
         {
-          text: 'Prior study lets a soul step around the flashes.',
+          text: 'Prior study lets a sol step around the flashes.',
           isCorrect: false,
           rationale: 'The flashes do their work in seconds for the realm, while prior attention changes the trauma of the seeing.'
         },
@@ -524,28 +524,28 @@ module.exports = {
     },
     {
       number: 20,
-      question: 'What structural fact means no true human soul is lost during the event?',
-      hint: 'Look at who remains on the two paths, and what is promised about each human soul.',
+      question: 'What structural fact means no true human sol is lost during the event?',
+      hint: 'Look at who remains on the two paths, and what is promised about each human sol.',
       options: [
         {
-          text: 'Human souls remain accounted for on both paths and are guided into care when they are not yet resonating.',
+          text: 'Human sols remain accounted for on both paths and are guided into care when they are not yet resonating.',
           isCorrect: true,
-          rationale: 'No human soul is abandoned, and on both paths the human souls are accounted for, every one of them accounted for.'
+          rationale: 'No human sol is abandoned, and on both paths the human sols are accounted for, every one of them accounted for.'
         },
         {
           text: 'Non-player characters stay behind to cushion stained sols while the overlay they were part of comes apart.',
           isCorrect: false,
-          rationale: 'Non-player characters pixelate with the overlay, while human souls are the ones accounted for on both paths.'
+          rationale: 'Non-player characters pixelate with the overlay, while human sols are the ones accounted for on both paths.'
         },
         {
           text: 'Parasites later undo the inversion and hand the sparks back.',
           isCorrect: false,
-          rationale: 'Parasites are what caught and inverted the souls, while guidance and care are what meet those not yet resonating.'
+          rationale: 'Parasites are what caught and inverted the sols, while guidance and care are what meet those not yet resonating.'
         },
         {
           text: 'Governments, police, and military shield whoever remains inside the Known Lands.',
           isCorrect: false,
-          rationale: 'There is no interference from governments, police, or military, and human souls are guided rather than left to those institutions.'
+          rationale: 'There is no interference from governments, police, or military, and human sols are guided rather than left to those institutions.'
         }
       ]
     },
@@ -595,18 +595,18 @@ module.exports = {
     },
     {
       number: 23,
-      question: 'True or False: A soul may leave a healing sanctuary when supervising families score the restoration high enough to exit.',
+      question: 'True or False: A sol may leave a healing sanctuary when supervising families score the restoration high enough to exit.',
       hint: 'Ask who can tell that a stay in the sanctuary has reached its door.',
       options: [
         {
           text: 'True',
           isCorrect: false,
-          rationale: 'Supervising families give care, but the soul itself knows when it is ready, and nobody is kept in.'
+          rationale: 'Supervising families give care, but the sol itself knows when it is ready, and nobody is kept in.'
         },
         {
           text: 'False',
           isCorrect: true,
-          rationale: 'Healing ends in a door, not a discharge, and the soul itself knows when it is ready to step into the higher paths.'
+          rationale: 'Healing ends in a door, not a discharge, and the sol itself knows when it is ready to step into the higher paths.'
         }
       ]
     },
@@ -630,7 +630,7 @@ module.exports = {
     {
       number: 25,
       question: 'True or False: Healing sanctuaries discharge groups on a fixed schedule once the resonating army has reached the original worlds.',
-      hint: 'Check whether time in a sanctuary is a deadline or a pace the soul sets.',
+      hint: 'Check whether time in a sanctuary is a deadline or a pace the sol sets.',
       options: [
         {
           text: 'True',

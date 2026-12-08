@@ -3,12 +3,12 @@ module.exports = {
   id: 'healing-sanctuaries',
   title: 'Healing Sanctuaries',
   description:
-    'Test your understanding of Healing Sanctuaries — continental post-flash restoration, 2nd-realm supervision, and the path that leaves no soul behind.',
+    'Test your understanding of Healing Sanctuaries — continental post-flash restoration, 2nd-realm supervision, and the path that leaves no sol behind.',
   seoDescription:
     'Interactive Living Truth Quiz on Healing Sanctuaries: 3rd Flash portal lift, G.A.A. and Space Force oversight, quartz-grid aether, and zero-fatality trauma restoration.',
   reflection: {
     title: 'Reflection',
-    body: 'Healing Sanctuaries hold every remaining soul after the 3rd Flash until frequency, memory, and vessel are restored. No one is abandoned, harmed, or left in third-density collapse — the work ends in unity and homecoming.'
+    body: 'Healing Sanctuaries hold every remaining sol after the 3rd Flash until frequency, memory, and vessel are restored. No one is abandoned, harmed, or left in third-density collapse — the work ends in unity and homecoming.'
   },
   questions: [
     {
@@ -84,13 +84,13 @@ module.exports = {
           text: 'They are immediately transported through the portal into transportation vessels.',
           isCorrect: true,
           rationale:
-            'Souls resonating at the right vibration are lifted through the portal into transportation vessels during the 3rd Flash.'
+            'Sols resonating at the right vibration are lifted through the portal into transportation vessels during the 3rd Flash.'
         },
         {
           text: 'They transition into a state of pure light energy without the need for a vessel.',
           isCorrect: false,
           rationale:
-            'Frequency-aligned souls are transported into vessels during the portal opening, not dissolved into bodiless light.'
+            'Frequency-aligned sols are transported into vessels during the portal opening, not dissolved into bodiless light.'
         },
         {
           text: 'They remain grounded in the physical realm to lead the new continental sanctuaries.',
@@ -175,7 +175,7 @@ module.exports = {
       hint: 'Think about the effect of the quartz crystal grid on the air and energy around us.',
       options: [
         {
-          text: 'A realm characterized by lower-vibrational frequencies meant to challenge the souls.',
+          text: 'A realm characterized by lower-vibrational frequencies meant to challenge the sols.',
           isCorrect: false,
           rationale:
             'The realm shifts to elevated frequencies to support healing, not to provide further low-vibrational challenges.'
@@ -233,37 +233,6 @@ module.exports = {
     },
     {
       number: 8,
-      question: "What is the 'All Hands On' protocol within the sanctuary framework?",
-      hint: 'Consider the level of attention given to those in the restoration phase.',
-      options: [
-        {
-          text: 'A fully-resourced operational strategy providing personalized trauma assistance.',
-          isCorrect: true,
-          rationale:
-            'All Hands On is the comprehensive, fully-resourced operational protocol that provides personalized trauma assistance and guidance across all continents.'
-        },
-        {
-          text: 'A requirement for participants to collaborate on solving global environmental issues.',
-          isCorrect: false,
-          rationale:
-            'The protocol focuses on individual restoration and character alignment rather than external global problem-solving.'
-        },
-        {
-          text: 'A mandate for all remaining humans to perform physical labor to rebuild the grid.',
-          isCorrect: false,
-          rationale:
-            'The focus of the protocol is on healing and support rather than manual labor or reconstruction.'
-        },
-        {
-          text: 'An emergency signal sent to the higher realms requesting additional evacuation ships.',
-          isCorrect: false,
-          rationale:
-            'The phrase refers to the comprehensive support structure within the sanctuaries themselves.'
-        }
-      ]
-    },
-    {
-      number: 9,
       question: 'How does the upgraded aether interact with the human body in the sanctuaries?',
       hint: 'Focus on the specific organ mentioned in relation to aetheric interaction.',
       options: [
@@ -294,7 +263,7 @@ module.exports = {
       ]
     },
     {
-      number: 10,
+      number: 9,
       question: 'What role did Project Looking Glass play in the development of the Healing Sanctuaries?',
       hint: 'Recall how the grid was established before the 3rd Flash.',
       options: [
@@ -325,7 +294,7 @@ module.exports = {
       ]
     },
     {
-      number: 11,
+      number: 10,
       question: "What is the strategic outcome of providing a 'zero-fatality' trauma resolution environment?",
       hint: 'Think about the stability of society during a massive global transition.',
       options: [
@@ -356,7 +325,7 @@ module.exports = {
       ]
     },
     {
-      number: 12,
+      number: 11,
       question: 'Which specific behavioral distortions are addressed within specialized sanctuaries?',
       hint: 'Identify the internal negative traits that specialized sanctuaries resolve.',
       options: [
@@ -387,7 +356,7 @@ module.exports = {
       ]
     },
     {
-      number: 13,
+      number: 12,
       question: "What is meant by the term 'Right Vibration' in the context of the 3rd Flash?",
       hint: 'This term determines who goes through the portal immediately.',
       options: [
@@ -395,7 +364,7 @@ module.exports = {
           text: 'The mechanical resonance frequency of the quartz crystal grid.',
           isCorrect: false,
           rationale:
-            "While the grid has a frequency, 'right vibration' refers to the individual's soul resonance."
+            "While the grid has a frequency, 'right vibration' refers to the individual's sol resonance."
         },
         {
           text: 'The ability to physically withstand the heat of the solar pulses.',
@@ -418,9 +387,9 @@ module.exports = {
       ]
     },
     {
-      number: 14,
+      number: 13,
       question: 'The phase-based restoration sequence ends with which final step?',
-      hint: 'Think about the ultimate goal for every soul in the sanctuary system.',
+      hint: 'Think about the ultimate goal for every sol in the sanctuary system.',
       options: [
         {
           text: 'The permanent closure of all portals to ensure realm security.',
@@ -449,7 +418,7 @@ module.exports = {
       ]
     },
     {
-      number: 15,
+      number: 14,
       question: "Why is the environment described as being 'under a bit of control'?",
       hint: 'Consider the necessity of structure when transitioning a large population out of trauma.',
       options: [
@@ -480,7 +449,7 @@ module.exports = {
       ]
     },
     {
-      number: 16,
+      number: 15,
       question: 'What is the significance of the quartz crystal grid being activated by solar pulses?',
       hint: "Think about the transformation of the realm's energy field.",
       options: [
@@ -511,7 +480,7 @@ module.exports = {
       ]
     },
     {
-      number: 17,
+      number: 16,
       question: 'What happens to the concept of competition in the new reality?',
       hint: 'Consider how the transition affects the way people interact and value profit.',
       options: [
@@ -542,27 +511,27 @@ module.exports = {
       ]
     },
     {
-      number: 18,
+      number: 17,
       question:
-        'True or False: The Healing Sanctuaries ensure that no individual soul is abandoned in the third-density reality.',
+        'True or False: The Healing Sanctuaries ensure that no individual sol is abandoned in the third-density reality.',
       hint: 'Reflect on the inclusiveness of the restoration framework.',
       options: [
         {
           text: 'True',
           isCorrect: true,
           rationale:
-            'The foundational directive is that no individual soul is abandoned or left behind, and every remaining individual receives support until complete healing and ascension are achieved.'
+            'The foundational directive is that no individual sol is abandoned or left behind, and every remaining individual receives support until complete healing and ascension are achieved.'
         },
         {
           text: 'False',
           isCorrect: false,
           rationale:
-            'No soul is left behind, and all remaining individuals are supported until they reach healing and ascension.'
+            'No sol is left behind, and all remaining individuals are supported until they reach healing and ascension.'
         }
       ]
     },
     {
-      number: 19,
+      number: 18,
       question: 'What role does the Space Force play during the post-flash phase?',
       hint: 'Identify their contribution to the organizational stability on the ground.',
       options: [
@@ -593,7 +562,7 @@ module.exports = {
       ]
     },
     {
-      number: 20,
+      number: 19,
       question: "How does the sanctuary system handle 'central casting narratives'?",
       hint: 'Think about how the process impacts the artificial roles people played in 3D.',
       options: [
@@ -624,7 +593,7 @@ module.exports = {
       ]
     },
     {
-      number: 21,
+      number: 20,
       question: "What happens to a person's memory during the integration and final ascension phase?",
       hint: "Focus on the 'restoration' aspect of the final phase.",
       options: [
@@ -641,7 +610,7 @@ module.exports = {
             'As internal balance is restored, individual frequency aligns with the higher aether, enabling complete recovery of original memory and physical vessel integrity.'
         },
         {
-          text: 'It is archived in the G.A.A. database but remains inaccessible to the soul.',
+          text: 'It is archived in the G.A.A. database but remains inaccessible to the sol.',
           isCorrect: false,
           rationale:
             'The goal is individual recovery and vessel integrity, which includes direct access to original memory.'
@@ -655,7 +624,7 @@ module.exports = {
       ]
     },
     {
-      number: 22,
+      number: 21,
       question: 'Which energy is responsible for creating the expansive EMP grid?',
       hint: 'Connect the solar activation to the material embedded in the Earth.',
       options: [
@@ -686,7 +655,7 @@ module.exports = {
       ]
     },
     {
-      number: 23,
+      number: 22,
       question:
         'True or False: Individuals in the Healing Sanctuaries are required to work through behavioral distortions under threat of mortality.',
       hint: 'Think about the safety guarantees in the Core Revelations.',
@@ -706,7 +675,7 @@ module.exports = {
       ]
     },
     {
-      number: 24,
+      number: 23,
       question: 'What is the ultimate strategic goal of the Healing Sanctuaries?',
       hint: "Consider the term 'universal oneness'.",
       options: [
@@ -732,12 +701,12 @@ module.exports = {
           text: 'To maintain a reservoir of human biological data for the second realm.',
           isCorrect: false,
           rationale:
-            'The goal is soul restoration and ascension, not the preservation of data.'
+            'The goal is sol restoration and ascension, not the preservation of data.'
         }
       ]
     },
     {
-      number: 25,
+      number: 24,
       question: 'How does the post-flash aether differ from the previous 3D environment?',
       hint: 'Look for how the aether is upgraded after the flash.',
       options: [
