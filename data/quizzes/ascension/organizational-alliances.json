@@ -60,7 +60,7 @@
         },
         {
           "label": "B",
-          "text": "They monitor stained souls inside 2nd Realm medical and restoration facilities.",
+          "text": "They monitor stained sols inside 2nd Realm medical and restoration facilities.",
           "isCorrect": false,
           "rationale": "The long watch and the healing realms belong to the 2nd Realm peoples."
         },
@@ -194,7 +194,7 @@
         },
         {
           "label": "C",
-          "text": "Giving medical care directly to stained souls inside restoration chambers.",
+          "text": "Giving medical care directly to stained sols inside restoration chambers.",
           "isCorrect": false,
           "rationale": "The healing realms are staffed by the 2nd Realm peoples."
         },
@@ -402,7 +402,7 @@
     },
     {
       "number": 13,
-      "question": "What is the strategic objective of maintaining monitoring over stained souls during the overlay transition?",
+      "question": "What is the strategic objective of maintaining monitoring over stained sols during the overlay transition?",
       "options": [
         {
           "label": "A",
@@ -730,19 +730,19 @@
     },
     {
       "number": 24,
-      "question": "True or False: Healed souls are free to journey elsewhere in the Great Dome.",
+      "question": "True or False: Healed sols are free to journey elsewhere in the Great Dome.",
       "options": [
         {
           "label": "A",
           "text": "True",
           "isCorrect": true,
-          "rationale": "Its healed souls are already free to journey elsewhere in the Great Dome."
+          "rationale": "Its healed sols are already free to journey elsewhere in the Great Dome."
         },
         {
           "label": "B",
           "text": "False",
           "isCorrect": false,
-          "rationale": "Healed souls are already free to journey elsewhere in the Great Dome. They are not kept in the domes."
+          "rationale": "Healed sols are already free to journey elsewhere in the Great Dome. They are not kept in the domes."
         }
       ],
       "hint": "Think about what is open to them once the healing realms have done their work.",
