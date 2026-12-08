@@ -9,6 +9,10 @@ mcps/
 terminals/
 .playwright-mcp/
 
+# Python bytecode
+__pycache__/
+*.pyc
+
 # Local CSS backups and unused hero sources
 assets/css/*.bak
 images/hero-atmosphere-src.png
