@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T02:03:13.263Z",
-  "total": 391,
+  "generatedAt": "2026-12-08T02:12:40.891Z",
+  "total": 392,
   "sources": [
     {
       "id": "revelations",
@@ -36,7 +36,7 @@
       "short": "EMF ascension process",
       "desc": "Crystal grid, three flashes, the portal, and the dual path of homecoming or sanctuary.",
       "image": "images/ascension-codex-card-960.webp",
-      "count": 38
+      "count": 39
     },
     {
       "id": "special-requests",
@@ -1823,6 +1823,21 @@
       "key": "ascension/essence-of-the-transmission",
       "topicImage": "images/ascension/essence-of-the-transmission.webp",
       "order": 0
+    },
+    {
+      "id": "et-activation",
+      "sourceId": "ascension",
+      "sourceLabel": "Ascension",
+      "sourceTitle": "The Long-Awaited Ascension Process",
+      "sourceShort": "EMF ascension process",
+      "title": "ET Activation",
+      "subtitle": "Test your understanding of ET Activation — who fires the sun, what the chain runs on, and where the brother stands.",
+      "questionCount": 25,
+      "href": "quiz/ascension/et-activation.html",
+      "diveHref": "dive/ascension/et-activation.html",
+      "key": "ascension/et-activation",
+      "topicImage": "images/ascension/et-activation.webp",
+      "order": 12
     },
     {
       "id": "et-support",
