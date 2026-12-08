@@ -2,6 +2,16 @@
   "recent": [
     {
       "sourceId": "breakdown",
+      "topicId": "hyperborea-valve",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Hyperborea Valve",
+      "description": "The Hyperborea Valve is the central extraction, inversion, and frequency-locking mechanism installed at the core of the Cube System.",
+      "topic_image": "images/breakdown/hyperborea-valve.webp",
+      "path": "dive/breakdown/hyperborea-valve.html",
+      "added": "2026-12-07T22:25:27-07:00"
+    },
+    {
+      "sourceId": "breakdown",
       "topicId": "inner-earth-layers",
       "series": "Mega Breakdown Board Notes & Highlights",
       "title": "Inner Earth Layers",
@@ -109,19 +119,19 @@
       "topic_image": "images/ascension/jump-backward.webp",
       "path": "dive/ascension/jump-backward.html",
       "added": "2026-11-30T11:20:00-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "communication-cables",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Communication Cables",
-      "description": "Communication cables are the dense physical mask of corridor stabilizers, laid as undersea glass-filament lines, that anchor data exchange and the illusion of distance between overlay clusters.",
-      "topic_image": "images/breakdown/communication-cables.webp",
-      "path": "dive/breakdown/communication-cables.html",
-      "added": "2026-11-30T10:20:55-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "hyperborea-valve",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Hyperborea Valve",
+      "description": "The Hyperborea Valve is the central extraction, inversion, and frequency-locking mechanism installed at the core of the Cube System.",
+      "topic_image": "images/breakdown/hyperborea-valve.webp",
+      "path": "dive/breakdown/hyperborea-valve.html",
+      "added": "2026-12-07T22:25:27-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "inner-earth-layers",
@@ -171,16 +181,6 @@
       "topic_image": "images/ascension/four-elements.webp",
       "path": "dive/ascension/four-elements.html",
       "added": "2026-12-05T19:22:31-07:00"
-    },
-    {
-      "sourceId": "ascension",
-      "topicId": "unified-reality",
-      "series": "The Long-Awaited Ascension Process",
-      "title": "Unified Reality",
-      "description": "Unified Reality is the end-state: what stands when the flashes are done and the process has stopped moving.",
-      "topic_image": "images/ascension/unified-reality.webp",
-      "path": "dive/ascension/unified-reality.html",
-      "added": "2026-12-02T06:19:00-07:00"
     }
   ],
   "featured": [

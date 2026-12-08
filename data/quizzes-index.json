@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T04:35:50.254Z",
-  "total": 393,
+  "generatedAt": "2026-12-08T05:28:15.438Z",
+  "total": 394,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 121
+      "count": 122
     },
     {
       "id": "ascension",
@@ -2856,6 +2856,21 @@
       "key": "breakdown/human-sols",
       "topicImage": "images/breakdown/human-sols.webp",
       "order": 101
+    },
+    {
+      "id": "hyperborea-valve",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Hyperborea Valve",
+      "subtitle": "Test your understanding of the Hyperborea Valve — the false ice, the Spirit Tree, and the siphon into the Saturn Grid.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/hyperborea-valve.html",
+      "diveHref": "dive/breakdown/hyperborea-valve.html",
+      "key": "breakdown/hyperborea-valve",
+      "topicImage": "images/breakdown/hyperborea-valve.webp",
+      "order": 69
     },
     {
       "id": "hyperborean-heart",

@@ -600,10 +600,10 @@
             {
               "id": "hyperborea-valve",
               "title": "Hyperborea Valve",
-              "description": "Hyperborea Valve",
-              "topic_image": "images/breakdown/placeholder.webp",
-              "is_placeholder": true,
-              "added": "2026-10-14"
+              "description": "The Hyperborea Valve is the central extraction, inversion, and frequency-locking mechanism installed at the core of the Cube System.",
+              "topic_image": "images/breakdown/hyperborea-valve.webp",
+              "is_placeholder": false,
+              "added": "2026-12-07T22:25:27-07:00"
             },
             {
               "id": "black-crystal-locks",
