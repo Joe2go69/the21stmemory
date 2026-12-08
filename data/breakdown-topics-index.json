@@ -608,10 +608,10 @@
             {
               "id": "black-crystal-locks",
               "title": "Black Crystal Locks",
-              "description": "Black Crystal Locks",
-              "topic_image": "images/breakdown/placeholder.webp",
-              "is_placeholder": true,
-              "added": "2026-10-14"
+              "description": "Black Crystal Locks are the black crystalline monoliths and seal system installed into the Hyperborea wound after the Spirit Tree was torn out.",
+              "topic_image": "images/breakdown/black-crystal-locks.webp",
+              "is_placeholder": false,
+              "added": "2026-12-08T01:16:51-07:00"
             }
           ]
         },

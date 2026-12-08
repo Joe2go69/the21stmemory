@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T07:01:46.931Z",
-  "total": 394,
+  "generatedAt": "2026-12-08T08:20:05.269Z",
+  "total": 395,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 122
+      "count": 123
     },
     {
       "id": "ascension",
@@ -1847,7 +1847,7 @@
       "sourceShort": "EMF ascension process",
       "title": "ET Support",
       "subtitle": "Test your understanding of ET Support — solar triggers, quartz-grid mechanics, and post-flash sanctuary governance.",
-      "questionCount": 25,
+      "questionCount": 24,
       "href": "quiz/ascension/et-support.html",
       "diveHref": "dive/ascension/et-support.html",
       "key": "ascension/et-support",
@@ -1936,8 +1936,8 @@
       "sourceTitle": "The Long-Awaited Ascension Process",
       "sourceShort": "EMF ascension process",
       "title": "Healing Sanctuaries",
-      "subtitle": "Test your understanding of Healing Sanctuaries — continental post-flash restoration, 2nd-realm supervision, and the path that leaves no soul behind.",
-      "questionCount": 25,
+      "subtitle": "Test your understanding of Healing Sanctuaries — continental post-flash restoration, 2nd-realm supervision, and the path that leaves no sol behind.",
+      "questionCount": 24,
       "href": "quiz/ascension/healing-sanctuaries.html",
       "diveHref": "dive/ascension/healing-sanctuaries.html",
       "key": "ascension/healing-sanctuaries",
@@ -2206,7 +2206,7 @@
       "sourceShort": "EMF ascension process",
       "title": "Supervisory Oversight",
       "subtitle": "Test your understanding of Supervisory Oversight — compassionate higher-density governance, healing sanctuaries, and the alliances that restore the new known lands.",
-      "questionCount": 25,
+      "questionCount": 24,
       "href": "quiz/ascension/supervisory-oversight.html",
       "diveHref": "dive/ascension/supervisory-oversight.html",
       "key": "ascension/supervisory-oversight",
@@ -2407,6 +2407,21 @@
       "key": "breakdown/background-fragments",
       "topicImage": "images/breakdown/background-fragments.webp",
       "order": 98
+    },
+    {
+      "id": "black-crystal-locks",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Black Crystal Locks",
+      "subtitle": "Test your understanding of Black Crystal Locks — the Hyperborea wound, the valve siphon, frozen holography, and the Saturn Cube link.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/black-crystal-locks.html",
+      "diveHref": "dive/breakdown/black-crystal-locks.html",
+      "key": "breakdown/black-crystal-locks",
+      "topicImage": "images/breakdown/black-crystal-locks.webp",
+      "order": 70
     },
     {
       "id": "blackout-timeline",
