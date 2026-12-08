@@ -2,758 +2,645 @@ module.exports = {
   source: 'revelations',
   id: 'intelligence-first',
   title: 'Intelligence First',
-  description:
-    'Test your understanding of Intelligence First — consciousness before matter, the Proximal Sols, Aktun and the Taran blueprint, and the fifteen soul attributes.',
-  seoDescription:
-    'Interactive Living Truth Quiz on Intelligence First: consciousness before physical matter, Source Creation, Taran Vessels, and the fifteen attributes.',
-  extractedAt: '2026-09-19T03:05:29.239Z',
+  description: 'Test your understanding of Intelligence First — the law that intelligence came before matter, the twelve beings, and the vessel made to match the thinker.',
+  seoDescription: 'Interactive Living Truth Quiz on Intelligence First: intelligence before matter, innocent desire, Source Creation, and the vessel made for the senses.',
   reflection: {
     title: 'Reflection',
-    body: 'Return to the Intelligence First deep-dive, infographic, and video transmissions. The physical brain is an interface, not the source of mind.'
+    body: 'Thought was already there, and the brain came later to carry a thinker who already existed. Desire held by fledgling souls is where this telling begins.'
   },
   questions: [
     {
       number: 1,
-      question: 'What is the primary definition of the cosmic law known as Intelligence First?',
-      hint: 'Consider the timeline of consciousness relative to the existence of physical brains.',
+      question: 'What is the foundational assertion of the law of Intelligence First?',
+      hint: 'Look at the opening statement of the law.',
       options: [
         {
-          text: 'Individual consciousness, volition, and the capacity for thought existed billions of years prior to the creation of physical matter or biological brain structures.',
+          text: 'Intelligence preceded physicality, meaning consciousness and thought existed long before matter and the physical brain.',
           isCorrect: true,
-          rationale:
-            'Intelligence First is the foundational principle stating that consciousness, individual intention, and thought predated all physical matter and brain hardware by billions of years.'
+          rationale: 'The law states that intelligence preceded physicality, so the idea came before the brain and desire came before matter.'
         },
         {
-          text: 'Physical matter and spiritual consciousness were created simultaneously so that a balanced experiential reality could form from the first moment.',
+          text: 'Physicality and intelligence arose together as primordial energy settled into matter.',
           isCorrect: false,
-          rationale:
-            'Spiritual consciousness existed long before physical matter was even considered a feasible concept for experience.'
+          rationale: 'Intelligence came before matter, so the two did not arise side by side.'
         },
         {
-          text: 'Biological brain tissue evolved through natural selection until it finally generated the capacity for thought inside living organisms.',
+          text: 'The physical brain generated early thought that later became non-physical consciousness.',
           isCorrect: false,
-          rationale:
-            'That is the flawed materialist view that consciousness is an emergent property of physical matter.'
+          rationale: 'The brain does not make thought, and thought was already happening before the brain was built.'
         },
         {
-          text: 'Primary intelligence emerged from primeval oceans once complex marine organisms developed nervous systems capable of thought.',
+          text: 'Ocean matter was the catalyst that let fledgling intelligence form inside physical life.',
           isCorrect: false,
-          rationale:
-            'Organic physical life may have begun in water, but the intelligence inhabiting it operated long before matter existed.'
+          rationale: 'The ocean made physical life. Intelligence did not start there.'
         }
       ]
     },
     {
       number: 2,
-      question: 'Who are the Proximal Sols within the framework of Source Creation?',
-      hint: 'Look for the specific number of primary consciousness seeds and their pairing.',
+      question: 'What is the relationship between thought and the physical brain?',
+      hint: 'Think about which of the two was already underway.',
       options: [
         {
-          text: 'The four thousand unique soul architectures designed to expand the arena of physical and spiritual experience.',
-          isCorrect: false,
-          rationale:
-            'The four thousand architectures were a subsequent creation forged by the original twelve beings.'
-        },
-        {
-          text: 'The Proximal Sols are the original twelve spiritual beings, consisting of six male and female pairs created directly by Source Creation.',
+          text: 'The brain was built after thought already existed, as a vessel to carry a pre-existing thinker.',
           isCorrect: true,
-          rationale:
-            'Source Creation generated six pairs of complementary male and female consciousness seeds, establishing the 12 Proximal Sols as the first seeds of individualized thought.'
+          rationale: 'Thought was already happening, and the brain was built afterwards to carry a thinker who already existed.'
         },
         {
-          text: 'The master creation entities responsible for engineering the hominid DNA and Taran vessel blueprints on the production lines.',
+          text: 'The physical brain produces cognitive impulses through chemical reactions inside neural tissue.',
           isCorrect: false,
-          rationale:
-            'The engineering of biological blueprints was a later task handled by Aktun, not by the Proximal Sols.'
+          rationale: 'The brain does not make thought. Thought was already there before any brain existed.'
         },
         {
-          text: 'The parasitic controllers who downsized Taran DNA to manage incarcerated spiritual entities in third-density bodies.',
+          text: 'The brain emerged among primitive ocean life and initiated the first spiritual desires.',
           isCorrect: false,
-          rationale:
-            'The Proximal Sols are the original positive creators, not the entities managing the current containment.'
+          rationale: 'Innocent desire was held by fledgling souls long before physical life began in the ocean.'
+        },
+        {
+          text: 'Thought and the brain are one subatomic structure described under two names for the same physical event.',
+          isCorrect: false,
+          rationale: 'Thought was already happening, and the brain came later as something built to carry it.'
         }
       ]
     },
     {
       number: 3,
-      question: 'What is the true function of physical brain tissue under Intelligence First?',
-      hint: 'Think about the relationship between an interface and the source of its information.',
+      question: 'What original impulse brought intelligence into being billions of years ago?',
+      hint: 'Look at what fledgling souls held before any physical thing existed.',
       options: [
         {
-          text: 'It is the central source of the 15 Attributes that distinguish human souls from animal life.',
-          isCorrect: false,
-          rationale:
-            'The 15 Attributes are innate spiritual firmware belonging to the soul, not the physical brain tissue.'
-        },
-        {
-          text: 'It acts as the primary generator of consciousness through complex electrochemical and neural firing.',
-          isCorrect: false,
-          rationale:
-            'Consciousness predates biological structures, making the brain a receiver rather than a generator.'
-        },
-        {
-          text: 'It is a self-evolving organ that naturally developed the capacity for metacognition and justice.',
-          isCorrect: false,
-          rationale:
-            'High-level cognitive traits were embedded as firmware long before the brain was engineered for physical use.'
-        },
-        {
-          text: 'Physical brain tissue is a downstream physical mechanism engineered to interface with pre-existing soul structures.',
+          text: 'Innocent desire, held by fledgling souls wanting to create, to go, and to think.',
           isCorrect: true,
-          rationale:
-            'The brain is an engineered interface rather than the origin or generator of the capacity to think.'
+          rationale: 'Intelligence was born from innocent desire, the first impulse held by fledgling souls.'
+        },
+        {
+          text: 'The spontaneous assembly of complex genetic code inside the light realms.',
+          isCorrect: false,
+          rationale: 'Intelligence began with desire, before any physical thing, including a genetic code, existed.'
+        },
+        {
+          text: 'Subatomic friction where the light realms met a denser physical dimension.',
+          isCorrect: false,
+          rationale: 'The first act was a desire held by fledgling souls, not a friction between realms and matter.'
+        },
+        {
+          text: 'A physical adaptation for surviving the conditions of a primordial ocean.',
+          isCorrect: false,
+          rationale: 'The ocean is where physical life began, and intelligence was already present long before that.'
         }
       ]
     },
     {
       number: 4,
-      question: 'In which realm did fledgling spiritual consciousnesses first emerge from innocent desire?',
-      hint: 'Identify the designation of the highest light realms mentioned.',
+      question: 'How many individual souls were originally created directly by Source Creation?',
+      hint: 'Look at the first handful brought forth before any later expansion.',
       options: [
         {
-          text: 'Fledgling spiritual consciousnesses emerged in the highest light realms of 18th+ density.',
+          text: 'Twelve beings, consisting of six pairs of male and female seeds.',
           isCorrect: true,
-          rationale:
-            'Intelligence was birthed from innocent desire by fledgling spiritual consciousnesses existing in the highest light realms of 18th+ density.'
+          rationale: 'Six pairs, twelve beings, a male seed and a female seed in each pair, were created from the same consciousness.'
         },
         {
-          text: 'The third-density physical matrix where Taran Vessels currently reside and experience sensory life.',
+          text: 'Six unpaired male consciousnesses placed beside six female entities that were not joined as pairs.',
           isCorrect: false,
-          rationale:
-            'Third density is a lower, downsized level of existence utilized much later in the cosmic timeline.'
+          rationale: 'The first beings were six pairs, each pair a male seed and a female seed, not twelve unpaired souls.'
         },
         {
-          text: 'The oceanic environments of early planets where biological organisms first began to evolve.',
+          text: 'Eighteen beings, with one consciousness assigned to each step of the density scale.',
           isCorrect: false,
-          rationale:
-            'While physical life started in oceans, primary consciousness originated in high-density light realms.'
+          rationale: 'Eighteen names the light-realm density, while the count Source Creation brought forth is twelve beings.'
         },
         {
-          text: 'The subatomic matter frameworks forged by the apprentice blacksmiths of the early souls.',
+          text: 'Two thousand pairs, the later group whose expansion is counted as four thousand souls.',
           isCorrect: false,
-          rationale:
-            'The subatomic frameworks were tools constructed by souls, not the original realm of their birth.'
+          rationale: 'Those two thousand pairs were created by the original twelve, not directly by Source Creation.'
         }
       ]
     },
     {
       number: 5,
-      question: 'What was the result of the Proximal Sols forging two thousand additional complementary pairs?',
-      hint: 'Calculate the total number of individuals resulting from two thousand pairs.',
+      question: 'What characterized the architectural relationship of each original pair created by Source Creation?',
+      hint: 'Focus on the two seeds inside each of the first six pairs.',
       options: [
         {
-          text: 'The engineering of the first Taran Human blueprint off the production lines of the Aktun.',
-          isCorrect: false,
-          rationale:
-            'The Taran Human was a later vessel designed for these architectures, not the architectures themselves.'
-        },
-        {
-          text: 'The twelve primary beings forged two thousand additional complementary pairs, yielding four thousand unique soul architectures.',
+          text: 'Each pair consisted of a male seed and a female seed created from the same consciousness.',
           isCorrect: true,
-          rationale:
-            'This secondary wave of creation provided the diversity needed to expand the arena of physical and spiritual experience.'
+          rationale: 'Each of the six pairs was a male seed and a female seed created from the same consciousness by Source Creation.'
         },
         {
-          text: 'The establishment of the Initial Intelligence known as Source Creation to guide later souls.',
+          text: 'Each pair inhabited a separate ocean so that organic development could be watched and tested.',
           isCorrect: false,
-          rationale:
-            'Source Creation was the origin of the Proximal Sols, not a result of their subsequent actions.'
+          rationale: 'The first beings lived in the light realms, and the ocean belongs to the later start of physical life.'
         },
         {
-          text: 'The development of the 15 Attributes required for high-density cognitive and spiritual function.',
+          text: 'Each pair was two matching seeds of one sex, both male or both female.',
           isCorrect: false,
-          rationale:
-            'The 15 Attributes were inherent traits rather than the numerical outcome of the pair expansion.'
+          rationale: 'Each pair held a male seed and a female seed, not two seeds of one sex.'
+        },
+        {
+          text: 'Each pair was given a unique soul architecture in that first act of Source Creation.',
+          isCorrect: false,
+          rationale: 'Unique soul architecture belongs to the later two thousand pairs, not to the first six pairs.'
         }
       ]
     },
     {
       number: 6,
-      question: 'How does the blacksmith analogy describe the creative process of early souls?',
-      hint: 'Focus on what was being built by the apprentice before they stepped into their creation.',
+      question: 'What step was taken by the original twelve beings to expand the arena of experience?',
+      hint: 'Look at what those twelve did next with beings of a similar kind.',
       options: [
         {
-          text: 'Souls had to learn to strike physical matter to generate the first sparks of consciousness.',
-          isCorrect: false,
-          rationale:
-            'Consciousness birthed from desire, not from the physical manipulation of matter or biological structures.'
-        },
-        {
-          text: 'Early souls were forged in a cosmic furnace by parasitic controllers to serve as workers.',
-          isCorrect: false,
-          rationale:
-            'The analogy describes the proactive creation of reality by souls, not their manipulation by others.'
-        },
-        {
-          text: 'The physical brain was forged first to allow the soul a place to store its memories.',
-          isCorrect: false,
-          rationale:
-            'The soul and its structural framework preceded the development of physical hardware like the brain.'
-        },
-        {
-          text: 'Early souls manually constructed the structural framework of experiential reality prior to stepping into physical manifestation.',
+          text: 'They created another two thousand pairs of similar beings, adding four thousand souls with unique soul architecture.',
           isCorrect: true,
-          rationale:
-            'Just as an apprentice blacksmith crafts his own tools, early souls mastered geometry, strike pressure, cooling temperatures, and repetition before physical manifestation.'
+          rationale: 'Those twelve went on to create another two thousand pairs, and that expansion is four thousand souls.'
+        },
+        {
+          text: 'They folded their consciousness back into Source Creation and gave up separate selves.',
+          isCorrect: false,
+          rationale: 'The twelve expanded the arena by creating more beings, rather than folding back into Source Creation.'
+        },
+        {
+          text: 'They manifested laptop computers so that a physical history could be written down.',
+          isCorrect: false,
+          rationale: 'The laptop is an analogy for matching a vessel to intelligence, not a step the twelve carried out.'
+        },
+        {
+          text: 'They engineered dense ocean ecosystems meant to foster biological primate lines.',
+          isCorrect: false,
+          rationale: 'The expansion began with desire and new souls, and the ocean did not make intelligence.'
         }
       ]
     },
     {
       number: 7,
-      question: 'Who is the Aktun in the context of human origins?',
-      hint: 'Identify the entity associated with the production line of the hominid blueprint.',
+      question: 'What clear distinction is drawn between the origin of physical life and the origin of intelligence?',
+      hint: 'Separate the beginning of biological life from the beginning of mind.',
       options: [
         {
-          text: 'The collective name for the six male and six female pairs birthed by Source Creation.',
-          isCorrect: false,
-          rationale:
-            'The twelve original beings are designated as Proximal Sols, while Aktun is the blueprint producer.'
-        },
-        {
-          text: 'The system of fifteen innate faculties embedded in every soul at the moment of birth.',
-          isCorrect: false,
-          rationale:
-            'These faculties are the 15 Attributes, which are distinct from the entity responsible for DNA.'
-        },
-        {
-          text: 'Aktun is the master creation entity and production-line source responsible for generating the original Taran hominid DNA blueprint.',
+          text: 'Physical life began in the ocean, but intelligence existed long before physicality was even a feasible concept.',
           isCorrect: true,
-          rationale:
-            'The original physical blueprint was derived from the Taran Human, the latest perfected hominid vessel off the production lines of the Aktun.'
+          rationale: 'Intelligence was around long before physicality was even a feasible concept, while physical life began in the ocean.'
         },
         {
-          text: 'The high-density creator who selects primitive biological forms as the primary vehicles of expression.',
+          text: 'Intelligence began in the ocean, and physical life began in the light realms.',
           isCorrect: false,
-          rationale:
-            'High-density creators reject primitive forms, opting for perfected vessels like the Taran Human.'
+          rationale: 'The light realms held the first intelligences, and the ocean is where physical life began.'
+        },
+        {
+          text: 'Physical life began with hominid vessels, while intelligence emerged from ocean organisms.',
+          isCorrect: false,
+          rationale: 'Hominid vessels came later for beings who already thought, and the ocean made physical life.'
+        },
+        {
+          text: 'Physical life and intelligence both began in the ocean, with intelligence described as the faster of those two ocean beginnings.',
+          isCorrect: false,
+          rationale: 'The two beginnings are not the same beginning, and intelligence did not start in the ocean.'
         }
       ]
     },
     {
       number: 8,
-      question: 'What happened to the original Taran DNA when parasitic controllers took over?',
-      hint: 'Consider the physical changes made to the brain and DNA to facilitate incarceration.',
+      question: 'Why is the mainstream theory that intelligence evolved from primates considered flawed under this law?',
+      hint: 'Ask which of the two came first, the thinker or the medium.',
       options: [
         {
-          text: 'It was integrated with the 15 Attributes to create a more resilient physical container.',
-          isCorrect: false,
-          rationale:
-            'The 15 Attributes are spiritual firmware and were not part of the physical DNA downsizing process.'
-        },
-        {
-          text: 'Parasitic controllers downsized and downgraded this Taran DNA into current third-density human bodies, shrinking the brain volume and sealing off vast functional neurological centers.',
+          text: 'A thing cannot evolve out of a medium that came after intelligence already existed.',
           isCorrect: true,
-          rationale:
-            'The controllers limited the vessel to maintain control over incarcerated spiritual entities.'
+          rationale: 'A thing cannot evolve out of a medium that came after it, and intelligence was already there.'
         },
         {
-          text: 'It was completely replaced by primitive primate DNA to facilitate easier biological survival.',
+          text: 'Primate lines are treated as the start of thought, with intelligence added once those bodies had a brain that could carry it.',
           isCorrect: false,
-          rationale:
-            'The Taran DNA was modified and shrunk but remains the core blueprint of the current vessel.'
+          rationale: 'Thought was already happening before any brain, so primates are not the start of intelligence.'
         },
         {
-          text: 'It was upgraded through natural selection to adapt to the lower-density physical environment.',
+          text: 'Primates came first and thought was fitted onto them later.',
           isCorrect: false,
-          rationale:
-            'The current human form is a strategic downgrade of a perfected ancestor, not an evolutionary upgrade.'
+          rationale: 'Intelligence preceded physicality, so thought was not fitted onto a primate that came first.'
+        },
+        {
+          text: 'The primates explain the light realms, and the ocean explains the intelligences that left those realms.',
+          isCorrect: false,
+          rationale: 'The ocean and the primates explain physical life, not intelligence and not the light realms.'
         }
       ]
     },
     {
       number: 9,
-      question: 'How are the 15 Attributes characterized within the soul?',
-      hint: 'Think of these traits as the core operating system that comes pre-installed.',
+      question: 'Where did the first intelligent beings reside before occupying physical vessels?',
+      hint: 'Look at the kind of realm they lived in before any vessel.',
       options: [
         {
-          text: 'The 15 Attributes are innate spiritual firmware that remains intact at birth despite physical downsizing.',
+          text: 'In perfection within the highest possible light realms of 18th+ density.',
           isCorrect: true,
-          rationale:
-            'These fifteen innate faculties represent the core operating system of all positive high-density beings and cannot be deleted from the soul.'
+          rationale: 'The first beings lived in perfection in the highest possible light realms of 18th+ density.'
         },
         {
-          text: 'They are artificial programs installed by controllers to help humans solve complex societal games.',
+          text: 'Inside artificial mechanical vessels built for lower physical dimensions.',
           isCorrect: false,
-          rationale:
-            'The attributes are original soul firmware that controllers attempt to invert, not programs they created.'
+          rationale: 'Those beings were in the light realms before any physical vessel was made for them.'
         },
         {
-          text: 'They are temporary psychological states that only manifest when a human is in a high-light realm.',
+          text: 'In subterranean light caverns set beneath the crust of a physical earth, far under the surface strata.',
           isCorrect: false,
-          rationale:
-            'These faculties represent the core operating system of all positive high-density beings across the universe.'
+          rationale: 'Their home was the highest light realms, not a cavern under a physical crust.'
         },
         {
-          text: 'They are learned cognitive behaviors developed through social interaction and physical education.',
+          text: 'In primitive organic structures deep within subatomic ocean trenches.',
           isCorrect: false,
-          rationale:
-            'The attributes are pre-existing soul traits rather than qualities learned during a physical lifetime.'
+          rationale: 'The ocean is tied to physical life, not to the residence of the first intelligences.'
         }
       ]
     },
     {
       number: 10,
-      question: 'What is the definition of Metacognition among the 15 Attributes?',
-      hint: 'Focus on the aspect of self-observation and thinking about thinking.',
+      question: 'What capability did the original high-density spiritual beings possess regarding matter?',
+      hint: 'Recall how consciousness meets the smallest level of matter.',
       options: [
         {
-          text: 'Problem-solving is the cognitive capability to analyze and formulate solutions for complex or unforeseen obstacles.',
-          isCorrect: false,
-          rationale: 'Formulating solutions for external obstacles is the definition of problem-solving.'
-        },
-        {
-          text: 'Abstract thinking is the capacity to comprehend non-physical concepts such as mathematics, philosophy, justice, and time.',
-          isCorrect: false,
-          rationale: 'Comprehending non-physical concepts is defined as abstract thinking within the 15 Attributes.'
-        },
-        {
-          text: 'Critical thinking is the discipline of evaluating evidence, questioning assumptions, and separating objective fact from opinion.',
-          isCorrect: false,
-          rationale: 'The evaluation of evidence and objective facts is the specific function of critical thinking.'
-        },
-        {
-          text: 'Metacognition is the advanced capacity to analyze one\'s own thought processes, biases, and knowledge limits.',
+          text: 'They could augment and manipulate matter at the subatomic level through consciousness and benevolent intention alone.',
           isCorrect: true,
-          rationale:
-            'Metacognition involves the internal observation and evaluation of the self\'s cognitive state.'
+          rationale: 'They were masters of creation who can augment and manipulate matter at the subatomic level with consciousness and benevolent intention.'
+        },
+        {
+          text: 'They needed laptop devices before they could alter anything in a light realm.',
+          isCorrect: false,
+          rationale: 'The laptop is an analogy about vessels, while these beings worked by consciousness and intention.'
+        },
+        {
+          text: 'They could draw organic brains straight out of standing ocean water.',
+          isCorrect: false,
+          rationale: 'The ocean made physical life, and these beings manipulated matter by consciousness rather than by drawing brains from water.'
+        },
+        {
+          text: 'They could watch matter pass and had no way to shift subatomic particles.',
+          isCorrect: false,
+          rationale: 'They could augment and manipulate matter at the subatomic level, so watching was not the limit of what they could do.'
         }
       ]
     },
     {
       number: 11,
-      question: 'Which attribute involves the recognition that other beings possess distinct internal mental states?',
-      hint: 'This concept deals with understanding the mind of another person.',
+      question: 'What was the primary purpose behind creating physical hominid vessels for the first beings?',
+      hint: 'Focus on what physicality offers that the light realms do not.',
       options: [
         {
-          text: 'Metacognition is the advanced capacity to analyze one\'s own thought processes, biases, and knowledge limits.',
-          isCorrect: false,
-          rationale:
-            'Metacognition is focused on one\'s own thoughts rather than the mental states of other beings.'
-        },
-        {
-          text: 'Empathy is the emotional mechanism allowing a soul to actively share and comprehend the inner state of another being.',
-          isCorrect: false,
-          rationale:
-            'Empathy is specifically the emotional mechanism for sharing and comprehending another\'s inner state.'
-        },
-        {
-          text: 'Theory of Mind is the cognitive recognition that other beings possess distinct internal mental states, desires, and beliefs.',
+          text: 'To let those beings occupy a body and enjoy the senses only physicality can bring.',
           isCorrect: true,
-          rationale:
-            'This attribute allows a soul to acknowledge and understand the independent beliefs and desires of others.'
+          rationale: 'The vessels were made for living and enjoying the senses only physicality can bring.'
         },
         {
-          text: 'Altruism is the instinct to assist others purely out of cooperative unity without expecting personal reward.',
+          text: 'To force fledgling souls to grow intelligence through harsh physical survival over long ages of strain.',
           isCorrect: false,
-          rationale:
-            'Altruism is the instinct to assist others out of unity, rather than the cognitive recognition of their states.'
+          rationale: 'Those beings were already highly intelligent, and the vessels were for enjoyment of the senses.'
+        },
+        {
+          text: 'To generate original thoughts that the light realms were not built to hold.',
+          isCorrect: false,
+          rationale: 'Thought was already happening in those realms, and the brain was built afterwards to carry it.'
+        },
+        {
+          text: 'To hold expanding souls inside dense matter and limit the reach of their creative power.',
+          isCorrect: false,
+          rationale: 'The vessels were for living and enjoying the senses, not for limiting the beings who received them.'
         }
       ]
     },
     {
       number: 12,
-      question: 'Why do traditional animal containment methods fail when managing human populations?',
-      hint: 'Consider what makes the human soul different from that of an animal.',
+      question: 'Which physical sensations are named as what the hominid vessels were made to enjoy?',
+      hint: 'Look at the sensory examples given for physical life in a body.',
       options: [
         {
-          text: 'The 15 Attributes make humans naturally immune to all forms of external control.',
-          isCorrect: false,
-          rationale:
-            'Humans are not immune, but they require a much more sophisticated Human Farm for management.'
-        },
-        {
-          text: 'Human bodies are physically too strong and adaptable for standard agricultural cages.',
-          isCorrect: false,
-          rationale:
-            'The failure of containment is due to soul intelligence and curiosity rather than physical strength.'
-        },
-        {
-          text: 'Human beings possess advanced pre-existing soul intelligence derived from Taran ancestry.',
+          text: 'The feeling of the sun on the face, the wind in the hair, and a lover\'s soft touch.',
           isCorrect: true,
-          rationale:
-            'Simple containment is insufficient for high-density souls with complex cognitive firmware, so traditional animal containment methods fail.'
+          rationale: 'The vessels were for living and enjoying the senses, including sun on the face, wind in the hair, and a lover\'s soft touch.'
         },
         {
-          text: 'The parasitic controllers prefer using complex financial systems over any kind of physical force.',
+          text: 'The pressure of deep ocean currents and the thermal warmth of geothermal vents along the seafloor.',
           isCorrect: false,
-          rationale:
-            'Financial systems are used to occupy innate curiosity, but the reason animal methods fail is the pre-existing soul intelligence.'
+          rationale: 'Those are ocean images, while the named senses are the sun, the wind, and a lover\'s soft touch.'
+        },
+        {
+          text: 'The acoustic vibration of subatomic waves and the felt weight of physical gravity on the limbs.',
+          isCorrect: false,
+          rationale: 'The named sensations are the sun, the wind, and a lover\'s soft touch, not wave vibration or the weight of gravity.'
+        },
+        {
+          text: 'The taste of organic ocean nutrients and the visual depth of low-density light across open water.',
+          isCorrect: false,
+          rationale: 'The page names the sun, the wind, and a lover\'s soft touch, not ocean nutrients or low-density light.'
         }
       ]
     },
     {
       number: 13,
-      question: 'What is the specific purpose of the Human Farm?',
-      hint: 'Think about how societal games and financial systems act upon human attention.',
+      question: 'What point is illustrated by comparing a laptop computer with a garden snail?',
+      hint: 'Consider why a maker would refuse a body that could not use what that maker can build.',
       options: [
         {
-          text: 'To help souls regain their 15 Attributes by placing them in challenging physical scenarios.',
-          isCorrect: false,
-          rationale:
-            'The farm aims to invert and weaponize the attributes, not to help the soul regain them.'
-        },
-        {
-          text: 'To provide a nurturing environment where fledgling spiritual consciousnesses can grow into masters.',
-          isCorrect: false,
-          rationale:
-            'The farm is a containment system designed by controllers, not a training ground for growth.'
-        },
-        {
-          text: 'To protect Taran Vessels from the harsh environmental conditions of third density.',
-          isCorrect: false,
-          rationale:
-            'The farm is an artificial control environment used for management, not for protection.'
-        },
-        {
-          text: 'An elaborate Human Farm occupies innate curiosity and problem-solving capacities with artificial choice architecture, societal games, financial systems, and constant visual stimulation.',
+          text: 'Advanced intelligence receives a vessel worthy of it, rather than a primitive form that could not use what it can build.',
           isCorrect: true,
-          rationale:
-            'Managing high-density souls requires engineered distractions so they do not realize their true nature.'
+          rationale: 'Someone who can design a laptop computer would not incarnate as a garden snail that could not use it.'
+        },
+        {
+          text: 'Physical vessels restrict high-density beings and keep them from the full reach of their cognitive power.',
+          isCorrect: false,
+          rationale: 'The point is a matched vessel, not a body whose job is to restrict the being inside it.'
+        },
+        {
+          text: 'Simple organisms later grow the skill to manufacture complex computers on their own.',
+          isCorrect: false,
+          rationale: 'The analogy refuses a primitive form for a being who already has the intelligence, rather than promising the snail will catch up.'
+        },
+        {
+          text: 'Laptop technology and the garden snail share one origin inside early ocean life and the same line of physical descent.',
+          isCorrect: false,
+          rationale: 'The laptop and the snail are set against each other so the vessel can be seen to match the intelligence.'
         }
       ]
     },
     {
       number: 14,
-      question: 'Which attribute allows for the mental manipulation of visual-spatial information for complex tasks?',
-      hint: 'Identify the attribute that specifically mentions visual-spatial information.',
+      question: 'True or False: The form a being takes follows from what the being already is.',
+      hint: 'Look at the strategic point about the vessel and the being who receives it.',
       options: [
         {
-          text: 'Spatial working memory is the mental manipulation of visual-spatial information to execute complex multi-step physical tasks.',
+          text: 'True',
           isCorrect: true,
-          rationale:
-            'This faculty is essential for planning and executing multi-step physical tasks in a spatial context.'
+          rationale: 'The vessel was made to match the intelligence, and the form a being takes follows from what the being already is.'
         },
         {
-          text: 'Abstract thinking is the capacity to comprehend non-physical concepts such as mathematics, philosophy, justice, and time.',
+          text: 'False',
           isCorrect: false,
-          rationale:
-            'Abstract thinking focuses on non-physical concepts like justice and time rather than spatial manipulation.'
-        },
-        {
-          text: 'Creativity is the synthesis of existing concepts or materials to generate novel ideas, expressions, or tools.',
-          isCorrect: false,
-          rationale:
-            'Creativity is the synthesis of concepts to generate novel ideas rather than the manipulation of spatial data.'
-        },
-        {
-          text: 'Adaptability is the capacity to alter behavioral strategies when confronted with rapidly shifting environmental conditions.',
-          isCorrect: false,
-          rationale:
-            'Adaptability refers to altering behavioral strategies in shifting environments, not spatial memory.'
+          rationale: 'The form follows the being who already is, rather than the being being cut down to a form that came first.'
         }
       ]
     },
     {
       number: 15,
-      question: 'What is Altruism among the 15 Attributes?',
-      hint: 'Look for the trait that emphasizes cooperation without reward.',
+      question: 'Which sequence matches the order of creation in Intelligence First?',
+      hint: 'Start from mind and follow what entered the arena last.',
       options: [
         {
-          text: 'Grit and perseverance is the sustained application of effort toward long-term objectives despite failure and adversity.',
-          isCorrect: false,
-          rationale: 'Sustained effort toward a goal is defined as Grit and perseverance.'
-        },
-        {
-          text: 'Altruism is the instinct to assist others purely out of cooperative unity without expecting personal reward.',
+          text: 'Mind produced the desire, the desire produced the beings, the beings produced the arena, and matter then entered as the medium.',
           isCorrect: true,
-          rationale:
-            'Altruism is a core high-density trait based on cooperative unity among souls.'
+          rationale: 'Mind produced the desire, the desire produced the beings, and the beings produced the arena before matter entered.'
         },
         {
-          text: 'Impulse control is the capacity to forgo immediate smaller rewards to secure superior long-term outcomes.',
+          text: 'Matter produced the arena, the arena produced brains, and brains produced desire.',
           isCorrect: false,
-          rationale: 'Forgoing immediate rewards is defined as Impulse control or delayed gratification.'
+          rationale: 'Matter does not produce mind, and matter entered only after the beings produced the arena.'
         },
         {
-          text: 'Empathy is the emotional mechanism allowing a soul to actively share and comprehend the inner state of another being.',
+          text: 'Ocean life produced hominids, hominids produced brains, brains produced thought, and thought produced the light realms.',
           isCorrect: false,
-          rationale: 'Sharing the emotional state of another is the definition of Empathy, not Altruism.'
+          rationale: 'Thought was already happening before brains, and the light realms were home before ocean life.'
+        },
+        {
+          text: 'Subatomic particles produced the light realms, the light realms produced souls, and souls then produced ocean life.',
+          isCorrect: false,
+          rationale: 'The beings and their desire came before matter, so particles did not produce the light realms or the souls.'
         }
       ]
     },
     {
       number: 16,
-      question: 'What is the strategic implication of recognizing that intelligence preceded physicality?',
-      hint: 'Focus on the restoration of self-awareness and the rejection of materialist evolution.',
+      question: 'Why can physical history and archaeological records not date the origin of intelligence?',
+      hint: 'Consider what a physical record is able to reach.',
       options: [
         {
-          text: 'It suggests that the 15 Attributes can only be activated after the physical brain is fully developed.',
-          isCorrect: false,
-          rationale:
-            'The attributes are soul firmware and are present even when the physical brain is downsized.'
-        },
-        {
-          text: 'Recognizing that intelligence preceded physicality dismantles the foundational narrative of materialist science and biological evolution.',
+          text: 'Intelligence predates the physical record itself, so that record has no beginning mark for thought.',
           isCorrect: true,
-          rationale:
-            'Understanding that the physical brain is merely an interface rather than the source of mind restores direct awareness of primary spiritual sovereignty.'
+          rationale: 'Nothing in the physical record can date intelligence, because intelligence predates the physical record itself.'
         },
         {
-          text: 'It proves that human beings must wait for a physical upgrade from the Aktun to reach higher densities.',
+          text: 'Early ocean organisms lacked hard parts that could become fossils.',
           isCorrect: false,
-          rationale:
-            'Sovereignty is found in recognizing pre-existing intelligence, not in waiting for a physical upgrade.'
+          rationale: 'Fossils belong to physical life, while intelligence predates the physical record itself.'
         },
         {
-          text: 'It confirms that the Human Farm is a necessary step for the soul to learn how to manipulate matter.',
+          text: 'Records from the light realms were lost when a physical planet formed around them.',
           isCorrect: false,
-          rationale:
-            'The souls already mastered matter manipulation long before entering the physical Human Farm.'
+          rationale: 'The light realms are not a physical archive, and intelligence predates the physical record itself.'
+        },
+        {
+          text: 'Subatomic particles keep rewriting artifacts and masking the true age of every find in the ground.',
+          isCorrect: false,
+          rationale: 'The limit is that intelligence predates the physical record, not that particles rewrite the finds.'
         }
       ]
     },
     {
       number: 17,
-      question: 'Which attribute involves utilizing complex language and metaphors to transmit knowledge?',
-      hint: 'Look for the term that includes symbols and language.',
+      question: 'What brought the first individual consciousnesses into being?',
+      hint: 'Look at the origin named behind the first consciousnesses.',
       options: [
         {
-          text: 'Abstract thinking is the capacity to comprehend non-physical concepts such as mathematics, philosophy, justice, and time.',
-          isCorrect: false,
-          rationale:
-            'Abstract thinking is the comprehension of the concepts, while symbolic communication is their transmission.'
-        },
-        {
-          text: 'Theory of Mind is the cognitive recognition that other beings possess distinct internal mental states, desires, and beliefs.',
-          isCorrect: false,
-          rationale:
-            'Theory of Mind is the recognition of others\' mental states, not the system used to communicate with them.'
-        },
-        {
-          text: 'Symbolic communication is the utilization of complex language, visual symbols, and metaphors to transmit knowledge across generations.',
+          text: 'Source Creation, the Initial Intelligence.',
           isCorrect: true,
-          rationale:
-            'This trait allows for the transmission of intelligence across generations through visual and linguistic symbols.'
+          rationale: 'Source Creation is the Initial Intelligence, the origin that brought the first individual consciousnesses into being.'
         },
         {
-          text: 'Metacognition is the advanced capacity to analyze one\'s own thought processes, biases, and knowledge limits.',
+          text: 'Subatomic light fields said to sit inside an 18th-density realm made of matter.',
           isCorrect: false,
-          rationale:
-            'Metacognition is an internal analysis of thought rather than an external method of communication.'
+          rationale: 'The light realms were where the first beings lived, while Source Creation brought those consciousnesses into being.'
+        },
+        {
+          text: 'The gathered desire of the four thousand beings once they had hominid vessels.',
+          isCorrect: false,
+          rationale: 'The four thousand came later, created by the twelve, and Source Creation brought the first consciousnesses into being.'
+        },
+        {
+          text: 'Natural organic technology drawn from the high-density reaches of the ocean.',
+          isCorrect: false,
+          rationale: 'Organic and spiritual technology describes the later vessel, not the origin of the first consciousnesses.'
         }
       ]
     },
     {
       number: 18,
-      question: 'What does the attribute of Impulse control allow a soul to do?',
-      hint: 'Think about the timing of rewards and the ability to wait.',
+      question: 'What was the purpose of giving the later two thousand pairs unique soul architecture?',
+      hint: 'Ask what the added beings were for.',
       options: [
         {
-          text: 'Emotional regulation is the ability to modify internal emotional states to maintain balance within stressful environments.',
-          isCorrect: false,
-          rationale: 'Modifying internal emotional states is the definition of Emotional regulation.'
-        },
-        {
-          text: 'Impulse control is the capacity to forgo immediate smaller rewards to secure superior long-term outcomes.',
+          text: 'To expand the arena of experience.',
           isCorrect: true,
-          rationale:
-            'This capacity, also known as delayed gratification, is a key component of high-density cognitive firmware.'
+          rationale: 'Each of those beings had unique soul architecture for the purpose of expanding the arena of experience.'
         },
         {
-          text: 'Grit and perseverance is the sustained application of effort toward long-term objectives despite failure and adversity.',
+          text: 'To let those beings survive the conditions of primitive physical ocean water.',
           isCorrect: false,
-          rationale: 'Sustained effort despite failure is the definition of Grit and perseverance.'
+          rationale: 'The architecture was for expanding the arena of experience, not for surviving ocean water.'
         },
         {
-          text: 'Adaptability is the capacity to alter behavioral strategies when confronted with rapidly shifting environmental conditions.',
+          text: 'To test whether a physical brain could generate thought on its own.',
           isCorrect: false,
-          rationale: 'Altering strategies for shifting environments is the definition of Adaptability.'
+          rationale: 'Thought was already happening, and the new souls were for expanding the arena of experience.'
+        },
+        {
+          text: 'To build tools that could construct the light realms out of subatomic pieces.',
+          isCorrect: false,
+          rationale: 'The light realms were already their home, and the new architecture was for expanding the arena.'
         }
       ]
     },
     {
       number: 19,
-      question: 'Why did controlling entities weaponize and invert the 15 Attributes?',
-      hint: 'Consider why you would try to change something you cannot destroy.',
+      question: 'How is the physical hominid vessel characterized?',
+      hint: 'Look at what two kinds of technology are joined in that body.',
       options: [
         {
-          text: 'These fifteen qualities are intrinsic to primary intelligence and cannot be deleted from the soul.',
+          text: 'An expertly thought-out system combining natural organic and spiritual technology for a life among the senses.',
           isCorrect: true,
-          rationale:
-            'Because the controllers could not delete the firmware, they were forced to systematically invert and weaponize each attribute to construct an artificial control environment.'
+          rationale: 'The vessel joins natural organic and spiritual technology in a system made for the senses.'
         },
         {
-          text: 'The 15 Attributes were originally created by the controllers to test human potential in the farm.',
+          text: 'A mechanical shell built to shield light souls from physical decay across a long stay in dense matter.',
           isCorrect: false,
-          rationale:
-            'The attributes are original soul firmware from the light realms, not creations of the controllers.'
+          rationale: 'The vessel was made for the senses, not as a shell against decay.'
         },
         {
-          text: 'They wanted to enhance the problem-solving skills of the incarcerated souls for better labor.',
+          text: 'A biological body produced by gradual change in primate lines over successive ages of the ocean.',
           isCorrect: false,
-          rationale:
-            'They use these skills inside Human Farm games, but their ultimate goal is control, not enhancement.'
+          rationale: 'Deriving the vessel from primates reverses the order, since intelligence was already there.'
         },
         {
-          text: 'They wanted to help humans evolve more quickly into the next stage of Taran development.',
+          text: 'A temporary illusion of particles with no real sensory capacity and no designed place for touch.',
           isCorrect: false,
-          rationale:
-            'The goal of the controllers is containment and management, not the evolution of the souls.'
+          rationale: 'The vessel was made so beings could enjoy real senses, including sun, wind, and touch.'
         }
       ]
     },
     {
       number: 20,
-      question: 'In the Intelligence First model, where did the impulse to think originally come from?',
-      hint: 'Identify the feeling or state that first birthed consciousness.',
+      question: 'Which of these is NOT a claim of Intelligence First?',
+      hint: 'Three of these follow the order the law sets down.',
       options: [
         {
-          text: 'The necessity of solving environmental obstacles in the primeval physical oceans.',
-          isCorrect: false,
-          rationale:
-            'Intelligence operated before matter, meaning the impulse to think preceded any physical environment.'
-        },
-        {
-          text: 'Intelligence was birthed from innocent desire by fledgling spiritual consciousnesses in the highest light realms.',
+          text: 'Intelligence emerged from the ocean and later evolved from primates.',
           isCorrect: true,
-          rationale:
-            'The drive for existence and thought birthed from innocent desire before physical form was ever established.'
+          rationale: 'That account is called backwards, because the ocean made physical life and did not make intelligence.'
         },
         {
-          text: 'A mandate from Source Creation that all souls must inhabit a physical container.',
+          text: 'Intelligence preceded physicality, and the idea came before the physical brain.',
           isCorrect: false,
-          rationale:
-            'Source Creation birthed the souls, but the impulse to think was an innate expression of the souls themselves.'
+          rationale: 'Intelligence preceded physicality, and the idea came before the brain, so this claim stands with the law.'
         },
         {
-          text: 'The activation of complex neurological centers in the early Taran Human brain.',
+          text: 'Physical life began in the ocean, while intelligence was already present long before that water could hold a thinker.',
           isCorrect: false,
-          rationale:
-            'The brain centers were constructed long after the impulse to think was already established.'
+          rationale: 'Physical life did begin in the ocean, and intelligence was already there, so this claim stands with the law.'
+        },
+        {
+          text: 'The vessel was made to match the intelligence, and the form follows what the being already is.',
+          isCorrect: false,
+          rationale: 'The form a being takes follows from what the being already is, so this claim stands with the law.'
         }
       ]
     },
     {
       number: 21,
-      question: 'What is the primary function of the Taran Vessel?',
-      hint: 'Consider what a bridge does for two different realms.',
+      question: 'True or False: The first twelve beings were physical primates living in ocean habitats before they learned to think.',
+      hint: 'Ask what those twelve were, and where they lived, before any vessel.',
       options: [
         {
-          text: 'Taran Vessels serve as the biological bridge connecting this primordial intelligence to the physical matrix.',
+          text: 'True',
+          isCorrect: false,
+          rationale: 'The twelve were not ocean primates. They were souls in the light realms, and thought was already theirs.'
+        },
+        {
+          text: 'False',
           isCorrect: true,
-          rationale:
-            'These engineered containers allow pre-existing intelligences to inhabit physical form and experience sensory existence.'
-        },
-        {
-          text: 'To generate the 15 Attributes through the interaction of DNA and the physical environment.',
-          isCorrect: false,
-          rationale:
-            'The attributes are soul firmware that exists independently of the vessel\'s biological DNA.'
-        },
-        {
-          text: 'To replace the original soul architectures with a more efficient physical brain.',
-          isCorrect: false,
-          rationale:
-            'The vessel is a container for the architecture, not a replacement for the soul\'s structure.'
-        },
-        {
-          text: 'To house the artificial intelligence used by the Aktun to monitor soul activity.',
-          isCorrect: false,
-          rationale:
-            'Taran Vessels are for the souls\' expression, not for monitoring by artificial intelligence.'
+          rationale: 'The twelve were fledgling souls and highly intelligent spiritual beings in the light realms, not primates in the ocean.'
         }
       ]
     },
     {
       number: 22,
-      question: 'Which of these is identified as a core cognitive trait in the 15 Attributes?',
-      hint: 'This trait is focused on overcoming obstacles and finding solutions.',
+      question: 'How is physical matter placed in the wider story of physical history?',
+      hint: 'Ask whether matter starts the story or enters it.',
       options: [
         {
-          text: 'Submission is an innate high-density faculty built into original soul firmware for obedience.',
-          isCorrect: false,
-          rationale:
-            'The original firmware is based on sovereignty and intelligence, not on submissiveness.'
-        },
-        {
-          text: 'Problem-solving is the cognitive capability to analyze and formulate solutions for complex or unforeseen obstacles.',
+          text: 'As a late medium for intelligences who already existed, the place they would live in and enjoy.',
           isCorrect: true,
-          rationale:
-            'This attribute allows for the analysis and formulation of solutions for complex or unforeseen obstacles.'
+          rationale: 'Matter entered after the arena existed, as the medium they would live in and enjoy.'
         },
         {
-          text: 'Materialism is an innate high-density trait that orients the soul toward physical matter as mind.',
+          text: 'As the primary origin that eventually generated desire and then produced mind.',
           isCorrect: false,
-          rationale:
-            'Materialism is an inverted narrative used for control, not an innate attribute of the soul.'
+          rationale: 'Matter does not produce mind. Mind produced the desire, and matter entered later.'
         },
         {
-          text: 'Natural selection is one of the fifteen innate faculties embedded as soul firmware at birth.',
+          text: 'As the substance used to build the 18th-density light realms.',
           isCorrect: false,
-          rationale:
-            'Natural selection is a biological concept that Intelligence First identifies as a flawed narrative.'
+          rationale: 'The light realms were the non-physical home of the first beings, and matter came later as a medium.'
+        },
+        {
+          text: 'As a barrier that keeps spiritual beings from expanding experience any further than the body allows.',
+          isCorrect: false,
+          rationale: 'Matter is the medium they would live in and enjoy, not a barrier against the arena of experience.'
         }
       ]
     },
     {
       number: 23,
-      question:
-        'Why would high-density creators never select primitive biological forms as their primary vehicles of expression?',
-      hint: 'Consider the relationship between pure intention and the matter it manipulates.',
+      question: 'True or False: The brain is a late arrival, because thought was already happening before any physical brain was built.',
+      hint: 'Recall which of the thinker and the organ came first.',
       options: [
         {
-          text: 'Primitive forms are too spiritually fragile to hold the power of Source Creation.',
-          isCorrect: false,
-          rationale:
-            'The limitation is the mismatch between high-density intentionality and low-density primitive forms.'
-        },
-        {
-          text: 'The Aktun production lines refuse to work with any DNA that is not of Taran origin.',
-          isCorrect: false,
-          rationale:
-            'The Aktun produced the Taran DNA specifically to meet the standards of high-density creators.'
-        },
-        {
-          text: 'Parasitic controllers have blocked all access to lower-density evolutionary paths.',
-          isCorrect: false,
-          rationale:
-            'Creators choose their vehicles. Controllers merely downsized what was already created.'
-        },
-        {
-          text: 'High-density creators capable of manipulating subatomic matter through pure intentionality would never select low-density, primitive biological forms.',
+          text: 'True',
           isCorrect: true,
-          rationale:
-            'Creators with such power would only manifest through perfected, high-capacity vessels such as the Taran Human.'
+          rationale: 'The brain is a late arrival because Thought was already happening, and the brain was built afterwards.'
+        },
+        {
+          text: 'False',
+          isCorrect: false,
+          rationale: 'Thought was already happening before the brain, so the brain is a late arrival rather than the start of thought.'
         }
       ]
     },
     {
       number: 24,
-      question:
-        'True or False: The conventional assertion that human intellect evolved from primates is considered fundamentally flawed in this reality framework.',
-      hint: 'Does this framework support or reject the standard theory of biological brain evolution?',
+      question: 'What change does the law of Intelligence First require in the taught order of reality?',
+      hint: 'Watch which of mind and matter the taught order puts first.',
       options: [
         {
-          text: 'True',
+          text: 'It reverses the taught order, because matter does not produce mind.',
           isCorrect: true,
-          rationale:
-            'The conventional assertion that human intellect evolved from primates or marine life is fundamentally flawed. Intellect preceded all biological life.'
+          rationale: 'The law reverses the taught order: matter does not produce mind.'
         },
         {
-          text: 'False',
+          text: 'It treats biological hominid forms as the natural outcome of single-celled ocean organisms over long ages.',
           isCorrect: false,
-          rationale:
-            'Primary consciousness did not emerge from biological primeval oceans, nor did it evolve through natural selection from primitive organisms.'
+          rationale: 'The law calls an ocean or primate origin for intelligence backwards, because intelligence was already there.'
+        },
+        {
+          text: 'It shows that human brains generate subatomic particles through intense focus.',
+          isCorrect: false,
+          rationale: 'Beings manipulate matter by consciousness, and the brain was built afterwards to carry a thinker.'
+        },
+        {
+          text: 'It makes ocean evolution the architect of the spiritual light realms and of the desire that came first.',
+          isCorrect: false,
+          rationale: 'The ocean made physical life, while mind produced the desire long before that.'
         }
       ]
     },
     {
       number: 25,
-      question:
-        'True or False: The 15 Attributes can be permanently deleted from a soul if the physical brain is sufficiently downsized.',
-      hint: 'Can the spiritual operating system be removed by changing the physical hardware?',
+      question: 'True or False: The expansion the original twelve began is given as four thousand and twelve souls.',
+      hint: 'Look at the count given for the pairs those twelve created.',
       options: [
         {
           text: 'True',
           isCorrect: false,
-          rationale:
-            'Despite physical downsizing, the fundamental spiritual firmware of the soul remains intact at birth through 15 Attributes.'
+          rationale: 'The twelve created another two thousand pairs, and the count given for that expansion is four thousand souls.'
         },
         {
           text: 'False',
           isCorrect: true,
-          rationale:
-            'These fifteen qualities are intrinsic to primary intelligence and cannot be deleted from the soul. Controllers can only invert and weaponize them.'
+          rationale: 'Two thousand pairs make four thousand souls, and that is where the expansion began.'
         }
       ]
     }
