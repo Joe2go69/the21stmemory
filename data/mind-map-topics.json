@@ -5,7 +5,7 @@
   "description": "The record does not arrive in order. It comes scattered across hundreds of transmissions: a being named once in one place, a mechanism explained in another, a history split across a dozen tellings. The full picture only appears when those pieces are gathered back into one shape.\n\nThis map is that shape. One root branches into the eleven main limbs below, and from those limbs grow hundreds of nodes, with new ones added as each transmission is released, so every subject the record touches has its own place on the tree.\n\nEvery node is a doorway. Behind each one is a full report on what it is, how it works, how it connects to everything else, and what it means for those waking up now.\n\nThe map is alive and still growing. New reports open branch by branch as the record fills in, and topics on the way are shown so you can see where it's heading. Start at the root, or step in anywhere and follow the connections. Every path leads back to the same remembering, so you know what happened and are ready when the events begin.",
   "meta_description": "The whole record as one tree: one root, eleven main limbs and hundreds of nodes, each opening into a full report.",
   "image": "images/mind-map-codex-card.webp",
-  "total_topics": 436,
+  "total_topics": 458,
   "topics": [
     {
       "id": "essence-of-the-transmission",
@@ -192,7 +192,17 @@
               "description": "",
               "topic_image": "",
               "is_placeholder": true,
-              "added": "2026-11-28"
+              "added": "2026-11-28",
+              "subtopics": [
+                {
+                  "id": "siaka",
+                  "title": "Siaka",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-08"
+                }
+              ]
             },
             {
               "id": "the-etamines",
@@ -267,6 +277,14 @@
               "topic_image": "",
               "is_placeholder": true,
               "added": "2026-11-28"
+            },
+            {
+              "id": "councils-and-ambassadors",
+              "title": "Councils and Ambassadors",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-08"
             }
           ]
         },
@@ -310,7 +328,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "the-generals",
+              "title": "The Generals",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-08"
+            }
+          ]
         },
         {
           "id": "cynocephali-and-the-mythical-peoples",
@@ -759,6 +787,14 @@
                   "added": "2026-11-28"
                 }
               ]
+            },
+            {
+              "id": "crystal-resonance",
+              "title": "Crystal Resonance",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-08"
             }
           ]
         },
@@ -776,7 +812,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "the-codes",
+              "title": "The Codes",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-08"
+            }
+          ]
         }
       ]
     },
@@ -1088,6 +1134,14 @@
                       "added": "2026-11-28"
                     }
                   ]
+                },
+                {
+                  "id": "doubles-and-synthetics",
+                  "title": "Doubles and Synthetics",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-08"
                 }
               ]
             },
@@ -1427,7 +1481,17 @@
               "description": "",
               "topic_image": "",
               "is_placeholder": true,
-              "added": "2026-11-28"
+              "added": "2026-11-28",
+              "subtopics": [
+                {
+                  "id": "valiant-thor",
+                  "title": "Valiant Thor",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-08"
+                }
+              ]
             },
             {
               "id": "lemuria",
@@ -1810,6 +1874,14 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "thousands-millions-billions",
+              "title": "Thousands, Millions, Billions",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-08"
             }
           ]
         },
@@ -2089,7 +2161,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "the-farm",
+              "title": "The Farm",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-08"
+            }
+          ]
         },
         {
           "id": "organ-harvest",
@@ -2308,6 +2390,14 @@
                           "topic_image": "",
                           "is_placeholder": true,
                           "added": "2026-11-28"
+                        },
+                        {
+                          "id": "5g",
+                          "title": "5G",
+                          "description": "",
+                          "topic_image": "",
+                          "is_placeholder": true,
+                          "added": "2026-12-08"
                         }
                       ]
                     },
@@ -2580,6 +2670,14 @@
               "topic_image": "",
               "is_placeholder": true,
               "added": "2026-11-28"
+            },
+            {
+              "id": "the-fall-of-the-temples",
+              "title": "The Fall of the Temples",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-08"
             }
           ]
         },
@@ -2882,6 +2980,22 @@
                   "topic_image": "",
                   "is_placeholder": true,
                   "added": "2026-11-28"
+                },
+                {
+                  "id": "jupiter",
+                  "title": "Jupiter",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-08"
+                },
+                {
+                  "id": "the-ocean-as-plasma",
+                  "title": "The Ocean as Plasma",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-08"
                 }
               ]
             },
@@ -3250,6 +3364,22 @@
                   "added": "2026-11-28"
                 }
               ]
+            },
+            {
+              "id": "cloaking-technology",
+              "title": "Cloaking Technology",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-08"
+            },
+            {
+              "id": "the-33-bands",
+              "title": "The 33 Bands",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-08"
             }
           ]
         },
@@ -3268,6 +3398,22 @@
               "topic_image": "",
               "is_placeholder": true,
               "added": "2026-11-28"
+            },
+            {
+              "id": "the-valves",
+              "title": "The Valves",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-08"
+            },
+            {
+              "id": "the-cell",
+              "title": "The Cell",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-08"
             }
           ]
         },
@@ -3385,7 +3531,17 @@
               "description": "",
               "topic_image": "",
               "is_placeholder": true,
-              "added": "2026-11-28"
+              "added": "2026-11-28",
+              "subtopics": [
+                {
+                  "id": "the-golden-dome",
+                  "title": "The Golden Dome",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-08"
+                }
+              ]
             }
           ]
         },
@@ -3558,6 +3714,14 @@
               "topic_image": "",
               "is_placeholder": true,
               "added": "2026-11-28"
+            },
+            {
+              "id": "hybrids",
+              "title": "Hybrids",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-08"
             }
           ]
         },
@@ -3644,6 +3808,14 @@
                   "topic_image": "",
                   "is_placeholder": true,
                   "added": "2026-11-28"
+                },
+                {
+                  "id": "animal-dna",
+                  "title": "Animal DNA",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-08"
                 }
               ]
             },
@@ -3670,6 +3842,22 @@
               "topic_image": "",
               "is_placeholder": true,
               "added": "2026-11-28"
+            },
+            {
+              "id": "con-sol",
+              "title": "Con-Sol",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-08"
+            },
+            {
+              "id": "the-original-vessel-soul-architecture",
+              "title": "The Original Vessel",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-08"
             }
           ]
         },
