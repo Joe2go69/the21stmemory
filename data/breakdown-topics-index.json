@@ -474,10 +474,10 @@
         {
           "id": "inner-earth-layers",
           "title": "Inner Earth Layers",
-          "description": "Inner Earth Layers",
-          "topic_image": "images/breakdown/placeholder.webp",
-          "is_placeholder": true,
-          "added": "2026-10-14"
+          "description": "Inner Earth Layers are interwoven, frequency-based realities stacked within the Cube rather than a hollow cavity beneath a spherical planet.",
+          "topic_image": "images/breakdown/inner-earth-layers.webp",
+          "is_placeholder": false,
+          "added": "2026-12-07T21:32:15-07:00"
         }
       ]
     },

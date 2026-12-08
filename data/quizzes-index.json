@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T02:12:40.891Z",
-  "total": 392,
+  "generatedAt": "2026-12-08T04:35:50.254Z",
+  "total": 393,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 120
+      "count": 121
     },
     {
       "id": "ascension",
@@ -2886,6 +2886,21 @@
       "key": "breakdown/infrastructure-sweep",
       "topicImage": "images/breakdown/infrastructure-sweep.webp",
       "order": 4
+    },
+    {
+      "id": "inner-earth-layers",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Inner Earth Layers",
+      "subtitle": "Test your understanding of Inner Earth Layers — stacked simulations in the Cube, the Giants, and the cloaked sanctuaries.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/inner-earth-layers.html",
+      "diveHref": "dive/breakdown/inner-earth-layers.html",
+      "key": "breakdown/inner-earth-layers",
+      "topicImage": "images/breakdown/inner-earth-layers.webp",
+      "order": 54
     },
     {
       "id": "inter-dimensional-anchors",

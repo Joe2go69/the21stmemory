@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "breakdown",
+      "topicId": "inner-earth-layers",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Inner Earth Layers",
+      "description": "Inner Earth Layers are interwoven, frequency-based realities stacked within the Cube rather than a hollow cavity beneath a spherical planet.",
+      "topic_image": "images/breakdown/inner-earth-layers.webp",
+      "path": "dive/breakdown/inner-earth-layers.html",
+      "added": "2026-12-07T21:32:15-07:00"
+    },
+    {
       "sourceId": "ascension",
       "topicId": "et-activation",
       "series": "The Long-Awaited Ascension Process",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/communication-cables.webp",
       "path": "dive/breakdown/communication-cables.html",
       "added": "2026-11-30T10:20:55-07:00"
-    },
-    {
-      "sourceId": "ascension",
-      "topicId": "positive-frequencies",
-      "series": "The Long-Awaited Ascension Process",
-      "title": "Positive Frequencies",
-      "description": "Positive Frequencies are what the new aether is: the good vibration already around everyone, held by the resonating sols past the point where reaction can break it.",
-      "topic_image": "images/ascension/positive-frequencies.webp",
-      "path": "dive/ascension/positive-frequencies.html",
-      "added": "2026-11-30T07:17:08-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "inner-earth-layers",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Inner Earth Layers",
+      "description": "Inner Earth Layers are interwoven, frequency-based realities stacked within the Cube rather than a hollow cavity beneath a spherical planet.",
+      "topic_image": "images/breakdown/inner-earth-layers.webp",
+      "path": "dive/breakdown/inner-earth-layers.html",
+      "added": "2026-12-07T21:32:15-07:00"
+    },
     {
       "sourceId": "ascension",
       "topicId": "et-activation",
@@ -171,16 +181,6 @@
       "topic_image": "images/ascension/unified-reality.webp",
       "path": "dive/ascension/unified-reality.html",
       "added": "2026-12-02T06:19:00-07:00"
-    },
-    {
-      "sourceId": "ascension",
-      "topicId": "organizational-alliances",
-      "series": "The Long-Awaited Ascension Process",
-      "title": "Organizational Alliances",
-      "description": "The benevolent ascension is organized: G.A.A. and Space Force at the top, White Hats as the human front, and a deeper command behind them, so the seat is never empty.",
-      "topic_image": "images/ascension/organizational-alliances.webp",
-      "path": "dive/ascension/organizational-alliances.html",
-      "added": "2026-12-02T04:39:00-07:00"
     }
   ],
   "featured": [
