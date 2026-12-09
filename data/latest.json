@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "breakdown",
+      "topicId": "star-forts-and-obelisks",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Star Forts and Obelisks",
+      "description": "Star forts, obelisks, and churches on nodes are surviving crystal instruments of true sol architecture, and the hum remains intact beneath the modern overlay.",
+      "topic_image": "images/breakdown/star-forts-and-obelisks.webp",
+      "path": "dive/breakdown/star-forts-and-obelisks.html",
+      "added": "2026-12-08T21:43:35-07:00"
+    },
+    {
       "sourceId": "revelations",
       "topicId": "going-home",
       "series": "A Brief Synopsis of Revelations",
@@ -109,19 +119,19 @@
       "topic_image": "images/ascension/organizational-alliances.webp",
       "path": "dive/ascension/organizational-alliances.html",
       "added": "2026-12-02T04:39:00-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "seven-overlay-bands",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Seven Overlay Bands",
-      "description": "The Seven Overlay Bands are one crystalline membrane of awareness, seven tones of a single chord, and distance on that membrane is a frequency illusion.",
-      "topic_image": "images/breakdown/seven-overlay-bands.webp",
-      "path": "dive/breakdown/seven-overlay-bands.html",
-      "added": "2026-12-01T20:39:04-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "star-forts-and-obelisks",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Star Forts and Obelisks",
+      "description": "Star forts, obelisks, and churches on nodes are surviving crystal instruments of true sol architecture, and the hum remains intact beneath the modern overlay.",
+      "topic_image": "images/breakdown/star-forts-and-obelisks.webp",
+      "path": "dive/breakdown/star-forts-and-obelisks.html",
+      "added": "2026-12-08T21:43:35-07:00"
+    },
     {
       "sourceId": "revelations",
       "topicId": "going-home",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/inner-earth-layers.webp",
       "path": "dive/breakdown/inner-earth-layers.html",
       "added": "2026-12-07T21:32:15-07:00"
-    },
-    {
-      "sourceId": "ascension",
-      "topicId": "et-activation",
-      "series": "The Long-Awaited Ascension Process",
-      "title": "ET Activation",
-      "description": "ET Activation is the moment the ascension process is set off from outside the realm.",
-      "topic_image": "images/ascension/et-activation.webp",
-      "path": "dive/ascension/et-activation.html",
-      "added": "2026-12-07T19:06:22-07:00"
     }
   ],
   "featured": [

@@ -618,10 +618,10 @@
         {
           "id": "star-forts-and-obelisks",
           "title": "Star Forts and Obelisks",
-          "description": "Star Forts and Obelisks",
-          "topic_image": "images/breakdown/placeholder.webp",
-          "is_placeholder": true,
-          "added": "2026-10-14"
+          "description": "Star forts, obelisks, and churches on nodes are surviving crystal instruments of true sol architecture, and the hum remains intact beneath the modern overlay.",
+          "topic_image": "images/breakdown/star-forts-and-obelisks.webp",
+          "is_placeholder": false,
+          "added": "2026-12-08T21:43:35-07:00"
         },
         {
           "id": "star-nodes",

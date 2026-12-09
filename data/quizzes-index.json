@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T03:24:59.978Z",
-  "total": 395,
+  "generatedAt": "2026-12-09T04:52:02.250Z",
+  "total": 396,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 123
+      "count": 124
     },
     {
       "id": "ascension",
@@ -3815,6 +3815,21 @@
       "key": "breakdown/staged-world-war-iii",
       "topicImage": "images/breakdown/staged-world-war-iii.webp",
       "order": 31
+    },
+    {
+      "id": "star-forts-and-obelisks",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Star Forts and Obelisks",
+      "subtitle": "Test your understanding of Star Forts and Obelisks — how star forts, obelisks, and churches on nodes carry living current, and how 3D shells were built to dull the hum.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/star-forts-and-obelisks.html",
+      "diveHref": "dive/breakdown/star-forts-and-obelisks.html",
+      "key": "breakdown/star-forts-and-obelisks",
+      "topicImage": "images/breakdown/star-forts-and-obelisks.webp",
+      "order": 71
     },
     {
       "id": "star-pods",
