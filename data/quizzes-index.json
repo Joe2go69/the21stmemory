@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T06:17:30.359Z",
-  "total": 396,
+  "generatedAt": "2026-12-09T23:46:05.314Z",
+  "total": 397,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 124
+      "count": 125
     },
     {
       "id": "ascension",
@@ -3831,6 +3831,21 @@
       "key": "breakdown/star-forts-and-obelisks",
       "topicImage": "images/breakdown/star-forts-and-obelisks.webp",
       "order": 71
+    },
+    {
+      "id": "star-nodes",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Star Nodes",
+      "subtitle": "Test your understanding of Star Nodes — crystalline sky anchors, astrology grid locks, harmonic lenses, and the bridges between worlds.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/star-nodes.html",
+      "diveHref": "dive/breakdown/star-nodes.html",
+      "key": "breakdown/star-nodes",
+      "topicImage": "images/breakdown/star-nodes.webp",
+      "order": 72
     },
     {
       "id": "star-pods",

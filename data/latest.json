@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "breakdown",
+      "topicId": "star-nodes",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Star Nodes",
+      "description": "Star Nodes are living crystalline anchors and data crystals in the sky projection, storing codes and frequency templates while astrology grid locks seal or open their star gates.",
+      "topic_image": "images/breakdown/star-nodes.webp",
+      "path": "dive/breakdown/star-nodes.html",
+      "added": "2026-12-09T16:45:03-07:00"
+    },
+    {
       "sourceId": "alice",
       "topicId": "simulation-reality",
       "series": "Following Alice in the Rabbit Hole",
@@ -109,19 +119,19 @@
       "topic_image": "images/ascension/four-elements.webp",
       "path": "dive/ascension/four-elements.html",
       "added": "2026-12-05T19:22:31-07:00"
-    },
-    {
-      "sourceId": "ascension",
-      "topicId": "unified-reality",
-      "series": "The Long-Awaited Ascension Process",
-      "title": "Unified Reality",
-      "description": "Unified Reality is the end-state: what stands when the flashes are done and the process has stopped moving.",
-      "topic_image": "images/ascension/unified-reality.webp",
-      "path": "dive/ascension/unified-reality.html",
-      "added": "2026-12-02T06:19:00-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "star-nodes",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Star Nodes",
+      "description": "Star Nodes are living crystalline anchors and data crystals in the sky projection, storing codes and frequency templates while astrology grid locks seal or open their star gates.",
+      "topic_image": "images/breakdown/star-nodes.webp",
+      "path": "dive/breakdown/star-nodes.html",
+      "added": "2026-12-09T16:45:03-07:00"
+    },
     {
       "sourceId": "alice",
       "topicId": "simulation-reality",
@@ -171,16 +181,6 @@
       "topic_image": "images/revelations/intelligence-first.webp",
       "path": "dive/revelations/intelligence-first.html",
       "added": "2026-12-07T23:55:38-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "hyperborea-valve",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Hyperborea Valve",
-      "description": "The Hyperborea Valve is the central extraction, inversion, and frequency-locking mechanism installed at the core of the Cube System.",
-      "topic_image": "images/breakdown/hyperborea-valve.webp",
-      "path": "dive/breakdown/hyperborea-valve.html",
-      "added": "2026-12-07T22:25:27-07:00"
     }
   ],
   "featured": [

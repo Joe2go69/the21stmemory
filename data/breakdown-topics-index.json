@@ -626,10 +626,10 @@
         {
           "id": "star-nodes",
           "title": "Star Nodes",
-          "description": "Star Nodes",
-          "topic_image": "images/breakdown/placeholder.webp",
-          "is_placeholder": true,
-          "added": "2026-10-14",
+          "description": "Star Nodes are living crystalline anchors and data crystals in the sky projection, storing codes and frequency templates while astrology grid locks seal or open their star gates.",
+          "topic_image": "images/breakdown/star-nodes.webp",
+          "is_placeholder": false,
+          "added": "2026-12-09T16:45:03-07:00",
           "subtopics": [
             {
               "id": "thuban-and-polaris",

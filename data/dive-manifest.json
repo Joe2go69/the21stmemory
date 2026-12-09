@@ -1484,9 +1484,9 @@
       "sourceId": "breakdown",
       "topicId": "star-nodes",
       "path": "/dive/breakdown/star-nodes.html",
-      "live": false,
+      "live": true,
       "title": "Star Nodes",
-      "added": "2026-10-14"
+      "added": "2026-12-09T16:45:03-07:00"
     },
     {
       "sourceId": "breakdown",
