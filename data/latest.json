@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "revelations",
+      "topicId": "going-home",
+      "series": "A Brief Synopsis of Revelations",
+      "title": "Going Home",
+      "description": "For the people going home, water appears above their heads: a crystalline electromagnetic membrane that draws those on the right frequency up through a Plasma Portal.",
+      "topic_image": "images/revelations/going-home.webp",
+      "path": "dive/revelations/going-home.html",
+      "added": "2026-12-08T20:10:00-07:00"
+    },
+    {
       "sourceId": "breakdown",
       "topicId": "black-crystal-locks",
       "series": "Mega Breakdown Board Notes & Highlights",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/seven-overlay-bands.webp",
       "path": "dive/breakdown/seven-overlay-bands.html",
       "added": "2026-12-01T20:39:04-07:00"
-    },
-    {
-      "sourceId": "ascension",
-      "topicId": "dna-strand",
-      "series": "The Long-Awaited Ascension Process",
-      "title": "DNA Strand",
-      "description": "A DNA strand is already embedded in everyone who will lift, and the strand, resonance, and the right vibration are one readiness.",
-      "topic_image": "images/ascension/dna-strand.webp",
-      "path": "dive/ascension/dna-strand.html",
-      "added": "2026-12-01T18:44:00-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "revelations",
+      "topicId": "going-home",
+      "series": "A Brief Synopsis of Revelations",
+      "title": "Going Home",
+      "description": "For the people going home, water appears above their heads: a crystalline electromagnetic membrane that draws those on the right frequency up through a Plasma Portal.",
+      "topic_image": "images/revelations/going-home.webp",
+      "path": "dive/revelations/going-home.html",
+      "added": "2026-12-08T20:10:00-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "black-crystal-locks",
@@ -171,16 +181,6 @@
       "topic_image": "images/ascension/et-activation.webp",
       "path": "dive/ascension/et-activation.html",
       "added": "2026-12-07T19:06:22-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "inter-dimensional-anchors",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Inter-dimensional Anchors",
-      "description": "Inter-dimensional Anchors are higher-frequency spheres, invisible to 3D eyes, that hold the portals between overlays and keep positive layers from fracturing.",
-      "topic_image": "images/breakdown/inter-dimensional-anchors.webp",
-      "path": "dive/breakdown/inter-dimensional-anchors.html",
-      "added": "2026-12-06T18:57:50-07:00"
     }
   ],
   "featured": [

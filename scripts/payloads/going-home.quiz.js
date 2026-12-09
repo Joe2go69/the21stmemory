@@ -2,686 +2,278 @@ module.exports = {
   source: 'revelations',
   id: 'going-home',
   title: 'Going Home',
-  description: 'Test your understanding of Going Home — the plasma portal extraction, three-part soul recombination, and the Wizard of Oz moment.',
-  seoDescription: 'Interactive Living Truth Quiz on Going Home: the vertical plasma portal exit, EMF dissipation, and return to the ET vessel.',
+  description: 'Test your understanding of Going Home — the crystalline membrane above the head, the right frequency, and the three aspects put back together.',
+  seoDescription: 'Interactive Living Truth Quiz on Going Home: the crystalline membrane, the Plasma Portal, and who is drawn up when the sky splits.',
   reflection: {
     title: 'Reflection',
-    body: 'Understanding that water above the head is an energetic exit portal removes fear of municipal water panics. The Wizard of Oz moment turns priority toward permanent soul family alignment, and the three-part recombination ends simulation confinement in a return to higher-density origin.'
+    body: 'The water above the head is the portal opening for those who are ready. Frequency is the gate, the ones who remain are supervised until they are ready to follow, and the realm itself returns to normal once the overlays go.'
   },
   questions: [
     {
       number: 1,
-      question: 'What is the primary nature of the transition known as Going Home?',
-      hint: 'Think about the direction and mechanism of movement relative to the 3rd-density physical realm.',
+      question: 'What is the true physical composition of the fluid that appears above an individual\'s head during the final exit event?',
+      hint: 'Think about what that overhead layer is made of when the exit opens.',
       options: [
-        {
-          text: 'A vertical energetic ascension sequence through a plasma portal.',
-          isCorrect: true,
-          rationale: 'Going Home is an energetic ascension sequence that occurs vertically through the activation of an energetic plasma portal.'
-        },
-        {
-          text: 'A gradual biological evolution occurring over several physical lifetimes.',
-          isCorrect: false,
-          rationale: 'The process is an immediate extraction and dematerialization rather than a multi-generational biological process.'
-        },
-        {
-          text: 'A mental visualization technique used to access higher memory states.',
-          isCorrect: false,
-          rationale: 'Going Home is a complete energetic exit sequence and vessel dematerialization, not merely a psychological exercise.'
-        },
-        {
-          text: 'A horizontal physical voyage across space in technological spacecraft.',
-          isCorrect: false,
-          rationale: 'Going Home is explicitly not a physical space voyage or horizontal travel across the realm.'
-        }
+        { text: 'A crystalline, electromagnetic membrane created through collaborative energy.', isCorrect: true, rationale: 'The water above the head is a crystalline electromagnetic membrane, formed by above and below working together.' },
+        { text: 'A dense mist of condensed humidity gathered around the node points below.', isCorrect: false, rationale: 'The overhead layer is an electromagnetic membrane, not humidity gathered around nodes.' },
+        { text: 'Liquid plasma made by the floor crystals apart from the sun above.', isCorrect: false, rationale: 'The floor crystals collaborate with the sun above, and what forms is a membrane rather than liquid plasma from the crystals apart.' },
+        { text: 'Refined physical water sent down from an Arc Pod above the realm.', isCorrect: false, rationale: 'The Arc Pod holds the oversoul, and the layer overhead is not physical water sent down from it.' }
       ]
     },
     {
       number: 2,
-      question: 'How does the activating plasma portal visually present itself to an ascending individual?',
-      hint: 'Consider the visual metaphor associated with the esoteric phrase Watch the Water.',
+      question: 'How is the electromagnetic crystalline membrane formed prior to the sky splitting?',
+      hint: 'Think about the collaboration between what is above and what is on the floor.',
       options: [
-        {
-          text: 'As a dense fog surrounding the physical body accompanied by severe cold.',
-          isCorrect: false,
-          rationale: 'The portal has fluid visual characteristics overhead rather than an atmospheric fog surrounding the body.'
-        },
-        {
-          text: 'As a metallic geometric ring expanding outward from the center of the chest.',
-          isCorrect: false,
-          rationale: 'The portal canopy is fluid light overhead, not a metallic geometric ring from the chest.'
-        },
-        {
-          text: 'As a shimmering vortex of golden light opening directly at the feet.',
-          isCorrect: false,
-          rationale: 'The portal manifests directly overhead rather than beneath the feet.'
-        },
-        {
-          text: 'As luminous liquid or water above the head that causes no physical wetness.',
-          isCorrect: true,
-          rationale: 'The plasma portal appears visually like luminous liquid or water above the head without wetness.'
-        }
+        { text: 'By a joint collaboration utilizing the sun above along with individuals and floor crystals below.', isCorrect: true, rationale: 'Those above use the sun and everything, together with us and the crystals on the floor, and the membrane is what forms from it.' },
+        { text: 'Through a projection sent from the Arc Pods while the floor crystals stay out of the work.', isCorrect: false, rationale: 'The crystals and the people below collaborate with what is done above, so the membrane is not a projection from the Arc Pods apart from them.' },
+        { text: 'By atmospheric condensation that starts once the planetary overlays have dissolved.', isCorrect: false, rationale: 'The overlays do go, but the membrane is formed by the sun above with the crystals on the floor.' },
+        { text: 'Through a discharge running across the planetary node network on the surface.', isCorrect: false, rationale: 'The membrane is not something on a node. It forms overhead from the collaboration of above and below.' }
       ]
     },
     {
       number: 3,
-      question: 'What is the true esoteric meaning of the phrase Watch the Water?',
-      hint: 'Focus on the spiritual exit mechanism rather than physical 3rd-density contamination panics.',
+      question: 'What visual phenomenon takes place in the sky when the crystalline membrane opens?',
+      hint: 'Think about what the sky does, and what the opening looks like as it grows.',
       options: [
-        {
-          text: 'A symbolic reference to emotional clearing during psychological integration.',
-          isCorrect: false,
-          rationale: 'The phrase names a dimensional exit mechanism rather than a psychological metaphor.'
-        },
-        {
-          text: 'A warning about chemical and biological contamination of municipal water systems.',
-          isCorrect: false,
-          rationale: 'Public narratives misread the phrase as a physical water-supply panic, which is a fear-based inversion.'
-        },
-        {
-          text: 'A directive to observe the celestial plasma portal opening directly overhead.',
-          isCorrect: true,
-          rationale: 'Watch the Water refers to the plasma portal opening above the head, the celestial plasma portal opening directly overhead.'
-        },
-        {
-          text: 'An instruction to monitor ocean currents for physical geophysical shifts.',
-          isCorrect: false,
-          rationale: 'The phrase refers to the overhead plasma portal, not terrestrial oceanography.'
-        }
+        { text: 'The clouds part as the sky splits open into expanding wave-like fluid.', isCorrect: true, rationale: 'When the sky splits, what opens looks like fluid, like waves parting, and it gets bigger until the membrane comes around.' },
+        { text: 'A solid crystal dome descends from the atmosphere and covers the horizon.', isCorrect: false, rationale: 'What opens looks like fluid and gets bigger. It is not a solid dome coming down over the horizon.' },
+        { text: 'A static beam of light projects straight downward from an Arc Pod.', isCorrect: false, rationale: 'The opening grows like waves parting. It is not a static beam pointed down from an Arc Pod.' },
+        { text: 'Dark storm clouds condense into heavy rainfall across the node locations.', isCorrect: false, rationale: 'The clouds part and the waves are seen. The opening is not storm rainfall over the nodes.' }
       ]
     },
     {
       number: 4,
-      question: 'What occurs during the event termed the Wizard of Oz Moment?',
-      hint: 'Recall what happens when false disguises drop after the simulation field collapses.',
+      question: 'What is the single determining factor for being drawn up through the membrane during its arrival?',
+      hint: 'Think about what decides who is taken in the moment the membrane comes around.',
       options: [
-        {
-          text: 'The physical Earth plane dissolves into complete void and darkness.',
-          isCorrect: false,
-          rationale: 'The event drops false disguises to reveal soul family, and it does not collapse the scene into void or darkness.'
-        },
-        {
-          text: 'The physical body transforms into a mechanized galactic avatar.',
-          isCorrect: false,
-          rationale: 'The transition strips Earth avatars and reanimates the organic ET body in stasis, rather than building a mechanized form.'
-        },
-        {
-          text: 'The false perceptual overlay collapses revealing true soul family out of costume.',
-          isCorrect: true,
-          rationale: 'EMF dissipation triggers the Wizard of Oz moment wherein the false perceptual overlay collapses and soul family is seen out of costume.'
-        },
-        {
-          text: 'The brainwave frequencies of humanity are permanently reset to zero.',
-          isCorrect: false,
-          rationale: 'EMF dissipation frees brainwave frequencies from the dampening curtain and does not reset consciousness to zero.'
-        }
+        { text: 'Being tuned to the specific right frequency.', isCorrect: true, rationale: 'Frequency is the only gate, and every single one on the right frequency is drawn and sucked up through the membrane.' },
+        { text: 'Direct authorization granted by the supervising ET sols on the ground.', isCorrect: false, rationale: 'The ET sols who stay supervise the ones left behind. They do not grant passage through the membrane.' },
+        { text: 'Completion of a set count of physical lifetimes before the sweep.', isCorrect: false, rationale: 'The gate is the right frequency when the membrane comes around, not a counted stack of lifetimes.' },
+        { text: 'Physical proximity to a crystal sitting on the floor nearby.', isCorrect: false, rationale: 'The crystals on the floor help form the membrane. Nearness to one of them is not the gate.' }
       ]
     },
     {
       number: 5,
-      question: 'Which three components integrate during the Three-Part Soul Recombination?',
-      hint: 'Identify the three distinct operational layers across density stacks mentioned in the architecture.',
+      question: 'What happens to the physical vessel as a person ascends into the Plasma Portal?',
+      hint: 'Think about the vessel itself during the upward exit.',
       options: [
-        {
-          text: 'The lower chakras, the higher chakras, and the external aura field.',
-          isCorrect: false,
-          rationale: 'The recombination joins dimensional stations of identity rather than subtle-body energy centers.'
-        },
-        {
-          text: 'The localized soul fragment and the Arc Pod oversoul and the dormant ET stasis vessel.',
-          isCorrect: true,
-          rationale: 'Three-part soul recombination reintegrates the 3rd-density soul fragment, the Arc Pod oversoul, and the dormant ET stasis vessel.'
-        },
-        {
-          text: 'The physical DNA, the emotional body, and the mental ego structure.',
-          isCorrect: false,
-          rationale: 'Recombination involves the fragment, the oversoul, and the stasis vessel rather than 3rd-density psychological parts.'
-        },
-        {
-          text: 'The planetary grid, the solar core, and the galactic center consciousness.',
-          isCorrect: false,
-          rationale: 'The three parts are individual soul architecture across the density stack, not macrocosmic planetary bodies.'
-        }
+        { text: 'It pixelates and dissolves completely as consciousness exits upwards.', isCorrect: true, rationale: 'The vessel does not die and is not left behind as a body. It pixelates, dissolving as you exit upwards into the Plasma Portal.' },
+        { text: 'It stays in stasis on the floor so the same body can be used again later.', isCorrect: false, rationale: 'The vessel pixelates and dissolves on the way up. It is not held in stasis on the floor.' },
+        { text: 'It remains intact on the ground under the care of the ET sols who stay.', isCorrect: false, rationale: 'The ET sols supervise the ones not drawn up. The vessel of the one who goes is not left intact on the ground.' },
+        { text: 'It hardens into a crystalline artifact fixed to a floor node.', isCorrect: false, rationale: 'The crystals on the floor collaborate in forming the membrane. The vessel itself pixelates rather than hardening onto a node.' }
       ]
     },
     {
       number: 6,
-      question: 'How does the physical Earth vessel transition during the plasma portal exit sequence?',
-      hint: 'Think about how a software avatar or atomic structure breaks down into light packets during harmonic dissolution.',
+      question: 'Which three components are reunited when ascending through the Plasma Portal?',
+      hint: 'Think about the part here, the part above, and the vessel on the homeworld.',
       options: [
-        {
-          text: 'It remains fully intact on Earth while the soul departs permanently.',
-          isCorrect: false,
-          rationale: 'The physical vessel dematerializes through pixelation and does not remain behind as an abandoned body.'
-        },
-        {
-          text: 'The physical Earth vessel undergoes rapid pixelation and dissolves into pure light packets.',
-          isCorrect: true,
-          rationale: 'The physical Earth vessel undergoes rapid pixelation and energetic dissolution while its atomic structure pixelates dissolving into pure light packets.'
-        },
-        {
-          text: 'It undergoes violent cellular combustion leaving physical ash behind.',
-          isCorrect: false,
-          rationale: 'The vessel transition involves no physical trauma or combustion and proceeds through harmonic light dissolution.'
-        },
-        {
-          text: 'It converts into a dense mineral crystal structure preserved in the earth.',
-          isCorrect: false,
-          rationale: 'The vessel dissolves into light packets and does not petrify into physical matter.'
-        }
+        { text: 'The 3rd density sol fragment, the Arc Pod oversoul, and the True vessel on the ET homeworld.', isCorrect: true, rationale: 'The sol fragment here in 3rd density recombines with the oversoul in the Arc Pod above, and that consciousness snaps back into the True vessel on the ET homeworld.' },
+        { text: 'The physical body left on the ground, the ethereal shadow form, and the terrestrial floor crystal.', isCorrect: false, rationale: 'The three aspects put back together are the fragment, the oversoul, and the True vessel, not a body, a shadow, and a floor crystal.' },
+        { text: 'The Taran sol phasing outward, the 2nd Realm overlay, and the solar membrane above the head.', isCorrect: false, rationale: 'Taran sols phase out into the 2nd Realm. That path is not the three-aspect recombination through the portal.' },
+        { text: 'The solar frequency from above, the planetary node underfoot, and the supervising ET sol who stays.', isCorrect: false, rationale: 'The sun, the nodes, and the staying ET sols belong to the collaboration and the supervision. They are not the three aspects of the one who goes.' }
       ]
     },
     {
       number: 7,
-      question: 'Where is the original ET vessel preserved while a soul fragment is incarnated in the 3rd-density matrix?',
-      hint: 'Consider where the physical body of the true galactic form resides during multi-incarnational deployments.',
+      question: 'Where is the oversoul located while the sol fragment resides in 3rd density?',
+      hint: 'Think about where the higher aspect is held during the time here.',
       options: [
-        {
-          text: 'The original physical body resting in suspended animation inside a stasis chamber on a homeworld bioship.',
-          isCorrect: true,
-          rationale: 'The original ET vessel is the original physical body resting in suspended animation inside a stasis chamber on a homeworld bioship.'
-        },
-        {
-          text: 'Floating freely within the higher atmospheric layer of the Earth matrix.',
-          isCorrect: false,
-          rationale: 'The Arc Pod oversoul resides in the atmosphere, while the physical ET body is preserved aboard a bioship.'
-        },
-        {
-          text: 'Inside an underground vault buried deep beneath planetary ley lines.',
-          isCorrect: false,
-          rationale: 'The vessel is stationed in a stasis chamber on a homeworld bioship, not buried in Earth geology.'
-        },
-        {
-          text: 'Encased in crystal pods within the core of the planetary sun.',
-          isCorrect: false,
-          rationale: 'Stasis chambers are located inside homeworld bioships, not stellar cores.'
-        }
+        { text: 'Inside an Arc Pod situated above.', isCorrect: true, rationale: 'The sol fragment here recombines with the oversoul in the Arc Pod above.' },
+        { text: 'At the central core of the solar body.', isCorrect: false, rationale: 'Those above use the sun to help form the membrane. The oversoul is in the Arc Pod above, not in the core of the sun.' },
+        { text: 'Embedded inside the floor crystals down below.', isCorrect: false, rationale: 'The crystals on the floor collaborate in the membrane. They do not hold the oversoul.' },
+        { text: 'Dormant inside the last overlay still left.', isCorrect: false, rationale: 'The one overlay left has to go. It is not the place where the oversoul waits.' }
       ]
     },
     {
       number: 8,
-      question: 'What is the primary function of the artificial electromagnetic field (EMF) in realm-3?',
-      hint: 'Look at the energetic mechanism responsible for keeping avatars unaware of their galactic origins.',
+      question: 'What vessel does unified consciousness snap back into after leaving the Plasma Portal?',
+      hint: 'Think about where that consciousness arrives once the aspects are together.',
       options: [
-        {
-          text: 'To power the technological systems of ascending homeworld bioships.',
-          isCorrect: false,
-          rationale: 'Homeworld bioships are separate from the artificial simulation field maintained in realm-3.'
-        },
-        {
-          text: 'To generate organic life forms across various terrestrial ecosystems.',
-          isCorrect: false,
-          rationale: 'The field imposes perceptual overlays and amnesia, and it does not generate organic life.'
-        },
-        {
-          text: 'The artificial electromagnetic field is a continuous dampening curtain restricting human brainwave frequencies and imposing perceptual amnesia.',
-          isCorrect: true,
-          rationale: 'The artificial electromagnetic field maintained across realm-3 acts as a continuous dampening curtain restricting human brainwave frequencies and imposing perceptual amnesia.'
-        },
-        {
-          text: 'To protect the physical Earth from cosmic radiation and external debris.',
-          isCorrect: false,
-          rationale: 'The field is an artificial overlay for confinement, not a benevolent environmental shield.'
-        }
+        { text: 'The True vessel on the ET homeworld.', isCorrect: true, rationale: 'That consciousness snaps back into the True vessel, and the fragment, the oversoul, and the vessel are made whole again.' },
+        { text: 'An upgraded 3rd density body kept on the ground.', isCorrect: false, rationale: 'Going through the water leaves 3rd density by way of the portal. Consciousness does not snap into another body kept on the ground.' },
+        { text: 'A non-physical form waiting in the 2nd Realm.', isCorrect: false, rationale: 'The 2nd Realm is this realm becoming one again. The snap-back arrives in the True vessel on the ET homeworld.' },
+        { text: 'A crystalline construct held inside an Arc Pod.', isCorrect: false, rationale: 'The Arc Pod holds the oversoul before the exit. The destination after the portal is the True vessel on the homeworld.' }
       ]
     },
     {
       number: 9,
-      question: 'What does the term Out of Costume describe in the context of ascension?',
-      hint: 'Reflect on what individuals look like when temporary Earth avatars and facial overlays disappear.',
+      question: 'What is the outlook for individuals who are not on the right frequency when the membrane arrives?',
+      hint: 'Think about whether missing the frequency is a sentence or a timing that rests with them.',
       options: [
-        {
-          text: 'The unmasked state of soul family members once the simulation field collapses.',
-          isCorrect: true,
-          rationale: 'Out of Costume is the unmasked state of soul family members once the simulation field collapses.'
-        },
-        {
-          text: 'The process of modifying a physical avatar facial software features.',
-          isCorrect: false,
-          rationale: 'Changing avatar features happens inside the simulation, while going out of costume ends the overlay.'
-        },
-        {
-          text: 'The loss of individual identity when merging into collective consciousness.',
-          isCorrect: false,
-          rationale: 'True vibrational identity and the ET vessel form remain after the overlay drops.'
-        },
-        {
-          text: 'The shedding of physical clothing prior to entering the plasma portal.',
-          isCorrect: false,
-          rationale: 'The phrase names spiritual unmasking, not the removal of physical clothing.'
-        }
+        { text: 'The timing of their exit rests entirely on them, and help stays behind with them.', isCorrect: true, rationale: 'It is not a sentence. The timing rests with them, and help stays behind with them.' },
+        { text: 'They are left without supervision from the worlds that had signed on to stay.', isCorrect: false, rationale: 'They are not left alone. Worlds have signed up to supervise them, and ET sols stay with them.' },
+        { text: 'They are placed under a fixed waiting term measured in a set number of years.', isCorrect: false, rationale: 'They do not have to wait for another day or another year. The timing rests with them.' },
+        { text: 'Their 3rd density sol fragments are reset and sent back through another loop.', isCorrect: false, rationale: 'Missing the frequency is not a reset of the fragment. The timing is on the individual, with help staying behind.' }
       ]
     },
     {
       number: 10,
-      question: 'How many linked soul family members are typically housed within a single Arc Pod container?',
-      hint: 'Look for the specific numeric capacity given for a single multidimensional pod cluster.',
+      question: 'What primary duty was accepted by ET sols who signed up to remain behind?',
+      hint: 'Think about who the staying ET sols remain with, and until when.',
       options: [
-        {
-          text: 'Up to 1,000 linked soul family members.',
-          isCorrect: false,
-          rationale: 'One thousand exceeds the cluster housed in a single Arc Pod container.'
-        },
-        {
-          text: 'Up to 5,000 linked soul family members.',
-          isCorrect: false,
-          rationale: 'Five thousand refers to incarnations per soul, not the number of members in the pod cluster.'
-        },
-        {
-          text: 'Up to 12 linked soul family members.',
-          isCorrect: false,
-          rationale: 'Twelve is far below the localized cluster housed in one Arc Pod container.'
-        },
-        {
-          text: 'Up to 150 linked soul family members.',
-          isCorrect: true,
-          rationale: 'An Arc Pod container typically houses a localized cluster of up to 150 linked soul family members.'
-        }
+        { text: 'To stay with those who were not drawn up and supervise them until they are ready.', isCorrect: true, rationale: 'Those who stay are ET sols who signed up to stay behind, to stay with the ones not yet drawn up and supervise them until they are ready.' },
+        { text: 'To enforce the frequency threshold on anyone still seeking a later passage.', isCorrect: false, rationale: 'Frequency is the gate when the membrane comes around. The staying ET sols supervise. They do not enforce that gate.' },
+        { text: 'To build a new set of crystal nodes across the surface after the sweep.', isCorrect: false, rationale: 'The crystals on the floor already collaborate with the sun. The duty of those who stay is supervision, not a new build of nodes.' },
+        { text: 'To operate the Arc Pods by hand during each later opening of the sky.', isCorrect: false, rationale: 'The oversoul is in the Arc Pod above. The ET sols who stay are with the ones left behind, not running the pods.' }
       ]
     },
     {
       number: 11,
-      question: 'Over a 178,000-year occupancy, approximately how many distinct incarnations does each soul perform within an Arc Pod cluster?',
-      hint: 'Distinguish between the total years of occupancy and the estimated number of avatar deployments.',
+      question: 'Which statement accurately describes the commitment made by ET sols who remain behind?',
+      hint: 'Think about when the staying was agreed, and whether it lasts.',
       options: [
-        {
-          text: 'Approximately 17,800 distinct incarnations.',
-          isCorrect: false,
-          rationale: 'That figure is a misreading of the 178,000-year occupancy and is not the incarnation count.'
-        },
-        {
-          text: 'Approximately 150 distinct incarnations.',
-          isCorrect: false,
-          rationale: 'One hundred fifty is the pod cluster size, not the number of incarnations per soul.'
-        },
-        {
-          text: 'Approximately 5,000 distinct incarnations per soul.',
-          isCorrect: true,
-          rationale: 'A 178,000-year occupancy involves approximately 5,000 distinct incarnations per soul.'
-        },
-        {
-          text: 'Approximately 500 distinct incarnations.',
-          isCorrect: false,
-          rationale: 'Five hundred is below the incarnation count given for the occupancy.'
-        }
+        { text: 'It is a temporary pre-agreement made prior to the event to assist healing.', isCorrect: true, rationale: 'The staying is a commitment made before all this, and it is temporary, inside the same structure of supervision and healing.' },
+        { text: 'It requires them to forfeit the True vessel waiting on the ET homeworld.', isCorrect: false, rationale: 'The stay is temporary. It does not forfeit the True vessel on the ET homeworld.' },
+        { text: 'It is an emergency measure put in place after the membrane has passed.', isCorrect: false, rationale: 'The commitment was made before all this. It is not arranged after the membrane comes around.' },
+        { text: 'It is a disciplinary assignment for having missed the frequency gate.', isCorrect: false, rationale: 'Missing the frequency is not a sentence, and the staying ET sols signed up for the supervision. It is not a punishment.' }
       ]
     },
     {
       number: 12,
-      question: 'What was the primary purpose of activating the Clueless Protocol after the fall of high civilizations?',
-      hint: 'Consider why souls would strategically choose amnesia to protect an ongoing planetary mission.',
+      question: 'What structural change must happen for the realm to return to its normal state?',
+      hint: 'Think about what has to leave before the realm is one again.',
       options: [
-        {
-          text: 'To destroy the energetic link between the 3rd-density avatar and the Arc Pod oversoul.',
-          isCorrect: false,
-          rationale: 'The oversoul kept steering the avatar while conscious mission recall was turned off.'
-        },
-        {
-          text: 'To wipe out all non-player characters from the planetary simulation field.',
-          isCorrect: false,
-          rationale: 'The protocol managed memory for true souls and did not erase non-player characters.'
-        },
-        {
-          text: 'To permanently lock true souls into endless artificial reincarnational loops.',
-          isCorrect: false,
-          rationale: 'The protocol was a protective measure during realm confinement, not a design for endless confinement.'
-        },
-        {
-          text: 'Ancient souls intentionally deactivated conscious mission recall to protect the overall planetary operation from custodial interference.',
-          isCorrect: true,
-          rationale: 'Ancient souls intentionally deactivated conscious mission recall to protect the overall planetary operation from custodial interference.'
-        }
+        { text: 'All artificial overlays must be removed from the realm.', isCorrect: true, rationale: 'The overlays have to go, and then the realm becomes one again.' },
+        { text: 'Every sol fragment must remain inside an Arc Pod from then on.', isCorrect: false, rationale: 'The Arc Pod holds the oversoul until the snap-back. It is not a permanent seat for every fragment.' },
+        { text: 'The floor crystals must be taken up and absorbed into the sun.', isCorrect: false, rationale: 'The crystals on the floor and the sun above work together. The crystals are not absorbed into the sun.' },
+        { text: 'The 3rd density must be cut off from every realm above it.', isCorrect: false, rationale: 'The realm becomes one again, and the way in and out opens once healing is done. Density is not walled off.' }
       ]
     },
     {
       number: 13,
-      question: 'What role do subtle cues like déjà vu play during the operation of the Clueless Protocol?',
-      hint: 'Think of how the oversoul subtly steers an avatar without revealing full conscious memory.',
+      question: 'What transition process do Taran sols undergo during realm restoration?',
+      hint: 'Think about which realm Taran sols move into as things become one.',
       options: [
-        {
-          text: 'They indicate corrupted software code within the artificial simulation field.',
-          isCorrect: false,
-          rationale: 'Deja vu is a guidance cue from the oversoul, not a software error.'
-        },
-        {
-          text: 'They are predetermined checkpoints marked by subtle cues such as deja vu.',
-          isCorrect: true,
-          rationale: 'The oversoul guides the avatar through predetermined checkpoints marked by subtle cues such as deja vu.'
-        },
-        {
-          text: 'They signal a failure in the three-part soul recombination architecture.',
-          isCorrect: false,
-          rationale: 'These cues show active oversoul oversight and do not mark a structural failure.'
-        },
-        {
-          text: 'They trigger immediate physical dematerialization into the plasma portal.',
-          isCorrect: false,
-          rationale: 'Deja vu is a navigational checkpoint during an incarnation, not the final dematerialization trigger.'
-        }
+        { text: 'They phase out into the 2nd Realm as the realm unifies.', isCorrect: true, rationale: 'Taran sols phase out into the 2nd Realm, and the 2nd Realm is this one as well, so the realm becomes one again.' },
+        { text: 'They dissolve into the crystal nodes and remain there as part of the floor.', isCorrect: false, rationale: 'Taran sols phase out into the 2nd Realm. They do not dissolve into the crystals on the floor.' },
+        { text: 'They are evacuated at once into the Arc Pods stationed above.', isCorrect: false, rationale: 'The Arc Pod holds the oversoul of the one going home. The Taran path is to phase out into the 2nd Realm.' },
+        { text: 'They stay locked under the final overlay for an open-ended span.', isCorrect: false, rationale: 'There is one overlay left and it has to go. Taran sols are not locked under it without end.' }
       ]
     },
     {
       number: 14,
-      question: 'Where is the Arc Pod oversoul stationed while steering the 3rd-density avatar?',
-      hint: 'Identify the location of the primary conscious directive overseeing the temporary physical deployment.',
+      question: 'What movement capability becomes available to individuals once healing is achieved and overlays are gone?',
+      hint: 'Think about travel once healing is finished and the overlays are gone.',
       options: [
-        {
-          text: 'Directly inside the pineal gland of the physical Earth avatar.',
-          isCorrect: false,
-          rationale: 'The 3rd-density soul fragment animates the avatar, while the oversoul stays in the atmospheric container.'
-        },
-        {
-          text: 'The primary conscious directive stationed in an atmospheric Arc Pod container.',
-          isCorrect: true,
-          rationale: 'The Arc Pod oversoul is the primary conscious directive stationed in an atmospheric Arc Pod container.'
-        },
-        {
-          text: 'Inside the central core of the lunar frequency transmitter.',
-          isCorrect: false,
-          rationale: 'Lunar frequencies belong to the dampening field, while the Arc Pod oversoul is the steering consciousness.'
-        },
-        {
-          text: 'On the physical surface of the home planet in deep underground vaults.',
-          isCorrect: false,
-          rationale: 'The oversoul is stationed in an atmospheric Arc Pod container, not in vaults on the homeworld surface.'
-        }
+        { text: 'Freedom to phase in and out of the realm at will.', isCorrect: true, rationale: 'Once healing is done, you can phase in and out of here, and the way in and out opens up.' },
+        { text: 'Movement limited to walking between the crystal nodes on the floor.', isCorrect: false, rationale: 'After healing, movement is phasing in and out of here, not a walk from node to node.' },
+        { text: 'A lockdown on the ET homeworld with the return path closed.', isCorrect: false, rationale: 'The homeworld is where the True vessel is. Once healing is done, the way in and out opens rather than closing.' },
+        { text: 'Travel held to the corridors that run between the Arc Pods.', isCorrect: false, rationale: 'The Arc Pod is where the oversoul waits before the exit. Later movement is not limited to corridors between pods.' }
       ]
     },
     {
       number: 15,
-      question: 'What happens to non-player characters and artificial inserts when the simulation field shuts down?',
-      hint: 'Contrast the fate of authentic Taran or ET soul architecture with temporary simulation constructs.',
+      question: 'What historical hindrance to realm traversal is removed once healing is complete?',
+      hint: 'Think about what had been able to stop travel, and what is gone after healing.',
       options: [
-        {
-          text: 'Non-player characters and artificial inserts dissolve back into the environmental matrix.',
-          isCorrect: true,
-          rationale: 'Non-player characters and artificial inserts dissolve back into the environmental matrix while true souls take the vertical exit.'
-        },
-        {
-          text: 'They ascend vertically through individual plasma portals overhead.',
-          isCorrect: false,
-          rationale: 'The plasma portal is an energetic exit hatch designed exclusively for ready true-souled beings.'
-        },
-        {
-          text: 'They transform into high-frequency ET vessels in stasis chambers.',
-          isCorrect: false,
-          rationale: 'Non-player characters have no ET stasis body on a homeworld bioship.'
-        },
-        {
-          text: 'They undergo three-part soul recombination and return to bioships.',
-          isCorrect: false,
-          rationale: 'Recombination belongs to authentic Taran or benevolent ET soul architecture, which inserts lack.'
-        }
+        { text: 'Parasitic entities that previously blocked or restricted movement.', isCorrect: true, rationale: 'There are no parasites to stop you, after what has been done and gone through in this loop and the lifetimes before it.' },
+        { text: 'Gravitational drag exerted by the floor crystal nodes.', isCorrect: false, rationale: 'The crystals on the floor help build the exit. They are not a gravitational block on later travel.' },
+        { text: 'Solar radiation thrown off while the plasma portal is open.', isCorrect: false, rationale: 'Those above use the sun as part of forming the membrane. That collaboration is not a radiation barrier after healing.' },
+        { text: 'Entry quotas set by the worlds that stay behind to supervise.', isCorrect: false, rationale: 'The worlds that stay supervise until people are ready. They do not set quotas on later travel.' }
       ]
     },
     {
       number: 16,
-      question: 'Why is physical preparation, such as using a towel, unnecessary when encountering water above the head?',
-      hint: 'Remember the difference between physical moisture and energetic visual signatures.',
+      question: 'How do the sun above and floor crystals below work together during the exit process?',
+      hint: 'Think about the two ends of the same collaboration.',
       options: [
-        {
-          text: 'The portal only opens in dry subterranean locations deep below sea level.',
-          isCorrect: false,
-          rationale: 'The plasma portal opens directly above the ascending individual and is not limited to dry caverns.'
-        },
-        {
-          text: 'The portal displays the visual fluid characteristics of water and possesses no physical moisture.',
-          isCorrect: true,
-          rationale: 'The portal displays the visual fluid characteristics of water yet it possesses no physical moisture and requires no towel or physical preparation.'
-        },
-        {
-          text: 'The physical body is protected by a waterproof electromagnetic shield.',
-          isCorrect: false,
-          rationale: 'The exit depends on the drop of the artificial electromagnetic field, not a new waterproof shield.'
-        },
-        {
-          text: 'The liquid vaporizes instantly upon contact with physical skin.',
-          isCorrect: false,
-          rationale: 'There is no physical liquid present to touch the skin or vaporize.'
-        }
+        { text: 'They operate as two ends of a single collaborative mechanism.', isCorrect: true, rationale: 'The membrane above the head and the crystals on the floor meet as the sun above and the crystals below working together.' },
+        { text: 'The floor crystals store a charge and then launch the portal into orbit.', isCorrect: false, rationale: 'The exit is built from both sides at once. The crystals do not launch the portal into orbit.' },
+        { text: 'The sun supplies a force that breaks the lower crystal structures apart.', isCorrect: false, rationale: 'The sun and the crystals work together to form the membrane. The sun does not break the crystals apart.' },
+        { text: 'The floor crystals sit still and bounce back light that comes from the sun.', isCorrect: false, rationale: 'The crystals and the people below collaborate with what is done above. The crystals are not passive reflectors.' }
       ]
     },
     {
       number: 17,
-      question: "How does knowledge of the Wizard of Oz moment affect an individual's personal priorities?",
-      hint: 'Focus on the strategic implication regarding familial relationships and social standing.',
+      question: 'Which of these is NOT true of the water above the head?',
+      hint: 'Think through the description of that overhead layer, including what it is not.',
       options: [
-        {
-          text: 'It motivates individuals to pursue high 3rd-density bloodline prestige and wealth.',
-          isCorrect: false,
-          rationale: 'The Wizard of Oz moment moves priority away from temporary 3rd-density bloodline prestige.'
-        },
-        {
-          text: 'It prompts individuals to attempt physical space travel to reach homeworld bioships.',
-          isCorrect: false,
-          rationale: 'Return to the bioship is a vertical portal exit, not horizontal space travel.'
-        },
-        {
-          text: 'It shifts personal priority away from temporary 3rd-density bloodline prestige toward permanent soul family alignment.',
-          isCorrect: true,
-          rationale: 'Knowledge of the Wizard of Oz moment shifts personal priority away from temporary 3rd-density bloodline prestige toward permanent soul family alignment.'
-        },
-        {
-          text: 'It encourages building physical survival shelters to endure planetary transitions.',
-          isCorrect: false,
-          rationale: 'The transition is energetic dematerialization and is not survival inside 3rd-density terms.'
-        }
+        { text: 'It sits on a node until the sweep comes around.', isCorrect: true, rationale: 'The water above the head is a crystalline electromagnetic membrane, and it is not something on a node.' },
+        { text: 'It is a crystalline electromagnetic membrane, not physical water.', isCorrect: false, rationale: 'That layer is a crystalline electromagnetic membrane, and it is not water in any physical sense.' },
+        { text: 'It forms from the sun above with the crystals on the floor.', isCorrect: false, rationale: 'Those above use the sun, together with us and the crystals on the floor, and the membrane forms from that.' },
+        { text: 'It looks like fluid and gets bigger when the sky splits.', isCorrect: false, rationale: 'When the sky splits, what opens looks like fluid, and it gets bigger.' }
       ]
     },
     {
       number: 18,
-      question: 'What forms the temporary facial features of human avatars in the 3rd-density matrix?',
-      hint: 'Consider how spiritual energy interacts with matrix software to create physical appearance.',
+      question: 'What welcoming status do healed souls encounter across realms after completing their loop?',
+      hint: 'Think about how other places receive someone after this loop and the lifetimes before it.',
       options: [
-        {
-          text: 'Direct physical replicas of the original ET stasis vessel face.',
-          isCorrect: false,
-          rationale: 'Earth avatar disguises differ from the true appearance of the original ET vessel.'
-        },
-        {
-          text: 'Fixed genetics unaltered by spiritual or vibrational states.',
-          isCorrect: false,
-          rationale: 'Facial features in the simulation are software expressions molded by vibrational bandwidth.'
-        },
-        {
-          text: "Software-specific expressions molded over time by a soul's specific vibrational bandwidth.",
-          isCorrect: true,
-          rationale: "Human facial features are software-specific expressions molded over time by a soul's specific vibrational bandwidth."
-        },
-        {
-          text: 'Random digital constructs completely detached from soul energy.',
-          isCorrect: false,
-          rationale: 'The software expression is molded over time by the soul vibrational bandwidth and is not random.'
-        }
+        { text: 'They are welcomed almost everywhere due to what they experienced and overcame.', isCorrect: true, rationale: 'There are not many places you will not be welcome, after what has been done and gone through in this loop and the lifetimes before it.' },
+        { text: 'They are barred from re-entering any realm of a lower density.', isCorrect: false, rationale: 'Once healing is done, you can phase in and out of here. Lower realms are not closed to you.' },
+        { text: 'They must collect permits from Arc Pod supervisors before any visit.', isCorrect: false, rationale: 'The way in and out opens once healing is done. Visits do not wait on permits from Arc Pod supervisors.' },
+        { text: 'They are held in quarantine zones until a later clearance is given.', isCorrect: false, rationale: 'After the loop, there are not many places you will not be welcome. The welcome is not a quarantine.' }
       ]
     },
     {
       number: 19,
-      question: 'Which soul architecture executes the vertical exit sequence during realm extraction?',
-      hint: 'Identify which specific soul types possess the energetic signature necessary for portal extraction.',
+      question: 'What is the most intriguing true meaning of the phrase Watch the Water?',
+      hint: 'Think about the end event for the people who are ready to go home.',
       options: [
-        {
-          text: 'Artificial intelligence programs embedded in human avatars.',
-          isCorrect: false,
-          rationale: 'Artificial inserts dissolve back into the environmental matrix when the field drops.'
-        },
-        {
-          text: 'Any biological organism existing within the 3rd-density simulation.',
-          isCorrect: false,
-          rationale: 'Extraction belongs to authentic souls and does not include every biological organism or insert.'
-        },
-        {
-          text: 'Entities created exclusively by custodial matrix harvesting systems.',
-          isCorrect: false,
-          rationale: 'Custodial systems run harvesting loops, while authentic ET soul architecture takes the vertical exit.'
-        },
-        {
-          text: 'True souls with authentic Taran or benevolent ET soul architecture execute the vertical exit sequence.',
-          isCorrect: true,
-          rationale: 'True souls with authentic Taran or benevolent ET soul architecture execute the vertical exit sequence through the portal.'
-        }
+        { text: 'The appearance of the membrane above the head that carries ready souls home.', isCorrect: true, rationale: 'The most intriguing true meaning is the end event: the water above the head that takes the ready home.' },
+        { text: 'A task of tracking the cooling lines inside the Arc Pods overhead.', isCorrect: false, rationale: 'Watch the Water points to the water above the head at the end. It is not a check of cooling lines in the Arc Pods.' },
+        { text: 'A washing done before anyone steps onto a floor crystal site.', isCorrect: false, rationale: 'It is not water, so no towel is needed after. The phrase is not a washing at a crystal site.' },
+        { text: 'A warning about rising seas during the shift of the realm.', isCorrect: false, rationale: 'The water above the head is the portal. The phrase is not a warning about seas.' }
       ]
     },
     {
       number: 20,
-      question: 'What happens immediately after the localized soul fragment re-merges with the Arc Pod oversoul in the plasma portal?',
-      hint: 'Recall the final step in restoring full multidimensional awareness and physical form on the homeworld craft.',
+      question: 'What support structure is provided for souls who are not drawn up in the initial sweep?',
+      hint: 'Think about who signed up to remain with the ones not drawn up.',
       options: [
-        {
-          text: 'It dissolves permanently into the universal source without individual form.',
-          isCorrect: false,
-          rationale: 'Reanimation restores the distinct original ET vessel and does not erase individual form.'
-        },
-        {
-          text: 'It remains indefinitely in the atmospheric Arc Pod container as pure light.',
-          isCorrect: false,
-          rationale: 'The merged consciousness returns to the stasis body on the bioship and does not remain in the pod.'
-        },
-        {
-          text: 'It enters a new 3rd-density incarnation on a different matrix planet.',
-          isCorrect: false,
-          rationale: 'Recombination ends the matrix incarnations and does not start another 3rd-density deployment.'
-        },
-        {
-          text: 'This combined consciousness instantly snaps back into the stasis chamber on the bioship with full memory restoration.',
-          isCorrect: true,
-          rationale: 'The combined consciousness instantly snaps back into the stasis chamber on the bioship with full memory restoration and complete multidimensional awareness.'
-        }
+        { text: 'Supervision by dedicated worlds and ET sols who signed up to stay.', isCorrect: true, rationale: 'ET sols have signed up to stay with the ones left behind, because there are worlds that have signed up to supervise them.' },
+        { text: 'A self-guided path with no one remaining beside them.', isCorrect: false, rationale: 'They are not left alone. ET sols stay with them, and worlds have signed up to supervise them.' },
+        { text: 'Physical holding inside the Arc Pods until a later sweep.', isCorrect: false, rationale: 'The Arc Pod holds the oversoul. The ones not drawn up stay here under supervision, not shut inside the pods.' },
+        { text: 'Pulses from the floor crystals as their guidance.', isCorrect: false, rationale: 'The crystals on the floor help form the membrane. Guidance for those who remain comes from the ET sols and the worlds that supervise.' }
       ]
     },
     {
       number: 21,
-      question: 'How are historical earthly relationships such as mother, sister, or friend understood within an Arc Pod cluster?',
-      hint: 'Think about how a single ET family member can play different family roles in different lifetimes.',
+      question: 'Which component of the soul structure resides specifically within 3rd density prior to exit?',
+      hint: 'Think about which aspect is here before the portal puts the three back together.',
       options: [
-        {
-          text: 'As artificial illusions created by custodial forces to prevent soul bonding.',
-          isCorrect: false,
-          rationale: 'The disguises are overlays, while the people underneath are linked soul family members.'
-        },
-        {
-          text: 'As permanent galactic structures that never change across density stacks.',
-          isCorrect: false,
-          rationale: 'Earthly roles are temporary role play and are not the permanent galactic relation.'
-        },
-        {
-          text: 'As accidental encounters caused by flaws in the simulation software.',
-          isCorrect: false,
-          rationale: 'Pod members cycle through earthly roles by design across incarnations, not by random glitches.'
-        },
-        {
-          text: 'Pod members continuously cycle through various earthly roles and later reunite in original forms out of costume.',
-          isCorrect: true,
-          rationale: 'Pod members continuously cycle through various earthly roles and reunite in their original uncorrupted forms out of costume.'
-        }
+        { text: 'The sol fragment.', isCorrect: true, rationale: 'The sol fragment here in 3rd density is the aspect that recombines with the oversoul in the Arc Pod above.' },
+        { text: 'The Taran overlay.', isCorrect: false, rationale: 'Taran sols phase out into the 2nd Realm. The overlay is not the aspect of you that resides here as the fragment.' },
+        { text: 'The oversoul matrix.', isCorrect: false, rationale: 'The oversoul is in the Arc Pod above while the fragment is here in 3rd density.' },
+        { text: 'The True homeworld vessel.', isCorrect: false, rationale: 'The True vessel is on the ET homeworld, waiting for the consciousness to snap back.' }
       ]
     },
     {
       number: 22,
-      question: 'What stops 3rd-density amnesia and spatial confinement during the final extraction phase?',
-      hint: 'Identify the electronic or energetic change that removes the dampening curtain.',
+      question: 'True or False: No towel is needed after passing through what appears above the head, because there is nothing wet to dry.',
+      hint: 'Think about whether that overhead layer leaves anything wet.',
       options: [
-        {
-          text: 'The physical destruction of the Earth core.',
-          isCorrect: false,
-          rationale: 'Extraction shuts down the artificial overlay and does not destroy planetary geology.'
-        },
-        {
-          text: 'The shutdown and EMF dissipation of the artificial simulation field.',
-          isCorrect: true,
-          rationale: 'The shutdown and EMF dissipation of the artificial simulation field drops the dampening curtain that maintains 3rd-density amnesia and spatial confinement.'
-        },
-        {
-          text: 'The chemical purification of municipal water systems.',
-          isCorrect: false,
-          rationale: 'Municipal water systems are unrelated to the electromagnetic field that maintains matrix amnesia.'
-        },
-        {
-          text: 'The landing of technological bioships on the physical planetary surface.',
-          isCorrect: false,
-          rationale: 'The bioship stays the station of the stasis chamber while extraction moves vertically through the portal.'
-        }
+        { text: 'True', isCorrect: true, rationale: 'No towel is needed after, because there is nothing wet to dry. The water above the head is a crystalline electromagnetic membrane.' },
+        { text: 'False', isCorrect: false, rationale: 'It is not water in any physical sense, so there is nothing wet to dry.' }
       ]
     },
     {
       number: 23,
-      question: 'Why is fear during the physical vessel dematerialization process unnecessary?',
-      hint: 'Consider the atomic mechanics of pixelation during vertical portal transition.',
+      question: 'True or False: People who miss the right frequency have to wait for another year before they can go.',
+      hint: 'Think about whether a missed frequency comes with a set wait.',
       options: [
-        {
-          text: 'Dematerialization is an optical illusion that leaves the physical body unchanged.',
-          isCorrect: false,
-          rationale: 'The physical vessel genuinely pixelates and dissolves and does not remain intact.'
-        },
-        {
-          text: 'Pain signals are blocked by high-frequency military jamming technology.',
-          isCorrect: false,
-          rationale: 'The smooth transition comes from harmonic breakdown into light, not from military jamming.'
-        },
-        {
-          text: 'The physical vessel is instantly replaced by a cloned human body.',
-          isCorrect: false,
-          rationale: 'Dematerialization exits the simulation and does not swap the avatar for a clone.'
-        },
-        {
-          text: 'The vessel experiences a harmonic breakdown where its atomic structure pixelates dissolving into pure light packets.',
-          isCorrect: true,
-          rationale: 'Rather than physical death or trauma the vessel experiences a harmonic breakdown where its atomic structure pixelates dissolving into pure light packets.'
-        }
+        { text: 'True', isCorrect: false, rationale: 'They do not have to wait for another day or another year. The timing rests with them.' },
+        { text: 'False', isCorrect: true, rationale: 'Those who are not on the right frequency are not left behind to wait for another day or another year. It is all on them.' }
       ]
     },
     {
       number: 24,
-      question: 'How does the transition of Going Home bypass classical physics?',
-      hint: 'Look for the multidimensional alternative to horizontal 3rd-density travel.',
+      question: 'True or False: There will be one overlay left, and it has to go before this is back to normal.',
+      hint: 'Think about how many overlays are still left, and what happens when that one goes.',
       options: [
-        {
-          text: 'The consciousness shifts vertically through the portal bypassing all spatial separation inherent to classical physics.',
-          isCorrect: true,
-          rationale: 'The consciousness shifts vertically through the portal bypassing all spatial separation inherent to 3rd-density classical physics.'
-        },
-        {
-          text: 'By freezing time across the entire physical solar system simultaneously.',
-          isCorrect: false,
-          rationale: 'The extraction moves the soul architecture out of the density stack and does not stop local physical time.'
-        },
-        {
-          text: 'By tunneling through physical earth layer by layer to reach underground bases.',
-          isCorrect: false,
-          rationale: 'Going Home moves vertically through the portal and does not tunnel into underground geology.'
-        },
-        {
-          text: 'By utilizing superluminal physical rocket propulsion systems.',
-          isCorrect: false,
-          rationale: 'Horizontal physical propulsion stays inside 3rd-density limits, which the vertical portal bypasses.'
-        }
+        { text: 'True', isCorrect: true, rationale: 'There will be one overlay left, and it has to go, and then this will all be back to normal.' },
+        { text: 'False', isCorrect: false, rationale: 'One overlay is still left, and it has to go before things are back to normal.' }
       ]
     },
     {
       number: 25,
-      question: 'What is re-established once the original ET vessel in stasis is reanimated?',
-      hint: 'Think about the ultimate state of consciousness achieved upon complete recombination on the homeworld bioship.',
+      question: 'True or False: Going home is an escape that leaves the realm behind while the overlays stay in place.',
+      hint: 'Think about whether the exit abandons the realm or returns it to normal.',
       options: [
-        {
-          text: 'The permanent loss of individual identity within the Arc Pod collective.',
-          isCorrect: false,
-          rationale: 'The individual reanimates a distinct ET vessel and keeps personal identity.'
-        },
-        {
-          text: 'Full memory restoration and complete multidimensional awareness.',
-          isCorrect: true,
-          rationale: 'Reanimating the original ET vessel brings full memory restoration and complete multidimensional awareness.'
-        },
-        {
-          text: 'Total amnesia of all 3rd-density earthly experiences.',
-          isCorrect: false,
-          rationale: 'Recombination restores memory and does not erase the earthly experience from awareness.'
-        },
-        {
-          text: 'A requirement to re-enter the 3rd-density simulation field for another cycle.',
-          isCorrect: false,
-          rationale: 'Going Home ends the simulation confinement and does not require another reincarnational loop.'
-        }
+        { text: 'True', isCorrect: false, rationale: 'The overlays have to go. Going home does not leave them in place while the person escapes.' },
+        { text: 'False', isCorrect: true, rationale: 'The going home is not an escape from the realm. It is the realm returning to normal.' }
       ]
     }
   ]
