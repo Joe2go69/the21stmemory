@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "alice",
+      "topicId": "simulation-reality",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Simulation Reality",
+      "description": "The realm is a simulation in the literal sense: the aether is the software, the pineal gland is the hardware, and the projection dome is the monitor.",
+      "topic_image": "images/alice/simulation-reality.webp",
+      "path": "dive/alice/simulation-reality.html",
+      "added": "2026-12-08T23:12:00-07:00"
+    },
+    {
       "sourceId": "breakdown",
       "topicId": "star-forts-and-obelisks",
       "series": "Mega Breakdown Board Notes & Highlights",
@@ -109,19 +119,19 @@
       "topic_image": "images/ascension/unified-reality.webp",
       "path": "dive/ascension/unified-reality.html",
       "added": "2026-12-02T06:19:00-07:00"
-    },
-    {
-      "sourceId": "ascension",
-      "topicId": "organizational-alliances",
-      "series": "The Long-Awaited Ascension Process",
-      "title": "Organizational Alliances",
-      "description": "The benevolent ascension is organized: G.A.A. and Space Force at the top, White Hats as the human front, and a deeper command behind them, so the seat is never empty.",
-      "topic_image": "images/ascension/organizational-alliances.webp",
-      "path": "dive/ascension/organizational-alliances.html",
-      "added": "2026-12-02T04:39:00-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "alice",
+      "topicId": "simulation-reality",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Simulation Reality",
+      "description": "The realm is a simulation in the literal sense: the aether is the software, the pineal gland is the hardware, and the projection dome is the monitor.",
+      "topic_image": "images/alice/simulation-reality.webp",
+      "path": "dive/alice/simulation-reality.html",
+      "added": "2026-12-08T23:12:00-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "star-forts-and-obelisks",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/hyperborea-valve.webp",
       "path": "dive/breakdown/hyperborea-valve.html",
       "added": "2026-12-07T22:25:27-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "inner-earth-layers",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Inner Earth Layers",
-      "description": "Inner Earth Layers are interwoven, frequency-based realities stacked within the Cube rather than a hollow cavity beneath a spherical planet.",
-      "topic_image": "images/breakdown/inner-earth-layers.webp",
-      "path": "dive/breakdown/inner-earth-layers.html",
-      "added": "2026-12-07T21:32:15-07:00"
     }
   ],
   "featured": [

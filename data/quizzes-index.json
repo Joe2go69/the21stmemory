@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:52:02.250Z",
+  "generatedAt": "2026-12-09T06:17:30.359Z",
   "total": 396,
   "sources": [
     {
@@ -1297,11 +1297,12 @@
       "sourceTitle": "Following Alice in the Rabbit Hole",
       "sourceShort": "Foundational rabbit-hole series",
       "title": "Simulation Reality",
-      "subtitle": "Test your grasp of Simulation Reality — Aether software, Custodian hijack, NPCs, Projection Dome, Amnesia Vortex, control strings, and the G.A.A. uninstall.",
+      "subtitle": "Test your understanding of Simulation Reality — the aether as software, the pineal as hardware, replica souls, and the dome that switches off.",
       "questionCount": 25,
       "href": "quiz/alice/simulation-reality.html",
       "diveHref": "dive/alice/simulation-reality.html",
       "key": "alice/simulation-reality",
+      "topicImage": "images/alice/simulation-reality.webp",
       "order": 2
     },
     {
