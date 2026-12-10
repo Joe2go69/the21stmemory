@@ -36,6 +36,12 @@ function isQuizFamilyPage(pageBasename) {
   return path.includes('/quiz/');
 }
 
+function isComicsFamilyPage() {
+  // Comics pages live under /comics/ (hub + reader pages).
+  const path = (window.location.pathname || '').replace(/\\/g, '/');
+  return path.includes('/comics/');
+}
+
 /**
  * Smaller display copies of topic art (images/thumbs/{series}/{name}-{w}.webp,
  * built by scripts/generate-image-variants.js). Used only where art is shown
@@ -999,7 +1005,10 @@ function initScrollAnimations() {
 }
 
 function normalizePage(pathname) {
-  const page = pathname.split('/').pop() || 'index.html';
+  // Strip trailing slashes first: a folder link like 'comics/' must not
+  // collapse to 'index.html' (that made Comics read as the home page).
+  const clean = String(pathname || '').replace(/\/+$/, '');
+  const page = clean.split('/').pop() || 'index.html';
   return page === '' ? 'index.html' : page;
 }
 
@@ -1016,6 +1025,10 @@ function isNavLinkActive(href, currentPath, currentHash) {
   }
 
   if (linkPath === 'quizzes.html' && isQuizFamilyPage(currentPath)) {
+    return true;
+  }
+
+  if (linkPath === 'comics' && isComicsFamilyPage()) {
     return true;
   }
 
