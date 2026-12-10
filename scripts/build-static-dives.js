@@ -602,7 +602,7 @@ function renderComicCard(comic) {
   const pages = comic.pages ? ` — ${comic.pages} pages` : '';
   const blurb = comic.blurb ? `<p class="mt-3">${escapeHtml(comic.blurb)}</p>` : '';
   return `<a href="${escapeAttr(href)}" class="comic-card block mt-8" aria-label="Read the comic: ${escapeAttr(comic.title || 'Behind the Curtain of Stars')}">
-        <div class="content-card static-card p-6 md:p-8 flex gap-6 items-start" style="border:1px solid var(--accent-gold)">
+        <div class="content-card p-6 md:p-8 flex flex-row gap-6 items-start" style="border:1px solid var(--accent-gold)">
           ${
             cover
               ? `<img src="${escapeAttr(cover)}" alt="Cover of ${escapeHtml(comic.title || 'the comic')}" class="shrink-0 w-36 md:w-44 rounded-md" loading="lazy" decoding="async">`
