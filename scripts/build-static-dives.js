@@ -586,15 +586,20 @@ function mediaFlags(topic) {
   };
 }
 
-// "Read the comic" card at the end of the report, built to match the mockup:
-// gold-bordered panel, cover thumb left, gold title, page count, short blurb,
-// gold button. The whole card is the link to the comic's own reader page;
-// the PDF itself stays on Drive.
+// "Read the comic" card, built to match the mockup: gold-bordered panel, cover
+// thumb left, gold title, page count, short blurb, gold button. The whole card
+// is the link to the comic's own reader page; the PDF itself stays on Drive.
+// The card appears TWICE on a comic topic: once in the #comic-section zone
+// near the top (jumped to by the Comic pill) and once at the end of the report.
 // NOTE: every Tailwind class used here must exist in the built tailwind.css —
 // the content scan covers scripts/**/*.js (this file) but NOT dive/**/*.html,
 // so after changing this card, rebuild with `npm run build:css` and grep the
 // built file for each class before pushing, or the cover renders unstyled
 // at full size (happened 2026-12-09: w-16/md:w-20 missing from the build).
+// Also: .content-card forces flex-direction: column via :where(), so a row
+// card needs an explicit flex-row class; and .static-card carries
+// border: none !important, so the card must NOT use static-card or the
+// inline gold border is killed.
 function renderComicCard(comic) {
   if (!comic || !comic.reader_href) return '';
   const href = `${ASSET_BASE}${comic.reader_href}`;
@@ -623,6 +628,11 @@ function renderJumpPills(flags) {
   if (flags.hasMediaPanel) {
     pills.push(
       `<button type="button" data-jump-section="infographics-section" class="btn-jump-pill">Infographics</button>`
+    );
+  }
+  if (flags.hasComic) {
+    pills.push(
+      `<button type="button" data-jump-section="comic-section" class="btn-jump-pill">Comic</button>`
     );
   }
   if (flags.hasVideos) {
@@ -1040,6 +1050,18 @@ ${heroBanner}
         }
       </div>
     </div>
+    </div>`
+        : ''
+    }
+
+    ${
+      flags.hasComic
+        ? `
+    <div id="comic-section" class="dive-zone">
+      ${renderSectionHeading('Comic')}
+      <div class="max-w-6xl mx-auto px-6">
+        ${renderComicCard(topic.comic)}
+      </div>
     </div>`
         : ''
     }

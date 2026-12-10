@@ -82,7 +82,7 @@ const html = `<!DOCTYPE html>
     ${navbarHTML}
     <main id="main">
     <div class="max-w-6xl mx-auto px-6 page-shell">
-      <p class="mt-6"><a href="${backHref}" class="text-link">← Back to ${backLabel}</a></p>
+      <p class="mt-6"><a href="${backHref}" class="text-link">← Back to ${backLabel}</a> <span class="text-mem-dim" aria-hidden="true">·</span> <a href="${ASSET_BASE}comics/" class="text-link">All comics →</a></p>
       <div class="text-center mt-6">
         <p class="text-sm tracking-wide text-mem-dim">A 21st Memory Comic${pages}</p>
         <h1 class="page-hero-title--dive mt-2">${title}</h1>
