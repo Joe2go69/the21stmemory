@@ -568,16 +568,47 @@ function mediaFlags(topic) {
     String(topic.slide_deck_pdf_url).trim() &&
     topic.slide_deck_pdf_url !== '#'
   );
+  const hasComic = !!(
+    topic.comic &&
+    topic.comic.reader_href &&
+    String(topic.comic.reader_href).trim()
+  );
   const hasVideos = getDefaultVideos(topic).length > 0;
   const hasReport = !!(topic.report && String(topic.report).trim() && !topic.report.includes('TODO'));
   return {
     hasInfographic,
     hasSlide,
+    hasComic,
     hasMediaPanel: hasInfographic || hasSlide,
     hasVideos,
     hasReport,
-    hasAny: hasInfographic || hasSlide || hasVideos || hasReport,
+    hasAny: hasInfographic || hasSlide || hasVideos || hasReport || hasComic,
   };
+}
+
+// Wide "Read the comic" card at the end of the report. The whole card is the
+// link to the comic's own reader page; the PDF itself stays on Drive.
+function renderComicCard(comic) {
+  if (!comic || !comic.reader_href) return '';
+  const href = `${ASSET_BASE}${comic.reader_href}`;
+  const cover = comic.cover_image ? withAsset(comic.cover_image) : '';
+  const pages = comic.pages ? ` — ${comic.pages} pages` : '';
+  const blurb = comic.blurb ? `<p class="text-mem-dim mt-2">${escapeHtml(comic.blurb)}</p>` : '';
+  return `<a href="${escapeAttr(href)}" class="comic-card block mt-8" aria-label="Read the comic: ${escapeAttr(comic.title || 'Behind the Curtain of Stars')}">
+        <div class="content-card static-card p-6 md:p-8 flex gap-5 md:gap-8 items-center">
+          ${
+            cover
+              ? `<img src="${escapeAttr(cover)}" alt="Cover of ${escapeHtml(comic.title || 'the comic')}" class="shrink-0 w-24 md:w-32 rounded-md" loading="lazy" decoding="async">`
+              : ''
+          }
+          <div class="min-w-0">
+            <h3 class="text-xl md:text-2xl font-semibold">${escapeHtml(comic.title || 'Behind the Curtain of Stars')}</h3>
+            <p class="text-sm tracking-wide text-mem-dim mt-1">A 21st Memory Comic${pages}</p>
+            ${blurb}
+            <span class="btn-primary inline-block mt-4">Read the comic</span>
+          </div>
+        </div>
+      </a>`;
 }
 
 function renderJumpPills(flags) {
@@ -1053,6 +1084,7 @@ ${heroBanner}
             </div>
           </div>
         </div>
+        ${flags.hasComic ? renderComicCard(topic.comic) : ''}
         ${renderPrevNext({ prev, next, sourceId })}
         ${continueBlock}
       </div>

@@ -4,6 +4,14 @@
   "infographic_image": "images/alice/architecture-of-central-plain-gateway.webp",
   "pdf_preview_image": "images/alice/architecture-of-the-realm.webp",
   "slide_deck_pdf_url": "https://drive.google.com/file/d/1IQdPNSEU0pO21TZPrVrsOWIcpkKnijSu/view?usp=sharing",
+  "comic": {
+    "title": "Behind the Curtain of Stars",
+    "reader_href": "comics/behind-the-curtain-of-stars.html",
+    "cover_image": "images/comics/behind-the-curtain-of-stars-cover.webp",
+    "drive_file_id": "1zQyoZnYIJSWoGA14JHCJ6OtY61M6aJ0w",
+    "pages": 12,
+    "blurb": "Lira and Tavi look up at the stars and notice something wrong — the clouds stop flat, like something is holding them down. The black sky is not empty space. It is a curtain."
+  },
   "rumble_videos": [
     {
       "title": "Mars Lies Beyond the Ice Wall",
