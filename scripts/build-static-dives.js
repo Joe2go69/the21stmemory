@@ -961,6 +961,7 @@ ${heroBanner}
         <p class="text-mem-soft text-lg leading-relaxed mb-8">
           The complete Codex experience for this topic is being prepared — infographics, slide decks, videos, and a deep-dive report. Ready entries are already available in the archive.
         </p>
+        ${flags.hasComic ? `<div class="mt-8 mb-8 text-left">${renderComicCard(topic.comic)}</div>` : ''}
         ${renderStubActions({ sourceId })}
         <div class="text-xs text-mem-dim tracking-wide mt-8">Not indexed yet · Content in preparation</div>
       </div>
