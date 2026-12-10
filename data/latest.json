@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "breakdown",
+      "topicId": "thuban-and-polaris",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Thuban and Polaris",
+      "description": "Thuban and Polaris are the 3D markers for Aru-el-nai, the crystalline North Star axis, and the overlay inversion rotated the dome so Polaris masks the original Thuban alignment.",
+      "topic_image": "images/breakdown/thuban-and-polaris.webp",
+      "path": "dive/breakdown/thuban-and-polaris.html",
+      "added": "2026-12-09T22:07:32-07:00"
+    },
+    {
       "sourceId": "alice",
       "topicId": "cosmology",
       "series": "Following Alice in the Rabbit Hole",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/inter-dimensional-anchors.webp",
       "path": "dive/breakdown/inter-dimensional-anchors.html",
       "added": "2026-12-06T18:57:50-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "projection-dome-tech",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Projection Dome Tech",
-      "description": "Projection Dome Tech is an energetic shielding architecture that bends light, sound, and frequency around hidden constructs so a higher vibrational octave stays concealed.",
-      "topic_image": "images/breakdown/projection-dome-tech.webp",
-      "path": "dive/breakdown/projection-dome-tech.html",
-      "added": "2026-12-06T17:57:46-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "thuban-and-polaris",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Thuban and Polaris",
+      "description": "Thuban and Polaris are the 3D markers for Aru-el-nai, the crystalline North Star axis, and the overlay inversion rotated the dome so Polaris masks the original Thuban alignment.",
+      "topic_image": "images/breakdown/thuban-and-polaris.webp",
+      "path": "dive/breakdown/thuban-and-polaris.html",
+      "added": "2026-12-09T22:07:32-07:00"
+    },
     {
       "sourceId": "alice",
       "topicId": "cosmology",
@@ -171,16 +181,6 @@
       "topic_image": "images/revelations/going-home.webp",
       "path": "dive/revelations/going-home.html",
       "added": "2026-12-08T20:10:00-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "black-crystal-locks",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Black Crystal Locks",
-      "description": "Black Crystal Locks are the black crystalline monoliths and seal system installed into the Hyperborea wound after the Spirit Tree was torn out.",
-      "topic_image": "images/breakdown/black-crystal-locks.webp",
-      "path": "dive/breakdown/black-crystal-locks.html",
-      "added": "2026-12-08T01:16:51-07:00"
     }
   ],
   "featured": [

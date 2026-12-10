@@ -96,6 +96,21 @@ function verifyInstall({ source, id, kind = 'all' }) {
   if (wantTopic && topic.pdf_preview_image) {
     add('PDF preview in dive', dive.includes(path.basename(topic.pdf_preview_image)));
   }
+  if (wantTopic && topic.comic && topic.comic.reader_href) {
+    const readerRel = String(topic.comic.reader_href).replace(/^\//, '');
+    add('comic reader page', exists(readerRel), readerRel);
+    add('comic card in dive', dive.includes(readerRel) && dive.includes('id="comic-section"'));
+    if (topic.comic.cover_image) {
+      add('comic cover file', exists(topic.comic.cover_image), topic.comic.cover_image);
+    }
+    if (topic.comic.drive_file_id) {
+      add(
+        'comic reader embeds Drive preview',
+        read(readerRel).includes(`/file/d/${topic.comic.drive_file_id}/preview`)
+      );
+    }
+    add('comic on hub', read('comics/index.html').includes(readerRel));
+  }
 
   const quizRel = `data/quizzes/${source}/${id}.json`;
   const quizHtmlRel = `quiz/${source}/${id}.html`;

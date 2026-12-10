@@ -634,10 +634,10 @@
             {
               "id": "thuban-and-polaris",
               "title": "Thuban and Polaris",
-              "description": "Thuban and Polaris",
-              "topic_image": "images/breakdown/placeholder.webp",
-              "is_placeholder": true,
-              "added": "2026-10-14"
+              "description": "Thuban and Polaris are the 3D markers for Aru-el-nai, the crystalline North Star axis, and the overlay inversion rotated the dome so Polaris masks the original Thuban alignment.",
+              "topic_image": "images/breakdown/thuban-and-polaris.webp",
+              "is_placeholder": false,
+              "added": "2026-12-09T22:07:32-07:00"
             },
             {
               "id": "axis-laburnum",

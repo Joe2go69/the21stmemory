@@ -200,6 +200,103 @@ function assertKebabWebp(rel) {
   }
 }
 
+function driveFileId(value) {
+  const s = String(value || '').trim();
+  if (!s) return '';
+  const fromPath = s.match(/\/file\/d\/([^/?#]+)/) || s.match(/[?&]id=([^&#]+)/);
+  if (fromPath) return fromPath[1];
+  if (/^[a-zA-Z0-9_-]{10,}$/.test(s)) return s;
+  return '';
+}
+
+function comicSlug(title) {
+  return toKebab(`${title}.webp`).replace(/\.webp$/, '');
+}
+
+function slugFromReader(href) {
+  return path.basename(String(href || ''), '.html');
+}
+
+function titleFromImage(filename) {
+  return String(filename || '')
+    .replace(/\.[^.]+$/, '')
+    .replace(/[_-]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+async function placeComicCover(source, sourceName, coverRel) {
+  const dest = path.join(ROOT, coverRel);
+  fs.mkdirSync(path.dirname(dest), { recursive: true });
+  if (sourceName) {
+    const src = path.join(imageDir(source), sourceName);
+    if (fs.existsSync(src)) {
+      if (path.resolve(src) !== path.resolve(dest)) {
+        fs.copyFileSync(src, dest);
+        fs.unlinkSync(src);
+        console.log(`Comic cover: ${sourceName} → ${coverRel}`);
+      }
+    } else if (!fs.existsSync(dest)) {
+      throw new Error(`Comic image missing: images/${source}/${sourceName}`);
+    } else {
+      console.log(`OK (comic cover already placed): ${coverRel}`);
+    }
+  } else if (!fs.existsSync(dest)) {
+    throw new Error(`Comic cover missing: ${coverRel}`);
+  }
+  await compressImage(coverRel, { maxEdge: TOPIC_MAX_EDGE, quality: TOPIC_QUALITY });
+}
+
+/**
+ * Paste `comic` becomes the topic field the dive card, reader, and hub read.
+ * Omit `comic` to keep an existing one. Title, blurb, pages, and reader path
+ * fall back to the existing comic when the paste does not replace them.
+ */
+async function resolveComic(payload, existingHeavy) {
+  const prev = existingHeavy && existingHeavy.comic ? existingHeavy.comic : null;
+  const incoming = payload.comic;
+  if (!incoming) return prev;
+
+  const drive =
+    driveFileId(incoming.drive_file_id) ||
+    driveFileId(incoming.drive_url || incoming.pdf_url) ||
+    (prev && prev.drive_file_id) ||
+    '';
+  if (!drive) throw new Error('Comic needs a Drive file id or share URL');
+
+  const title = String(incoming.title || (prev && prev.title) || titleFromImage(incoming.source) || '').trim();
+  if (!title) throw new Error('Comic needs a title');
+
+  const slug =
+    String(incoming.slug || '').trim() ||
+    slugFromReader(incoming.reader_href) ||
+    slugFromReader(prev && prev.reader_href) ||
+    comicSlug(title);
+  const reader_href = incoming.reader_href || (prev && prev.reader_href) || `comics/${slug}.html`;
+  const cover_image = incoming.cover_image || (prev && prev.cover_image) || `images/comics/${slug}-cover.webp`;
+
+  if (incoming.source || !fs.existsSync(path.join(ROOT, cover_image))) {
+    await placeComicCover(payload.source, incoming.source, cover_image);
+  }
+
+  const comic = {
+    title,
+    reader_href,
+    cover_image,
+    drive_file_id: drive
+  };
+  if (incoming.pages != null && incoming.pages !== '') {
+    const pages = Number(incoming.pages);
+    if (!Number.isFinite(pages) || pages <= 0) throw new Error('Comic pages must be a positive number');
+    comic.pages = pages;
+  } else if (prev && prev.pages) {
+    comic.pages = prev.pages;
+  }
+  const blurb = incoming.blurb != null ? String(incoming.blurb).trim() : (prev && prev.blurb) || '';
+  if (blurb) comic.blurb = blurb;
+  return comic;
+}
+
 async function applyTopic(payload) {
   const source = payload.source;
   const topicId = payload.id;
@@ -323,17 +420,19 @@ async function applyTopic(payload) {
   fs.writeFileSync(sourceFile, JSON.stringify(tree, null, 2) + '\n', 'utf8');
 
   const topicFile = path.join(ROOT, 'data', `${source}-topics`, `${topicId}.json`);
+  const existingHeavy = fs.existsSync(topicFile)
+    ? JSON.parse(fs.readFileSync(topicFile, 'utf8'))
+    : {};
+  const comic = await resolveComic(payload, existingHeavy);
   const heavy = {
     id: topicId,
     report: next.report,
     infographic_image: next.infographic_image,
     pdf_preview_image: next.pdf_preview_image,
-    slide_deck_pdf_url: next.slide_deck_pdf_url,
-    rumble_videos: next.rumble_videos
+    slide_deck_pdf_url: next.slide_deck_pdf_url
   };
-  const existingHeavy = fs.existsSync(topicFile)
-    ? JSON.parse(fs.readFileSync(topicFile, 'utf8'))
-    : {};
+  if (comic) heavy.comic = comic;
+  heavy.rumble_videos = next.rumble_videos;
   const sourceNode = findNode(tree.topics, topicId);
   if (sourceNode?.quiz) heavy.quiz = sourceNode.quiz;
   else if (existingHeavy.quiz) heavy.quiz = existingHeavy.quiz;
@@ -343,6 +442,7 @@ async function applyTopic(payload) {
   fs.writeFileSync(topicFile, JSON.stringify(heavy, null, 2) + '\n', 'utf8');
 
   for (const rel of [topicImage, infographic, pdfPreview]) assertKebabWebp(rel);
+  if (comic && comic.cover_image) assertKebabWebp(comic.cover_image);
 
   const updated = findNode(
     JSON.parse(fs.readFileSync(sourceFile, 'utf8')).topics,
@@ -367,8 +467,11 @@ async function applyTopic(payload) {
     `${posterStats.attached} fetched, ${posterStats.skipped} kept, ${posterStats.failed} missing`
   );
   console.log('  PDF:', payload.slide_deck_pdf_url);
+  if (comic) {
+    console.log('  comic:', `${comic.title} → ${comic.reader_href}`);
+  }
   console.log('  other topics image paths unchanged:', beforeOthers.length);
-  return { topicImage, pdfPreview, infographic, videos: videos.length };
+  return { topicImage, pdfPreview, infographic, videos: videos.length, comic };
 }
 
 function patchIndexNode(topics, topicId, patch) {

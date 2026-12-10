@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T02:15:52.474Z",
-  "total": 397,
+  "generatedAt": "2026-12-10T05:15:10.618Z",
+  "total": 398,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 125
+      "count": 126
     },
     {
       "id": "ascension",
@@ -3982,6 +3982,21 @@
       "key": "breakdown/the-spirit-tree",
       "topicImage": "images/breakdown/the-spirit-tree.webp",
       "order": 65
+    },
+    {
+      "id": "thuban-and-polaris",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Thuban and Polaris",
+      "subtitle": "Test your understanding of Thuban and Polaris — Aru-el-nai, the original vertical axis, and the dome rotation that masked it with Polaris.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/thuban-and-polaris.html",
+      "diveHref": "dive/breakdown/thuban-and-polaris.html",
+      "key": "breakdown/thuban-and-polaris",
+      "topicImage": "images/breakdown/thuban-and-polaris.webp",
+      "order": 73
     },
     {
       "id": "timeline-healing",

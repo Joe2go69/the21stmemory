@@ -16,6 +16,8 @@ Video 1: [title]
 Video 2: [title]
 [rumble embed url]
 PDF: [drive share url]
+Comic image: [optional filename in images/{source}/]
+Comic PDF: [optional drive share url]
 Report:
 [markdown with Overview, Key Terminology, Core Revelations, Detailed Mechanics, Broader Context, Strategic Implications]
 ```

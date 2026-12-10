@@ -5,16 +5,29 @@
  *   node scripts/install.js quiz  <source> <id>
  *   node scripts/install.js all   <source> <id>
  *
- * Rebuilds only this dive page (plus prev/next). Does not restamp dates
+ * Rebuilds only this dive page (plus prev/next). A topic comic also rebuilds
+ * that comic's reader page and the comics hub. Does not restamp dates
  * on the rest of the archive. Sitemap lastmod is patched for new/changed URLs only.
  */
+const fs = require('fs');
 const path = require('path');
+const { spawnSync } = require('child_process');
 const { applyTopic, refreshTopicIndex, knownSources } = require('./lib/topic-pipeline');
 const { applyQuiz } = require('./lib/quiz-pipeline');
 const { buildDives } = require('./build-static-dives');
 const { buildQuizzesHub } = require('./build-quizzes-hub');
 const { patchSitemap } = require('./generate-sitemap');
 const { verifyInstall, printReport } = require('./lib/verify-install');
+
+function runScript(script, args) {
+  const result = spawnSync(process.execPath, [path.join(__dirname, script), ...args], {
+    stdio: 'inherit'
+  });
+  if (result.error) throw result.error;
+  if (result.status !== 0) {
+    throw new Error(`${script} exited ${result.status}`);
+  }
+}
 
 function loadPayload(kind, id) {
   const payloadPath = path.join(__dirname, 'payloads', `${id}.${kind}.js`);
@@ -67,11 +80,27 @@ async function run(kind, source, id) {
     refreshTopicIndex(source, id);
   }
 
+  let comic = null;
+  if (doTopic) {
+    const topicFile = path.join(__dirname, '..', 'data', `${source}-topics`, `${id}.json`);
+    if (fs.existsSync(topicFile)) {
+      comic = JSON.parse(fs.readFileSync(topicFile, 'utf8')).comic || null;
+    }
+    if (comic && comic.reader_href && comic.drive_file_id) {
+      runScript('build-comic-reader.js', [`${source}/${id}`]);
+      runScript('build-comics-hub.js', []);
+    }
+  }
+
   buildDives({ only: [{ source, id }] });
   if (doQuiz) buildQuizzesHub();
 
   const sitemapPaths = [`/dive/${source}/${id}.html`];
   if (doQuiz) sitemapPaths.push(`/quiz/${source}/${id}.html`);
+  if (comic && comic.reader_href) {
+    const href = comic.reader_href.startsWith('/') ? comic.reader_href : `/${comic.reader_href}`;
+    sitemapPaths.push(href, '/comics/');
+  }
   patchSitemap(sitemapPaths);
 
   const result = verifyInstall({ source, id, kind });
