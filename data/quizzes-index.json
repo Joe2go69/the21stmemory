@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:46:05.314Z",
+  "generatedAt": "2026-12-10T02:15:52.474Z",
   "total": 397,
   "sources": [
     {
@@ -260,11 +260,12 @@
       "sourceTitle": "Following Alice in the Rabbit Hole",
       "sourceShort": "Foundational rabbit-hole series",
       "title": "Cosmology",
-      "subtitle": "Test your grasp of Cosmology — Gateway-10, Firmament and Projection Dome, Sky-Net-1, Amnesia Vortex sun, Realm partitions, and the Sky Event collapse of the false cosmos.",
+      "subtitle": "Test your understanding of Cosmology — the flat plain of Gateway-10, the three firmaments, and the sky carried on the projection dome.",
       "questionCount": 25,
       "href": "quiz/alice/cosmology.html",
       "diveHref": "dive/alice/cosmology.html",
       "key": "alice/cosmology",
+      "topicImage": "images/alice/cosmology.webp",
       "order": 9
     },
     {

@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "alice",
+      "topicId": "cosmology",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Cosmology",
+      "description": "The realm is one supermassive flat plain under a vast firmament, with Realm-3 at the center of Gateway-10 and every named planet sitting next to us on that plain.",
+      "topic_image": "images/alice/cosmology.webp",
+      "path": "dive/alice/cosmology.html",
+      "added": "2026-12-09T19:08:31-07:00"
+    },
+    {
       "sourceId": "breakdown",
       "topicId": "star-nodes",
       "series": "Mega Breakdown Board Notes & Highlights",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/projection-dome-tech.webp",
       "path": "dive/breakdown/projection-dome-tech.html",
       "added": "2026-12-06T17:57:46-07:00"
-    },
-    {
-      "sourceId": "ascension",
-      "topicId": "four-elements",
-      "series": "The Long-Awaited Ascension Process",
-      "title": "Four Elements",
-      "description": "The four elements are fire, water, air and earth, and together they create the fifth element, your consciousness.",
-      "topic_image": "images/ascension/four-elements.webp",
-      "path": "dive/ascension/four-elements.html",
-      "added": "2026-12-05T19:22:31-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "alice",
+      "topicId": "cosmology",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Cosmology",
+      "description": "The realm is one supermassive flat plain under a vast firmament, with Realm-3 at the center of Gateway-10 and every named planet sitting next to us on that plain.",
+      "topic_image": "images/alice/cosmology.webp",
+      "path": "dive/alice/cosmology.html",
+      "added": "2026-12-09T19:08:31-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "star-nodes",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/black-crystal-locks.webp",
       "path": "dive/breakdown/black-crystal-locks.html",
       "added": "2026-12-08T01:16:51-07:00"
-    },
-    {
-      "sourceId": "revelations",
-      "topicId": "intelligence-first",
-      "series": "A Brief Synopsis of Revelations",
-      "title": "Intelligence First",
-      "description": "Intelligence First is the law that intelligence came before matter.",
-      "topic_image": "images/revelations/intelligence-first.webp",
-      "path": "dive/revelations/intelligence-first.html",
-      "added": "2026-12-07T23:55:38-07:00"
     }
   ],
   "featured": [
