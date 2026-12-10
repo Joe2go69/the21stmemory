@@ -586,26 +586,34 @@ function mediaFlags(topic) {
   };
 }
 
-// Small "Read the comic" card at the end of the report. The whole card is the
-// link to the comic's own reader page; the PDF itself stays on Drive.
-// Kept compact on purpose: cover thumb, title, page count, button — no blurb.
+// "Read the comic" card at the end of the report, built to match the mockup:
+// gold-bordered panel, cover thumb left, gold title, page count, short blurb,
+// gold button. The whole card is the link to the comic's own reader page;
+// the PDF itself stays on Drive.
+// NOTE: every Tailwind class used here must exist in the built tailwind.css —
+// the content scan covers scripts/**/*.js (this file) but NOT dive/**/*.html,
+// so after changing this card, rebuild with `npm run build:css` and grep the
+// built file for each class before pushing, or the cover renders unstyled
+// at full size (happened 2026-12-09: w-16/md:w-20 missing from the build).
 function renderComicCard(comic) {
   if (!comic || !comic.reader_href) return '';
   const href = `${ASSET_BASE}${comic.reader_href}`;
   const cover = comic.cover_image ? withAsset(comic.cover_image) : '';
   const pages = comic.pages ? ` — ${comic.pages} pages` : '';
+  const blurb = comic.blurb ? `<p class="mt-3">${escapeHtml(comic.blurb)}</p>` : '';
   return `<a href="${escapeAttr(href)}" class="comic-card block mt-8" aria-label="Read the comic: ${escapeAttr(comic.title || 'Behind the Curtain of Stars')}">
-        <div class="content-card static-card p-4 md:p-5 flex gap-4 items-center">
+        <div class="content-card static-card p-6 md:p-8 flex gap-6 items-start" style="border:1px solid var(--accent-gold)">
           ${
             cover
-              ? `<img src="${escapeAttr(cover)}" alt="Cover of ${escapeHtml(comic.title || 'the comic')}" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">`
+              ? `<img src="${escapeAttr(cover)}" alt="Cover of ${escapeHtml(comic.title || 'the comic')}" class="shrink-0 w-36 md:w-44 rounded-md" loading="lazy" decoding="async">`
               : ''
           }
-          <div class="min-w-0 flex-1">
-            <h3 class="text-base md:text-lg font-semibold">${escapeHtml(comic.title || 'Behind the Curtain of Stars')}</h3>
-            <p class="text-sm tracking-wide text-mem-dim mt-0.5">A 21st Memory Comic${pages}</p>
+          <div class="min-w-0">
+            <h3 class="text-2xl md:text-3xl font-semibold" style="color:var(--accent-gold)">${escapeHtml(comic.title || 'Behind the Curtain of Stars')}</h3>
+            <p class="text-lg mt-1" style="color:var(--accent-violet-text)">A 21st Memory Comic${pages}</p>
+            ${blurb}
+            <span class="btn-primary inline-block mt-5">Read the comic →</span>
           </div>
-          <span class="btn-primary shrink-0">Read the comic</span>
         </div>
       </a>`;
 }
