@@ -66,27 +66,27 @@ module.exports = {
     {
       number: 3,
       question: 'What technological role does subterranean gold play in the crystalline lattice network?',
-      hint: 'Recall how this metal behaves beside the currents in the lattice.',
+      hint: 'Look at what gold does with the lattice, not what it is worth.',
       options: [
         {
-          text: 'It serves as an active conductive element in the intrinsic planetary circuit, tuning each node.',
+          text: 'It reacts with the lattice as an active electromagnetic structure — a functional component of planetary spiritual technology.',
           isCorrect: true,
-          rationale: 'Gold acts as a conductive element within the electromagnetic structure, and gold in the ground reacts with the lattice as an active electromagnetic structure.'
+          rationale: 'The report states the lattice\'s integrity relies on subterranean minerals — most notably gold in the ground, which reacts directly with the lattice as an active electromagnetic structure and planetary spiritual technology, rather than ornamental jewelry or financial currency.'
         },
         {
-          text: 'It operates as an insulating shield that blocks electromagnetic leaks out of the strata.',
+          text: 'It serves as buried wealth backing the realm\'s currency and banking system.',
           isCorrect: false,
-          rationale: 'Gold is a conductive element in the lattice, not a shield that blocks the current.'
+          rationale: 'The report states gold\'s role is functional technology, not finance or ornament.'
         },
         {
-          text: 'It functions as a store of financial value behind the regional trade currencies.',
+          text: 'It insulates the ley lines from interference by the earth\'s magnetic field.',
           isCorrect: false,
-          rationale: 'Gold was not meant as financial currency; it is an active electromagnetic structure in the ground.'
+          rationale: 'Gold conducts and interacts within the lattice; it does not insulate it.'
         },
         {
-          text: 'It acts as a decorative catalyst that brightens the look of cut temple stone.',
+          text: 'It marks the nodes so that travelers can locate the junctions visually.',
           isCorrect: false,
-          rationale: 'Gold is planetary spiritual technology in the lattice, not ornamental jewelry.'
+          rationale: 'Gold\'s function is electromagnetic, not visual marking.'
         }
       ]
     },
@@ -146,28 +146,28 @@ module.exports = {
     },
     {
       number: 6,
-      question: 'Why were stone altars added to hijacked temple sites by parasitic control systems?',
-      hint: 'Consider what a heavy cover does to a rising fountain.',
+      question: 'What were the crystalline temples built over nodes actually for?',
+      hint: 'Look at what the temples gathered and amplified.',
       options: [
         {
-          text: 'To cap and dampen the rising positive frequencies.',
+          text: 'Sacred healing sanctuaries and manifestation centers that gathered and amplified the node\'s energetic fountain.',
           isCorrect: true,
-          rationale: 'Heavy stone altars were placed directly over the crystalline interface to physically cap and dampen the rising positive frequencies.'
+          rationale: 'The report states the nodes were crowned with crystalline temples that functioned as sacred healing sanctuaries and manifestation centers, engineered to gather and amplify the natural energetic fountain rising out of the ground.'
         },
         {
-          text: 'To shield fragile crystal interfaces from weather erosion.',
+          text: 'Palaces and administrative seats for the realm\'s royalty and their courts.',
           isCorrect: false,
-          rationale: 'The altars were placed to cap and dampen rising positive frequencies, not to shield the crystal from weather.'
+          rationale: 'The report states they were not palaces for royalty or seats of monarchical power.'
         },
         {
-          text: 'To mark a survey point for the later transport routes.',
+          text: 'Fortresses defending the lattice junctions from rival kingdoms\' armies.',
           isCorrect: false,
-          rationale: 'Routes followed the lattice, while the altars were placed to cap and dampen rising positive frequencies.'
+          rationale: 'No defensive military function is named; the temples served healing and manifestation.'
         },
         {
-          text: 'To sharpen the acoustic resonance of singing in the sanctuary.',
+          text: 'Religious worship centers for the ancient priesthoods and their rituals.',
           isCorrect: false,
-          rationale: 'The altars cap and dampen the interface, rather than sharpening the sanctuary\'s song.'
+          rationale: 'The sites were never places of religious worship; they were infrastructure.'
         }
       ]
     },
@@ -200,7 +200,7 @@ module.exports = {
     },
     {
       number: 8,
-      question: 'What is the energetic effect when an ancient soul comes into proximity with a node or cathedral?',
+      question: 'What is the energetic effect when an ancient sol comes into proximity with a node or cathedral?',
       hint: 'Consider what an individual harmonic pattern sends into the grid.',
       options: [
         {
@@ -254,55 +254,55 @@ module.exports = {
     },
     {
       number: 10,
-      question: 'Why were high-voltage power pylons systematically constructed along ley lines between towns?',
-      hint: 'Think about what that hardware takes from the current between towns.',
+      question: 'Which site is described as a high-density cluster of nodal junction points?',
+      hint: 'Look for the site named as a cluster of junctions, not a single landmark.',
       options: [
         {
-          text: 'To siphon and harvest the energetic current flowing along the lattice.',
+          text: 'The London Square Mile and Temple Church, a high-density cluster of nodal junction points.',
           isCorrect: true,
-          rationale: 'High-voltage electrical towers were built along ley lines between towns to siphon and harvest the energetic current flowing along the lattice.'
+          rationale: 'The report names the London Square Mile and Temple Church as a high-density cluster of nodal junction points hosting critical administrative and historical edifices.'
         },
         {
-          text: 'To anchor the deep subterranean mineral veins from the high steel overhead.',
+          text: 'Angkor Wat and Angkor Thom, the massive nodal complexes on key lattice intersections.',
           isCorrect: false,
-          rationale: 'The pylons siphon and harvest the energetic current, rather than anchoring mineral veins.'
+          rationale: 'Angkor Wat and Angkor Thom are massive nodal complexes on key lattice intersections, not the high-density cluster.'
         },
         {
-          text: 'To steady low-frequency ground motion during those local quakes.',
+          text: 'The Taj Mahal, the major nodal landmark processing regional lattice currents.',
           isCorrect: false,
-          rationale: 'The pylons were built to siphon and harvest the energetic current, not to steady quakes.'
+          rationale: 'The Taj Mahal is a major nodal landmark processing regional lattice currents, not the cluster.'
         },
         {
-          text: 'To broadcast healing signals outward toward the rural populations.',
+          text: 'Hagia Sophia, the primary nodal center capping an energetic fountain.',
           isCorrect: false,
-          rationale: 'The pylons siphon and harvest the current, rather than broadcasting healing signals.'
+          rationale: 'Hagia Sophia is a primary nodal center capping an energetic fountain, not the cluster.'
         }
       ]
     },
     {
       number: 11,
-      question: 'What determines the distinct therapeutic and creative frequency signature of a specific node?',
-      hint: 'Look underground, at what the currents meet in the strata.',
+      question: 'What gives each individual node its distinct therapeutic and creative capabilities?',
+      hint: 'Look at the interaction that gives each node its own signature.',
       options: [
         {
-          text: 'The specific arrangement of subterranean metals and minerals in the geology under that node.',
+          text: 'The interaction between gold in the ground and the ley lines creates unique, localized frequency signatures at every node.',
           isCorrect: true,
-          rationale: 'Each node has a distinct chemical and energetic composition based on the specific arrangement of metals in its underlying subterranean geology.'
+          rationale: 'The report states that the interaction between gold in the ground and the ley lines creates unique, localized frequency signatures at every individual node, giving each location distinct therapeutic and creative capabilities.'
         },
         {
-          text: 'The height and architectural style of the stone cathedral built on top of it.',
+          text: 'The prayers and rituals of the populations settled around the node over centuries.',
           isCorrect: false,
-          rationale: 'Cathedrals dampen the node, while the signature comes from the arrangement of metals in the underlying geology.'
+          rationale: 'Settlements capitalized on the fields; they did not create the signatures.'
         },
         {
-          text: 'The running daily count of people walking through that busy geographic site.',
+          text: 'The size and splendor of the temple that was manifested over the junction point.',
           isCorrect: false,
-          rationale: 'Foot traffic is not the signature; it comes from the arrangement of metals in the underlying geology.'
+          rationale: 'The distinctness comes from the gold–ley line interaction, not temple size.'
         },
         {
-          text: 'The signals pushed outward by the nearby electrical power towers standing overhead.',
+          text: 'The altitude of the node above the surrounding terrain and its distance from the pole.',
           isCorrect: false,
-          rationale: 'Power towers siphon the current, while the signature comes from metals in the underlying subterranean geology.'
+          rationale: 'Altitude plays no role; the signature is electromagnetic.'
         }
       ]
     },
@@ -335,45 +335,45 @@ module.exports = {
     },
     {
       number: 13,
-      question: 'What was the direct consequence of building lower-density stone blockwork and concrete over node footings?',
-      hint: 'Focus on what dense masonry does to the temple that was already there.',
+      question: 'Why were early settlements and villages originally placed precisely at node locations?',
+      hint: 'Look at what the first settlements were placed to use at the nodes.',
       options: [
         {
-          text: 'It obscured the higher-vibrational temples and suppressed nodal output.',
+          text: 'To capitalize on the localized energetic fields at the nodes, using their high-frequency currents.',
           isCorrect: true,
-          rationale: 'Lower-density stone blockwork and concrete were constructed over nodal footings to obscure the higher-vibrational temple structures.'
+          rationale: 'The report states settlements and villages were originally placed precisely at node locations to capitalize on localized energetic fields.'
         },
         {
-          text: 'It purified buried gold veins by sealing them away from the weather above.',
+          text: 'So that expanding populations could wall off the lattice currents with surrounding infrastructure.',
           isCorrect: false,
-          rationale: 'The masonry obscured higher-vibrational temple structures, rather than purifying gold veins.'
+          rationale: 'Settlements were placed at nodes to use the localized energetic fields, not to wall off the currents.'
         },
         {
-          text: 'It stretched the horizontal reach of the underlying ley lines.',
+          text: 'So that road and rail builders would later have ready-made routes along the lattice membranes.',
           isCorrect: false,
-          rationale: 'Overlay masonry obscures and dampens, rather than stretching the ley lines.'
+          rationale: 'Transit networks were routed along the lattice later; settlement placement was about the energetic fields.'
         },
         {
-          text: 'It turned node current into commercial electricity on its own.',
+          text: 'So that churches and cathedrals could later be raised on the same footings to cover the nodes.',
           isCorrect: false,
-          rationale: 'The blockwork obscured the temples, rather than converting the current into commercial electricity.'
+          rationale: 'Churches were built on temple footings later to dampen nodal energy; settlement placement came first for the fields.'
         }
       ]
     },
     {
       number: 14,
-      question: 'True or False: The root structure of the central spirit tree at the pole formerly integrated directly into the crystalline lattice membrane network.',
-      hint: 'Look at how the lattice meets the energy source at the pole.',
+      question: 'True or False: Every major ancient architectural structure and historical site was intentionally positioned directly over a major or minor node.',
+      hint: 'Look at where every major ancient structure was intentionally placed.',
       options: [
         {
           text: 'True',
           isCorrect: true,
-          rationale: 'The root structure of the central spirit tree formerly integrated directly into the broader crystalline lattice membrane network.'
+          rationale: 'The report\'s Overview states that every major ancient structure and historical site — the Great Pyramids, Angkor Wat, Hagia Sophia, the Taj Mahal, the London Square Mile, and all historic churches and cathedrals — was intentionally positioned directly over a major or minor node.'
         },
         {
           text: 'False',
           isCorrect: false,
-          rationale: 'That root structure did integrate directly into the broader crystalline lattice membrane network.'
+          rationale: 'The report states the positioning was universal and intentional, not coincidental.'
         }
       ]
     },
@@ -477,28 +477,28 @@ module.exports = {
     },
     {
       number: 19,
-      question: 'What occurs when natural electromagnetic currents travel along ley lines and encounter subterranean gemstone deposits?',
-      hint: 'Think about what the meeting of current and mineral does at that junction.',
+      question: 'What did beings use the temples\' central crystalline interfaces to do?',
+      hint: 'Look at what beings projected through the interfaces.',
       options: [
         {
-          text: 'Specific vibrational octaves and local field traits form at the node.',
+          text: 'Engage in large-scale manifestation, projecting thoughtforms to instantaneously create complex structures, vehicles, and items.',
           isCorrect: true,
-          rationale: 'The interaction generates specific vibrational octaves and localized field characteristics at each node.'
+          rationale: 'The report states beings utilized the interfaces to engage in large-scale manifestation, projecting thoughtforms into the realm\'s simulation software to instantaneously create complex physical structures, vehicles, and items.'
         },
         {
-          text: 'The current is grounded there and the whole node goes quiet.',
+          text: 'Measure the frequency output of the node\'s energetic fountain for calibration.',
           isCorrect: false,
-          rationale: 'The meeting generates specific vibrational octaves, rather than grounding the current into silence.'
+          rationale: 'The interface is used to create, not to measure.'
         },
         {
-          text: 'The gemstone deposits melt down and then reform as fresh pure gold veins.',
+          text: 'Communicate with the Custodians stationed in the higher densities above the realm.',
           isCorrect: false,
-          rationale: 'Gemstones stay in place and help form specific vibrational octaves, rather than melting into gold.'
+          rationale: 'The interface\'s named function is manifestation, not communication.'
         },
         {
-          text: 'Stone altars over the interface cap the rising frequencies there.',
+          text: 'Store the harvested energetic current gathered from the nodes for later use.',
           isCorrect: false,
-          rationale: 'Stone altars cap the interface; the meeting of current and gemstones generates specific vibrational octaves at the node.'
+          rationale: 'The interface is a focal point for resonance and manifestation, not storage.'
         }
       ]
     },

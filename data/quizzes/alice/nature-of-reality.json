@@ -67,16 +67,16 @@
      "label": "C",
      "text": "The Toroid Field.",
      "isCorrect": false,
-     "rationale": "The toroid field describes the overall energy shape of the Gateway-10 plain, but the dome itself performs the bending of frequencies."
+     "rationale": "The toroid field describes the overall energy shape of the Gateway-10 plain, but the overlay performs the bending of frequencies."
     },
     {
      "label": "D",
-     "text": "The Firmament.",
+     "text": "The Overlay.",
      "isCorrect": true,
-     "rationale": "The Firmament is the immovable physical barrier enclosing the realm that bends light and sound to provide human visual perception."
+     "rationale": "The overlay is the layer beneath the firmament that bends light and sound to provide human visual perception."
     }
    ],
-   "hint": "Think of the energy structure that serves as a protective lid over the plain.",
+   "hint": "Think of the layer beneath the firmament that bends light and sound for the eyes.",
    "correctAnswer": "D"
   },
   {
@@ -327,11 +327,13 @@
     },
     {
      "label": "D",
-     "text": "Through individual souls evolving one lifetime at a time.",
+     "text": "Through individual sols evolving one lifetime at a time.",
      "isCorrect": false,
-     "rationale": "Upgrades are integrated across entire species simultaneously, not accumulated soul by soul."
+     "rationale": "Upgrades are integrated across entire species simultaneously, not accumulated sol by sol."
     }
-   ]
+   ],
+   "correctAnswer": "C",
+   "hint": "Upgrades are designed in higher-density labs and integrated across entire species at once."
   },
   {
    "number": 11,
@@ -393,7 +395,9 @@
      "isCorrect": false,
      "rationale": "The report does not locate the earth this way; it sits at the center of the Toroid field."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "Our earth sits exactly at the center of the Toroid field, among 178 interconnected worlds."
   },
   {
    "number": 13,
@@ -557,22 +561,22 @@
      "label": "B",
      "text": "100%",
      "isCorrect": false,
-     "rationale": "There is a small remnant of genuine souls who will remain after the EMF flash."
+     "rationale": "There is a small remnant of genuine sols who will remain after the EMF flash."
     },
     {
      "label": "C",
      "text": "50%",
      "isCorrect": false,
-     "rationale": "The true number of genuine souls is far smaller than half the population."
+     "rationale": "The true number of genuine sols is far smaller than half the population."
     },
     {
      "label": "D",
      "text": "97%",
      "isCorrect": true,
-     "rationale": "Only 3% of the current population are genuine souls, with the rest being 4th-density artificial constructs."
+     "rationale": "Only 3% of the current population are genuine sols, with the rest being 4th-density artificial constructs."
     }
    ],
-   "hint": "The number of genuine souls is extremely low compared to the total population.",
+   "hint": "The number of genuine sols is extremely low compared to the total population.",
    "correctAnswer": "D"
   },
   {
@@ -603,7 +607,9 @@
      "isCorrect": false,
      "rationale": "The report describes one inverted simulation; beyond it lies the bright white Dark Matter Field, not another simulation."
     }
-   ]
+   ],
+   "correctAnswer": "C",
+   "hint": "True space is bright white light; the black night sky is a cloak of Black Void Plasma."
   },
   {
    "number": 20,
@@ -627,34 +633,34 @@
   },
   {
    "number": 21,
-   "question": "Approximately how old is physicality itself as a construct?",
+   "question": "What is Density Suppression?",
    "options": [
     {
      "label": "A",
-     "text": "13.8 billion years.",
+     "text": "A natural cycle that raises a realm's frequency from 3rd density to 9th density.",
      "isCorrect": false,
-     "rationale": "This is the mainstream cosmological age of the universe, rejected as part of the fabricated scientific model."
+     "rationale": "Density Suppression lowers frequency from 9th to 3rd density; it does not raise it."
     },
     {
      "label": "B",
-     "text": "Approximately 5 billion years.",
+     "text": "A technological process that dials down an environment's native frequency from 9th density to 3rd density.",
      "isCorrect": true,
-     "rationale": "Physicality is a relatively recent construct, only approximately 5 billion years old, brought into existence by Source Creation to process experience-based wisdom."
+     "rationale": "Density Suppression is the technological process that dials an environment's native frequency down from 9th density to 3rd density, making it habitable for parasites and hiding its original splendor from lower perception."
     },
     {
      "label": "C",
-     "text": "Eternal with no beginning.",
+     "text": "A parasitic ritual that removes the firmament to expose the Dark Matter Field.",
      "isCorrect": false,
-     "rationale": "Physicality as a created construct with a finite beginning, not an eternal uncreated state."
+     "rationale": "The firmament is not removed; Density Suppression works by dialing down frequency, not by exposing the field."
     },
     {
      "label": "D",
-     "text": "178,000 years.",
+     "text": "The process by which the Projection Dome generates false stars in the sky.",
      "isCorrect": false,
-     "rationale": "This figure relates to the cycle of subjugation/occupation in the broader archive, not the age of physicality itself."
+     "rationale": "Projecting false stars is the Projection Dome's function, not Density Suppression."
     }
    ],
-   "hint": "Source Creation brought physicality into being as a relatively recent construct for experience-based wisdom.",
+   "hint": "Think of the dial that turns 9th density down to 3rd.",
    "correctAnswer": "B"
   },
   {
@@ -701,7 +707,7 @@
     },
     {
      "label": "B",
-     "text": "A genetic database that stores the code of every genuine soul in the realm.",
+     "text": "A genetic database that stores the code of every genuine sol in the realm.",
      "isCorrect": false,
      "rationale": "Not what the report says. This network forms the advanced sub-structure of the physical plain, interconnecting geographic points of high frequency."
     },
@@ -723,7 +729,7 @@
   },
   {
    "number": 24,
-   "question": "True or False: Round planets are a logical requirement for the Firmament to properly bend light and sustain life.",
+   "question": "True or False: Round planets are a logical requirement for the overlay to properly bend light and sustain life.",
    "options": [
     {
      "label": "A",
@@ -735,7 +741,7 @@
      "label": "B",
      "text": "False",
      "isCorrect": true,
-     "rationale": "Round planets cannot logically support the Firmament necessary to bend light or sustain the stationary life required on a flat plain."
+     "rationale": "Round planets cannot logically support the firmament, beneath which the overlay bends light, nor sustain the stationary life required on a flat plain."
     }
    ],
    "hint": "Consider why heliocentrism is a fabricated distraction.",
@@ -749,25 +755,25 @@
      "label": "A",
      "text": "To reform the existing scientific and religious institutions from within, keeping their structure in place.",
      "isCorrect": false,
-     "rationale": "Not what the report says. A soul must completely abandon perceived indoctrination to grasp the reality of their physical containment and spiritual legacy."
+     "rationale": "Not what the report says. A sol must completely abandon perceived indoctrination to grasp the reality of their physical containment and spiritual legacy."
     },
     {
      "label": "B",
      "text": "To achieve physical immortality for the population within the 3rd-density simulation as it stands.",
      "isCorrect": false,
-     "rationale": "Not what the report says. A soul must completely abandon perceived indoctrination to grasp the reality of their physical containment and spiritual legacy."
+     "rationale": "Not what the report says. A sol must completely abandon perceived indoctrination to grasp the reality of their physical containment and spiritual legacy."
     },
     {
      "label": "C",
      "text": "To colonize the other worlds of Gateway-10 using new technology developed by the White Hats.",
      "isCorrect": false,
-     "rationale": "Not what the report says. A soul must completely abandon perceived indoctrination to grasp the reality of their physical containment and spiritual legacy."
+     "rationale": "Not what the report says. A sol must completely abandon perceived indoctrination to grasp the reality of their physical containment and spiritual legacy."
     },
     {
      "label": "D",
      "text": "The total uninstallation of historically accepted scientific, chronological, and geographical doctrines.",
      "isCorrect": true,
-     "rationale": "A soul must completely abandon perceived indoctrination to grasp the reality of their physical containment and spiritual legacy."
+     "rationale": "A sol must completely abandon perceived indoctrination to grasp the reality of their physical containment and spiritual legacy."
     }
    ],
    "hint": "This involves a radical removal of all foundational 'control strings'.",

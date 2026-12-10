@@ -284,7 +284,7 @@
       "order": 99
     },
     {
-      "id": "crystal-alters",
+      "id": "crystal-altars",
       "sourceId": "alice",
       "sourceLabel": "Alice",
       "sourceTitle": "Following Alice in the Rabbit Hole",
@@ -292,9 +292,9 @@
       "title": "Crystal Alters",
       "subtitle": "Test your understanding of Crystal Alters — the human-height crystal interface at a high-energy focal point and the stone altar that caps it.",
       "questionCount": 25,
-      "href": "quiz/alice/crystal-alters.html",
-      "diveHref": "dive/alice/crystal-alters.html",
-      "key": "alice/crystal-alters",
+      "href": "quiz/alice/crystal-altars.html",
+      "diveHref": "dive/alice/crystal-altars.html",
+      "key": "alice/crystal-altars",
       "topicImage": "images/alice/crystal-alters.webp",
       "order": 26
     },

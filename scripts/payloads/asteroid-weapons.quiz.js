@@ -65,28 +65,28 @@ module.exports = {
     },
     {
       number: 3,
-      question: 'What does the projection dome do during one of these strikes?',
-      hint: 'Separate the picture observers see from the gateway the payload actually uses.',
+      question: 'How do parasitic forces execute a surface strike if natural celestial bodies cannot breach the firmament?',
+      hint: 'Think about how strikes get through a barrier nothing natural can breach.',
       options: [
         {
-          text: 'It projects trailing fiery arcs so the strike is read as a falling meteor.',
+          text: 'By opening localized portals through the atmospheric barrier and propelling high-speed biological payloads through them.',
           isCorrect: true,
-          rationale: 'Holographic projection systems project trailing fiery arcs across the inner dome, and observers read them as natural falling stars or meteors.'
+          rationale: 'The report states strikes are executed by opening localized portals through the barrier and propelling high-speed biological payloads toward target locations.'
         },
         {
-          text: 'It opens the gateway and pushes the payload through the atmospheric barrier.',
+          text: 'By dropping debris from the projection dome\'s outer surface.',
           isCorrect: false,
-          rationale: 'Parasitic forces open localized portals for the payload, while the projection dome supplies the visual trail.'
+          rationale: 'The dome displays simulated phenomena; strikes are not dropped from it.'
         },
         {
-          text: 'It spreads the released agents across distant layers of the air.',
+          text: 'By launching rockets from beyond the Ice Wall.',
           isCorrect: false,
-          rationale: 'The munition releases engineered biological agents on impact, while the dome projects trailing fiery arcs.'
+          rationale: 'The delivery route named in the report is interdimensional portals, not launches from beyond the Ice Wall.'
         },
         {
-          text: 'It bends the blast back down so the crater is cut wider.',
+          text: 'By waiting for natural gaps in the firmament to open.',
           isCorrect: false,
-          rationale: 'The crater is carved by the impact, while the dome projects trailing fiery arcs across the inner dome.'
+          rationale: 'The firmament is an absolute barrier; the forces open their own localized portals through it.'
         }
       ]
     },
@@ -173,28 +173,28 @@ module.exports = {
     },
     {
       number: 7,
-      question: 'What role do networks such as Freemasonry play in the meteor story?',
-      hint: 'Review how the false sky model is passed through schools.',
+      question: 'What do the payloads release upon impact?',
+      hint: 'What do the payloads release when they detonate on impact?',
       options: [
         {
-          text: 'They embed false astronomical models into educational institutions.',
+          text: 'Engineered biological agents that introduce new illnesses and infectious diseases locally.',
           isCorrect: true,
-          rationale: 'Controlling networks, including Freemasonry, reinforce the deception by embedding false astronomical models into educational institutions.'
+          rationale: 'The report states the munitions detonate on impact to release engineered biological agents, introducing new illnesses and infectious diseases while carving out crater formations.'
         },
         {
-          text: 'They dig bunkers so elite circles can ride out a real meteor strike.',
+          text: 'Debris from the firmament\'s shattered outer layer.',
           isCorrect: false,
-          rationale: 'Freemasonry is named for embedding false astronomical models, not for sheltering elites from real meteors.'
+          rationale: 'The firmament is not shattered by the strikes; the payloads pass through opened portals.'
         },
         {
-          text: 'They run the projection hardware that paints artificial weather on the dome.',
+          text: 'Holographic projections that mimic a meteor shower.',
           isCorrect: false,
-          rationale: 'The projection dome is the parasitic picture system, while Freemasonry is named for embedding false astronomical models into schools.'
+          rationale: 'Projections are the dome\'s concealment layer, not what the payloads release on impact.'
         },
         {
-          text: 'They brew the pathogens in surface laboratories before each portal strike.',
+          text: 'A burst of radiation that sterilizes the impact zone.',
           isCorrect: false,
-          rationale: 'The payloads come through portals, and Freemasonry is named for embedding false astronomical models into educational institutions.'
+          rationale: 'Sterilizing weapons are never deployed; the payloads are biological, not radiological.'
         }
       ]
     },
@@ -254,82 +254,82 @@ module.exports = {
     },
     {
       number: 10,
-      question: 'How are NESARA/GESARA and med-beds categorized?',
-      hint: 'Review the offers that promise rescue without liberation.',
+      question: 'Why are weapons that cause long-term environmental sterilization never deployed?',
+      hint: 'What does the central farm need the ground to stay?',
       options: [
         {
-          text: 'Intelligence psyops that offer false hope.',
+          text: 'The central farm requires fertile grow-space to sustain mass human reproduction and harvesting.',
           isCorrect: true,
-          rationale: 'NESARA/GESARA financial resets and regenerative med-beds are intelligence psyops that offer false hope without providing actual liberation.'
+          rationale: 'The report states the realm is operated as a livestock facility requiring fertile grow-space, so sterilizing weapons are never deployed — a nuclear detonation would create a thousand-year wasteland unusable for harvesting.'
         },
         {
-          text: 'Healing and money tools built by surface resistance groups for the public.',
+          text: 'The G.A.A. has banned them under the Sovereign Accord.',
           isCorrect: false,
-          rationale: 'Those frameworks are intelligence psyops that offer false hope, not tools of a surface resistance.'
+          rationale: 'No such ban is named; the limit is the parasites\' own dependence on grow-space.'
         },
         {
-          text: 'Medical and ledger programs sent in to clean up after a payload strike.',
+          text: 'The firmament neutralizes any large explosion.',
           isCorrect: false,
-          rationale: 'They are classed with false rescue lures, not with cleanup after a biological strike.'
+          rationale: 'The firmament blocks external objects; the sterilization limit comes from the controllers\' reliance on the population.'
         },
         {
-          text: 'Old frequency rites recovered so human bodies can be tuned back up.',
+          text: 'The parasites lack the technology to build them.',
           isCorrect: false,
-          rationale: 'The report calls them intelligence psyops that offer false hope without providing actual liberation.'
+          rationale: 'The constraint is not capability but the farm\'s requirements.'
         }
       ]
     },
     {
       number: 11,
-      question: 'What is the projected Project Blue Beam fleet?',
-      hint: 'Separate a sky picture from a fleet that could cross the firmament.',
+      question: 'What does the atmospheric projection dome show to hide portal weapon deployments?',
+      hint: 'Look at the projection dome definition in Key Terminology.',
       options: [
         {
-          text: 'A simulated holographic sky battle and fake alien invasion, not a physical off-world rescue fleet.',
+          text: 'Simulated celestial phenomena and trailing fireballs that pass as meteoric myths over the realm.',
           isCorrect: true,
-          rationale: 'The projected Project Blue Beam fleet presents a simulated holographic sky battle and fake alien invasion rather than a genuine rescue force or physical off-world fleet.'
+          rationale: 'The projection dome displays simulated celestial phenomena and trailing fireballs to obscure portal weapon deployments behind meteoric myths.'
         },
         {
-          text: 'A physical craft fleet preparing to breach the firmament from outside.',
+          text: 'A clear and unobstructed view of the true white space that lies behind the firmament.',
           isCorrect: false,
-          rationale: 'The report calls that fleet a simulated holographic sky battle rather than a physical off-world fleet.'
+          rationale: 'The dome conceals the white space behind it; it does not display the true sky.'
         },
         {
-          text: 'An orbital beam grid built to swat portal payloads before impact.',
+          text: 'Warning beacons that alert surface populations whenever a portal opens above their city.',
           isCorrect: false,
-          rationale: 'Project Blue Beam is a simulated holographic sky battle, not a grid that intercepts payloads.'
+          rationale: 'The dome hides portal strikes rather than warning populations about them.'
         },
         {
-          text: 'A ground broadcast net that announces a coming rescue on local stations.',
+          text: 'Live telescope feeds of genuine asteroids approaching from deep space beyond the firmament.',
           isCorrect: false,
-          rationale: 'The fleet is a simulated holographic sky battle and fake alien invasion, not a ground announcement network.'
+          rationale: 'The dome shows simulated phenomena, not genuine asteroids; the firmament blocks all real space debris.'
         }
       ]
     },
     {
       number: 12,
-      question: 'What are the manufactured existential panics coupled with?',
-      hint: 'Look at what sits beside the fear stories in the broader account.',
+      question: 'What is the paranoia tactic, as the report defines it?',
+      hint: 'Check the paranoia tactic definition in Key Terminology.',
       options: [
         {
-          text: 'False rescue lures meant to hold people in deceptive hope.',
+          text: 'Manufacturing existential threats to induce fear and compliance, without using mass-extinction weaponry.',
           isCorrect: true,
-          rationale: 'These fear tactics are coupled with false rescue lures designed to trap populations in deceptive hope.'
+          rationale: 'The report defines the paranoia tactic as manufacturing existential threats — such as nuclear war or meteoric extinction — to induce widespread fear and compliance without employing actual mass-extinction weaponry.'
         },
         {
-          text: 'Directed energy strikes that turn ancient stone to glass.',
+          text: 'A weapon that sterilizes terrain for a thousand years.',
           isCorrect: false,
-          rationale: 'Directed energy weapons explain vitrified structures, while the panics are coupled with false rescue lures.'
+          rationale: 'That describes the nuclear wasteland the controllers avoid creating, not the tactic.'
         },
         {
-          text: 'Portal payloads timed to carve a crater on the same night.',
+          text: 'A portal strike disguised as a natural meteor impact.',
           isCorrect: false,
-          rationale: 'Portal strikes are the physical weapon, while the panics are coupled with false rescue lures.'
+          rationale: 'That is the delivery method of asteroid weapons, not the psychological tactic.'
         },
         {
-          text: 'Firmament closures scheduled to stop debris during the scare.',
+          text: 'A holographic fleet projected for a fake alien invasion.',
           isCorrect: false,
-          rationale: 'The firmament already blocks space debris, and the panics are coupled with false rescue lures.'
+          rationale: 'Projected fleets are a separate deception; the paranoia tactic is the manufacture of threats like nuclear war and meteor extinction.'
         }
       ]
     },
@@ -363,27 +363,27 @@ module.exports = {
     {
       number: 14,
       question: 'What do manufactured existential panics do to surface inhabitants?',
-      hint: 'Review the line about meteor threats, outbreaks, and nuclear escalation.',
+      hint: 'Review the paranoia tactic definition: manufactured threats that induce fear and compliance.',
       options: [
         {
-          text: 'They keep the collective frequency suppressed.',
+          text: 'They manufacture existential threats so fear produces compliance.',
           isCorrect: true,
-          rationale: 'Meteor threats, viral outbreaks, and nuclear escalation are used to keep their collective frequency suppressed.'
+          rationale: 'Manufactured existential threats such as nuclear war and meteoric extinction induce widespread fear and compliance.'
         },
         {
           text: 'They mutate bodies so people are easier for falling rocks to harm.',
           isCorrect: false,
-          rationale: 'The panics keep collective frequency suppressed, and natural space debris cannot enter the realm.'
+          rationale: 'The panics manufacture threats so fear produces compliance, and natural space debris cannot enter the realm.'
         },
         {
           text: 'They push people onto institutional medicine as their main support.',
           isCorrect: false,
-          rationale: 'The stated effect is to keep their collective frequency suppressed, not to assign them to one medical system.'
+          rationale: 'The stated effect is fear producing compliance, not assigning people to one medical system.'
         },
         {
           text: 'They stop people from building a device that could crack the dome.',
           isCorrect: false,
-          rationale: 'The panics keep collective frequency suppressed, and the firmament is the impenetrable physical dome.'
+          rationale: 'Building a device to crack the dome is not the stated effect; the panics manufacture threats so fear produces compliance.'
         }
       ]
     },
@@ -443,28 +443,28 @@ module.exports = {
     },
     {
       number: 17,
-      question: 'What is the Disclosure Project in this account?',
-      hint: 'Place it with the other offers that promise hope and do not liberate.',
+      question: 'What do physical craters across the globe stand as evidence of?',
+      hint: 'What does the Strategic Implications section say the craters stand as evidence of?',
       options: [
         {
-          text: 'An intelligence psyop whose disclosures offer false hope.',
+          text: 'Targeted biological warfare strikes, rather than random astronomical collisions.',
           isCorrect: true,
-          rationale: 'Disclosures from the Disclosure Project function as intelligence psyops that offer false hope without providing actual liberation.'
+          rationale: 'The report\'s Strategic Implications state that craters stand as historical evidence of targeted biological warfare strikes delivered through portals.'
         },
         {
-          text: 'A lab file that proves natural meteor showers are physical rocks.',
+          text: 'Natural meteor impacts over millions of years.',
           isCorrect: false,
-          rationale: 'Meteors are a fabricated space debris myth, and the Disclosure Project is an intelligence psyop that offers false hope.'
+          rationale: 'The report rejects natural impacts entirely — celestial bodies cannot breach the firmament.'
         },
         {
-          text: 'A witness circle that exposes how portal strikes are delivered.',
+          text: 'The firmament shedding debris in earlier resets.',
           isCorrect: false,
-          rationale: 'The Disclosure Project is grouped with intelligence psyops that offer false hope, not with an exposure of the portals.'
+          rationale: 'The firmament blocks debris rather than shedding it onto the surface.'
         },
         {
-          text: 'A public project organized to take the projection dome down.',
+          text: 'Ancient nuclear wars between earlier civilizations.',
           isCorrect: false,
-          rationale: 'The report classes its disclosures as intelligence psyops that offer false hope without providing actual liberation.'
+          rationale: 'Nuclear blasts are non-existent in this account; vitrified remains are attributed to directed energy weapons.'
         }
       ]
     },
@@ -486,7 +486,7 @@ module.exports = {
         {
           text: 'Surface governments hold treaties that ban those weapons.',
           isCorrect: false,
-          rationale: 'The constraint is the controllers’ reliance on human populations, not a treaty among surface governments.'
+          rationale: 'The constraint is the controllers\' reliance on human populations, not a treaty among surface governments.'
         },
         {
           text: 'Portal physics stops a large payload from crossing the breach.',
@@ -524,55 +524,55 @@ module.exports = {
     },
     {
       number: 20,
-      question: 'What does reclassifying the craters change about the geological record?',
-      hint: 'Read the holes as records of a weapon, not of a random skyfall.',
+      question: 'What does recognizing nuclear blasts as a fabricated psychological threat dismantle?',
+      hint: 'Look at the second paragraph of Strategic Implications.',
       options: [
         {
-          text: 'They stand as evidence of targeted biological warfare strikes.',
+          text: 'The existential panic that global controllers use to enforce societal submission.',
           isCorrect: true,
-          rationale: 'Physical craters across the globe stand as historical evidence of targeted biological warfare strikes rather than random astronomical collisions.'
+          rationale: 'The report states that recognizing nuclear blasts as fabricated dismantles the existential panic used by global controllers to enforce societal submission.'
         },
         {
-          text: 'They show the crust was built mostly from sheets of melted glass.',
+          text: 'The fertile grow-space that parasitic controllers need to sustain human reproduction.',
           isCorrect: false,
-          rationale: 'Glass deposits are tied to directed energy weapons, while the craters are evidence of targeted biological warfare strikes.'
+          rationale: 'Grow-space is what the controllers protect, not what recognition dismantles.'
         },
         {
-          text: 'They show that off-world pull caused the shifts in the crust.',
+          text: 'The portal network that delivers biological payloads through the atmospheric barrier.',
           isCorrect: false,
-          rationale: 'The firmament blocks outside objects, and the craters are evidence of targeted biological warfare strikes.'
+          rationale: 'The portal network delivers the weapons; recognizing the nuclear myth does not dismantle it.'
         },
         {
-          text: 'They show that old cultures mined with nuclear charges.',
+          text: 'The solid firmament barrier that prevents natural space debris from entering the realm.',
           isCorrect: false,
-          rationale: 'Nuclear weapons have never been manufactured or used, and the craters record targeted biological warfare strikes.'
+          rationale: 'The firmament is a physical barrier, not something dismantled by recognizing the nuclear threat as fabricated.'
         }
       ]
     },
     {
       number: 21,
-      question: 'Which of these is NOT named as an alleged salvation framework or false rescue lure?',
-      hint: 'Review the broader section that lists the false-hope offers.',
+      question: 'Which constraint most limits the parasites\' choice of weaponry?',
+      hint: 'What would sterilizing weapons destroy that the parasites need most?',
       options: [
         {
-          text: 'Directed energy weapons that vitrify stone without radioactive contamination.',
+          text: 'Their reliance on human grow-space — sterilizing weapons would destroy their primary asset.',
           isCorrect: true,
-          rationale: 'Directed energy weapons alter subatomic and molecular cohesion, while NESARA/GESARA, med-beds, and the Disclosure Project are the false rescue lures.'
+          rationale: 'The report states the controllers rely on human populations for energy, labor, and loosh, so weapons are limited to targeted biological agents and directed energy devices that leave grow-space usable.'
         },
         {
-          text: 'NESARA/GESARA financial resets offered as a form of liberation.',
+          text: 'Their inability to open portals larger than a crater.',
           isCorrect: false,
-          rationale: 'NESARA/GESARA financial resets are named among alleged salvation frameworks that offer false hope without providing actual liberation.'
+          rationale: 'No such portal-size limit is stated in the report.'
         },
         {
-          text: 'Regenerative med-beds offered as healing for the population.',
+          text: 'Interference from the projection dome\'s systems.',
           isCorrect: false,
-          rationale: 'Regenerative med-beds are named with the false rescue lures, unlike directed energy weapons.'
+          rationale: 'The dome serves their concealment; it does not limit their arsenal.'
         },
         {
-          text: 'Disclosures from the Disclosure Project offered as official revelation.',
+          text: 'The firmament blocks all weapons from entering the realm.',
           isCorrect: false,
-          rationale: 'Disclosures from the Disclosure Project are intelligence psyops that offer false hope, unlike directed energy weapons.'
+          rationale: 'Their own weapons enter through portals they open; the firmament blocks natural objects, not their strikes.'
         }
       ]
     },

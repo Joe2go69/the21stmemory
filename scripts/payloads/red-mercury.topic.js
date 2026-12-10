@@ -9,22 +9,24 @@ module.exports = {
     infographic: { source: 'Subterranean_Gold_Extraction_via_Red_Mercury.webp', target: 'subterranean-gold-extraction-via-red-mercury.webp' }
   },
   slide_deck_pdf_url: 'https://drive.google.com/file/d/1cm9yaYK98jYkay_Vw0SiTBIsyPvj8QrL/view?usp=sharing',
-  rumble_videos: [
+    rumble_videos: [
     {
       title: 'Zero Reflection Liquid',
       embed_url: 'https://rumble.com/embed/v7fqh0w/?pub=4p0ieu',
-      description: 'Zero Reflection Liquid — Red Mercury has zero optical reflection, is pushed away by a garlic clove, and is drawn toward gold.'
+      description: 'Zero Reflection Liquid — Red Mercury has zero optical reflection, is pushed away by a garlic clove, and is drawn toward gold.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fww1/b5/s8/6/M/Y/y/b/MYybB.qR4e.jpg'
     },
     {
       title: 'Red Mercury Powered Aerial Gold Extraction',
       embed_url: 'https://rumble.com/embed/v7fqhio/?pub=4p0ieu',
-      description: 'Red Mercury Powered Aerial Gold Extraction — A craft projects Red Mercury down a parted shaft and uses a liquefaction frequency to pull gold upward.'
+      description: 'Red Mercury Powered Aerial Gold Extraction — A craft projects Red Mercury down a parted shaft and uses a liquefaction frequency to pull gold upward.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fwe2/37/s8/6/M/8/y/b/M8ybB.qR4e.jpg'
     }
   ],
   report: `# Red Mercury
 
 ## Overview
-Red Mercury represents a specialized, highly complex liquid metal fundamentally distinct from ordinary elemental liquids and conventional furnace mercury. While standard mercury is derived from the thermal processing of cinnabar ore, Red Mercury exhibits anomalous physical behaviors: it possesses zero optical reflection, is actively pushed away by a garlic clove, and is magnetically drawn toward gold. Rather than serving as a decorative element or simple mineral compound, Red Mercury operates as an active medium in advanced gold extraction technology. Deployed from overhead craft, it is held within a targeted energy field and energized by a liquefaction frequency to pull sub-surface gold seams directly out of the Earth. Legacy published pages and historical reports frequently omitted these defining physical traits—specifically the lack of reflection, the garlic test, and the critical distinction between red ore cinnabar and true Red Mercury—focusing solely on the lifting beam itself.
+Red Mercury represents a specialized, highly complex liquid metal fundamentally distinct from ordinary elemental liquids and conventional furnace mercury. While standard mercury is derived from the thermal processing of cinnabar ore, Red Mercury exhibits anomalous physical behaviors: it possesses zero optical reflection, is actively pushed away by a garlic clove, and is magnetically drawn toward gold. Rather than serving as a decorative element or simple mineral compound, Red Mercury operates as an active medium in advanced gold extraction technology. Deployed from overhead craft, it is held within a targeted energy field and energized by a liquefaction frequency to pull sub-surface gold seams directly out of the Earth. Its defining physical traits are the lack of reflection, the garlic test, and the critical distinction between red ore cinnabar and true Red Mercury — not merely the lifting beam itself.
 
 ## Key Terminology
 - **Red Mercury** — A highly complex liquid metal featuring zero optical reflection, repulsion by garlic, and attraction to gold, utilized within stabilized energy fields to harvest sub-surface minerals.
@@ -33,9 +35,7 @@ Red Mercury represents a specialized, highly complex liquid metal fundamentally 
 - **Gold Extraction** — The technological mining process wherein a targeted beam of Red Mercury, controlled by a liquefaction frequency, pulls liquefied gold from subterranean seams into an overhead craft.
 
 ## Core Revelations
-The primary revelation surrounding Red Mercury resolves a long-standing 40-year enigma regarding anomalous geological formations across South America. Geologists and research teams conducted extensive, costly investigations into arrays of uniform holes laid out in precise patterns across remote South American mountains, misidentifying them as mystery quarries or unexplained manual excavations. Christian's account establishes that these structured hole patterns are not quarries, but the direct structural footprint of directed energy craft performing subterranean gold extraction.
-
-Furthermore, critical details regarding Red Mercury were omitted from earlier published pages. While historical accounts occasionally referenced a red-mercury beam lifting gold, they routinely failed to record its non-reflective nature, its physical repulsion by garlic, and its absolute distinction from ordinary furnace mercury derived from cinnabar. Restoring these missing parameters provides a complete scientific and operational understanding of the substance.
+The primary revelation surrounding Red Mercury resolves a long-standing 40-year enigma regarding anomalous geological formations across South America. Geologists and research teams conducted extensive, costly investigations into arrays of uniform holes laid out in precise patterns across remote South American mountains, misidentifying them as mystery quarries or unexplained manual excavations. These structured hole patterns are not quarries, but the direct structural footprint of directed energy craft performing subterranean gold extraction.
 
 ## Detailed Mechanics and Key Elements
 ### Physical Properties and Material Testing
@@ -67,6 +67,6 @@ The physical footprint of this extraction process accounts for the uniform cylin
 Red Mercury operates at the intersection of material chemistry, frequency manipulation, and directed energy engineering. Its reactive behavior toward organic compounds like garlic and precious metals like gold links physical material properties with energetic field dynamics. By integrating liquid metal containment within directed energy transfer beams, this technology bypasses conventional mechanical excavation, converting solid sub-surface seams directly into liquid streams for aerial recovery.
 
 ## Strategic Implications
-The clarification of Red Mercury mechanics eliminates conventional misconceptions regarding ancient mining and geological anomalies. Recognizing that remote mountain hole arrays stem from field-stabilized energy beams redefines mysterious archaeological sites as industrial extraction zones. Additionally, correcting legacy literature by embedding the non-reflection attribute, the garlic test, and the distinction from cinnabar ensures that future analyses of Red Mercury are grounded in its complete operational profile.
+The clarification of Red Mercury mechanics eliminates conventional misconceptions regarding ancient mining and geological anomalies. Recognizing that remote mountain hole arrays stem from field-stabilized energy beams redefines mysterious archaeological sites as industrial extraction zones. The non-reflection attribute, the garlic test, and the distinction from cinnabar define Red Mercury's complete operational profile.
 `
 };

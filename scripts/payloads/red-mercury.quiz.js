@@ -146,13 +146,13 @@ module.exports = {
     },
     {
       number: 6,
-      question: 'Which details did earlier published pages routinely leave out?',
+      question: 'Which physical traits define Red Mercury and mark it off from ordinary furnace mercury?',
       hint: 'See what earlier published pages dropped while talking about the beam.',
       options: [
         {
           text: 'The defining physical traits, the garlic test, and cinnabar distinction',
           isCorrect: true,
-          rationale: 'Earlier pages omitted the defining physical traits, including the garlic test and the distinction from cinnabar.'
+          rationale: 'The report defines Red Mercury by its non-reflective nature, the garlic test — it is actively pushed away by a garlic clove — and its absolute distinction from ordinary furnace mercury derived from cinnabar.'
         },
         {
           text: 'The lifting beam itself, the parted shaft, and the lower gold seam depth',
@@ -470,55 +470,55 @@ module.exports = {
     },
     {
       number: 18,
-      question: 'Why restore the garlic test and the non-reflection note to the written account?',
-      hint: 'Strategic implications gives the reason for correcting the old pages.',
+      question: 'Why do the garlic test and the non-reflection note belong in the complete profile of Red Mercury?',
+      hint: 'Look at the three traits that define Red Mercury’s complete profile.',
       options: [
         {
-          text: 'To preserve the complete operational profile',
+          text: 'Because the garlic test and the non-reflection note are part of Red Mercury\'s complete operational profile.',
           isCorrect: true,
-          rationale: 'Putting the missing notes back grounds later work in the complete operational profile.'
+          rationale: 'The garlic test and the non-reflection note are part of Red Mercury\'s complete operational profile.'
         },
         {
-          text: 'To preserve the lifting beam literature focus',
+          text: 'Because the lifting beam alone defines everything Red Mercury is and does.',
           isCorrect: false,
-          rationale: 'Earlier pages already focused on the lifting beam, and the restoration puts the missing traits back.'
+          rationale: 'The lifting beam alone does not define Red Mercury; the physical tests belong in the profile too.'
         },
         {
-          text: 'To preserve the roasted cinnabar furnace path',
+          text: 'To preserve the roasted cinnabar furnace path as the source of Red Mercury.',
           isCorrect: false,
-          rationale: 'The cinnabar furnace path produces ordinary silver mercury, and that is not the reason for the restoration.'
+          rationale: 'The cinnabar furnace path produces ordinary silver mercury, and it is not part of Red Mercury\'s profile.'
         },
         {
-          text: 'To preserve the vermilion pigment trade route',
+          text: 'To preserve the vermilion pigment trade route that made the red ore valuable.',
           isCorrect: false,
-          rationale: 'Vermilion pigment is a cinnabar use, and the restoration concerns the full operational profile.'
+          rationale: 'Vermilion pigment is a cinnabar use, and the profile concerns Red Mercury\'s own traits.'
         }
       ]
     },
     {
       number: 19,
-      question: 'Which part of the system carries the bound gold back into the vessel?',
-      hint: 'The recovery stage names the upward path into the craft.',
+      question: 'What does recognizing the mountain hole arrays as the work of field-stabilized energy beams redefine them as?',
+      hint: 'Look at what the hole arrays become once the energy beams are recognized.',
       options: [
         {
-          text: 'The directed energy transfer beam',
+          text: 'Sacred burial shafts dug to hold the remains of the realm\'s earliest inhabitants.',
+          isCorrect: false,
+          rationale: 'No burial function is named; each shaft marks an extraction point over a gold seam.'
+        },
+        {
+          text: 'Natural volcanic vents that opened when the mountains cooled after their formation.',
+          isCorrect: false,
+          rationale: 'No volcanic origin is named; the shafts mark where a directed energy beam penetrated the soil.'
+        },
+        {
+          text: 'Ancient ceremonial quarries where workers cut stone by hand for temple construction.',
+          isCorrect: false,
+          rationale: 'The arrays are not manual quarries; they are the footprint of directed energy extraction.'
+        },
+        {
+          text: 'Industrial extraction zones, where directed energy craft pulled gold from beneath the terrain.',
           isCorrect: true,
-          rationale: 'The bound gold is drawn upward through the directed energy transfer beam.'
-        },
-        {
-          text: 'The furnace mercury roast test',
-          isCorrect: false,
-          rationale: 'A furnace roast identifies ordinary mercury from cinnabar, and it does not carry the gold upward.'
-        },
-        {
-          text: 'The containment energy field above',
-          isCorrect: false,
-          rationale: 'The containment energy field holds the downward stream stable, and the upward path is the transfer beam.'
-        },
-        {
-          text: 'The primary directed beam downward',
-          isCorrect: false,
-          rationale: 'The primary directed beam downward parts the soil, and the return path is the transfer beam.'
+          rationale: 'The report states that recognizing the hole arrays as stemming from field-stabilized energy beams redefines mysterious archaeological sites as industrial extraction zones.'
         }
       ]
     },
@@ -578,18 +578,18 @@ module.exports = {
     },
     {
       number: 22,
-      question: 'True or False: Christian\'s account establishes that the structured hole patterns are the direct structural footprint of directed energy craft.',
-      hint: 'Core revelations names whose account explains the hole patterns.',
+      question: 'True or False: The structured hole patterns are the direct structural footprint of directed energy craft.',
+      hint: 'Look at what the patterned holes actually are.',
       options: [
         {
           text: 'True',
           isCorrect: true,
-          rationale: 'Christian\'s account establishes that these structured hole patterns are the direct structural footprint of directed energy craft performing subterranean gold extraction.'
+          rationale: 'These structured hole patterns are the direct structural footprint of directed energy craft performing subterranean gold extraction.'
         },
         {
           text: 'False',
           isCorrect: false,
-          rationale: 'Christian\'s account ties the structured hole patterns to directed energy craft performing subterranean gold extraction.'
+          rationale: 'The hole patterns are the footprint of directed energy craft, not quarries or manual excavations.'
         }
       ]
     },

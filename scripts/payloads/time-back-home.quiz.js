@@ -6,7 +6,7 @@ module.exports = {
   seoDescription: 'Interactive Living Truth Quiz on Time Back Home: the 96-hour diurnal cycle, dusk inversion, time bending, and the zero-accident condition.',
   reflection: {
     title: 'Reflection',
-    body: 'Time back home runs nearly 96 hours to the day. Dusk is as dark as it gets, and sovereign souls bend time without friction, lateness, or accident.'
+    body: 'Time back home runs nearly 96 hours to the day. Dusk is as dark as it gets, and sovereign sols bend time without friction, lateness, or accident.'
   },
   questions: [
     {
@@ -81,7 +81,7 @@ module.exports = {
         {
           text: 'An uncorrupted state of potential that exists before light appears.',
           isCorrect: false,
-          rationale: 'Pitch darkness is identified as an inversion, not as uncorrupted potential.'
+          rationale: 'Pitch darkness is an inversion, not as uncorrupted potential.'
         },
         {
           text: 'A neutral pause in which temporal progression holds for a while.',
@@ -119,7 +119,7 @@ module.exports = {
     },
     {
       number: 5,
-      question: 'What is time bending as practiced by sovereign souls in their native reality?',
+      question: 'What is time bending as practiced by sovereign sols in their native reality?',
       hint: 'Ask whether the adjustment is a device, a council rule, or a reflex.',
       options: [
         {
@@ -135,7 +135,7 @@ module.exports = {
         {
           text: 'A fixed planetary cycle managed by collective soul family councils.',
           isCorrect: false,
-          rationale: 'The adjustment belongs to sovereign souls, not to a council schedule.'
+          rationale: 'The adjustment belongs to sovereign sols, not to a council schedule.'
         },
         {
           text: 'An emergency protocol saved for direct conflict with parasitic forces.',
@@ -227,18 +227,18 @@ module.exports = {
     },
     {
       number: 9,
-      question: 'How do bound soul partners resolve temporal separation if one partner leaves physical form?',
+      question: 'How do bound sol partners resolve temporal separation if one partner leaves physical form?',
       hint: 'Ask what the remaining partner does with temporal coordinates.',
       options: [
         {
           text: 'The remaining partner waits out the rest of a solitary lifespan.',
           isCorrect: false,
-          rationale: 'There is no prolonged or lonely waiting period between bound souls.'
+          rationale: 'There is no prolonged or lonely waiting period between bound sols.'
         },
         {
           text: 'Both partners are placed back into 3rd density to share a clock.',
           isCorrect: false,
-          rationale: 'Re-entry into linear 3rd density is not the resolution given for bound souls.'
+          rationale: 'Re-entry into linear 3rd density is not the resolution given for bound sols.'
         },
         {
           text: 'The remaining partner bends time to match the exact temporal coordinates.',
@@ -302,7 +302,7 @@ module.exports = {
         {
           text: 'Like holding a breath while pushing against a strong water current.',
           isCorrect: false,
-          rationale: 'Time bending is described as effortless, not as a struggle against a current.'
+          rationale: 'Time bending is effortless, not as a struggle against a current.'
         }
       ]
     },
@@ -322,7 +322,7 @@ module.exports = {
           rationale: 'Shortened daylight is a dampening tool, not a needed stabilizer of chaos.'
         },
         {
-          text: 'It lets sovereign souls coordinate operations across many densities.',
+          text: 'It lets sovereign sols coordinate operations across many densities.',
           isCorrect: false,
           rationale: 'The overlay locks awareness into rigid chronological constraints.'
         },

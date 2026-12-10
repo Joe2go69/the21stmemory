@@ -54,7 +54,7 @@
    "options": [
     {
      "label": "A",
-     "text": "It is the Amnesia Vortex portal that memory-wipes souls at death while the Moon remains a natural silent rock.",
+     "text": "It is the Amnesia Vortex portal that memory-wipes sols at death while the Moon remains a natural silent rock.",
      "isCorrect": false,
      "rationale": "The Sun is the Amnesia Vortex; Venus is the holographic light generator for the lunar facade, and the Moon is not a natural rock."
     },
@@ -118,9 +118,9 @@
    "options": [
     {
      "label": "A",
-     "text": "A secondary Amnesia Vortex twin of the Sun that recycles souls without any light cast on the lunar shell.",
+     "text": "A secondary Amnesia Vortex twin of the Sun that recycles sols without any light cast on the lunar shell.",
      "isCorrect": false,
-     "rationale": "Soul recycling is the Sun as Amnesia Vortex; Venus generates the holographic light that hides the Moon station."
+     "rationale": "Sol recycling is the Sun as Amnesia Vortex; Venus generates the holographic light that hides the Moon station."
     },
     {
      "label": "B",
@@ -188,15 +188,15 @@
     },
     {
      "label": "B",
-     "text": "The technological Amnesia Vortex portal that memory-wipes souls upon vessel death for endless recycling.",
+     "text": "The technological Amnesia Vortex portal that memory-wipes sols upon vessel death for endless recycling.",
      "isCorrect": true,
-     "rationale": "The Sun is the Amnesia Vortex portal that wipes soul memory at vessel death so recycling into the prison can continue."
+     "rationale": "The Sun is the Amnesia Vortex portal that wipes sol memory at vessel death so recycling into the prison can continue."
     },
     {
      "label": "C",
-     "text": "A simple fusion ball whose only job is to warm oceans while Venus handles all soul recycling alone.",
+     "text": "A simple fusion ball whose only job is to warm oceans while Venus handles all sol recycling alone.",
      "isCorrect": false,
-     "rationale": "The Sun is the technological Amnesia Vortex for soul memory-wipes; Venus is the lunar light generator, not the recycling portal."
+     "rationale": "The Sun is the technological Amnesia Vortex for sol memory-wipes; Venus is the lunar light generator, not the recycling portal."
     },
     {
      "label": "D",
@@ -410,33 +410,23 @@
   },
   {
    "number": 14,
-   "question": "What is Lucifer, in this account?",
+   "question": "True or False: Lucifer is a literal mechanical instrument of visual deception — the technology that illuminates the lunar surface.",
    "options": [
     {
      "label": "A",
-     "text": "A literal mechanical instrument of visual deception — the technology that illuminates the lunar surface.",
+     "text": "True",
      "isCorrect": true,
-     "rationale": "The report's deepest revelation is that Lucifer is not a spiritual being descending from the heavens, but a literal, mechanical instrument of visual deception: the holographic technology that casts light onto the Moon."
+     "rationale": "True — the report's deepest revelation is that Lucifer is not a spiritual being descending from the heavens, but a literal, mechanical instrument of visual deception: the holographic technology that casts light onto the Moon."
     },
     {
      "label": "B",
-     "text": "A fallen spiritual being cast down from the heavens to rule the underworld.",
+     "text": "False",
      "isCorrect": false,
-     "rationale": "The report explicitly rejects this: Lucifer is a piece of technology, not a spiritual being."
-    },
-    {
-     "label": "C",
-     "text": "A symbolic name for the Sun's soul-recycling portal.",
-     "isCorrect": false,
-     "rationale": "The Sun is the Amnesia Vortex portal; Lucifer names the light-bearing Venus technology."
-    },
-    {
-     "label": "D",
-     "text": "The commander entity stationed inside the lunar craft.",
-     "isCorrect": false,
-     "rationale": "No such commander is named; Lucifer is the illuminating technology itself."
+     "rationale": "It is true — the report states Lucifer is a literal, mechanical instrument of visual deception, not a spiritual being."
     }
-   ]
+   ],
+   "hint": "Lucifer = mechanical instrument of visual deception.",
+   "correctAnswer": "A"
   },
   {
    "number": 15,
@@ -514,15 +504,15 @@
     },
     {
      "label": "B",
-     "text": "A benevolent gateway to the afterlife for deceased souls.",
+     "text": "A benevolent gateway to the afterlife for deceased sols.",
      "isCorrect": false,
      "rationale": "The portal serves recycling and control, not benevolent passage."
     },
     {
      "label": "C",
-     "text": "The technological Amnesia Vortex portal that memory-wipes souls upon vessel death for endless recycling.",
+     "text": "The technological Amnesia Vortex portal that memory-wipes sols upon vessel death for endless recycling.",
      "isCorrect": true,
-     "rationale": "The report's Key Terminology defines the Sun as the technological Amnesia Vortex portal that memory-wipes souls upon vessel death for endless recycling."
+     "rationale": "The report's Key Terminology defines the Sun as the technological Amnesia Vortex portal that memory-wipes sols upon vessel death for endless recycling."
     },
     {
      "label": "D",
@@ -530,7 +520,9 @@
      "isCorrect": false,
      "rationale": "That generator is Planet Venus — Lucifer — not the Sun."
     }
-   ]
+   ],
+   "correctAnswer": "C",
+   "hint": "Sun = Amnesia Vortex portal — memory-wipe for endless recycling."
   },
   {
    "number": 18,
@@ -538,7 +530,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Directly from the stream of souls the Sun portal processes each day.",
+     "text": "Directly from the stream of sols the Sun portal processes each day.",
      "isCorrect": false,
      "rationale": "The station gathers from a storage bank, not from the portal's throughput."
     },
@@ -560,7 +552,9 @@
      "isCorrect": false,
      "rationale": "The Ice Wall is a boundary structure, not the station's energy source."
     }
-   ]
+   ],
+   "correctAnswer": "C",
+   "hint": "Black Sun beneath Mt Meru — the station's loosh store."
   },
   {
    "number": 19,
@@ -590,7 +584,9 @@
      "isCorrect": false,
      "rationale": "The truth is placed before everyone; initiation is not the channel named."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "Plain Sight = truth embedded in religious texts to mock humanity."
   },
   {
    "number": 20,
@@ -642,7 +638,7 @@
     },
     {
      "label": "C",
-     "text": "That the firmament bends light and sound.",
+     "text": "That the overlay bends light and sound.",
      "isCorrect": false,
      "rationale": "That is presented as true architecture, not a heliocentric claim."
     },
@@ -652,7 +648,9 @@
      "isCorrect": true,
      "rationale": "The report defines Heliocentrism as the fake model that falsely claims planets orbit suns and that the Moon reflects sunlight, constructed to obscure Venus's holographic projection."
     }
-   ]
+   ],
+   "correctAnswer": "D",
+   "hint": "Heliocentrism = planets orbit suns; Moon reflects sunlight — both false."
   },
   {
    "number": 22,
@@ -682,7 +680,9 @@
      "isCorrect": true,
      "rationale": "The report concludes that moonlight is an artificial, self-illuminating holographic frequency, cast by Planet Venus onto the lunar surface."
     }
-   ]
+   ],
+   "correctAnswer": "D",
+   "hint": "Moonlight = artificial, self-illuminating holographic frequency."
   },
   {
    "number": 23,
@@ -712,7 +712,9 @@
      "isCorrect": false,
      "rationale": "The verse's wording is 'Bright and Morning Star'; the exposure reading is the report's interpretation, not the quote."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "Revelation 22:16 — Root and Offspring of David, Bright and Morning Star."
   },
   {
    "number": 24,
@@ -742,7 +744,9 @@
      "isCorrect": false,
      "rationale": "The station's frequency effects are real in this account; denial is not the trick named."
     }
-   ]
+   ],
+   "correctAnswer": "A",
+   "hint": "Humanity worships the technology concealing its own life-force extraction."
   },
   {
    "number": 25,

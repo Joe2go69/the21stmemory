@@ -38,136 +38,136 @@ module.exports = {
     },
     {
       number: 2,
-      question: 'What primary function does Black Void Plasma serve in the sky architecture?',
-      hint: 'Think about why the night sky looks black.',
+      question: 'What does Black Void Plasma do within the firmament?',
+      hint: 'What does Black Void Plasma absorb, and what does that produce?',
       options: [
         {
-          text: 'It absorbs natural cosmic luminance so the night sky reads as an artificial black field across the realm',
+          text: 'It absorbs natural cosmic luminance to produce the artificial black night sky.',
           isCorrect: true,
-          rationale: 'Black Void Plasma was applied within the firmament to absorb natural cosmic luminance and produce the artificial black night sky.'
+          rationale: 'The report defines Black Void Plasma as the substance applied within the firmament to absorb natural cosmic luminance and produce the artificial black night sky.'
         },
         {
-          text: 'It steadies the pull of the ground so the lower atmosphere keeps a stable physical weight',
+          text: 'It insulates the Niberians\' home worlds from this realm.',
           isCorrect: false,
-          rationale: 'The plasma is an opaque energy layer for light and perception, not a device that steadies the weight of the ground.'
+          rationale: 'Insulating their own worlds was the plasma\'s original purpose; within this realm\'s firmament it produces the black sky.'
         },
         {
-          text: 'It draws simulated constellations so planetary paths appear across the inner sky screen',
+          text: 'It projects the constellations and planetary paths.',
           isCorrect: false,
-          rationale: 'Simulated constellations and planetary paths come from the inner projection dome beneath the plasma.'
+          rationale: 'Projection of celestial imagery belongs to the projection systems; the plasma\'s role is absorbing luminance to blacken the sky.'
         },
         {
-          text: 'It gathers emotional energy so harvesting groups can draw loosh from human populations',
+          text: 'It bends light and sound to grant physical perception.',
           isCorrect: false,
-          rationale: 'Loosh harvesting belongs to other parasitic groups, while the Niberians focused exclusively on plasma containment technologies.'
+          rationale: 'Bending light and sound is the overlay\'s structural function, not the plasma\'s.'
         }
       ]
     },
     {
       number: 3,
-      question: 'How do the Niberians differ in their work from the Anunnaki, Greys, and Alpha Draco?',
-      hint: 'Think about the Niberian operational profile beside the harvesting groups.',
+      question: 'Who created the Niberians, and what did they later achieve?',
+      hint: 'Who created the Niberians, according to the report?',
       options: [
         {
-          text: 'They supply plasma containment while avoiding sacrifice and adrenochrome use',
+          text: 'The Custodians created them; they achieved independence from their creators.',
           isCorrect: true,
-          rationale: 'The Niberians focused exclusively on plasma containment technologies, did not engage in child sacrifice, and did not require or consume adrenochrome.'
+          rationale: 'The report describes the Niberians as a parasitic warrior species created by the Custodians who achieved independence from them and supplied the Black Void Plasma technology.'
         },
         {
-          text: 'They run truther networks while rolling out age-regression med-beds as rescue offers',
+          text: 'The Anunnaki created them; they became the realm\'s harvesters.',
           isCorrect: false,
-          rationale: 'Age-regression med-beds are promoted rescue lures, not a Niberian operation.'
+          rationale: 'Their creators were the Custodians, and their contribution was plasma technology, not harvesting systems.'
         },
         {
-          text: 'They stay under Custodian command while enforcing third-density rules across this realm',
+          text: 'The G.A.A. created them as a containment workforce.',
           isCorrect: false,
-          rationale: 'The Niberians were created by the Custodians and then achieved independence from their creators.'
+          rationale: 'The G.A.A. is not their creator in this account; the Custodians are.'
         },
         {
-          text: 'They stage holographic alien fleets while propping up a spinning globe in an empty void',
+          text: 'They arose naturally beyond the firmament and were never created.',
           isCorrect: false,
-          rationale: 'Staged Project Blue Beam alien fleets are controlled lures, not the work of the Niberians.'
+          rationale: 'The report states they were created by the Custodians.'
         }
       ]
     },
     {
       number: 4,
-      question: 'Which pair of layers makes up the sky architecture enclosing this realm?',
-      hint: 'Think about the two-part frame of the sky in the detailed mechanics.',
+      question: 'What is the dark matter field composed of?',
+      hint: 'What is the dark matter field composed of?',
       options: [
         {
-          text: 'The structural firmament that houses the plasma, paired with the inner projection dome',
+          text: 'Billions of high-frequency magnetic fields that emanate bright white light.',
           isCorrect: true,
-          rationale: 'The sky uses a dual-layer atmospheric architecture made of the structural firmament and an inner projection dome.'
+          rationale: 'The report defines the dark matter field as the etheric background of creation, composed of billions of high-frequency magnetic fields emanating bright white light.'
         },
         {
-          text: 'The dark matter field that shines white, paired with the artificial frequency overlays',
+          text: 'Black Void Plasma spread across the whole cosmos.',
           isCorrect: false,
-          rationale: 'The two layers are the structural firmament and the inner projection dome, not the dark matter field paired with frequency overlays.'
+          rationale: 'The plasma is a localized application within this realm\'s firmament, not the composition of the field itself.'
         },
         {
-          text: 'The dense frequency fence that limits awareness, paired with the suppressed perceptual baseline',
+          text: 'The projected imagery of the inner dome, extended outward.',
           isCorrect: false,
-          rationale: 'The dense frequency fence and the suppressed perceptual baseline are effects of the black sky, not the two structural layers.'
+          rationale: 'The dome\'s projections are inside the realm; the dark matter field is the true expanse beyond the firmament.'
         },
         {
-          text: 'The star Polaris high overhead, paired with melting pixelation moving across the horizon',
+          text: 'An empty black vacuum between distant stars.',
           isCorrect: false,
-          rationale: 'Polaris and melting pixelation belong to the later disengagement, not to the pair of layers that frame the sky now.'
+          rationale: 'The report rejects the vacuum picture: the field is full and luminous.'
         }
       ]
     },
     {
       number: 5,
-      question: 'What is the first visual change when the inner projection dome is disengaged?',
-      hint: 'Think about the first motion of the inner screen in the final phase.',
+      question: 'As the dark plasma veil is disengaged, what happens to the physical sky?',
+      hint: 'What happens to the physical sky as the veil is disengaged?',
       options: [
         {
-          text: 'A melting pixelation that spreads downward from the star Polaris and moves across the whole horizon',
+          text: 'It undergoes an absolute transformation, revealing the luminous white space behind the firmament.',
           isCorrect: true,
-          rationale: 'The projection layer dissolves in a process resembling melting pixelation, spreading downward from the star Polaris across the horizon.'
+          rationale: 'The report states that as the artificial dark plasma veil is disengaged, the physical sky undergoes an absolute transformation, revealing the luminous white space that exists continuously behind the firmament.'
         },
         {
-          text: 'A sudden darkening that falls inward from the firmament and wipes the simulated constellations',
+          text: 'It is replaced by a second, brighter projection.',
           isCorrect: false,
-          rationale: 'The inner screen dissolves as melting pixelation spreading downward from the star Polaris, not as a sudden darkening that falls inward.'
+          rationale: 'What is revealed is real white space, not another projection.'
         },
         {
-          text: 'A torn opening that rises upward from the horizon and shows neighboring realms beyond the barrier',
+          text: 'It darkens further as the projection dome takes over.',
           isCorrect: false,
-          rationale: 'A torn-open look comes when Black Void Plasma is removed. The dome changes first through melting pixelation from Polaris.'
+          rationale: 'The transition runs from darkness to light, not deeper into darkness.'
         },
         {
-          text: 'A staged alien fleet that comes down from the cloud layer and plays as a rescue arrival',
+          text: 'It remains unchanged; only spiritual perception shifts.',
           isCorrect: false,
-          rationale: 'Staged Project Blue Beam alien fleets are controlled lures, not the disengagement of the inner projection dome.'
+          rationale: 'The report stresses the transformation is literal and physical, not only spiritual.'
         }
       ]
     },
     {
       number: 6,
-      question: 'Which group disengages the inner projection dome?',
-      hint: 'Think about who moves when the final phase begins.',
+      question: 'What does comprehending the presence of Black Void Plasma prepare individuals for?',
+      hint: 'What does comprehending Black Void Plasma prepare individuals for?',
       options: [
         {
-          text: 'The Galactic Ancestral Alliance, in the role of the group that acts during the final phase',
+          text: 'Navigating the disengagement of the projection dome without the severe trauma of unprepared populations.',
           isCorrect: true,
-          rationale: 'During the final phase of the Great Spiritual Awakening, the Galactic Ancestral Alliance will disengage the inner projection dome.'
+          rationale: 'The report\'s Strategic Implications state that comprehending the plasma provides essential preparation for the impending sky transformation, enabling individuals to navigate the dome\'s disengagement without the severe trauma affecting unprepared populations.'
         },
         {
-          text: 'The Niberian warrior species, in the role of the builders who supplied the plasma shield',
+          text: 'Building plasma technology for their own worlds.',
           isCorrect: false,
-          rationale: 'The Niberians supplied Black Void Plasma. They are not the group that disengages the inner projection dome.'
+          rationale: 'Plasma engineering was the Niberians\' work; the preparation here is perceptual and psychological.'
         },
         {
-          text: 'The Custodian creators, in the role of the makers who synthesized that warrior species',
+          text: 'Identifying which populations are NPCs.',
           isCorrect: false,
-          rationale: 'The Custodians synthesized the Niberians. The Galactic Ancestral Alliance is the group that disengages the dome.'
+          rationale: 'No such identification role is given to this knowledge in the report.'
         },
         {
-          text: 'The Alpha Draco grouping, in the role of harvesters who collect emotional energy in this realm',
+          text: 'Operating the projection dome\'s systems and plasma machinery themselves.',
           isCorrect: false,
-          rationale: 'The Alpha Draco are named among the parasitic harvesting groups, not as the alliance that disengages the dome.'
+          rationale: 'The preparation named is for witnessing the transformation, not operating the machinery.'
         }
       ]
     },
@@ -227,55 +227,55 @@ module.exports = {
     },
     {
       number: 9,
-      question: 'Why did the Niberians develop Black Void Plasma before it was used on this realm?',
-      hint: 'Think about why this technology existed before it was placed on this sky.',
+      question: 'For what purpose did the Niberians originally engineer Black Void Plasma?',
+      hint: 'Why did the Niberians originally engineer the plasma?',
       options: [
         {
-          text: 'To enclose and shield their own home worlds so those worlds stayed insulated from outside influence',
+          text: 'To insulate their own worlds.',
           isCorrect: true,
-          rationale: 'The Niberians developed Black Void Plasma to enclose and shield their own home worlds before that technology was applied here.'
+          rationale: 'The report states the plasma technology was engineered by the Niberians to insulate their own worlds before being applied to this realm\'s sky architecture.'
         },
         {
-          text: 'To collect emotional energy from this realm so the Custodians who synthesized them would receive loosh',
+          text: 'To harvest loosh from surface populations.',
           isCorrect: false,
-          rationale: 'The Niberians did not collect emotional energy. They focused exclusively on plasma containment technologies.'
+          rationale: 'The plasma is a containment and insulation technology, not a harvesting mechanism.'
         },
         {
-          text: 'To turn the dark matter field into a weapon so they could break away from the Custodians',
+          text: 'To suppress the realm\'s density from 9th to 3rd.',
           isCorrect: false,
-          rationale: 'The plasma was built to shield their home worlds, not to weaponize the dark matter field against the Custodians.'
+          rationale: 'Density suppression is a separate infrastructure; the plasma\'s original purpose concerned the Niberians\' own worlds.'
         },
         {
-          text: 'To raise inner projection domes across neighboring realms so those skies would mirror this one',
+          text: 'To project the illusion of the cosmos.',
           isCorrect: false,
-          rationale: 'The inner projection dome is a separate layer. Niberian technology was the plasma used to shield their own home worlds.'
+          rationale: 'Projecting the cosmos is the projection systems\' role; the plasma blackens the sky.'
         }
       ]
     },
     {
       number: 10,
-      question: 'How do GESARA, age-regression med-beds, and staged Project Blue Beam fleets function?',
-      hint: 'Think about programs promoted in truther and disclosure networks.',
+      question: 'Alongside what does Black Void Plasma operate in the broader density suppression infrastructure?',
+      hint: 'What operates alongside Black Void Plasma in the density suppression infrastructure?',
       options: [
         {
-          text: 'They work as controlled lures that divert human attention away from the firmament',
+          text: 'Artificial frequency overlays that restrict the atmospheric vibration of the realm.',
           isCorrect: true,
-          rationale: 'These programs function as controlled lures designed to divert human attention, and they cannot alter the structural reality of the firmament.'
+          rationale: 'The report states the plasma\'s deployment is an integral component of the density suppression infrastructure, operating alongside artificial frequency overlays to restrict the realm\'s atmospheric vibration.'
         },
         {
-          text: 'They work as alliance tools that take down the plasma density covering this realm',
+          text: 'The three control strings of Religion, Finance, and Perceived Knowledge.',
           isCorrect: false,
-          rationale: 'The Galactic Ancestral Alliance disengages the projection dome. These programs are controlled lures, not alliance tools.'
+          rationale: 'The strings are psychological control mechanisms, not the atmospheric infrastructure named here.'
         },
         {
-          text: 'They work as early repairs that let outside groups rewrite the firmament from above',
+          text: 'The portal network used for asteroid strikes.',
           isCorrect: false,
-          rationale: 'These staged interventions cannot alter the structural reality of the firmament.'
+          rationale: 'Portals belong to the weapons system; the Broader Context pairs the plasma with frequency overlays.'
         },
         {
-          text: 'They work as public briefings that ease people into a revised form of heliocentrism',
+          text: 'The Ice Wall\'s partitioning of the Known Lands.',
           isCorrect: false,
-          rationale: 'They are lures inside truther and disclosure networks, not briefings that update heliocentrism.'
+          rationale: 'The Ice Wall partitions geography; the plasma\'s named partner in suppression is the frequency overlays.'
         }
       ]
     },
@@ -362,28 +362,18 @@ module.exports = {
     },
     {
       number: 14,
-      question: 'What is the job of the layer seated under the plasma barrier?',
-      hint: 'Think about the screen under the plasma and what a person is meant to see in it.',
+      question: 'True or False: The engineered blackness reinforces the false belief that humanity resides on an isolated globe spinning through an empty void.',
+      hint: 'Look at the Detailed Mechanics paragraph on what the engineered blackness maintains.',
       options: [
         {
-          text: 'It generates simulated constellations, planetary paths, and other astronomical phenomena',
+          text: 'True',
           isCorrect: true,
-          rationale: 'The projection dome generates simulated constellations, planetary paths, and astronomical phenomena to reinforce third-density perception.'
+          rationale: 'The report states the engineered blackness reinforces the false belief that humanity resides on an isolated globe spinning through an empty void.'
         },
         {
-          text: 'It bounces radiant emissions downward in order to hold surface heat across the realm',
+          text: 'False',
           isCorrect: false,
-          rationale: 'The job of that layer is simulated constellations and planetary paths, not bouncing radiant emissions down as heat.'
-        },
-        {
-          text: 'It forms the structural containment barrier that limits travel into the upper atmosphere',
-          isCorrect: false,
-          rationale: 'The structural containment barrier is the firmament. The layer under the plasma is the projection dome.'
-        },
-        {
-          text: 'It gathers emotional energy from human targets and sends that loosh to harvesting groups',
-          isCorrect: false,
-          rationale: 'Emotional energy harvesting belongs to parasitic groups such as the Anunnaki, not to the projection dome.'
+          rationale: 'The report states the engineered blackness reinforces exactly that false belief.'
         }
       ]
     },
@@ -497,82 +487,82 @@ module.exports = {
     },
     {
       number: 19,
-      question: 'Which groups built loosh harvesting through satanic sacrifice and adrenochrome extraction?',
-      hint: 'Think about the parasitic groups set beside the Niberians in the broader context.',
+      question: 'What does the engineered blackness prevent humanity from recognizing?',
+      hint: 'What does the engineered blackness prevent humanity from recognizing?',
       options: [
         {
-          text: 'The Anunnaki, the Greys, the Omicron, and the Alpha Draco within the realm',
+          text: 'Neighboring realms beyond the barrier.',
           isCorrect: true,
-          rationale: 'The Anunnaki, Greys, Omicron, and Alpha Draco built harvesting systems through satanic sacrifice and adrenochrome extraction.'
+          rationale: 'The report states that concealing the natural white space maintained a suppressed perceptual baseline that prevented recognition of neighboring realms beyond the barrier.'
         },
         {
-          text: 'The Niberians and the Custodians who first synthesized that warrior species',
+          text: 'The presence of the projection dome overhead.',
           isCorrect: false,
-          rationale: 'The Niberians did not engage in child sacrifice and did not require or consume adrenochrome.'
+          rationale: 'The dome is part of the sky machinery itself; what the blackness hides is beyond the barrier.'
         },
         {
-          text: 'The commanders associated with staged Project Blue Beam fleet displays',
+          text: 'The Custodians\' role in creating the Niberians.',
           isCorrect: false,
-          rationale: 'Project Blue Beam fleets are staged lures, not the harvesting groups named beside the Niberians.'
+          rationale: 'That is taxonomy, not the perceptual recognition the blackness blocks.'
         },
         {
-          text: 'The Galactic Ancestral Alliance working alongside the Custodian creators',
+          text: 'The location of the Spirit Tree at Mt Meru.',
           isCorrect: false,
-          rationale: 'The Galactic Ancestral Alliance disengages the sky architecture. It is not a loosh-harvesting group.'
+          rationale: 'The report names realms, not the Spirit Tree, as what goes unrecognized.'
         }
       ]
     },
     {
       number: 20,
-      question: 'What stance belongs with personal consciousness as white space emerges?',
-      hint: 'Think about where the strategic implications place trust.',
+      question: 'What does understanding that Space Is White dismantle?',
+      hint: 'What does understanding that Space Is White dismantle?',
       options: [
         {
-          text: 'To stay anchored in self-directed spiritual sovereignty while setting aside false rescue lures',
+          text: 'The foundational claims of secular astrophysics and heliocentrism.',
           isCorrect: true,
-          rationale: 'Personal consciousness stays anchored in self-directed spiritual sovereignty while false rescue lures such as GESARA, med-beds, and holographic fleets are set aside.'
+          rationale: 'The report\'s Strategic Implications state that understanding Space Is White dismantles the foundational claims of secular astrophysics and heliocentrism, establishing that vacuum space and distant orbital bodies are technological misrepresentations.'
         },
         {
-          text: 'To stay behind local frequency shields while turning away from the incoming dark matter field itself',
+          text: 'The overlay\'s ability to bend light and sound.',
           isCorrect: false,
-          rationale: 'The dark matter field is the white space being revealed. It is not something to turn away from behind a local shield.'
+          rationale: 'The overlay\'s function is affirmed, not dismantled, by this understanding.'
         },
         {
-          text: 'To stay with age-regression med-beds while looking away from the inner projection dome',
+          text: 'The distinction between the plasma and the dome.',
           isCorrect: false,
-          rationale: 'Age-regression med-beds are false rescue lures, not a place to wait out the dome disengagement.'
+          rationale: 'The report maintains that distinction throughout.'
         },
         {
-          text: 'To stay with GESARA and the Disclosure Project while setting aside inner sovereignty',
+          text: 'The mechanics of portal-delivered weaponry.',
           isCorrect: false,
-          rationale: 'GESARA and the Disclosure Project are controlled lures. Sovereignty is not set aside in favor of them.'
+          rationale: 'That is the asteroid-weapons material; this report\'s target is cosmology itself.'
         }
       ]
     },
     {
       number: 21,
-      question: 'Which of these is NOT true of the sky architecture still in place?',
-      hint: 'Think about where each real layer sits. One line puts a real feature in the wrong place.',
+      question: 'Which of these is NOT true of true space in this account?',
+      hint: 'Which option does not match the report\'s picture of true space?',
       options: [
         {
-          text: 'The dark matter field is kept inside the dome and is what paints the black night sky',
+          text: 'It is a cold, dark expanse sustained by distant suns.',
           isCorrect: true,
-          rationale: 'The dark matter field is the foundational etheric background of physical creation and emanates bright white light. Black Void Plasma produces the artificial black night sky.'
+          rationale: 'This is the conventional picture the report inverts: true space is bright white light, and distant suns are part of the fabricated cosmology.'
         },
         {
-          text: 'The firmament holds Black Void Plasma as an opaque energy layer over this whole realm',
+          text: 'It is sustained by billions of magnetic frequencies.',
           isCorrect: false,
-          rationale: 'The firmament does contain Black Void Plasma as an opaque energy layer. The mismatched line puts the dark matter field inside the dome.'
+          rationale: 'This IS true — the white light is sustained by billions of magnetic frequencies.'
         },
         {
-          text: 'The plasma layer absorbs the radiant emissions of the dark matter field beyond it',
+          text: 'It is identical to the dark matter field.',
           isCorrect: false,
-          rationale: 'The plasma does absorb the radiant emissions of the dark matter field. That field is not the black night sky.'
+          rationale: 'This IS true in the account — true space is synonymous with the dark matter field.'
         },
         {
-          text: 'The inner projection dome generates simulated constellations and planetary paths',
+          text: 'It consists of expansive bright white light.',
           isCorrect: false,
-          rationale: 'The inner projection dome does generate simulated constellations and planetary paths.'
+          rationale: 'This IS true — the field emanates bright white light.'
         }
       ]
     },
@@ -595,18 +585,28 @@ module.exports = {
     },
     {
       number: 23,
-      question: 'True or False: The Niberians required adrenochrome and took part in child sacrifice along with their plasma work.',
-      hint: 'Think about the core revelations on what the Niberians did and did not take up.',
+      question: 'Is the black night sky a natural condition, and what produces it?',
+      hint: 'Is the black night sky natural or artificial — and what produces it?',
       options: [
         {
-          text: 'True',
+          text: 'Natural — it is the darkness of empty space itself.',
           isCorrect: false,
-          rationale: 'That pairing reverses the Niberian profile. They did not engage in child sacrifice and did not consume adrenochrome.'
+          rationale: 'The report states the blackness is entirely artificial.'
         },
         {
-          text: 'False',
+          text: 'Artificial — projected nightly by the stars of Sky-Net-1.',
+          isCorrect: false,
+          rationale: 'The projectors cast celestial imagery; the blackness itself comes from the plasma in the firmament.'
+        },
+        {
+          text: 'Artificial — produced by Black Void Plasma applied across the structural firmament.',
           isCorrect: true,
-          rationale: 'The Niberians did not engage in child sacrifice, nor did they require or consume adrenochrome. They focused exclusively on plasma containment technologies.'
+          rationale: 'The report states the dark visual field perceived when looking upward is entirely artificial, produced by the application of Black Void Plasma across the structural firmament.'
+        },
+        {
+          text: 'Natural — it falls whenever the local sun sets.',
+          isCorrect: false,
+          rationale: 'Nightfall is part of the engineered illusion, not a natural condition of space.'
         }
       ]
     },
@@ -629,18 +629,28 @@ module.exports = {
     },
     {
       number: 25,
-      question: 'True or False: GESARA, age-regression med-beds, and staged Project Blue Beam fleets can alter the structural reality of the firmament and bring genuine liberation.',
-      hint: 'Think about whether those promoted programs can change the firmament.',
+      question: 'What marks the culmination of \'from darkness to light\'?',
+      hint: 'What marks the culmination of \'from darkness to light\'?',
       options: [
         {
-          text: 'True',
+          text: 'The construction of a new, brighter firmament.',
           isCorrect: false,
-          rationale: 'They cannot alter the firmament and they offer no genuine liberation. They are controlled lures.'
+          rationale: 'The existing veil is removed; no new firmament is built.'
         },
         {
-          text: 'False',
+          text: 'The final disengagement of the frequency overlays.',
+          isCorrect: false,
+          rationale: 'The principle culminates in the sky itself being uncovered, not only in overlay removal.'
+        },
+        {
+          text: 'The literal physical uncovering of the bright white sky.',
           isCorrect: true,
-          rationale: 'These staged interventions offer no genuine liberation and cannot alter the structural reality of the firmament. Liberation comes through dismantling the dark plasma field.'
+          rationale: 'The report defines \'From Darkness to Light\' as the total cosmic transition marking the Great Spiritual Awakening, culminating in the literal physical uncovering of the bright white sky.'
+        },
+        {
+          text: 'The evacuation of unawakened populations.',
+          isCorrect: false,
+          rationale: 'No evacuation defines the principle; unawakened populations face disorientation at the revelation, not removal.'
         }
       ]
     }

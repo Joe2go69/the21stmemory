@@ -2,7 +2,7 @@ module.exports = {
   source: 'alice',
   id: 'gravity-story',
   title: 'Gravity Story',
-  description: 'Test your understanding of Gravity Story — the manufactured thought-form, the firmament that bends light and sound, and the horizontal layout beneath that story.',
+  description: 'Test your understanding of Gravity Story — the manufactured thought-form, the overlay that bends light and sound, and the horizontal layout beneath that story.',
   seoDescription: 'Interactive Living Truth Quiz on Gravity Story: seawater on a spinning ball, firmament optics, electromagnetism, and the horizontal situation.',
   reflection: {
     title: 'Reflection',
@@ -27,7 +27,7 @@ module.exports = {
         {
           text: 'An invented justification for how bent light and sound become the distance and visual reality physical eyes perceive.',
           isCorrect: false,
-          rationale: 'The firmament bends light and sound, and that optical bending is what physical eyes perceive as distance and visual reality.'
+          rationale: 'The overlay bends light and sound, and that optical bending is what physical eyes perceive as distance and visual reality.'
         },
         {
           text: 'An invented justification for how giant pillars would hold a Dyson Sphere firmament over a round globe.',
@@ -39,17 +39,17 @@ module.exports = {
     {
       number: 2,
       question: 'What structural action produces the visual perspective that physical eyes receive?',
-      hint: 'Look in the optical mechanics for what the overhead enclosure does with waves.',
+      hint: 'Look in the optical mechanics for what the overlay does with waves.',
       options: [
         {
           text: 'An infinite spatial vacuum that lets light travel across empty space straight into physical eyes.',
           isCorrect: false,
-          rationale: 'Physical perception does not rely on light traveling through an infinite spatial vacuum, but on wave interaction with the firmament.'
+          rationale: 'Physical perception does not rely on light traveling through an infinite spatial vacuum, but on wave interaction with the overlay.'
         },
         {
           text: 'An overarching frequency barrier and optical lens that bends light and sound for the physical eyes.',
           isCorrect: true,
-          rationale: 'The firmament acts as an overarching frequency barrier and optical lens that bends light and sound, and human physical eyes receive these bent waves.'
+          rationale: 'The overlay acts as an overarching frequency barrier and optical lens that bends light and sound, and human physical eyes receive these bent waves.'
         },
         {
           text: 'A crystalline lattice membrane network that emits natural electromagnetic energy straight into physical eyes.',
@@ -59,7 +59,7 @@ module.exports = {
         {
           text: 'A chain of localized suns that sends rays back down onto the horizontal plane for physical eyes.',
           isCorrect: false,
-          rationale: 'Localized suns are sustained and directed by electromagnetic technology, while visual perspective comes from firmament bending.'
+          rationale: 'Localized suns are sustained and directed by electromagnetic technology, while visual perspective comes from overlay bending.'
         }
       ]
     },
@@ -98,7 +98,7 @@ module.exports = {
         {
           text: 'A firmament doctrine asserting that bent light and sound are what physical eyes perceive as distance.',
           isCorrect: false,
-          rationale: 'Firmament bending accounts for visual perception, while heliocentrism is the doctrine about spherical worlds and empty space.'
+          rationale: 'Overlay bending accounts for visual perception, while heliocentrism is the doctrine about spherical worlds and empty space.'
         },
         {
           text: 'A lattice doctrine asserting that ley lines embedded in the Earth emit natural electromagnetic energy.',
@@ -192,9 +192,9 @@ module.exports = {
           rationale: 'Crystalline lattice membrane networks emit electromagnetic energy rather than gravitational attraction, and they do not pin oceans to a globe.'
         },
         {
-          text: 'A network of firmament lenses bending light and sound to pin seawater onto a curved spinning body.',
+          text: 'A network of overlay lenses bending light and sound to pin seawater onto a curved spinning body.',
           isCorrect: false,
-          rationale: 'The firmament bends light and sound for visual perception, and it is not a support structure for seawater on a globe.'
+          rationale: 'The overlay bends light and sound for visual perception, and it is not a support structure for seawater on a globe.'
         }
       ]
     },
@@ -209,9 +209,9 @@ module.exports = {
           rationale: 'Academic curriculums enforce the spinning ball model, but a thought-form is defined as a mental idea with no empirical reality.'
         },
         {
-          text: 'An atmospheric wave pattern constructed within the firmament that bends light and sound for the eyes.',
+          text: 'An atmospheric wave pattern constructed within the overlay that bends light and sound for the eyes.',
           isCorrect: false,
-          rationale: 'Bending light and sound is the physical action of the firmament, not the definition of a thought-form.'
+          rationale: 'Bending light and sound is the physical action of the overlay, not the definition of a thought-form.'
         },
         {
           text: 'A natural frequency constructed within ley lines that emits electromagnetic energy through lattice networks.',
@@ -265,7 +265,7 @@ module.exports = {
         {
           text: 'The firmament would absorb the light before any of it could reach the surface of the sphere.',
           isCorrect: false,
-          rationale: 'The firmament bends light and sound to produce visual perception, and it is not described as absorbing solar light.'
+          rationale: 'The overlay bends light and sound to produce visual perception, and it is not described as absorbing solar light.'
         },
         {
           text: 'Illuminating a massive rotating sphere would require suns positioned in all directions, not one localized sun.',
@@ -275,7 +275,7 @@ module.exports = {
         {
           text: 'High rotational speed would turn visible light waves into sound waves before they reached the ground.',
           isCorrect: false,
-          rationale: 'Light and sound are both bent by the firmament, and the report does not turn one into the other through rotation.'
+          rationale: 'Light and sound are both bent by the overlay, and the report does not turn one into the other through rotation.'
         }
       ]
     },
@@ -322,9 +322,9 @@ module.exports = {
           rationale: 'The gravitational narrative was introduced to replace direct observational reality with institutional indoctrination, and institutions enforce this false framework.'
         },
         {
-          text: 'Firmament optics that bend light and sound into the distance and visual reality physical eyes perceive overhead.',
+          text: 'Overlay optics that bend light and sound into the distance and visual reality physical eyes perceive overhead.',
           isCorrect: false,
-          rationale: 'Firmament optics are the actual basis of visual perception, not the replacement for direct observational reality.'
+          rationale: 'Overlay optics are the actual basis of visual perception, not the replacement for direct observational reality.'
         },
         {
           text: 'Crystalline lattice membrane networks that emit natural electromagnetic energy through the Earth.',
@@ -366,14 +366,14 @@ module.exports = {
       hint: 'Look in the broader context for the place this thought-form holds among those deceptions.',
       options: [
         {
-          text: 'It acts as a secondary optics shortcut sustaining calculations for how the firmament bends waves.',
+          text: 'It acts as a secondary optics shortcut sustaining calculations for how the overlay bends waves.',
           isCorrect: false,
-          rationale: 'Firmament bending is a structural optical action, and gravity is not presented as a useful shortcut for that work.'
+          rationale: 'Overlay bending is a structural optical action, and gravity is not presented as a useful shortcut for that work.'
         },
         {
           text: 'It acts as a valid empirical baseline sustaining navigation by localized suns on their sky paths.',
           isCorrect: false,
-          rationale: 'Gravity is described as a fiction with zero empirical reality, while electromagnetism directs localized suns.'
+          rationale: 'Gravity is a fiction with zero empirical reality, while electromagnetism directs localized suns.'
         },
         {
           text: 'It acts as the primary foundational lie sustaining broader matrix deceptions about baseline reality.',
@@ -432,7 +432,7 @@ module.exports = {
         {
           text: 'It bends light and sound into the distance and visual reality that physical eyes perceive overhead.',
           isCorrect: false,
-          rationale: 'The firmament bends light and sound, and that optical bending is what physical eyes perceive as distance and visual reality.'
+          rationale: 'The overlay bends light and sound, and that optical bending is what physical eyes perceive as distance and visual reality.'
         },
         {
           text: 'It emits natural electromagnetic energy through ley lines embedded in the Earth under the horizontal plane.',
@@ -501,9 +501,9 @@ module.exports = {
       hint: 'Look at the end of the broader context for why this story keeps awareness contained.',
       options: [
         {
-          text: 'A firmament model that bends light away from the ice wall and hides the optical field of the dome.',
+          text: 'An overlay model that bends light away from the ice wall and hides the optical field of the dome.',
           isCorrect: false,
-          rationale: 'The firmament bends light and sound for perception, and it is not the gatekeeper that locks awareness away.'
+          rationale: 'The overlay bends light and sound for perception, and it is not the gatekeeper that locks awareness away.'
         },
         {
           text: 'An electromagnetic model that pushes study onto ley lines and away from firmament optics overhead.',
@@ -629,13 +629,13 @@ module.exports = {
     },
     {
       number: 25,
-      question: 'True or False: Without the bending of light and sound by the firmament, physical eye perception as it exists would be impossible.',
-      hint: 'Look in the core revelations for what eye perception requires from the firmament.',
+      question: 'True or False: Without the bending of light and sound by the overlay, physical eye perception as it exists would be impossible.',
+      hint: 'Look in the core revelations for what eye perception requires from the overlay.',
       options: [
         {
           text: 'True',
           isCorrect: true,
-          rationale: 'The core revelations state that without the bending of light and sound by the firmament, physical eye perception as it exists would be impossible.'
+          rationale: 'The core revelations state that without the bending of light and sound by the overlay, physical eye perception as it exists would be impossible.'
         },
         {
           text: 'False',

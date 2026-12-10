@@ -2,278 +2,646 @@ module.exports = {
   source: 'revelations',
   id: 'spirit-tree',
   title: 'Spirit Tree',
-  description: 'Test your understanding of Spirit Tree — the central biological antenna, the subterranean mineral circuit, and the flat plane under the Great Dome.',
+  description: 'Test your understanding of Spirit Tree — Mt Meru, Black Rock, Hyperborea, the Emerald Palace, and the central axis of Gateway-10.',
   seoDescription: 'Interactive Living Truth Quiz on Spirit Tree: aetheric channeling through the Axis Mundi, mineral root circuitry, and the mountain remnant at Mt Meru.',
   reflection: {
     title: 'Reflection',
-    body: 'The Spirit Tree stood at the exact geographic center as the master antenna, drawing aetheric energy down into a living organic motherboard. The shattered upper trunk left a vast mountain remnant, and mining of the mineral clusters around the roots dropped the realm into an inverted 3rd-density state. That circuit belongs to a flat plain under the Great Dome, engineered for blissful peace, harmonic balance, and effortless spiritual progression.'
+    body: 'The petrified stump at the North Pole is what remains of a crystalline tree whose roots still meet cathedrals and ancient sites. The Emerald Palace was never destroyed. Notice which maps point south, and which frequency still sits above the ice.'
   },
   questions: [
     {
       number: 1,
-      question: 'What primary operational role does the central Spirit Tree fulfill at the center of Realm-3?',
-      hint: 'Consider how the central tree joins atmospheric current to the ground beneath it.',
+      question: 'What is the primary planetary designation for the central mountain and energetic valve located at the North Pole?',
+      hint: 'Look for the name tied to the mountain valve, apart from the land around it.',
       options: [
-        { text: 'A master biological antenna that harvests higher-density aether and channels it downward into the subterranean planetary circuit.', isCorrect: true, rationale: 'The Spirit Tree is the supermassive central biological antenna and master node, channeling aetheric currents into the subterranean planetary circuit.' },
-        { text: 'A perimeter wall under the Great Dome that keeps the Dome of Titans, Sheol, and Silence separated from the central flat plain.', isCorrect: false, rationale: 'Adjacent Great Domes meet this plane through the central portal, and the tree is the antenna for that circuit, not a wall between domes.' },
-        { text: 'A surface filter for rivers, streams, and waterfalls that keeps cave water apart from ley-lined mineral clusters in the crust.', isCorrect: false, rationale: 'Water is energized as data once aether reaches deep crystalline caves, while the tree\'s main role is harvesting atmospheric aether.' },
-        { text: 'A sealed trunk reservoir that holds gold, platinum, and copper away from hydrothermal deposits, magmatic reefs, and alluvial traps.', isCorrect: false, rationale: 'Those metals sit in deposits the roots wrap, and the trunk carries transduced current downward rather than storing the metals.' }
+        {
+          text: 'Mt Meru names that mountain valve.',
+          isCorrect: true,
+          rationale: 'Mt Meru is the primary planetary designation for the central mountain and energetic valve at the North Pole.'
+        },
+        {
+          text: 'Hyperborea names that mountain valve.',
+          isCorrect: false,
+          rationale: 'Hyperborea is the high-vibrational central landmass around the tree, while Mt Meru names the mountain valve.'
+        },
+        {
+          text: 'Gateway-10 names that mountain valve.',
+          isCorrect: false,
+          rationale: 'Gateway-10 is the wider realm network, while Mt Meru is the primary planetary designation for the mountain valve.'
+        },
+        {
+          text: 'Black Rock names that mountain valve.',
+          isCorrect: false,
+          rationale: 'Black Rock is the petrified core remnant, while Mt Meru is the primary planetary designation for the mountain valve.'
+        }
       ]
     },
     {
       number: 2,
-      question: 'How do the leaves and branches of the Spirit Tree process atmospheric energy?',
-      hint: 'Think about the change foliage makes in current arriving from the upper atmosphere.',
+      question: 'Which of these is NOT actually situated at the North Pole, where the Spirit Tree originally stood?',
+      hint: 'Look at the one geographical detail mainstream accounts did not move.',
       options: [
-        { text: 'They reflect telluric waves back toward the Great Dome so mineral dust stays clear of the upper atmosphere.', isCorrect: false, rationale: 'The foliage takes aetheric currents in and transduces them downward, rather than reflecting telluric waves back toward the dome.' },
-        { text: 'They tune into high-density aetheric currents and transduce those vibrations into stabilized telluric waves.', isCorrect: true, rationale: 'The biological fabric of the tree transduced high-frequency vibrations into stabilized telluric waves.' },
-        { text: 'They lift gold, silver, and copper out of the soil layers and store those metals inside the upper foliage.', isCorrect: false, rationale: 'Metals stay in subterranean deposits while transduced currents are drawn downward through the main trunk.' },
-        { text: 'They draw heat from magmatic reefs and turn platinum, palladium, and iridium into visible atmospheric light.', isCorrect: false, rationale: 'Energy enters from atmospheric fields through the leaves and branches, then moves down, rather than rising as heat from magmatic reefs.' }
+        {
+          text: 'Sky-ice research facilities standing at that polar center.',
+          isCorrect: true,
+          rationale: 'Every geographical detail presented as Antarctica is at the North Pole, with the sole exception of the sky-ice research facilities.'
+        },
+        {
+          text: 'The green-crystal Emerald Palace standing at that polar center.',
+          isCorrect: false,
+          rationale: 'The Emerald Palace stands on Black Rock at the North Pole, where the Spirit Tree originally stood.'
+        },
+        {
+          text: 'The Black Rock foundation standing at that polar center.',
+          isCorrect: false,
+          rationale: 'Black Rock is the petrified core remnant situated at the geographic North Pole.'
+        },
+        {
+          text: 'The severed trunk\'s petrified stump standing at that polar center.',
+          isCorrect: false,
+          rationale: 'The petrified tree stump is what remains where the Spirit Tree originally stood at the North Pole.'
+        }
       ]
     },
     {
       number: 3,
-      question: 'Within the subterranean organic motherboard, what functional role do magmatic reefs containing Platinum Group Metals fulfill?',
-      hint: 'Focus on the wide horizontal shape of those metal sheets inside the crust.',
+      question: 'What physical structure characterized the Spirit Tree prior to hostile intervention?',
+      hint: 'Recall the body of the central entity before the trunk was cut.',
       options: [
-        { text: 'They form deep vertical pillars that hold crystalline cave systems open beneath the root tips.', isCorrect: false, rationale: 'Crystalline caves receive contact from root tendrils, while these reefs are ultra-wide horizontal sheets, not vertical pillars.' },
-        { text: 'They form scattered heat sinks that soak up friction where roots wrap gold seams and copper seams.', isCorrect: false, rationale: 'The reefs serve as massive planar conductive sheets within the organic motherboard, not as sinks for root friction.' },
-        { text: 'They form ultra-wide horizontal sheets that serve as massive planar conductive sheets within the organic motherboard.', isCorrect: true, rationale: 'Magmatic reefs are ultra-wide horizontal sheets of Platinum Group Metals that serve as massive planar conductive sheets within the organic motherboard.' },
-        { text: 'They form magnetic blocks that keep telluric flow lines from reaching veins of silver and gemstones.', isCorrect: false, rationale: 'Platinum, palladium, rhodium, and iridium form conductive sheets that carry current, rather than blocks against telluric flow lines.' }
+        {
+          text: 'Crystalline leaves, a crystalline trunk, and expansive crystalline roots.',
+          isCorrect: true,
+          rationale: 'In its original state the tree possessed crystalline leaves, a crystalline trunk, and expansive crystalline roots.'
+        },
+        {
+          text: 'Gold-idol foliage, heavy ULF blankets, and a dampened central trunk above the node.',
+          isCorrect: false,
+          rationale: 'Gold idols and ULF blankets came later, while the original tree had crystalline leaves, trunk, and roots.'
+        },
+        {
+          text: 'Cold-ice branches, frequency overlays, and a capped central trunk line.',
+          isCorrect: false,
+          rationale: 'The cold ice was a later dampener, while the original tree had crystalline leaves, trunk, and roots.'
+        },
+        {
+          text: 'Red Mercury veins, strange idol plates, and a cut central stone trunk.',
+          isCorrect: false,
+          rationale: 'Red Mercury and idols belong to later extraction, while the original tree had crystalline leaves, trunk, and roots.'
+        }
       ]
     },
     {
       number: 4,
-      question: 'How do disseminated micro-component deposits function within the subterranean substrate?',
-      hint: 'Consider what evenly scattered metal grains do inside large rock bodies.',
+      question: 'What physical feature currently marks the petrified core remnant of the Spirit Tree at the geographic North Pole?',
+      hint: 'Look for the name of the foundation left after the trunk was severed.',
       options: [
-        { text: 'They sit as absorbing pads that pull telluric current out of ley lines before it reaches cave systems.', isCorrect: false, rationale: 'These deposits are distributed processing nodes that spread current through rock, not pads that pull current out of ley lines.' },
-        { text: 'They sit as sealed walls that keep rivers and waterfalls from touching crystalline composite material.', isCorrect: false, rationale: 'Cave systems of crystalline composite material receive aetheric contact from root tendrils, and these deposits do not wall water off.' },
-        { text: 'They sit as gravity anchors that pin gold, platinum, and copper veins inside hydrothermal deposits.', isCorrect: false, rationale: 'Gold, platinum, and copper belong to the interwoven deposits, while these grains function as distributed processing nodes.' },
-        { text: 'They sit as microscopic metal particles through rock bodies, working as distributed processing nodes.', isCorrect: true, rationale: 'Microscopic metal particles evenly scattered throughout massive rock bodies function as distributed processing nodes within the subterranean substrate.' }
+        {
+          text: 'Black Rock is that petrified core remnant.',
+          isCorrect: true,
+          rationale: 'Black Rock is the physical foundation and petrified core remnant of the original Spirit Tree at the geographic North Pole.'
+        },
+        {
+          text: 'A Red Mercury trench is that petrified core remnant.',
+          isCorrect: false,
+          rationale: 'Red Mercury names a liquid-extraction process, while Black Rock is the petrified core remnant.'
+        },
+        {
+          text: 'A gold idol plateau is that petrified core remnant.',
+          isCorrect: false,
+          rationale: 'Gold idols were erected around the site, while Black Rock is the petrified core remnant.'
+        },
+        {
+          text: 'A sky-ice basin is that petrified core remnant.',
+          isCorrect: false,
+          rationale: 'Sky-ice research facilities are the Antarctic exception, while Black Rock is the petrified core remnant.'
+        }
       ]
     },
     {
       number: 5,
-      question: 'What spatial architecture do Claudio Nocelli\'s diagrams assign to the physical plane?',
-      hint: 'Look at the shape drawn under the Great Dome and at the shape those diagrams set aside.',
+      question: 'Why are parasitic forces incapable of damaging or entering the Emerald Palace?',
+      hint: 'Consider what separates the palace\'s native vibration from parasitic weaponry.',
       options: [
-        { text: 'A spherical globe turning in open space, with the central pillar set on a curved planetary sphere.', isCorrect: false, rationale: 'The diagrams demonstrate an expansive flat plane under the Great Dome rather than a spherical globe.' },
-        { text: 'A ring of ocean walls around Sheol, Silence, and Hiva, with no overhead dome above the plain.', isCorrect: false, rationale: 'The schematics show a vast flat plain extending from the central Axis Mundi under the Great Dome.' },
-        { text: 'A hollow sphere lit from an inner sun above the crystalline cave systems and their root tips.', isCorrect: false, rationale: 'The true spatial architecture is a flat plain bounded by the Great Dome, not a hollow sphere around the caves.' },
-        { text: 'An expansive flat plane measuring millions of miles in every direction beneath the Great Dome.', isCorrect: true, rationale: 'Claudio Nocelli\'s diagrams demonstrate that the physical plane is an expansive flat plane measuring millions of miles in every direction under the Great Dome.' }
+        {
+          text: 'Its intrinsic core harmonic vibrates many octaves above parasitic weaponry and attack.',
+          isCorrect: true,
+          rationale: 'The intrinsic core harmonic of these crystalline edifices vibrates many octaves above the physical range and destruction capabilities of parasitic weaponry.'
+        },
+        {
+          text: 'Phasing technology shifted the palace into Realm-2 and off the physical plane.',
+          isCorrect: false,
+          rationale: 'Phasing technology severed the trunk, while the palace remained intact because its intrinsic core harmonic sits above parasitic weaponry.'
+        },
+        {
+          text: 'Artificial cold ice was set around the palace as a shield against entry.',
+          isCorrect: false,
+          rationale: 'Parasites laid the ice to suppress emanations, while the palace stays immune because its intrinsic core harmonic sits above their weaponry.'
+        },
+        {
+          text: 'Elemental gold around the palace reflects incoming weapons back outward.',
+          isCorrect: false,
+          rationale: 'Gold idols project low frequencies, while the palace stays immune because its intrinsic core harmonic sits above parasitic weaponry.'
+        }
       ]
     },
     {
       number: 6,
-      question: 'What is the present physical state of the central Spirit Tree\'s primary upper structure?',
-      hint: 'Think about what still stands at the center after the upper trunk was lost.',
+      question: 'Which coalition worked alongside the Galactic Ancestral Alliance (G.A.A.) to deactivate specific frequency overlays?',
+      hint: 'Look for the ground coalition named with the Galactic Ancestral Alliance.',
       options: [
-        { text: 'It fell inward and left an oceanic abyss where the central focal point of the flat plain once stood.', isCorrect: false, rationale: 'The upper trunk left a massive stump recognized as a prominent central rock mountain, not an oceanic abyss.' },
-        { text: 'It still rises intact, hidden by optical haze between the foliage and the upper atmospheric vault.', isCorrect: false, rationale: 'The original central structure was shattered and reduced to a vast mountain remnant.' },
-        { text: 'It survives today as a massive stump recognized as a prominent central rock mountain.', isCorrect: true, rationale: 'Destruction of the upper trunk left a massive stump that modern populations recognize geographically as a prominent central rock mountain.' },
-        { text: 'It hardened into a crystal tower that still reaches from the soil layers up into the Great Dome.', isCorrect: false, rationale: 'The shattered trunk is a vast mountain remnant at the central focal point, not a crystal tower rising into the Great Dome.' }
+        {
+          text: 'The White Hats joined that deactivation.',
+          isCorrect: true,
+          rationale: 'The Galactic Ancestral Alliance (G.A.A.) and White Hats deliberately deactivated specific frequency overlays after securing control of the system.'
+        },
+        {
+          text: 'The Red Mercury crews joined that deactivation.',
+          isCorrect: false,
+          rationale: 'Red Mercury names a hostile extraction process, while the White Hats deactivated specific frequency overlays with the GAA.'
+        },
+        {
+          text: 'The density-field crews joined that deactivation.',
+          isCorrect: false,
+          rationale: 'Third-density perception was the overlay itself, while the White Hats deactivated specific frequency overlays with the GAA.'
+        },
+        {
+          text: 'The Gateway operatives joined that deactivation.',
+          isCorrect: false,
+          rationale: 'Gateway-10 is the realm network, while the White Hats deactivated specific frequency overlays with the GAA.'
+        }
       ]
     },
     {
       number: 7,
-      question: 'What directly degrades the subterranean bio-circuit connected to the root network?',
-      hint: 'Focus on what happens when mineral clusters are taken out of the crust.',
+      question: 'Why were mixed AI manipulations and special effects media intentionally left in place during overlay deactivations?',
+      hint: 'Think about the caution that accompanied the first public glimpse.',
       options: [
-        { text: 'The systematic extraction of subterranean metals, including removal of over 700 million metric tons of copper.', isCorrect: true, rationale: 'The systematic extraction of subterranean metals, such as the removal of over 700 million metric tons of copper, directly degrades the subterranean circuit connected to the root network.' },
-        { text: 'The spread of root tendrils into sedimentary layers beside disseminated deposits and alluvial traps.', isCorrect: false, rationale: 'Roots were interwoven with those deposits to complete the bio-circuit, so their spread is not what degrades it.' },
-        { text: 'A buildup of high-density aetheric currents inside the atmospheric vault above the leaves and branches.', isCorrect: false, rationale: 'Aetheric current is what the tree channels downward, while mining dismantles the mineral clusters that carry it.' },
-        { text: 'The spread of rivers, streams, and waterfalls across the flat plain over long spans of time.', isCorrect: false, rationale: 'Those waters are energized as data inside the circuit, while mining operations dismantle the natural micro-component clusters.' }
+        {
+          text: 'To leave an element of doubt and prevent widespread shock.',
+          isCorrect: true,
+          rationale: 'The overlays were powered down so humanity could glimpse living reality, while an element of doubt was left through mixed AI manipulations and special effects media to prevent widespread shock.'
+        },
+        {
+          text: 'To hide the Spirit Tree roots from the parasitic parties.',
+          isCorrect: false,
+          rationale: 'Parasites already cannot enter the site, while the media mix was left to prevent widespread shock.'
+        },
+        {
+          text: 'To hold the artificial ice thickness steady over greater Hyperborea.',
+          isCorrect: false,
+          rationale: 'The ice is a frequency-dampening layer, while the media mix was left to prevent widespread shock.'
+        },
+        {
+          text: 'To stop elemental gold from meeting the planetary ley lines.',
+          isCorrect: false,
+          rationale: 'Gold naturally meets the crystalline lattice, while the media mix was left to prevent widespread shock.'
+        }
       ]
     },
     {
       number: 8,
-      question: 'What followed disruption of the central Axis Mundi and mining of its supporting mineral deposits?',
-      hint: 'Consider the realm\'s frequency and what that change did to human perception.',
+      question: 'What primary purpose did parasitic forces achieve by creating fields of gold statues near the central node?',
+      hint: 'Consider what those idols were built to do to the node\'s output.',
       options: [
-        { text: 'The flat plain bent into a curved planetary sphere as mineral mass left the crust uneven.', isCorrect: false, rationale: 'Claudio Nocelli\'s diagrams still show a flat plain under the Great Dome, not a sphere produced by mining.' },
-        { text: 'The atmospheric vault split and spilled high-density aetheric currents across the surrounding lands.', isCorrect: false, rationale: 'Disruption reduced the channel of high-density aether, and the baseline frequency dropped rather than flooding the lands.' },
-        { text: 'The baseline frequency of the realm dropped into an inverted 3rd-density state of perception.', isCorrect: true, rationale: 'Without a functioning central channel into an intact mineral network, the baseline frequency of the realm dropped into an inverted 3rd-density state.' },
-        { text: 'Ley-lined mineral clusters reversed polarity and locked rivers inside deep crystalline caves.', isCorrect: false, rationale: 'Mining degrades conductivity of the subterranean circuit, rather than reversing polarity or locking rivers in the caves.' }
+        {
+          text: 'They project ultra-low frequencies that blanket the node\'s ultra-high frequency emanations.',
+          isCorrect: true,
+          rationale: 'Parasites used satanic idolatry and heavy ultra-low frequencies (ULF) to damp and blanket the overwhelming ultra-high frequency (UHF) emanations from the central node.'
+        },
+        {
+          text: 'They steady third-density ice sheets across those far southern landmasses.',
+          isCorrect: false,
+          rationale: 'The idols sit at the central node to blanket ultra-high frequency emanations, not to steady southern ice.'
+        },
+        {
+          text: 'They power the holographic broadcasts benevolent forces send across the enclosed realm.',
+          isCorrect: false,
+          rationale: 'Benevolent forces project those broadcasts from the central valve, while the idols blanket ultra-high frequency emanations.'
+        },
+        {
+          text: 'They rebuild the severed crystalline trunk of the central tree at the pole.',
+          isCorrect: false,
+          rationale: 'The idols were built to blanket ultra-high frequency emanations, not to rebuild the severed trunk.'
+        }
       ]
     },
     {
       number: 9,
-      question: 'How do deep crystalline cave systems interact with subterranean water and telluric energy?',
-      hint: 'Think about water in deep caves once aether arrives through the roots.',
+      question: 'Which cultural reference was directly inspired by the Emerald Palace on Black Rock?',
+      hint: 'Look at the popular story tied to the green crystal sanctuary.',
       options: [
-        { text: 'They dissolve platinum, palladium, rhodium, and iridium so ley lines lose their conductive sheets.', isCorrect: false, rationale: 'Those metals remain planar conductive sheets, and the caves receive aetheric contact instead of dissolving them.' },
-        { text: 'They push aether back up the root tendrils and out through the leaves into the atmospheric vault.', isCorrect: false, rationale: 'The flow runs from the leaves down the trunk and into the caves, completing a closed loop rather than reversing up the trunk.' },
-        { text: 'They neutralize telluric current so gold, silver, and copper veins stay electrically quiet.', isCorrect: false, rationale: 'The caves are part of the conductive loop that powers the plane\'s energetic ecosystem, not a neutralizing stop.' },
-        { text: 'Aether from root tendrils energizes rivers, streams, and waterfalls as streams of pure data.', isCorrect: true, rationale: 'As aether passed into deep crystalline caves, it energized the rivers, streams, and waterfalls, which function as streams of pure data in higher densities.' }
+        {
+          text: 'The Emerald City in The Wizard of Oz story.',
+          isCorrect: true,
+          rationale: 'The Emerald Palace is immortalized in popular culture as the Emerald City in The Wizard of Oz.'
+        },
+        {
+          text: 'The sky-ice station in expedition tales.',
+          isCorrect: false,
+          rationale: 'Sky-ice research facilities are the Antarctic exception, while the palace is the Emerald City in The Wizard of Oz.'
+        },
+        {
+          text: 'The gold idol field in ceremonial statue tales.',
+          isCorrect: false,
+          rationale: 'The gold idols are parasitic dampeners, while the palace is the Emerald City in The Wizard of Oz.'
+        },
+        {
+          text: 'The Black Rock stump in polar voyage tales.',
+          isCorrect: false,
+          rationale: 'Black Rock is the petrified core, while the palace is the Emerald City in The Wizard of Oz.'
+        }
       ]
     },
     {
       number: 10,
-      question: 'How does the central Axis Mundi interact with adjacent realms inside the Cube architecture?',
-      hint: 'Consider the link at the center and the domes that meet this plane through it.',
+      question: 'How did density suppression technology obscure the Emerald Palace from standard human sight?',
+      hint: 'Focus on what happened to human perception while the palace stayed intact.',
       options: [
-        { text: 'It pulls Hiva, Terra Incognita, and 5 Peaks inward toward the central focal point of the plain.', isCorrect: false, rationale: 'The link is an energetic portal for higher-density energies, not suction drawing those domes toward the center.' },
-        { text: 'It feeds raw rock from magmatic reefs into Sheol, Silence, and Hiva so those domes gain ground.', isCorrect: false, rationale: 'The domes interact through the energetic portal anchored by the central Axis Mundi, not by shipments of reef rock.' },
-        { text: 'It seals this plane away from the Dome of Titans, Sheol, and Silence and holds their energies outside.', isCorrect: false, rationale: 'Higher-density energies from those adjacent Great Domes interacted with this plane through the central portal.' },
-        { text: 'It anchors an energetic portal so the Dome of Titans, Sheol, and Silence meet this physical plane.', isCorrect: true, rationale: 'Higher-density energies generated in adjacent Great Domes interacted with the physical plane through the energetic portal anchored by the central Axis Mundi.' }
+        {
+          text: 'By dropping physical perception to a 3rd-density observational simulation.',
+          isCorrect: true,
+          rationale: 'Heavy ULF blankets dropped the structure\'s physical perception down to a 3rd-density observational simulation while it remained intact at its native UHF vibration.'
+        },
+        {
+          text: 'By bending ambient light around the palace with a drifting Red Mercury mist.',
+          isCorrect: false,
+          rationale: 'Red Mercury names gold extraction, while ULF blankets dropped physical perception to a 3rd-density observational simulation.'
+        },
+        {
+          text: 'By packing the green crystal deep inside the petrified stump.',
+          isCorrect: false,
+          rationale: 'The palace stayed on Black Rock, while ULF blankets dropped physical perception to a 3rd-density observational simulation.'
+        },
+        {
+          text: 'By moving the whole palace down into the buried root channels.',
+          isCorrect: false,
+          rationale: 'The palace remained on the surface, while ULF blankets dropped physical perception to a 3rd-density observational simulation.'
+        }
       ]
     },
     {
       number: 11,
-      question: 'Where was the central Spirit Tree physically anchored in the layout of the realm?',
-      hint: 'Think about the origin point of the flat plain under the Great Dome.',
+      question: 'What is the true origin and function of the deep cold ice layer covering the North Pole?',
+      hint: 'Separate a projected cover from a climatic one.',
       options: [
-        { text: 'In the upper atmospheric vault, above the foliage and outside the boundary of the Great Dome.', isCorrect: false, rationale: 'Branches reached the atmospheric vault, but the tree stood at the exact geographic center of the physical plane.' },
-        { text: 'In crystalline caves beneath regional mountain chains, well away from the central node.', isCorrect: false, rationale: 'Caves hold root tips, while the tree itself occupied the precise geographic center of the physical plane.' },
-        { text: 'At the exact geographic center, origin of the flat plain that extends under the Great Dome.', isCorrect: true, rationale: 'The Spirit Tree was situated at the precise geographic center, the exact geographic center of the physical plane, where the flat plain extends outwards.' },
-        { text: 'On the outer edge of a spherical globe, beyond the flat plain in Claudio Nocelli\'s diagrams.', isCorrect: false, rationale: 'Those diagrams place the central node inside an expansive flat plane, not on the rim of a spherical globe.' }
+        {
+          text: 'It is an artificial physical frequency-dampener meant to suppress emanations and deter travel.',
+          isCorrect: true,
+          rationale: 'Parasites blanketed the North Pole in deep artificial cold ice that operates as a physical frequency-dampener designed to deter human travel.'
+        },
+        {
+          text: 'It is runoff frozen from the severed crystalline trunk and its scattered leaves.',
+          isCorrect: false,
+          rationale: 'The ice is a projected frequency-dampener, not runoff from the severed trunk.'
+        },
+        {
+          text: 'It is a protective shield the Galactic Ancestral Alliance laid across the pole.',
+          isCorrect: false,
+          rationale: 'Hostile entities laid the ice as a frequency-dampener, while the GAA works to disable overlays.'
+        },
+        {
+          text: 'It is a natural climatic sheet formed over the polar land by ordinary weather.',
+          isCorrect: false,
+          rationale: 'The ice does not stem from natural climatic conditions; it operates as a physical frequency-dampener.'
+        }
       ]
     },
     {
       number: 12,
-      question: 'What occurred when down-flowing aetheric energy reached the underground root network?',
-      hint: 'Focus on what the roots do when they meet undisturbed mineral micro-components.',
+      question: 'What process did parasites use to extract gold from the earth for constructing idol fields?',
+      hint: 'Look at how elemental gold was pulled out of the ground.',
       options: [
-        { text: 'The roots cut telluric highways between distant points and left each region on a separate current.', isCorrect: false, rationale: 'Ley line networks remained instant communication highways, and the roots completed a circuit rather than cutting those paths.' },
-        { text: 'The roots pushed the flat plain outward and widened the Great Dome across the surrounding lands.', isCorrect: false, rationale: 'The flat plain already extends millions of miles under the Great Dome, and the roots carry current rather than widening that dome.' },
-        { text: 'The roots wrapped micro-components into a seamless bio-circuit that links energy to the caves.', isCorrect: true, rationale: 'Undisturbed in situ, the roots wrap directly around natural micro-components, creating a seamless bio-circuit that links atmospheric energy to subterranean crystalline cave systems.' },
-        { text: 'The roots melted crystalline cave systems into hydrothermal streams of gold, platinum, and copper.', isCorrect: false, rationale: 'Crystalline cave systems stay solid receivers of aetheric contact, while gold, platinum, and copper already sit in interwoven deposits.' }
+        {
+          text: 'Liquid-extraction processes similar to Red Mercury.',
+          isCorrect: true,
+          rationale: 'Parasites used liquid-extraction processes similar to Red Mercury to pull gold from the earth and erect idol fields.'
+        },
+        {
+          text: 'Trunk-cutting passes made with hostile phasing technology.',
+          isCorrect: false,
+          rationale: 'Phasing technology severed the trunk, while gold was pulled by liquid-extraction processes similar to Red Mercury.'
+        },
+        {
+          text: 'Thermal blasts driven by the heavy ULF generators.',
+          isCorrect: false,
+          rationale: 'ULF fields came from the idols after they were built, while gold was pulled by liquid-extraction processes similar to Red Mercury.'
+        },
+        {
+          text: 'Condensation grids tied to density suppression.',
+          isCorrect: false,
+          rationale: 'Density suppression altered perception, while gold was pulled by liquid-extraction processes similar to Red Mercury.'
+        }
       ]
     },
     {
       number: 13,
-      question: 'Which names does the report give the massive stump left after the upper trunk was destroyed?',
-      hint: 'Think about the landmark left at the center after the upper trunk was destroyed.',
+      question: 'What technological operation do benevolent forces perform from the central hub at Mt Meru?',
+      hint: 'Think about what is sent outward from that geographic placement.',
       options: [
-        { text: 'Sheol and Silence, the pair of adjacent domes whose energies cross this plane through the portal.', isCorrect: false, rationale: 'Sheol and Silence are adjacent Great Domes, while the stump is designated as Mt Meru or Northern Rock.' },
-        { text: 'Mt Meru and Northern Rock, the prominent central rock mountain left at the plane\'s focal point.', isCorrect: true, rationale: 'This central remnant, designated as Mt Meru or Northern Rock, continues to occupy the central focal point as a prominent central rock mountain.' },
-        { text: 'Hiva and Terra Incognita, the pair of adjacent domes housed with the others inside the Cube.', isCorrect: false, rationale: 'Hiva and Terra Incognita are adjacent Great Domes in the Cube architecture, not the names of the central stump.' },
-        { text: 'The Dome of Titans and 5 Peaks, the pair of adjacent domes linked through the same central portal.', isCorrect: false, rationale: 'Those names belong to adjacent Great Domes, while the massive stump is Mt Meru or Northern Rock.' }
+        {
+          text: 'They project high-dimensional holographic broadcasts across the enclosed realm.',
+          isCorrect: true,
+          rationale: 'From this central hub, benevolent forces project high-dimensional holographic broadcasts across the entire realm enclosed within the ice wall.'
+        },
+        {
+          text: 'They maintain the artificial ice that hides ancient artifacts scattered on the pole.',
+          isCorrect: false,
+          rationale: 'Parasites laid that ice, while benevolent forces project high-dimensional holographic broadcasts from the hub.'
+        },
+        {
+          text: 'They still draw Red Mercury upward to reinforce the buried ley lines.',
+          isCorrect: false,
+          rationale: 'Red Mercury names hostile extraction, while benevolent forces project high-dimensional holographic broadcasts from the hub.'
+        },
+        {
+          text: 'They generate low-frequency blankets that isolate the connected realms.',
+          isCorrect: false,
+          rationale: 'Low-frequency blankets are parasitic, while benevolent forces project high-dimensional holographic broadcasts from the hub.'
+        }
       ]
     },
     {
       number: 14,
-      question: 'How did the Spirit Tree at the central node of Realm-3 differ from the giant spirit trees of other realms?',
-      hint: 'Compare the scale of this central tree with the central trees of the other realms.',
+      question: 'True or False: Parasitic forces are entirely incapable of approaching or entering the Spirit Tree site and the Emerald Palace.',
+      hint: 'Look at how the core harmonic compares with parasitic weaponry.',
       options: [
-        { text: 'It lacked a subterranean root network and left mineral seams to the central trees of other realms.', isCorrect: false, rationale: 'Its root system plunged deep into the crust and extended beneath most of the planet\'s landmass.' },
-        { text: 'It was built from platinum, palladium, rhodium, and iridium while other central trees were vegetation.', isCorrect: false, rationale: 'The central tree is a botanical antenna, while those metals form magmatic reefs in the organic motherboard beneath it.' },
-        { text: 'It stood off the central node and let another realm\'s tree set the energetic baseline of surrounding lands.', isCorrect: false, rationale: 'This tree was the main node for the entire physical plane, and its operational health regulated the energetic baseline of surrounding lands.' },
-        { text: 'Its exceptionally colossal scale made it the primary node for the entire physical plane.', isCorrect: true, rationale: 'The central Axis Mundi of Realm-3 was uniquely colossal in scale, engineered as the primary node for the entire physical plane, dwarfing the central trees of other realms.' }
+        {
+          text: 'True',
+          isCorrect: true,
+          rationale: 'The report states parasitic forces are entirely incapable of approaching or entering the site, because the structures\' core harmonic vibrates many octaves above the physical range and destruction capabilities of parasitic weaponry.'
+        },
+        {
+          text: 'False',
+          isCorrect: false,
+          rationale: 'The report states the incapacity plainly: the crystalline edifices are completely immune to external attack.'
+        }
       ]
     },
     {
       number: 15,
-      question: 'How does the remnant of the shattered Spirit Tree stay concealed while people still see a mountain?',
-      hint: 'Think about a mountain people already recognize and the imagery that still carries its form.',
+      question: 'True or False: The known lands surrounding the Spirit Tree were formerly designated Gateway-10.',
+      hint: 'Separate the old name of the known lands from the name of the whole network.',
       options: [
-        { text: 'Mapmakers drop the central focal point from the flat plain and mark that center as open water.', isCorrect: false, rationale: 'The remnant occupies the central focal point as a rock mountain, and its presence remains in view rather than being mapped as water.' },
-        { text: 'Claudio Nocelli\'s diagrams place the stump on the outer edge of the flat plain, far from the geographic center.', isCorrect: false, rationale: 'Those diagrams keep the central remnant at the focal point of the flat plain under the Great Dome.' },
-        { text: 'People meet it as a rock mountain that also appears in modern visual imagery and institutional symbols.', isCorrect: true, rationale: 'Its structural presence remains concealed in plain sight within modern visual imagery and institutional symbols, while populations recognize a prominent central rock mountain.' },
-        { text: 'Classrooms treat the stump as a metaphor and leave the geographic center without a physical mountain.', isCorrect: false, rationale: 'The stump is a real prominent central rock mountain, concealed in plain sight rather than reduced to a metaphor.' }
+        {
+          text: 'True',
+          isCorrect: false,
+          rationale: 'Gateway-10 is the whole network, while the known lands were formerly Realm-2.'
+        },
+        {
+          text: 'False',
+          isCorrect: true,
+          rationale: 'The Spirit Tree occupies the absolute center of the known lands (formerly Realm-2), while Gateway-10 is the wider network.'
+        }
       ]
     },
     {
       number: 16,
-      question: 'What role do ley-lined mineral clusters play in the subterranean circuit?',
-      hint: 'Consider how veins of gold, silver, copper, and gemstones behave inside a circuit.',
+      question: 'Why has the Emerald Palace recently become visible?',
+      hint: 'Look for what was switched off, not what melted or was dug up.',
       options: [
-        { text: 'Wide sheets of platinum, palladium, rhodium, and iridium that act as heat sinks under crystalline caves.', isCorrect: false, rationale: 'Those platinum-group sheets are magmatic reefs, while ley-lined clusters are the veins that act as resistors, capacitors, and conductive pathways.' },
-        { text: 'Veins of gold, silver, copper, and precious gemstones that act as natural resistors, capacitors, and conductive pathways.', isCorrect: true, rationale: 'Ley-lined mineral clusters are concentrated veins of gold, silver, copper, and precious gemstones that act as natural resistors, capacitors, and conductive pathways.' },
-        { text: 'Scattered grains in massive rock bodies that act as gravity pins for alluvial traps and hydrothermal deposits.', isCorrect: false, rationale: 'Scattered microscopic grains are disseminated deposits working as distributed processing nodes, not the ley-lined veins.' },
-        { text: 'Deep cave walls of crystalline composite material that act as seals between rivers and the root tendrils.', isCorrect: false, rationale: 'Crystalline cave systems receive aetheric contact from root tendrils, while ley-lined clusters are the conductive mineral veins.' }
+        {
+          text: 'The G.A.A. and White Hats deactivated specific frequency overlays after securing control of the system.',
+          isCorrect: true,
+          rationale: 'The report states the recent visibility is not natural ice melt or excavation: the Galactic Ancestral Alliance and White Hats deliberately deactivated specific frequency overlays after securing control of the system.'
+        },
+        {
+          text: 'Official archaeological excavations uncovered the palace beneath the ice.',
+          isCorrect: false,
+          rationale: 'The report explicitly rules this out as well.'
+        },
+        {
+          text: 'The palace lowered its own vibration into the visible range.',
+          isCorrect: false,
+          rationale: 'The palace remains at its native UHF vibration; the overlays hiding it were switched off.'
+        },
+        {
+          text: 'Natural ice melting at the pole exposed the structures for the first time.',
+          isCorrect: false,
+          rationale: 'The report explicitly rules this out — the visibility came from overlays being powered down.'
+        }
       ]
     },
     {
       number: 17,
-      question: 'What path does the closed energy loop follow once aether has entered the foliage?',
-      hint: 'Follow the current from the foliage toward the deepest conductive caves.',
+      question: 'What do the vast fields of gold statues around the central sites actually represent?',
+      hint: 'Look at what the gold fields were built to blanket.',
       options: [
-        { text: 'It then moves from the leaves down the trunk, through the root tendrils, into mineral clusters and crystalline caves.', isCorrect: true, rationale: 'The energy moved continuously from the leaves, down the trunk, through the root tendrils, into the ley-lined mineral clusters, and through the conductive crystalline cave systems.' },
-        { text: 'It moves from crystalline caves up the root tendrils, into the trunk, and out through the leaves toward the Great Dome.', isCorrect: false, rationale: 'The down-drafting cycle runs from foliage to trunk to roots to mineral clusters and caves, not upward from the caves.' },
-        { text: 'It moves from magmatic reefs into the atmospheric vault, then sideways through Sheol and Silence, and back into the trunk.', isCorrect: false, rationale: 'Sheol and Silence meet this plane through the central portal, while the closed loop stays on the leaves, trunk, roots, minerals, and caves.' },
-        { text: 'It moves from rivers and waterfalls up into disseminated deposits, then out through the foliage as visible light.', isCorrect: false, rationale: 'Rivers are energized inside the caves after the downward flow, and the current is telluric rather than visible light leaving the foliage.' }
+        {
+          text: 'Idols built from extracted gold to blanket the node\'s UHF emanations with heavy ultra-low frequencies.',
+          isCorrect: true,
+          rationale: 'The report states parasites extracted immense quantities of elemental gold to construct fields of idols, utilizing satanic idolatry and heavy ultra-low frequencies to damp and blanket the overwhelming UHF emanations of the central node.'
+        },
+        {
+          text: 'Offerings left by pilgrims visiting the Emerald Palace.',
+          isCorrect: false,
+          rationale: 'The fields were a parasitic dampening measure, not pilgrim offerings.'
+        },
+        {
+          text: 'Historical excavations of an ancient civilization\'s royal tombs.',
+          isCorrect: false,
+          rationale: 'The report states they do not represent historical excavations at all.'
+        },
+        {
+          text: 'The stored wealth of the Hyperborean royal treasury.',
+          isCorrect: false,
+          rationale: 'Their function was frequency dampening, not storage of wealth.'
+        }
       ]
     },
     {
       number: 18,
-      question: 'Which deposits were intentionally interwoven with the Spirit Tree\'s root system?',
-      hint: 'Recall the mineral deposits the roots were woven through, including the metals they hold.',
+      question: 'What term defines the high-vibrational central landmass that surrounds the central tree structure?',
+      hint: 'Look at the name of the land that rings the central tree.',
       options: [
-        { text: 'Rivers, streams, and waterfalls, together with the soil layers directly under the leaves and branches.', isCorrect: false, rationale: 'Water and soil carry the downward flow, but the interwoven deposits are hydrothermal, disseminated, magmatic, and alluvial.' },
-        { text: 'The Great Dome, the Cube architecture, and adjacent domes including Sheol, Silence, Hiva, and 5 Peaks.', isCorrect: false, rationale: 'Those are architectural realms around the plane, not the mineral deposits woven through the root system.' },
-        { text: 'Hydrothermal deposits, disseminated deposits, magmatic reefs, and alluvial traps holding gold, platinum, and copper.', isCorrect: true, rationale: 'The root system was intentionally interwoven with pre-placed hydrothermal deposits, disseminated deposits, magmatic reefs, and alluvial traps containing precious metals like gold, platinum, and copper.' },
-        { text: 'Modern visual imagery, institutional symbols, and the prominent central rock mountain called Mt Meru.', isCorrect: false, rationale: 'Those describe how the stump remains in view, not the deposits interwoven with the roots.' }
+        {
+          text: 'Hyperborea is that central land.',
+          isCorrect: true,
+          rationale: 'Hyperborea is the high-vibrational central landmass surrounding the central tree structure at the heart of the known world.'
+        },
+        {
+          text: 'Gateway-10 is that surrounding land.',
+          isCorrect: false,
+          rationale: 'Gateway-10 is the full realm network, while Hyperborea is the central landmass around the tree.'
+        },
+        {
+          text: 'Mt Meru is that surrounding land.',
+          isCorrect: false,
+          rationale: 'Mt Meru is the central mountain and energetic valve, while Hyperborea is the landmass around the tree.'
+        },
+        {
+          text: 'Black Rock is that surrounding land.',
+          isCorrect: false,
+          rationale: 'Black Rock is the petrified core remnant, while Hyperborea is the landmass around the tree.'
+        }
       ]
     },
     {
       number: 19,
-      question: 'How do natural ley line networks work with the Spirit Tree across the flat plain?',
-      hint: 'Think about paths across the plain and what passes between distant points.',
+      question: 'How does elemental gold interact with the realm grid when operating in its uncorrupted state?',
+      hint: 'Consider gold\'s role in the lattice before it was pulled up and cast as idols.',
       options: [
-        { text: 'They act as dams that hold rivers, streams, and waterfalls inside crystalline caves beneath Mt Meru.', isCorrect: false, rationale: 'Ley lines are communication highways energized by down-channeled aether, not dams holding water under Mt Meru.' },
-        { text: 'They act as borders that separate the Dome of Titans, Sheol, and Silence from the central rock mountain.', isCorrect: false, rationale: 'Those domes meet the plane through the energetic portal, while ley lines carry nodal data transfer across the flat plain.' },
-        { text: 'They act as mining maps that mark where copper and gold should be lifted out of the surrounding crust.', isCorrect: false, rationale: 'Mining dismantles the circuit, while ley line networks act as instant communication highways across the flat plain.' },
-        { text: 'Aether from the tree turns them into communication highways for nodal data transfer between the points.', isCorrect: true, rationale: 'The ley line networks acted as instant communication highways, and down-channeling of aether allowed instantaneous nodal data transfer between distant points on the plane.' }
+        {
+          text: 'It meets the crystalline lattice network and regulates electromagnetic structures.',
+          isCorrect: true,
+          rationale: 'Elemental gold naturally interacts with the crystalline lattice network to regulate electromagnetic structures.'
+        },
+        {
+          text: 'It throws ultra-low frequency blankets across the organic light emanations of the node.',
+          isCorrect: false,
+          rationale: 'Low-frequency blankets come from the idols, while uncorrupted gold regulates electromagnetic structures in the lattice.'
+        },
+        {
+          text: 'It hardens the artificial ice that shields the buried root channels below.',
+          isCorrect: false,
+          rationale: 'The ice is a frequency-dampener, while uncorrupted gold regulates electromagnetic structures in the lattice.'
+        },
+        {
+          text: 'It cuts crystalline roots away from the secondary nodal junction points.',
+          isCorrect: false,
+          rationale: 'The roots stay linked to nodal junction points, while uncorrupted gold regulates electromagnetic structures in the lattice.'
+        }
       ]
     },
     {
       number: 20,
-      question: 'What was the natural world engineered to foster through this central circuit?',
-      hint: 'Consider the peaceful aim named at the close of the account, after the circuit is understood.',
+      question: 'Where are the geographical details mainstream media assigns to Antarctica actually located?',
+      hint: 'Look for the pole where the Spirit Tree originally stood.',
       options: [
-        { text: 'Open roads through the Great Dome into Sheol and Silence for travel between adjacent domes.', isCorrect: false, rationale: 'Contact with those domes is through the energetic portal, and the engineered aim is peace, balance, and spiritual progression.' },
-        { text: 'A spherical globe under Claudio Nocelli\'s diagrams, with the flat plain folded into a curved planetary sphere.', isCorrect: false, rationale: 'The diagrams show an expansive flat plane, and the natural world was engineered for blissful peace, harmonic balance, and effortless spiritual progression.' },
-        { text: 'Faster removal of gold, platinum, and copper, with the central rock mountain worked as the main quarry.', isCorrect: false, rationale: 'Mining degrades the circuit, while the natural world was engineered to foster blissful peace, harmonic balance, and effortless spiritual progression.' },
-        { text: 'Blissful peace, harmonic balance, and effortless spiritual progression on the intact aetheric circuit.', isCorrect: true, rationale: 'The natural world was engineered to foster blissful peace, harmonic balance, and effortless spiritual progression.' }
+        {
+          text: 'At the North Pole, precisely where the Spirit Tree originally stood.',
+          isCorrect: true,
+          rationale: 'The report states that every geographical detail presented as existing in Antarctica — except the sky-ice research facilities — is actually situated at the North Pole, where the Spirit Tree originally stood.'
+        },
+        {
+          text: 'At the South Pole\'s mirror gateway beneath the ice.',
+          isCorrect: false,
+          rationale: 'No mirror gateway is named; the location is the North Pole.'
+        },
+        {
+          text: 'In the separate dome of Hiva beyond the ice wall.',
+          isCorrect: false,
+          rationale: 'The details belong to the North Pole, not to another dome.'
+        },
+        {
+          text: 'Beneath the ice wall at the realm\'s outer perimeter.',
+          isCorrect: false,
+          rationale: 'The inversion points to the center, not the perimeter.'
+        }
       ]
     },
     {
       number: 21,
-      question: 'Which of these is NOT an alternative designation of the Spirit Tree?',
-      hint: 'Separate the names of the central tree from the names of neighboring domes.',
+      question: 'What does the central valve at Mt Meru / Black Rock house?',
+      hint: 'Look at what the valve houses at the central axis.',
       options: [
-        { text: 'Axis Mundi, the central structural and energetic pillar represented physically by the tree at Mt Meru.', isCorrect: false, rationale: 'Axis Mundi is the central structural and energetic pillar, an alternative designation of the Spirit Tree, not the odd name out.' },
-        { text: 'Hyperphoria, named with Black Rock and Eden among the alternative designations of the central tree.', isCorrect: false, rationale: 'Hyperphoria, Black Rock, and Eden are listed with Axis Mundi, Mt Meru, and Northern Rock as designations of the Spirit Tree.' },
-        { text: 'Northern Rock, named with Mt Meru as the central remnant standing at the plane\'s focal point.', isCorrect: false, rationale: 'Northern Rock is both an alternative designation of the Spirit Tree and a name of the central remnant with Mt Meru.' },
-        { text: 'The Dome of Titans, an adjacent Great Dome that meets this physical plane through the central portal.', isCorrect: true, rationale: 'The Dome of Titans is named among adjacent Great Domes such as Sheol, Silence, 5 Peaks, Hiva, and Terra Incognita, not among the tree\'s designations.' }
+        {
+          text: 'Benevolent high-density technology used to project holographic broadcasts across the entire realm.',
+          isCorrect: true,
+          rationale: 'The report states the central valve houses benevolent high-density technology, and that benevolent forces use the hub\'s supreme placement to project high-dimensional holographic broadcasts across the entire realm within the ice wall.'
+        },
+        {
+          text: 'The severed trunk of the original Spirit Tree.',
+          isCorrect: false,
+          rationale: 'The trunk\'s remnant is the petrified stump — Black Rock itself — not a housed artifact.'
+        },
+        {
+          text: 'The parasites\' primary density-suppression generator.',
+          isCorrect: false,
+          rationale: 'The valve houses benevolent technology; suppression is the parasites\' overlay work.'
+        },
+        {
+          text: 'A storage vault for the extracted elemental gold.',
+          isCorrect: false,
+          rationale: 'The extracted gold went into idol fields, not a valve vault.'
+        }
       ]
     },
     {
       number: 22,
-      question: 'True or False: The downward flow of energy through the soil layers connected the sky with the deepest subterranean geological strata.',
-      hint: 'Think about the direction of the current after it leaves the trunk.',
+      question: 'True or False: The foundational organic crystalline architecture at the exact central axis of the realm is the Spirit Tree.',
+      hint: 'Look at the name of the architecture that sits on that axis.',
       options: [
-        { text: 'True', isCorrect: true, rationale: 'The downward flow of energy proceeded through the soil layers, establishing a direct physical and energetic connection between the sky and the deepest subterranean geological strata.' },
-        { text: 'False', isCorrect: false, rationale: 'The report describes that downward flow through the soil layers as the link between the sky and the deepest subterranean geological strata.' }
+        {
+          text: 'True',
+          isCorrect: true,
+          rationale: 'The Spirit Tree is the foundational organic crystalline architecture situated at the exact central axis of the realm.'
+        },
+        {
+          text: 'False',
+          isCorrect: false,
+          rationale: 'That central architecture is the Spirit Tree, the foundational organic crystalline architecture on the axis.'
+        }
       ]
     },
     {
       number: 23,
-      question: 'True or False: Energy in the Spirit Tree rose from magmatic reefs in the crust and left through the leaves into the Great Dome.',
-      hint: 'Compare this direction with the down-drafting cycle that starts in the foliage.',
+      question: 'What outcome will occur across the global lattice membrane network when the central valve at Mt Meru is fully unlocked?',
+      hint: 'Consider what returns to the buried root system once that valve opens.',
       options: [
-        { text: 'True', isCorrect: false, rationale: 'The cycle drafts aetheric currents down from the leaves through the trunk into the roots, rather than rising from magmatic reefs into the Great Dome.' },
-        { text: 'False', isCorrect: true, rationale: 'The tree ran a continuous down-drafting energy cycle from the upper atmosphere through the foliage into the massive subterranean root network.' }
+        {
+          text: 'Full ultra-high frequency flow returns across the global lattice membrane network and realm homeostasis.',
+          isCorrect: true,
+          rationale: 'Unlocking the central valve at Mt Meru restores full ultra-high frequency flow across the global lattice membrane network and re-establishes natural realm homeostasis.'
+        },
+        {
+          text: 'The Emerald Palace dissolves downward into a sheet of third-density observational ice.',
+          isCorrect: false,
+          rationale: 'Unlocking the valve restores flow across the global lattice membrane network rather than dissolving the palace.'
+        },
+        {
+          text: 'The 178 connected realms split apart into isolated sectors across the whole gateway.',
+          isCorrect: false,
+          rationale: 'Unlocking the valve restores flow across the global lattice membrane network and realm homeostasis, rather than isolating the realms.'
+        },
+        {
+          text: 'Parasitic entities still gain a lasting entry into the buried crystalline root grid.',
+          isCorrect: false,
+          rationale: 'Restored high frequency is what parasitic species cannot endure, while the valve restores flow across the global lattice membrane network.'
+        }
       ]
     },
     {
       number: 24,
-      question: 'True or False: The Spirit Tree served as the primary physical anchor for the overarching organic motherboard of Realm-3.',
-      hint: 'Think about the tree\'s place in the larger motherboard of this realm.',
+      question: 'True or False: The native operational state of the Spirit Tree and the Emerald Palace is ultra-low frequency.',
+      hint: 'Separate the site\'s own output from the frequencies parasites projected onto it.',
       options: [
-        { text: 'True', isCorrect: true, rationale: 'The Spirit Tree served as the primary physical anchor for the overarching organic motherboard of Realm-3.' },
-        { text: 'False', isCorrect: false, rationale: 'The report states that the Spirit Tree served as the primary physical anchor for the overarching organic motherboard of Realm-3.' }
+        {
+          text: 'True',
+          isCorrect: false,
+          rationale: 'Ultra-low frequencies are the parasitic dampener, while the edifices radiate ultra-high frequency emanations.'
+        },
+        {
+          text: 'False',
+          isCorrect: true,
+          rationale: 'The central node radiates overwhelming ultra-high frequency (UHF) emanations, while ultra-low frequencies were the parasitic blanket.'
+        }
       ]
     },
     {
       number: 25,
-      question: 'True or False: The subterranean realm beneath the Spirit Tree is inert rock.',
-      hint: 'Ask whether the ground under the central tree is dead stone or a grown circuit.',
+      question: 'Why are artificial ULF dampening fields around the central site ultimately ineffective in the long term?',
+      hint: 'Recall why low-vibrational weaponry cannot rewrite the crystalline edifices.',
       options: [
-        { text: 'True', isCorrect: false, rationale: 'The subterranean realm beneath the Spirit Tree is not inert rock, but a living organic motherboard grown millions of years ago.' },
-        { text: 'False', isCorrect: true, rationale: 'The subterranean realm beneath the Spirit Tree is not inert rock, but a living organic motherboard grown millions of years ago.' }
+        {
+          text: 'The core harmonic vibrates far above parasitic weapons, so those fields stay temporary.',
+          isCorrect: true,
+          rationale: 'The fundamental harmonic vibrates far above the reach of parasitic weapons, so artificial ULF dampening fields are inherently temporary and fail to alter the permanent crystalline architecture.'
+        },
+        {
+          text: 'Mainstream media narratives periodically reset the public density overlays across the pole.',
+          isCorrect: false,
+          rationale: 'Media inverted geography, while the fields fail because the harmonic vibrates far above parasitic weapons.'
+        },
+        {
+          text: 'Parasites lose the ability to pull elemental gold after long seasons of use.',
+          isCorrect: false,
+          rationale: 'The fields fail because the harmonic vibrates far above parasitic weapons, not because gold extraction runs out.'
+        },
+        {
+          text: 'The artificial cold ice dissolves ULF output as soon as the two fields meet.',
+          isCorrect: false,
+          rationale: 'The ice works with the dampening, while the fields fail because the harmonic vibrates far above parasitic weapons.'
+        }
       ]
     }
   ]

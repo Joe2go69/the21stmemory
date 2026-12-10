@@ -108,7 +108,9 @@
      "isCorrect": false,
      "rationale": "The report describes a calculated, pre-planned takeover by 12th-density Custodians."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "Over seventy thousand years — planned before the fall."
   },
   {
    "number": 4,
@@ -138,7 +140,9 @@
      "isCorrect": true,
      "rationale": "The report states that because parasitic species lack the capability to create and can only manufacture, they developed a profound hatred toward organic life — and this envy, not simple hunger for loosh, is why the farm is characterized by extreme cruelty."
     }
-   ]
+   ],
+   "correctAnswer": "D",
+   "hint": "Envy — parasites cannot create, only manufacture."
   },
   {
    "number": 5,
@@ -328,7 +332,9 @@
      "isCorrect": false,
      "rationale": "Extraction creates artificial dead zones and dismantles the ergonomic balance."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "Mining strips components placed in precise alignments."
   },
   {
    "number": 11,
@@ -358,7 +364,9 @@
      "isCorrect": true,
      "rationale": "The report states the components were placed in specific geographic alignments over billions of years to fulfill precise energetic functions rather than commercial or decorative uses."
     }
-   ]
+   ],
+   "correctAnswer": "D",
+   "hint": "Over billions of years, in specific geographic alignments."
   },
   {
    "number": 12,
@@ -388,7 +396,9 @@
      "isCorrect": false,
      "rationale": "Unextracted gold is the active component; extraction is what breaks its function."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "Ergonomic balance dismantled — artificial dead zones open."
   },
   {
    "number": 13,
@@ -514,7 +524,9 @@
      "isCorrect": false,
      "rationale": "Cities exploit the nodes; the nodes themselves are the membrane junctions."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "Nodal Points = geographic junctions where energetic fountains emanate."
   },
   {
    "number": 17,
@@ -576,7 +588,9 @@
      "isCorrect": false,
      "rationale": "Hoarded gold is part of the problem; restoration requires mining to stop, not re-vaulting."
     }
-   ]
+   ],
+   "correctAnswer": "A",
+   "hint": "Mining must cease; dampening overlays must be deactivated."
   },
   {
    "number": 19,
@@ -638,7 +652,9 @@
      "isCorrect": false,
      "rationale": "It is the parasites whose manifestation capability perished with negativity; source-side beings retain theirs."
     }
-   ]
+   ],
+   "correctAnswer": "C",
+   "hint": "Design, create, and manifest directly through pure consciousness."
   },
   {
    "number": 21,
@@ -679,18 +695,18 @@
     {
      "label": "A",
      "text": "True",
-     "isCorrect": true,
-     "rationale": "The planetary circuit sat the Spirit Tree, also recognized as Hyperborea or Mt Meru."
+     "isCorrect": false,
+     "rationale": "False — the report says the Spirit Tree is the central crystalline pillar and primary energetic anchor of the Gateway, located at Mt Meru; 'located at' is not 'is', and Hyperborea appears nowhere in the report."
     },
     {
      "label": "B",
      "text": "False",
-     "isCorrect": false,
-     "rationale": "The planetary circuit sat the Spirit Tree, and that pillar is recognized as Hyperborea or Mt Meru."
+     "isCorrect": true,
+     "rationale": "Correct — the Spirit Tree is located at Mt Meru, not recognized as Mt Meru, and Hyperborea is not named in the report."
     }
    ],
    "hint": "Look at how the center of the planetary circuit is identified.",
-   "correctAnswer": "A"
+   "correctAnswer": "B"
   },
   {
    "number": 23,
@@ -748,7 +764,9 @@
      "isCorrect": true,
      "rationale": "The report states the farm's extreme cruelty stems from the parasites' envy — they cannot create, only manufacture — rather than a simple hunger for loosh."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "Cruelty stems from envy, not simple hunger for loosh."
   }
  ]
 }

@@ -62,7 +62,7 @@
      "label": "B",
      "text": "It bends light and sound to grant physical perception.",
      "isCorrect": false,
-     "rationale": "Bending light and sound is the firmament's structural function, not the plasma's."
+     "rationale": "Bending light and sound is the overlay's structural function, not the plasma's."
     },
     {
      "label": "C",
@@ -76,7 +76,9 @@
      "isCorrect": true,
      "rationale": "The report defines Black Void Plasma as the substance applied within the firmament to absorb natural cosmic luminance and produce the artificial black night sky."
     }
-   ]
+   ],
+   "correctAnswer": "D",
+   "hint": "What does Black Void Plasma absorb, and what does that produce?"
   },
   {
    "number": 3,
@@ -106,7 +108,9 @@
      "isCorrect": false,
      "rationale": "The G.A.A. is not their creator in this account; the Custodians are."
     }
-   ]
+   ],
+   "correctAnswer": "A",
+   "hint": "Who created the Niberians, according to the report?"
   },
   {
    "number": 4,
@@ -136,7 +140,9 @@
      "isCorrect": false,
      "rationale": "The dome's projections are inside the realm; the dark matter field is the true expanse beyond the firmament."
     }
-   ]
+   ],
+   "correctAnswer": "C",
+   "hint": "What is the dark matter field composed of?"
   },
   {
    "number": 5,
@@ -166,7 +172,9 @@
      "isCorrect": false,
      "rationale": "What is revealed is real white space, not another projection."
     }
-   ]
+   ],
+   "correctAnswer": "C",
+   "hint": "What happens to the physical sky as the veil is disengaged?"
   },
   {
    "number": 6,
@@ -196,7 +204,9 @@
      "isCorrect": false,
      "rationale": "No such identification role is given to this knowledge in the report."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "What does comprehending Black Void Plasma prepare individuals for?"
   },
   {
    "number": 7,
@@ -290,7 +300,9 @@
      "isCorrect": true,
      "rationale": "The report states the plasma technology was engineered by the Niberians to insulate their own worlds before being applied to this realm's sky architecture."
     }
-   ]
+   ],
+   "correctAnswer": "D",
+   "hint": "Why did the Niberians originally engineer the plasma?"
   },
   {
    "number": 10,
@@ -320,7 +332,9 @@
      "isCorrect": false,
      "rationale": "The Ice Wall partitions geography; the plasma's named partner in suppression is the frequency overlays."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "What operates alongside Black Void Plasma in the density suppression infrastructure?"
   },
   {
    "number": 11,
@@ -420,33 +434,23 @@
   },
   {
    "number": 14,
-   "question": "What false belief does the engineered blackness reinforce?",
+   "question": "True or False: The engineered blackness reinforces the false belief that humanity resides on an isolated globe spinning through an empty void.",
    "options": [
     {
      "label": "A",
-     "text": "That the earth is flat and enclosed.",
-     "isCorrect": false,
-     "rationale": "The blackness hides the enclosure's true nature; the belief it reinforces is the globe-in-void picture."
+     "text": "True",
+     "isCorrect": true,
+     "rationale": "The report states the engineered blackness reinforces the false belief that humanity resides on an isolated globe spinning through an empty void."
     },
     {
      "label": "B",
-     "text": "That humanity resides on an isolated globe spinning through an empty void.",
-     "isCorrect": true,
-     "rationale": "The report states the engineered blackness maintains a frequency fence reinforcing the false belief that humanity resides on an isolated globe spinning through an empty void."
-    },
-    {
-     "label": "C",
-     "text": "That the firmament does not exist.",
+     "text": "False",
      "isCorrect": false,
-     "rationale": "The deception is about what lies beyond the sky, not a denial that a sky barrier exists in the model."
-    },
-    {
-     "label": "D",
-     "text": "That neighboring realms have already been evacuated.",
-     "isCorrect": false,
-     "rationale": "The blackness prevents recognition of neighboring realms; it does not teach they were evacuated."
+     "rationale": "The report states the engineered blackness reinforces exactly that false belief."
     }
-   ]
+   ],
+   "hint": "Look at the Detailed Mechanics paragraph on what the engineered blackness maintains.",
+   "correctAnswer": "A"
   },
   {
    "number": 15,
@@ -604,7 +608,9 @@
      "isCorrect": true,
      "rationale": "The report states that concealing the natural white space maintained a suppressed perceptual baseline that prevented recognition of neighboring realms beyond the barrier."
     }
-   ]
+   ],
+   "correctAnswer": "D",
+   "hint": "What does the engineered blackness prevent humanity from recognizing?"
   },
   {
    "number": 20,
@@ -624,9 +630,9 @@
     },
     {
      "label": "C",
-     "text": "The firmament's ability to bend light and sound.",
+     "text": "The overlay's ability to bend light and sound.",
      "isCorrect": false,
-     "rationale": "The firmament's function is affirmed, not dismantled, by this understanding."
+     "rationale": "The overlay's function is affirmed, not dismantled, by this understanding."
     },
     {
      "label": "D",
@@ -634,7 +640,9 @@
      "isCorrect": false,
      "rationale": "The report maintains that distinction throughout."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "What does understanding that Space Is White dismantle?"
   },
   {
    "number": 21,
@@ -664,7 +672,9 @@
      "isCorrect": false,
      "rationale": "This IS true — the white light is sustained by billions of magnetic frequencies."
     }
-   ]
+   ],
+   "correctAnswer": "A",
+   "hint": "Which option does not match the report's picture of true space?"
   },
   {
    "number": 22,
@@ -714,7 +724,9 @@
      "isCorrect": false,
      "rationale": "The projectors cast celestial imagery; the blackness itself comes from the plasma in the firmament."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "Is the black night sky natural or artificial — and what produces it?"
   },
   {
    "number": 24,
@@ -764,7 +776,9 @@
      "isCorrect": false,
      "rationale": "The existing veil is removed; no new firmament is built."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "What marks the culmination of 'from darkness to light'?"
   }
  ]
 }

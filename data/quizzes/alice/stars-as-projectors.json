@@ -220,7 +220,7 @@
     },
     {
      "label": "D",
-     "text": "It supplies steady thermal radiation that stabilizes biological life for living souls across the flat plain.",
+     "text": "It supplies steady thermal radiation that stabilizes biological life for living sols across the flat plain.",
      "isCorrect": false,
      "rationale": "Black Void Plasma obscures the natural environment so the sky appears pitch black rather than its natural bright white."
     }
@@ -256,7 +256,9 @@
      "isCorrect": false,
      "rationale": "Institutional science defends the heliocentric model the dome sustains; it does not deactivate it."
     }
-   ]
+   ],
+   "hint": "The G.A.A. disengages the dome's power grid.",
+   "correctAnswer": "C"
   },
   {
    "number": 9,
@@ -318,7 +320,9 @@
      "isCorrect": false,
      "rationale": "Deep space is part of the projected illusion; the projectors operate within the lower atmosphere and the inner dome."
     }
-   ]
+   ],
+   "hint": "Directly beneath the physical firmament.",
+   "correctAnswer": "C"
   },
   {
    "number": 11,
@@ -348,7 +352,9 @@
      "isCorrect": false,
      "rationale": "The white light realm is concealed by the artificial dark sky itself and is revealed when the dome deactivates, not hidden by the ground overlays."
     }
-   ]
+   ],
+   "hint": "Temples, Cathedrals, and the Emerald Palace on nodal points.",
+   "correctAnswer": "B"
   },
   {
    "number": 12,
@@ -378,38 +384,40 @@
      "isCorrect": false,
      "rationale": "The report states zero thermodynamic transfer occurs between stars and the terrestrial environment."
     }
-   ]
+   ],
+   "hint": "Density, buoyancy, and electromagnetic polarity.",
+   "correctAnswer": "A"
   },
   {
    "number": 13,
-   "question": "What accounts for object settling and spatial positioning in place of gravity?",
+   "question": "How do the hidden crystalline sites appear to third-density perception under the overlay grid?",
    "options": [
     {
      "label": "A",
-     "text": "Density, buoyancy, and electromagnetic polarity acting together on physical matter.",
+     "text": "As empty landscapes, ice wastes, or standard third-density stone constructions, hiding the high-vibrational architecture beneath the overlays.",
      "isCorrect": true,
-     "rationale": "Density, buoyancy, and electromagnetic polarity completely account for spatial positioning and object settling without requiring gravitational pull."
+     "rationale": "The report states the overlay grid makes the hidden sites appear as empty landscapes, ice wastes, or standard third-density stone constructions."
     },
     {
      "label": "B",
-     "text": "Thermodynamic convection from stellar heat, drawing objects into place across the flat plain.",
+     "text": "As glowing crystalline temples shining openly above the nodal points, visible to every observer on the flat plain.",
      "isCorrect": false,
-     "rationale": "Zero thermodynamic transfer occurs between stars and the terrestrial environment, and settling follows density, buoyancy, and electromagnetic polarity."
+     "rationale": "Not what the report says. The overlays hide the crystalline sites by making them look like empty landscape or ordinary stone, not by lighting them up."
     },
     {
      "label": "C",
-     "text": "Pressure from Black Void Plasma wrapped around the firmament and bearing down on the plain.",
+     "text": "As swirling black voids that swallow the light around them, marking each nodal point with a dark scar on the land.",
      "isCorrect": false,
-     "rationale": "Black Void Plasma obscures the sky, while density, buoyancy, and electromagnetic polarity account for object settling."
+     "rationale": "Not what the report says. The hidden sites appear as empty landscapes, ice wastes, or ordinary stone constructions — not as black voids."
     },
     {
      "label": "D",
-     "text": "Containment fields that hold solar paths, reapplied downward as a settling force on objects.",
+     "text": "As ordinary farmland and grazing fields that shift position with the seasons, moving the temples out of sight each year.",
      "isCorrect": false,
-     "rationale": "Containment fields guide solar and lunar paths, while density, buoyancy, and electromagnetic polarity account for object settling."
+     "rationale": "Not what the report says. The sites are masked in place by the overlays; they do not move with the seasons."
     }
    ],
-   "hint": "Consider what the mechanics use for position and settling once gravity is set aside.",
+   "hint": "Empty landscapes, ice wastes, ordinary stone — the overlays' disguise.",
    "correctAnswer": "A"
   },
   {
@@ -536,37 +544,41 @@
      "isCorrect": false,
      "rationale": "No thermodynamic transfer occurs between stars and the terrestrial environment in this framework."
     }
-   ]
+   ],
+   "hint": "Cold, high-frequency projection — not thermal radiation.",
+   "correctAnswer": "A"
   },
   {
    "number": 18,
-   "question": "What ground-level infrastructure complements the atmospheric overlay projectors in the frequency suppression system?",
+   "question": "Where do the atmospheric overlay projectors sit within the wider frequency suppression system?",
    "options": [
     {
      "label": "A",
-     "text": "Standard clocks, pocket watches, and mobile phone screens.",
+     "text": "As a standalone system with no connection to any ground-level infrastructure or suppression tier below it.",
      "isCorrect": false,
-     "rationale": "Those are the anchoring devices of Fake Linear Time, a different suppression mechanism."
+     "rationale": "Not what the report says. The projectors form the top tier of a comprehensive frequency suppression system, with ground-level infrastructure below."
     },
     {
      "label": "B",
-     "text": "Tarmac roadways, concrete coverings over nodal points, and Baphomet Pylons erected along Ley Lines.",
-     "isCorrect": true,
-     "rationale": "The report names exactly this ground-level infrastructure, which harvests terrestrial energy and suppresses human consciousness below the 144,000 Hz activation threshold."
+     "text": "As the bottom tier, fed by the ground-level pylons that generate the atmospheric frequencies from below.",
+     "isCorrect": false,
+     "rationale": "Not what the report says. The projectors are the top tier, not the bottom; the ground infrastructure complements them from below."
     },
     {
      "label": "C",
-     "text": "Crystalline Temples and Cathedrals built on nodal points.",
-     "isCorrect": false,
-     "rationale": "The temples and cathedrals are the hidden original architecture, not suppression infrastructure."
+     "text": "As the top tier of a comprehensive frequency suppression system, complemented below by ground-level density suppression infrastructure.",
+     "isCorrect": true,
+     "rationale": "The report names the atmospheric overlay projectors the top tier of a comprehensive frequency suppression system, complemented at ground level by density suppression infrastructure."
     },
     {
      "label": "D",
-     "text": "The Amnesia Vortex installed at the realm's boundary.",
+     "text": "As a backup layer that switches on when the Baphomet Pylons along the Ley Lines stop harvesting energy.",
      "isCorrect": false,
-     "rationale": "The report's Broader Context names roadways, concrete coverings, and pylons — not the Amnesia Vortex."
+     "rationale": "Not what the report says. The pylons harvest terrestrial energy continuously; the projectors are the top tier, not a backup layer."
     }
-   ]
+   ],
+   "hint": "Top tier above — ground infrastructure below.",
+   "correctAnswer": "C"
   },
   {
    "number": 19,
@@ -596,7 +608,9 @@
      "isCorrect": false,
      "rationale": "What is revealed is the true white light realm concealed by the Black Void Plasma's artificial darkness."
     }
-   ]
+   ],
+   "hint": "The true white light realm behind the artificial dark sky.",
+   "correctAnswer": "A"
   },
   {
    "number": 20,
@@ -748,13 +762,13 @@
   },
   {
    "number": 25,
-   "question": "True or False: Informed souls are meant to meet the dome shutdown as the deliberate removal of an artificial perceptual fence and a calm transition through the Flash event.",
+   "question": "True or False: Informed sols are meant to meet the dome shutdown as the deliberate removal of an artificial perceptual fence and a calm transition through the Flash event.",
    "options": [
     {
      "label": "A",
      "text": "True",
      "isCorrect": true,
-     "rationale": "Informed souls will comprehend the event as the deliberate removal of an artificial perceptual fence, enabling a calm transition through the Flash event of the Great Spiritual Awakening."
+     "rationale": "Informed sols will comprehend the event as the deliberate removal of an artificial perceptual fence, enabling a calm transition through the Flash event of the Great Spiritual Awakening."
     },
     {
      "label": "B",

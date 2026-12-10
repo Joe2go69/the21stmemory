@@ -1,12 +1,12 @@
 module.exports = {
   source: 'alice',
   id: 'centre-realm',
-  title: 'Centre Realm',
-  description: 'Test your understanding of Centre Realm — the Gateway-10 hub, the Spirit Tree at Mt Meru, and the power cut that made the Known Lands.',
-  seoDescription: 'Interactive Living Truth Quiz on Centre Realm: Hyperborea, Black Rock, the toroid field, and the ice wall around the Known Lands.',
+  title: 'Center Realm',
+  description: 'Test your understanding of Center Realm — the Gateway-10 hub, the Spirit Tree at Mt Meru, and the power cut that made the Known Lands.',
+  seoDescription: 'Interactive Living Truth Quiz on Center Realm: Hyperborea, Black Rock, the toroid field, and the ice wall around the Known Lands.',
   reflection: {
     title: 'Reflection',
-    body: 'The Centre Realm was the power hub for all 178 worlds. Felling the Spirit Tree at Mt Meru cut that power, and the ice wall then closed off the Known Lands. The way back is raised vibrational resonance, not GESARA, med-beds, a disclosure show, or a Blue Beam fleet.'
+    body: 'The Center Realm was the power hub for all 178 worlds. Felling the Spirit Tree at Mt Meru cut that power, and the ice wall then closed off the Known Lands. The way back is raised vibrational resonance, not GESARA, med-beds, a disclosure show, or a Blue Beam fleet.'
   },
   questions: [
     {
@@ -17,7 +17,7 @@ module.exports = {
         {
           text: 'Realm-2, the designation this central world carried before the takeover and the split',
           isCorrect: true,
-          rationale: 'The Centre Realm was originally designated as Realm-2 prior to the parasitic takeover and territorial division.'
+          rationale: 'The Center Realm was originally designated as Realm-2 prior to the parasitic takeover and territorial division.'
         },
         {
           text: 'Black Rock, the designation this central world carried before the takeover and the split',
@@ -69,9 +69,9 @@ module.exports = {
       hint: 'Think about how many physical worlds the gateway holds.',
       options: [
         {
-          text: 'One hundred seventy-eight worlds around the central power hub',
+          text: 'One hundred seventy-eight worlds in total, with this realm as the power hub for the 177 surrounding worlds',
           isCorrect: true,
-          rationale: 'The Centre Realm was the power hub for all 178 worlds in the Gateway-10 network.'
+          rationale: 'The Center Realm is the power hub for the 177 surrounding worlds, making 178 worlds in total including the hub.'
         },
         {
           text: 'Three hundred sixty worlds counted around the central hub of the gateway',
@@ -368,7 +368,7 @@ module.exports = {
         {
           text: 'A toroid field, the doughnut-shaped structure whose vortex sits in this realm',
           isCorrect: true,
-          rationale: 'The toroid field is the fundamental doughnut-shaped electromagnetic energy structure, and its central vortex is in the Centre Realm.'
+          rationale: 'The toroid field is the fundamental doughnut-shaped electromagnetic energy structure, and its central vortex is in the Center Realm.'
         },
         {
           text: 'A linear corridor, the straight structure whose path runs out from this realm',
@@ -528,24 +528,24 @@ module.exports = {
       hint: 'Think about which world is the hub for the whole gateway.',
       options: [
         {
-          text: 'The re-stabilization of the Centre Realm itself, the hub for all 178 worlds',
+          text: 'The re-stabilization of the Center Realm itself, the hub for all 178 worlds',
           isCorrect: true,
-          rationale: 'Re-stabilization of the Centre Realm is the prerequisite for the liberation and power restoration of all 178 worlds.'
+          rationale: 'Re-stabilization of the Center Realm is the prerequisite for the liberation and power restoration of all 178 worlds.'
         },
         {
           text: 'A second protective wall, raised as the step that frees all 178 worlds',
           isCorrect: false,
-          rationale: 'Another wall is not the prerequisite. Liberation of all 178 worlds waits on the Centre Realm.'
+          rationale: 'Another wall is not the prerequisite. Liberation of all 178 worlds waits on the Center Realm.'
         },
         {
           text: 'An official Disclosure Project release, treated as the step that frees all 178 worlds',
           isCorrect: false,
-          rationale: 'The Disclosure Project is a lure. The prerequisite is re-stabilization of the Centre Realm.'
+          rationale: 'The Disclosure Project is a lure. The prerequisite is re-stabilization of the Center Realm.'
         },
         {
           text: 'Mass use of med-bed protocols, treated as the step that frees all 178 worlds',
           isCorrect: false,
-          rationale: 'Med-beds are pacification lures. The prerequisite is re-stabilization of the Centre Realm.'
+          rationale: 'Med-beds are pacification lures. The prerequisite is re-stabilization of the Center Realm.'
         }
       ]
     },

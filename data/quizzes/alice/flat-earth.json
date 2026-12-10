@@ -205,18 +205,18 @@
      "rationale": "It is etheric supercomputer plus physical plane — not a natural spinning vacuum globe setup."
     }
    ],
-   "hint": "Ethereic supercomputer + physical plane.",
+   "hint": "Etheric supercomputer + physical plane.",
    "correctAnswer": "A"
   },
   {
    "number": 7,
-   "question": "What does the Firmament do above the flat plane?",
+   "question": "What bends light and sound above the flat plane?",
    "options": [
     {
      "label": "A",
-     "text": "It is the structural membrane that bends light and sound, granting biological eyes their perception.",
+     "text": "The overlay beneath the structural membrane bends light and sound, granting biological eyes their perception.",
      "isCorrect": true,
-     "rationale": "The Firmament bends light and sound for perception and only fits flat architecture; a sphere would need immense impractical pillars."
+     "rationale": "The overlay bends light and sound for perception beneath the firmament, which only fits flat architecture; a sphere would need immense impractical pillars."
     },
     {
      "label": "B",
@@ -234,10 +234,10 @@
      "label": "D",
      "text": "It is fictional gravity holding ocean water to a spinning ball.",
      "isCorrect": false,
-     "rationale": "Gravity is the fictional sphere prop; the Firmament is real membrane for light, sound, and sight."
+     "rationale": "Gravity is the fictional sphere prop; the firmament is the real membrane, and the overlay beneath it bends light and sound for sight."
     }
    ],
-   "hint": "Bends light and sound for sight — flat only.",
+   "hint": "The overlay bends light and sound for sight — flat only.",
    "correctAnswer": "A"
   },
   {
@@ -532,7 +532,9 @@
      "isCorrect": false,
      "rationale": "Heliocentrism is named a fake, manufactured model designed to convince humanity that planets orbit suns."
     }
-   ]
+   ],
+   "hint": "Adjacent on a flat plane — not separated by deep space.",
+   "correctAnswer": "B"
   },
   {
    "number": 18,
@@ -562,37 +564,41 @@
      "isCorrect": true,
      "rationale": "The report states the flat truth was hidden to conceal the Ice Wall, since a population that knew of it would naturally want to explore what lies beyond."
     }
-   ]
+   ],
+   "hint": "Hidden to conceal the Ice Wall — and the curiosity it would incite.",
+   "correctAnswer": "D"
   },
   {
    "number": 19,
-   "question": "Why could a spherical planet not be adequately illuminated in true creation physics?",
+   "question": "Why could the Firmament never enclose a spherical planet?",
    "options": [
     {
      "label": "A",
-     "text": "A globe rotates too slowly to distribute sunlight evenly.",
+     "text": "Because Black Void Plasma dissolves any membrane wrapped around a curved surface within a single night.",
      "isCorrect": false,
-     "rationale": "The report's objection is structural, not about rotation speed."
+     "rationale": "Not what the report says. Black Void Plasma blackens the sky; the Firmament's problem with a sphere is structural support."
     },
     {
      "label": "B",
-     "text": "The Firmament would block the sun's light entirely.",
-     "isCorrect": false,
-     "rationale": "The Firmament bends light and sound to grant perception; the illumination problem is the globe's geometry itself."
+     "text": "Because enclosing a sphere would require immense, impractical pillars to support the structure around it.",
+     "isCorrect": true,
+     "rationale": "The report states the Firmament could not physically enclose a spherical planet without immense, impractical pillars."
     },
     {
      "label": "C",
-     "text": "Local suns only shine inside a flat enclosure's waters.",
+     "text": "Because the Ice Wall would melt under the heat of a spinning globe, flooding the flat realms beyond Antarctica.",
      "isCorrect": false,
-     "rationale": "The report does not limit local suns this way; the problem is that one sun cannot light a sphere."
+     "rationale": "Not what the report says. The Ice Wall partitions the flat realms; it does not melt under a spinning globe."
     },
     {
      "label": "D",
-     "text": "A single local sun could not illuminate a globe; it would need multiple suns positioned all around it.",
-     "isCorrect": true,
-     "rationale": "The report states a spherical planet could not be illuminated by a single local sun without needing multiple suns positioned all around it."
+     "text": "Because Sky-Net-1 projectors cast their overlays onto flat surfaces and cannot bend their light around a curve.",
+     "isCorrect": false,
+     "rationale": "Not what the report says. Sky-Net-1 casts overlays onto the flat Earth; the sphere problem is the pillars, not the projectors."
     }
-   ]
+   ],
+   "hint": "Immense, impractical pillars — no Firmament on a sphere.",
+   "correctAnswer": "B"
   },
   {
    "number": 20,
@@ -660,33 +666,23 @@
   },
   {
    "number": 22,
-   "question": "How is the region known to humanity designated, and how was it partitioned?",
+   "question": "True or False: According to the report, the three main psychological strings that must be severed to achieve awakening are Religion, Finance, and Perceived Knowledge.",
    "options": [
     {
      "label": "A",
-     "text": "Realm-3 (the Known Lands), partitioned from the original Realm-2 by the creation of the fake Ice Wall known as Antarctica.",
+     "text": "True",
      "isCorrect": true,
-     "rationale": "The report names humanity's region Realm-3, the Known Lands, artificially partitioned from Realm-2 by the fake Ice Wall of Antarctica."
+     "rationale": "Correct — the report names Religion, Finance, and Perceived Knowledge as the three main psychological strings, with the globe lie a foundational pillar of Perceived Knowledge."
     },
     {
      "label": "B",
-     "text": "Realm-1, separated from Realm-2 by a natural ice ring.",
+     "text": "False",
      "isCorrect": false,
-     "rationale": "Humanity's region is Realm-3, and the Ice Wall is artificial — a created partition, not a natural ring."
-    },
-    {
-     "label": "C",
-     "text": "The Known Lands, sectioned off by the edge of the Projection Dome.",
-     "isCorrect": false,
-     "rationale": "The partition was made by the fake Ice Wall, not by the Projection Dome."
-    },
-    {
-     "label": "D",
-     "text": "Gateway-10's center world, enclosed by the Firmament's pillars.",
-     "isCorrect": false,
-     "rationale": "Earth resides at Gateway-10's center, but the partitioning of the Known Lands was done by the Antarctica Ice Wall."
+     "rationale": "False — the report names Religion, Finance, and Perceived Knowledge as the three strings that must be severed."
     }
-   ]
+   ],
+   "hint": "Religion, Finance, Perceived Knowledge — the three strings.",
+   "correctAnswer": "A"
   },
   {
    "number": 23,
@@ -754,33 +750,35 @@
   },
   {
    "number": 25,
-   "question": "What role does accepting the Earth's true shape play in awakening?",
+   "question": "Where does the known Earth reside within Gateway-10?",
    "options": [
     {
      "label": "A",
-     "text": "It is the final stage, undertaken after ascension is complete.",
+     "text": "At the outer edge of the plain, pressed against the Ice Wall that separates Realm-3 from the wider flat realms.",
      "isCorrect": false,
-     "rationale": "The report places it at the beginning of the process, not the end."
+     "rationale": "Not what the report says. The known Earth resides at the center of Gateway-10, not pressed against its edge."
     },
     {
      "label": "B",
-     "text": "It matters only to the 33rd-degree Freemasons guarding the secret.",
+     "text": "Beyond the Ice Wall in Realm-2, looking back across Antarctica toward the lands humanity once inhabited.",
      "isCorrect": false,
-     "rationale": "The Freemasons guard the secret; accepting the truth is required of anyone seeking to exit the matrix."
+     "rationale": "Not what the report says. The known Earth resides at the center of Gateway-10; Realm-2 lies beyond the Ice Wall partition."
     },
     {
      "label": "C",
-     "text": "It is the critical first step to exiting the matrix; without it there is no point contemplating soul families or palaces.",
-     "isCorrect": true,
-     "rationale": "The report's Strategic Implications call accepting the true shape the critical first step to exiting the matrix, the prerequisite for everything beyond it."
+     "text": "Drifting between the 178 worlds on a slow circuit, with no fixed resting point anywhere on the flat plain.",
+     "isCorrect": false,
+     "rationale": "Not what the report says. The known Earth resides at the center of Gateway-10; it does not drift between worlds."
     },
     {
      "label": "D",
-     "text": "It is optional, since the globe lie is a minor part of the deception.",
-     "isCorrect": false,
-     "rationale": "The globe lie is a foundational pillar of the Perceived Knowledge control mechanism — one of the three main psychological strings that must be severed."
+     "text": "At the center of the central physical plane comprising 178 worlds, functioning horizontally across the flat layout.",
+     "isCorrect": true,
+     "rationale": "The report places the known Earth at the center of Gateway-10, the central physical plane comprising 178 worlds, functioning horizontally."
     }
-   ]
+   ],
+   "hint": "Gateway-10's center — 178 worlds, horizontal.",
+   "correctAnswer": "D"
   }
  ]
 }

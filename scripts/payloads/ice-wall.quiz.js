@@ -2,654 +2,664 @@ module.exports = {
   source: 'revelations',
   id: 'ice-wall',
   title: 'Ice Wall',
-  description: 'Test your understanding of Ice Wall — the glacial perimeter, the Three Ocean Gates, the 1959 lockdown, and the realms beyond the boundary.',
+  description: 'Test your grasp of the Ice Wall — Antarctic Realm-3 partition, Mars adjacency, freemason flat secrecy, Emerald Palace ice dampening, and globe-cage psychology.',
   seoDescription: 'Interactive Living Truth Quiz on Ice Wall: the firmament, the Antarctic Treaty of 1959, the Lands of Mars, Kraken, and the Super-Ocean.',
   reflection: {
     title: 'Reflection',
-    body: 'The Ice Wall is the glacial perimeter of this contained world. Before the 1728–1729 reset it was common knowledge, and the Antarctic Treaty of 1959 later locked the southern edge. Seeing that boundary restores spatial orientation and the way toward spiritual sovereignty.'
+    body: 'The Ice Wall is not a polar trivia card — it is the physical and psychological fence of Gateway-10. Antarctica carves Realm-3 out of Realm-2; Mars sits on Realm-1\'s outer ice; the globe myth exists to kill curiosity about what lies beyond. Sit with what you missed, then return to the Ice Wall deep-dive. Freemasons have known flat enclosure for over a century and still do not see all 177 worlds. North Pole ice hides the Emerald Palace while Mt Meru holography covers the partitioned realm. Until the geographical globe lie falls, soul families and crystalline architecture are noise. Acknowledge the wall — or NPC-level cognitive failure owns the reveal.'
   },
   questions: [
     {
       number: 1,
-      question: 'What does the glacial perimeter do for this contained realm?',
-      hint: 'Look at the opening account of what the boundary holds in and what it controls.',
+      question: 'What is the Ice Wall?',
+      hint: 'Physical horizontal partition of flat adjacent plains.',
       options: [
         {
-          text: 'It seals the localized atmosphere, retains the Super-Ocean waters, and regulates passage.',
+          text: 'A natural ring of empty vacuum that proves Earth is a spinning sphere with no adjacent realms beyond space.',
+          isCorrect: false,
+          rationale: 'Globe vacuum is the manufactured lie; the wall is solid partition on a flat plain, not empty space proof.'
+        },
+        {
+          text: 'A temporary cloud bank over the North Pole that dissolves every summer without partitioning any realm.',
+          isCorrect: false,
+          rationale: 'Antarctic partition and realm quarantine are structural; this is not a seasonal cloud bank.'
+        },
+        {
+          text: 'A physical horizontal boundary built by parasitic controllers to partition the known lands from the rest of the flat adjacent cosmic plains.',
           isCorrect: true,
-          rationale: 'The primary physical functions of the perimeter are to seal the localized atmospheric environment, retain the waters of the Super-Ocean, and regulate physical access between realms.'
+          rationale: 'The Ice Wall is a controller-built horizontal partition between known lands and the wider flat cosmic plains.'
         },
         {
-          text: 'It blocks radiation from the vacuum, stores orbital debris, and cools the canopy.',
+          text: 'Only a freemason map legend with no physical existence, drawn solely for library textbooks and tourism ads.',
           isCorrect: false,
-          rationale: 'Outer space is the post-reset story; the perimeter seals the localized atmospheric environment and retains the Super-Ocean.'
-        },
-        {
-          text: 'It stands as an isolated continent, stops equatorial currents, and caps a spinning globe.',
-          isCorrect: false,
-          rationale: 'The perimeter is the enclosure of a contained terrarium, not an isolated continent at the bottom of a spinning globe.'
-        },
-        {
-          text: 'It sends telluric currents inward, charges the Axis Mundi, and lights the canopy.',
-          isCorrect: false,
-          rationale: 'Telluric currents run in the organic circuitboard; the perimeter seals the atmosphere and retains the Super-Ocean.'
+          rationale: 'It is a physical boundary; freemasons hide flat enclosure rather than invent a purely fictional map symbol.'
         }
       ]
     },
     {
       number: 2,
-      question: 'How widely was the perimeter known before the 1728–1729 reset?',
-      hint: 'Think about cartography and everyday navigation before that memory break.',
+      question: 'Which of these does NOT correctly pair a term from the report with its meaning?',
+      hint: 'Three pairings match the report’s Key Terminology; one borrows another term’s description.',
       options: [
         {
-          text: 'It stayed inside private initiate circles and custodial gatekeeper orders.',
+          text: 'Realm-1 — An adjacent flat realm; its outer ice wall is physically joined to the landmass humanity is falsely taught to perceive as the distant planet Mars.',
           isCorrect: false,
-          rationale: 'Gatekeeping came with the later treaty; before the reset the perimeter was universal common knowledge among cartographers.'
+          rationale: 'This pairing matches the report\'s definition of “Realm-1”.'
         },
         {
-          text: 'It survived as legend text beside the Here be Dragons notes.',
+          text: 'Antarctica — The specific fake ice wall engineered to sever human reality from the broader physical plain, artificially creating Realm-3.',
           isCorrect: false,
-          rationale: 'Here be Dragons marked real outer zones; the perimeter itself was universal common knowledge among human populations and cartographers.'
+          rationale: 'This pairing matches the report\'s definition of “Antarctica”.'
         },
         {
-          text: 'It was a late finding by Tartarian sailors before the reset.',
+          text: 'Ice Wall — A physical, horizontal boundary constructed by parasitic controllers to partition the known lands from the rest of the flat, adjacent cosmic plains.',
           isCorrect: false,
-          rationale: 'Great Tartarie already kept active awareness of the perimeter; that awareness was universal common knowledge before the reset.'
+          rationale: 'This pairing matches the report\'s definition of “Ice Wall”.'
         },
         {
-          text: 'It was universal common knowledge among populations and cartographers.',
+          text: 'Gateway-10 — The etheric supercomputer and physical matrix originally designed for manifestation, now inverted into a low-density prison.',
           isCorrect: true,
-          rationale: 'Prior to the 1728–1729 global reset, the existence of the perimeter was universal common knowledge among human populations and cartographers.'
+          rationale: 'That description belongs to “Simulation”. The report defines “Gateway-10” as: The central physical plain of existence comprising 178 interconnected, horizontal worlds.'
         }
       ]
     },
     {
       number: 3,
-      question: 'What do the Three Ocean Gates provide between this realm and outer systems?',
-      hint: 'Think about travel by water through the perimeter ice.',
+      question: 'Why did 4th-density controllers erect the Ice Wall boundaries?',
+      hint: 'Block expansion and exploration of adjacent flat realms.',
       options: [
         {
-          text: 'Breaches in the energetic canopy where civilian aircraft can cross.',
+          text: 'To prove heliocentrism by fencing off only the equator while leaving poles fully open for globe navigation.',
           isCorrect: false,
-          rationale: 'The gates are aquatic corridors; they are seafaring passageways carved through the perimeter ice.'
+          rationale: 'The globe lie hides the wall; Antarctica partitions Realm-3 rather than proving orbital spheres.'
         },
         {
-          text: 'Sub-glacial channels that move petrochemical oil between world sectors.',
-          isCorrect: false,
-          rationale: 'Oil circulates under the ice on its own; the gates are seafaring passageways carved through the perimeter ice.'
-        },
-        {
-          text: 'Land portals at Dyatlov Pass, Sedona, and Israel watched from shore.',
-          isCorrect: false,
-          rationale: 'Those land portals are guarded by Sasquatch and Yeti; the gates are seafaring passageways carved through the perimeter ice.'
-        },
-        {
-          text: 'Seafaring passageways cut through the ice for aquatic exit and entry.',
+          text: 'To stop human consciousness from expanding and physically exploring the vast adjacent realms of existence on the flat plain.',
           isCorrect: true,
-          rationale: 'The Three Ocean Gates are the seafaring passageways carved through the perimeter ice that serve as the sole aquatic exit and entry points.'
+          rationale: 'Artificial ice boundaries block consciousness expansion and physical exploration of adjacent flat realms.'
+        },
+        {
+          text: 'To create seasonal ski tourism that funds free crystalline temples at every Node without suppression.',
+          isCorrect: false,
+          rationale: 'The wall is a control perimeter; North Pole ice also dampens UHF structures like the Emerald Palace.'
+        },
+        {
+          text: 'To help humanity freely migrate into all 178 worlds with open curiosity and no quarantine of the Known Lands.',
+          isCorrect: false,
+          rationale: 'Walls prevent expansion and exploration of adjacent realms — they quarantine, not liberate.'
         }
       ]
     },
     {
       number: 4,
-      question: 'What structure arches over the localized plane and meets the glacial edge?',
-      hint: 'Look at the covering described as the upper boundary of this realm.',
+      question: 'What is Antarctica in this framework?',
+      hint: 'Fake ice wall — severs human reality, creates Realm-3.',
       options: [
         {
-          text: 'A crystalline ceiling underground that traps telluric currents in the grid.',
+          text: 'Only the outer ice boundary of Realm-1 that freemasons openly label as Mars for schoolchildren.',
           isCorrect: false,
-          rationale: 'Crystalline networks sit in the organic circuitboard; the upper covering is a physical, semi-solid energetic dome canopy.'
+          rationale: 'Mars is joined to Realm-1\'s outer ice wall; Antarctica is the fake wall carving Realm-3 from Realm-2.'
         },
         {
-          text: 'A pressure layer made by ocean evaporation along the ice boundary.',
+          text: 'A natural continent of ordinary wildlife with no role in partitioning Realm-2 from Realm-3 or fencing Gateway-10.',
           isCorrect: false,
-          rationale: 'The upper covering is not an evaporation layer; it is a physical, semi-solid energetic dome canopy.'
+          rationale: 'Antarctica is the engineered fake ice wall that severs human reality and creates Realm-3 quarantine.'
         },
         {
-          text: 'A physical, semi-solid energetic dome canopy anchored at the outer limits.',
+          text: 'The specific fake ice wall engineered to sever human reality from the broader plain, artificially creating Realm-3 (the Known Lands).',
           isCorrect: true,
-          rationale: 'The Firmament is the physical, semi-solid energetic dome canopy that arches over the localized plane, anchored at its outer limits by the glacial perimeter.'
+          rationale: 'Antarctica is the engineered fake ice wall that carves quarantined Realm-3 out of original Realm-2.'
         },
         {
-          text: 'An unattainable visual projection hung above a ball in infinite vacuum.',
+          text: 'A Project Bluebeam hologram with no physical ice, used only for UFO theater at the South Pole.',
           isCorrect: false,
-          rationale: 'Visual projections are the post-reset distraction; the canopy is a physical, semi-solid energetic dome.'
+          rationale: 'Antarctica is a physical engineered partition, not mere Bluebeam sky theater.'
         }
       ]
     },
     {
       number: 5,
-      question: 'Why did custodial gatekeepers institute the Antarctic Treaty of 1959?',
-      hint: 'Think about public travel toward the southern boundary after a modern discovery.',
+      question: 'Why was the entire globe Earth lie engineered?',
+      hint: 'Globe lie hides the Ice Wall — traps minds and bodies.',
       options: [
         {
-          text: 'To prohibit independent exploration, civilian travel, and field research there.',
+          text: 'To restore Realm-2 as public housing while deleting all ice barriers from the flat plain forever.',
+          isCorrect: false,
+          rationale: 'Realm-3 quarantine via Antarctica is the control state; globe myth protects that partition.'
+        },
+        {
+          text: 'To encourage mass expeditions beyond Antarctica with freemason funding and open Gateway-10 maps for all NPCs.',
+          isCorrect: false,
+          rationale: 'The globe neutralizes curiosity about what lies beyond the wall rather than funding exploration.'
+        },
+        {
+          text: 'Specifically to conceal the Ice Wall so humanity stays intellectually and physically trapped inside the designated enclosure.',
           isCorrect: true,
-          rationale: 'The Antarctic Treaty of 1959 prohibits independent exploration, civilian travel, and field research along the southern perimeter.'
+          rationale: 'The globe model exists to hide the Ice Wall and keep humanity trapped in the enclosure without curiosity to cross it.'
         },
         {
-          text: 'To promote the south as a desolate, uninhabitable ice desert for tourism.',
+          text: 'To teach honest Cosmology of 178 horizontal worlds in every university physics course without compartmentalization.',
           isCorrect: false,
-          rationale: 'The desolate ice-desert story is the public narrative; the treaty was written to prohibit independent exploration and civilian travel.'
-        },
-        {
-          text: 'To open drilling programs for petrochemical oil under the glacial base.',
-          isCorrect: false,
-          rationale: 'Oil already circulates under the ice; the treaty was written to prohibit independent exploration and field research.'
-        },
-        {
-          text: 'To train naval crews sailing through the ocean gates beside the Kraken.',
-          isCorrect: false,
-          rationale: 'Kraken guard the gates against unauthorized vessels; the treaty was written to prohibit independent exploration.'
+          rationale: 'Even freemasons stay partly ignorant of full Gateway-10; globe science hides flat enclosure basics.'
         }
       ]
     },
     {
       number: 6,
-      question: 'What are Kraken, in this account?',
-      hint: 'See the Key Terminology entry for Kraken.',
+      question: 'True or False: Gateway-10 comprises 178 interconnected, horizontal worlds.',
+      hint: 'Check the Gateway-10 definition in Key Terminology.',
       options: [
         {
-          text: 'Genetically engineered, high-density predatory sea entities stationed at the ocean portals.',
+          text: 'True',
           isCorrect: true,
-          rationale: 'They are genetically engineered, high-density predatory sea entities stationed at the ocean portals to enforce boundary security.'
+          rationale: 'The report defines Gateway-10 as the central physical plain comprising 178 interconnected, horizontal worlds.'
         },
         {
-          text: 'Natural apex predators native to the waters at the gates.',
+          text: 'False',
           isCorrect: false,
-          rationale: 'The Kraken are engineered, not natural fauna.'
-        },
-        {
-          text: 'Mechanical drone craft patrolling the glacial perimeter.',
-          isCorrect: false,
-          rationale: 'They are living predatory entities, not machines.'
-        },
-        {
-          text: 'Legendary creatures invented by sailors\' tall tales.',
-          isCorrect: false,
-          rationale: 'Sailors\' accounts of them were accurate records.'
+          rationale: 'The report states Gateway-10 comprises 178 interconnected, horizontal worlds.'
         }
       ]
     },
 
     {
       number: 7,
-      question: 'What is the concealment of the Ice Wall, strategically?',
-      hint: 'See Strategic Implications.',
+      question: 'What would happen if the population knew an ice wall surrounded them instead of empty space?',
+      hint: 'Mass curiosity + unstoppable drive to explore beyond.',
       options: [
         {
-          text: 'The cornerstone of psychological and spiritual containment within the simulation.',
+          text: 'Only freemasons would care, while NPCs automatically forget ice within fifteen minutes of any briefing.',
+          isCorrect: false,
+          rationale: 'The controllers fear population-wide curiosity and exploration, not freemason-only interest.'
+        },
+        {
+          text: 'Everyone would instantly relocate to the Emerald Palace without needing to unlearn any scientific pillars.',
+          isCorrect: false,
+          rationale: 'Emerald Palace is dampened/hidden at the North Pole; awakening still requires unlearning globe science.'
+        },
+        {
+          text: 'It would naturally incite mass curiosity and an unstoppable drive to explore what lies beyond that boundary.',
           isCorrect: true,
-          rationale: 'It maintains psychological and spiritual containment within the simulation. By hiding the physical boundary, controllers isolate human consciousness within an artificial mental matrix.'
+          rationale: 'Ice-wall awareness sparks mass curiosity and drive to explore beyond — exactly why the globe myth is forced.'
         },
         {
-          text: 'A minor cartographic correction to the world map.',
+          text: 'Nothing — curiosity would die immediately and everyone would prefer the globe model forever without exploration drive.',
           isCorrect: false,
-          rationale: 'The concealment is the containment\'s cornerstone.'
-        },
-        {
-          text: 'A military secret held by a single southern nation.',
-          isCorrect: false,
-          rationale: 'The lockdown is international and psychological.'
-        },
-        {
-          text: 'A side effect of the parasitic harvest cycles.',
-          isCorrect: false,
-          rationale: 'It is a deliberate containment mechanism.'
+          rationale: 'Knowing the wall would incite mass curiosity and unstoppable drive to explore beyond it.'
         }
       ]
     },
 
     {
       number: 8,
-      question: 'What does enclosing humanity within a false, finite globe model enable controllers to fabricate?',
-      hint: 'See Strategic Implications.',
+      question: 'How does the globe model function as a cage around the Ice Wall?',
+      hint: 'Globe kills curiosity — wall becomes unquestioned mental cage.',
       options: [
         {
-          text: 'Artificial scarcity of land, energy, and minerals.',
+          text: 'It strengthens Twin Flame navigation so sols automatically walk through ice into Realm-1 each night.',
+          isCorrect: false,
+          rationale: 'The model kills curiosity about beyond-wall exploration rather than enabling night walks into Realm-1.'
+        },
+        {
+          text: 'It only confuses railroad schedules without affecting intellectual or physical exploration of adjacent plains.',
+          isCorrect: false,
+          rationale: 'The globe keeps humanity intellectually and physically trapped in the designated enclosure.'
+        },
+        {
+          text: 'It advertises the wall as a public park boundary with free tickets beyond Antarctica for every tourist.',
+          isCorrect: false,
+          rationale: 'The globe neutralizes curiosity, turning the physical perimeter into an unquestioned psychological cage.'
+        },
+        {
+          text: 'It neutralizes curiosity about the perimeter, transforming the physical Ice Wall into an unquestioned psychological cage.',
           isCorrect: true,
-          rationale: 'The false, finite globe model enables controllers to fabricate artificial scarcity of land, energy, and minerals.'
-        },
-        {
-          text: 'Artificial abundance of outer lands.',
-          isCorrect: false,
-          rationale: 'The model hides the outer lands instead.'
-        },
-        {
-          text: 'Public access to the perimeter.',
-          isCorrect: false,
-          rationale: 'Access is restricted to vetted personnel.'
-        },
-        {
-          text: 'Independent field exploration programs.',
-          isCorrect: false,
-          rationale: 'Exploration is funneled into controlled pathways.'
+          rationale: 'Globe myth kills the urge to question or cross the wall — physical perimeter becomes psychological cage.'
         }
       ]
     },
 
     {
       number: 9,
-      question: 'What arches over the localized plane, and where is it anchored?',
-      hint: 'See the Key Terminology entry for Firmament.',
+      question: 'True or False: According to the report, “Realm-3” refers to a physical, horizontal boundary constructed by parasitic controllers to partition the known lands from the rest of the flat, adjacent cosmic plains.',
+      hint: 'Recall how the report\'s Key Terminology defines “Realm-3”.',
       options: [
         {
-          text: 'The firmament canopy, anchored at its outer limits by the glacial perimeter.',
+          text: 'True',
+          isCorrect: false,
+          rationale: 'False — that description belongs to “Ice Wall”. The report defines “Realm-3” as: Also known as the "Known Lands," this is the currently inhabited segment of the flat Earth, artificially partitioned from the original Realm-2.'
+        },
+        {
+          text: 'False',
           isCorrect: true,
-          rationale: 'It is the physical, semi-solid energetic dome canopy that arches over the localized plane, anchored at its outer limits by the perimeter.'
-        },
-        {
-          text: 'The projection dome, anchored at the South Pole.',
-          isCorrect: false,
-          rationale: 'The canopy is anchored at the perimeter, not a pole.'
-        },
-        {
-          text: 'The Super-Ocean, anchored beneath the ice.',
-          isCorrect: false,
-          rationale: 'The ocean is retained by the wall, not anchored overhead.'
-        },
-        {
-          text: 'The ice wall itself, anchored to the firmament\'s center.',
-          isCorrect: false,
-          rationale: 'The wall anchors the canopy\'s limits, not its center.'
+          rationale: 'Correct — that description belongs to “Ice Wall”, not “Realm-3”.'
         }
       ]
     },
 
     {
       number: 10,
-      question: 'How do the Lands of Mars meet this localized realm?',
-      hint: 'Consider what lies past the glacial base and how the waters join.',
+      question: 'What is the landmass humanity is taught to call Mars, in the true layout?',
+      hint: 'What landmass is joined to Realm-1\'s outer ice wall?',
       options: [
         {
-          text: 'Through air shafts that drop along the central northern Axis Mundi.',
-          isCorrect: false,
-          rationale: 'The join is aquatic; the Lands of Mars are an adjacent physical landmass whose ocean basins meet our seas beneath the ice walls.'
-        },
-        {
-          text: 'As a distant planet reached by rocket flight through outer space.',
-          isCorrect: false,
-          rationale: 'The Lands of Mars are not a distant planet; they are an adjacent physical landmass whose ocean basins interface directly beneath the ice walls.'
-        },
-        {
-          text: 'Through energetic doors set inside the upper firmament canopy.',
-          isCorrect: false,
-          rationale: 'The firmament is the upper dome; the Lands of Mars are an adjacent physical landmass beneath the ice walls.'
-        },
-        {
-          text: 'As an adjacent physical landmass whose basins meet under the ice.',
+          text: 'A landmass physically joined to the outer ice wall of Realm-1.',
           isCorrect: true,
-          rationale: 'The Lands of Mars are an adjacent physical landmass whose ocean basins interface directly with our localized seas beneath the base of the ice walls.'
+          rationale: 'The report\'s Key Terminology defines Realm-1 as the adjacent realm whose outer ice wall is physically joined to the landmass humanity is falsely taught to perceive as the distant planet Mars.'
+        },
+        {
+          text: 'The original expanse of Realm-2 before partitioning.',
+          isCorrect: false,
+          rationale: 'Realm-2 is the original plain at Gateway-10\'s center, not the Mars landmass.'
+        },
+        {
+          text: 'A spherical planet millions of miles away in the sky.',
+          isCorrect: false,
+          rationale: 'That is the taught deception; in the true layout Mars is an adjacent landmass.'
+        },
+        {
+          text: 'A projection on the inner dome with no physical landmass.',
+          isCorrect: false,
+          rationale: 'Mars is a real adjacent landmass joined to Realm-1\'s wall, not a mere projection.'
         }
       ]
     },
     {
       number: 11,
-      question: 'How is oil described in the scarcity deception\'s correction?',
-      hint: 'See Strategic Implications.',
+      question: 'True or False: According to the report, “Cosmology” refers to the specific fake ice wall engineered to sever human reality from the broader physical plain, artificially creating Realm-3.',
+      hint: 'Recall how the report\'s Key Terminology defines “Cosmology”.',
       options: [
         {
-          text: 'An infinite fluid circulating beneath the ice wall from outer realms.',
+          text: 'True',
+          isCorrect: false,
+          rationale: 'False — that description belongs to “Antarctica”. The report defines “Cosmology” as: The true mechanical and geographical layout of the physical plain, defined by flat architecture rather than spherical planets.'
+        },
+        {
+          text: 'False',
           isCorrect: true,
-          rationale: 'Oil is an infinite fluid circulating beneath the ice wall from outer realms, not a depleting fossil fuel.'
-        },
-        {
-          text: 'A depleting fossil fuel formed from ancient organisms.',
-          isCorrect: false,
-          rationale: 'That is the scarcity claim the report rejects.'
-        },
-        {
-          text: 'A finite resource refined at the perimeter.',
-          isCorrect: false,
-          rationale: 'The fluid circulates in from outer realms.'
-        },
-        {
-          text: 'A synthetic compound manufactured by controllers.',
-          isCorrect: false,
-          rationale: 'The deception is the scarcity story, not the fluid.'
+          rationale: 'Correct — that description belongs to “Antarctica”, not “Cosmology”.'
         }
       ]
     },
 
     {
       number: 12,
-      question: 'What did ancient and Tartarian cartographers routinely document?',
-      hint: 'See Core Revelations.',
+      question: 'What do even high-ranking terrestrial agents typically NOT know, despite knowing the world is flat and enclosed?',
+      hint: 'What do high-ranking agents typically not know, despite knowing the world is flat?',
       options: [
         {
-          text: 'The perimeter, marking outer zones where non-human species resided.',
+          text: 'That Antarctica is an artificial ice wall.',
+          isCorrect: false,
+          rationale: 'The partition is part of what the terrestrial management does know and guard.'
+        },
+        {
+          text: 'That the Military Industrial Complex manages the prison matrix.',
+          isCorrect: false,
+          rationale: 'The concealment is linked to the Military Industrial Complex\'s highest levels; the blind spot named is the other worlds.'
+        },
+        {
+          text: 'That the globe Earth is a manufactured lie.',
+          isCorrect: false,
+          rationale: 'Knowing the flat truth is precisely what these agents do hold; the compartmentalization hides the wider Gateway-10.'
+        },
+        {
+          text: 'That the other 177 worlds of Gateway-10 exist beyond the ice walls.',
           isCorrect: true,
-          rationale: 'The plane\'s nature was integrated into standard cartography, navigation, and statecraft. Ancient and Tartarian cartographers routinely documented the perimeter.'
-        },
-        {
-          text: 'A spherical globe with a southern continent.',
-          isCorrect: false,
-          rationale: 'They documented the perimeter of a flat enclosed circuit.'
-        },
-        {
-          text: 'Trade routes across an infinite ocean.',
-          isCorrect: false,
-          rationale: 'The ocean is bounded by the perimeter they mapped.'
-        },
-        {
-          text: 'The locations of the ocean gates only.',
-          isCorrect: false,
-          rationale: 'They documented the perimeter and its outer zones.'
+          rationale: 'The report states the secret is compartmentalized: even high-ranking agents know only that the world is flat and enclosed, remaining blind to the other 177 worlds beyond the ice walls.'
         }
       ]
     },
 
     {
       number: 13,
-      question: 'What happens to human self-understanding when the perimeter is hidden?',
-      hint: 'Look at the strategic note about souls and the vacuum story.',
+      question: 'How long have 33rd-Degree Freemasons known the true flat shape of the world?',
+      hint: 'How long have 33rd-degree Freemasons known the true flat shape?',
       options: [
         {
-          text: 'Souls are sent below to walk the subterranean circuitboard after bodily death.',
+          text: 'Since the last reset began in 1728.',
           isCorrect: false,
-          rationale: 'The circuitboard carries telluric currents; hiding the perimeter casts people as insignificant accidental biological entities in a vast vacuum.'
+          rationale: 'The report dates their knowledge to over a century, not to the reset\'s start.'
         },
         {
-          text: 'Consciousness is pushed to ascend on its own into outer Hyperborea.',
-          isCorrect: false,
-          rationale: 'Hyperborea lies beyond the wall; hiding the perimeter casts people as insignificant accidental biological entities in a vast vacuum.'
-        },
-        {
-          text: 'Anakim Giants are blocked from ever entering the localized plane.',
-          isCorrect: false,
-          rationale: 'The Anakim inhabit outer realms; hiding the perimeter casts people as insignificant accidental biological entities in a vast vacuum.'
-        },
-        {
-          text: 'People are cast as insignificant accidental biological entities in a vacuum.',
+          text: 'For over a century.',
           isCorrect: true,
-          rationale: 'Erasing the container convinces incarnated souls that they are insignificant accidental biological entities in a vast vacuum rather than beings on an engineered physical motherboard.'
+          rationale: 'The report states 33rd-Degree Freemasons have known the true flat shape of the world for over a century, while fiercely guarding the compartmentalized secret.'
+        },
+        {
+          text: 'For roughly thirty years.',
+          isCorrect: false,
+          rationale: 'The report gives a longer span: over a century.'
+        },
+        {
+          text: 'Only since the G.A.A. took control of the system.',
+          isCorrect: false,
+          rationale: 'Their knowledge long predates the current takeover phase.'
         }
       ]
     },
     {
       number: 14,
-      question: 'Who is named among those allowed to carry the public story of the southern ice?',
-      hint: 'Look at the sanctioned names beside the high-ranking initiate networks.',
+      question: 'How does reality outside the ice wall compare to inside?',
+      hint: 'Fundamentally different outside — nothing like the enclosure.',
       options: [
         {
-          text: 'Nodal watchers associated with the Dyatlov Pass land portal.',
+          text: 'Outside is a continuation of the globe model, with more open ocean and spinning planets, which the dome hides from the people living within it.',
           isCorrect: false,
-          rationale: 'Dyatlov Pass is a land portal; the public story is carried by vetted military personnel and figures such as Sir Ernest Shackleton.'
+          rationale: 'Not what the report says. Beyond the wall is a stark contrast — nothing like the suppressed enclosure humanity inhabits.'
         },
         {
-          text: 'Vetted military personnel and figures such as Sir Ernest Shackleton.',
+          text: 'Outside is fundamentally different from the heavily suppressed reality within; living beyond the barrier is nothing like living inside the enclosure.',
           isCorrect: true,
-          rationale: 'Permitted access is restricted to vetted military personnel and high-ranking initiate networks, such as 33rd-degree Freemasons and Sir Ernest Shackleton.'
+          rationale: 'Beyond the wall is a stark contrast — nothing like the suppressed enclosure humanity inhabits.'
         },
         {
-          text: 'Anakim envoys speaking for the high civilization of Great Tartarie.',
+          text: 'Outside is the same as the human enclosure in every way, with the same suppression and the same density, simply under a different dome and sun.',
           isCorrect: false,
-          rationale: 'The Anakim inhabit outer realms; the public story is carried by figures such as Sir Ernest Shackleton.'
+          rationale: 'Not what the report says. Beyond the wall is a stark contrast — nothing like the suppressed enclosure humanity inhabits.'
         },
         {
-          text: 'Yeti stationed at Sedona and assigned to polar narrative duty.',
+          text: 'Outside is empty, since the Freemasons removed the other 177 worlds after a century of secrecy and left the enclosed plain alone in a vast dark expanse with nothing beyond it.',
           isCorrect: false,
-          rationale: 'Yeti guard land portals; the public story is carried by figures such as Sir Ernest Shackleton.'
+          rationale: 'Not what the report says. Beyond the wall is a stark contrast — nothing like the suppressed enclosure humanity inhabits.'
         }
       ]
     },
     {
       number: 15,
-      question: 'What does understanding the perimeter\'s reality dismantle?',
-      hint: 'See Strategic Implications.',
+      question: 'What is Realm-2 in this account?',
+      hint: 'Check the Realm-2 definition in Key Terminology.',
       options: [
         {
-          text: 'The foundational illusion of the custodial farm.',
+          text: 'The original, wider physical plain at the center of Gateway-10 before the Antarctic partition was inserted.',
           isCorrect: true,
-          rationale: 'It dismantles the illusion, restoring accurate spatial orientation and paving the way for spiritual sovereignty and field coherence.'
+          rationale: 'Realm-2 is the original, wider physical plain at the center of Gateway-10 before the insertion of the Antarctic partition.'
         },
         {
-          text: 'The Antarctic Treaty of 1959 itself.',
+          text: 'The etheric supercomputer and physical matrix originally designed for manifestation purposes.',
           isCorrect: false,
-          rationale: 'The treaty is a legal instrument, not the illusion.'
+          rationale: 'That describes the Simulation, not Realm-2.'
         },
         {
-          text: 'The firmament canopy over the plane.',
+          text: 'The currently inhabited segment of the flat Earth, artificially partitioned from the original plain.',
           isCorrect: false,
-          rationale: 'The canopy is physical architecture, not an illusion.'
+          rationale: 'That describes Realm-3, the Known Lands, not Realm-2.'
         },
         {
-          text: 'The ocean gates\' guardian entities.',
+          text: 'An adjacent flat realm whose outer ice wall is physically joined to the landmass called Mars.',
           isCorrect: false,
-          rationale: 'The guardians are perimeter security, not the illusion.'
+          rationale: 'That describes Realm-1, the adjacent flat realm joined to Mars.'
         }
       ]
     },
 
     {
       number: 16,
-      question: 'How do sanctioned representatives present the perimeter area publicly?',
-      hint: 'See Institutional Perimeter Management.',
+      question: 'How does the report define Cosmology?',
+      hint: 'Check the Cosmology definition in Key Terminology.',
       options: [
         {
-          text: 'As a desolate, uninhabitable ice desert with a single \'South Pole\' point.',
+          text: 'The science of measuring the curvature of the globe from the Antarctic coastline outward.',
+          isCorrect: false,
+          rationale: 'The report rejects the globe model; Cosmology is not globe curvature measurement.'
+        },
+        {
+          text: 'The true mechanical and geographical layout of the physical plain, defined by flat architecture rather than spherical planets.',
           isCorrect: true,
-          rationale: 'They present a single \'South Pole\' point, concealing the fact that magnetic compass needles continue to align toward the Axis Mundi.'
+          rationale: 'Cosmology is the true mechanical and geographical layout of the physical plain, defined by flat architecture rather than spherical planets.'
         },
         {
-          text: 'As a guarded gateway to the outer realms.',
+          text: 'The study of distant spherical planets and their orbits through an empty vacuum of space.',
           isCorrect: false,
-          rationale: 'The narrative denies the gateway framing entirely.'
+          rationale: 'The report defines Cosmology by flat architecture, not spherical planets in a vacuum.'
         },
         {
-          text: 'As a research zone open to civilians.',
+          text: 'The mapping of the projection dome\'s star images onto the inner surface of the firmament.',
           isCorrect: false,
-          rationale: 'Civilian research along the perimeter is prohibited.'
-        },
-        {
-          text: 'As the meeting point of three ocean gates.',
-          isCorrect: false,
-          rationale: 'The gates are concealed by the desert narrative.'
+          rationale: 'Star images belong to the projection dome, not to the report\'s definition of Cosmology.'
         }
       ]
     },
 
     {
       number: 17,
-      question: 'Which beings live in the outer realms just past the glacial boundary?',
-      hint: 'Look at the high-density peoples named beyond this farm.',
+      question: 'How is ice used at the North Pole beyond the Antarctic perimeter story?',
+      hint: 'North Pole ice dampens UHF structures (e.g. Emerald Palace).',
       options: [
         {
-          text: 'Kraken and Megalodons posted along the watery exits of the perimeter.',
+          text: 'North Pole ice only refrigerates freemason food stores with no link to Nodes, temples, or frequency dampening.',
           isCorrect: false,
-          rationale: 'Those beings guard the ocean gates; outer realms hold Anakim Giants and other high-density beings, including Hyperborea.'
+          rationale: 'Ice is used as a dampening agent on high-frequency structures and energetic centers.'
         },
         {
-          text: 'Post-reset human cartographers settled in the lands past the boundary.',
-          isCorrect: false,
-          rationale: 'Post-reset humans are inside the farm; outer realms hold Anakim Giants and other high-density beings.'
-        },
-        {
-          text: 'Anakim Giants and other high-density beings living out in Hyperborea.',
+          text: 'Deep cold ice dampens and hides ultra-high-frequency structures such as the Emerald Palace so humans cannot locate true energetic centers.',
           isCorrect: true,
-          rationale: 'Beyond the boundary are other high-density beings, and the outer realms include Hyperborea and the lands inhabited by the Anakim Giants.'
+          rationale: 'North Pole ice acts as dampening cover for UHF structures like the Emerald Palace, hiding true energetic centers.'
         },
         {
-          text: '33rd-degree Freemasons sent out to administer the outer sectors.',
+          text: 'North Pole ice is identical to Antarctica\'s role as Realm-3\'s sole partition with no separate dampening function.',
           isCorrect: false,
-          rationale: 'Those initiates work inside the containment system; outer realms hold Anakim Giants and other high-density beings.'
+          rationale: 'Antarctica partitions Realm-3; North Pole ice separately dampens UHF structures like the Emerald Palace.'
+        },
+        {
+          text: 'North Pole ice permanently destroys Mt Meru holography so no projection inside the wall is ever possible.',
+          isCorrect: false,
+          rationale: 'Benevolent holography still operates from the North Pole central valve across the partitioned realm.'
         }
       ]
     },
     {
       number: 18,
-      question: 'How does hiding the perimeter shape human transport and logistics?',
-      hint: 'Look at the strategic note on where exploration effort is steered.',
+      question: 'What terrestrial power structures are linked to concealing the Ice Wall?',
+      hint: 'Military Industrial Complex + freemason 3rd Density prison secrecy.',
       options: [
         {
-          text: 'Drone fleets are fully withdrawn so civilians cannot map their home cities.',
-          isCorrect: false,
-          rationale: 'Drones are named as a reason for the lockdown; logistics are artificially funneled into commercial pathways instead of field exploration of outer terrestrial sectors.'
-        },
-        {
-          text: 'Public aircraft are now ordered to navigate by flat-plane geometry.',
-          isCorrect: false,
-          rationale: 'Flat-plane geometry belonged to Tartarian navigators; modern logistics are artificially funneled into commercial pathways.'
-        },
-        {
-          text: 'Logistics are funneled into commercial paths instead of outer exploration.',
+          text: 'The highest levels of the Military Industrial Complex and terrestrial management of the 3rd-density prison matrix, including 33rd-degree freemason secrecy.',
           isCorrect: true,
-          rationale: 'Human technological development in transportation and long-range logistics is artificially funneled into commercial, controlled pathways rather than field exploration of outer terrestrial sectors.'
+          rationale: 'Ice Wall concealment is bound to Military Industrial power and freemason-managed 3rd Density prison secrecy.'
         },
         {
-          text: 'Mining tools are steered toward copper and gold veins below.',
+          text: 'The national weather services, which publish false maps of Antarctica to keep people from planning journeys south of the official coastline of the continent.',
           isCorrect: false,
-          rationale: 'Copper and gold carry telluric currents; the containment steers long-range logistics away from field exploration of outer terrestrial sectors.'
+          rationale: 'Not what the report says. Ice Wall concealment is bound to Military Industrial power and freemason-managed 3rd Density prison secrecy.'
+        },
+        {
+          text: 'The cruise and shipping companies, which keep their routes far from the southern edge of the plain to protect their trade with the governments of the north.',
+          isCorrect: false,
+          rationale: 'Not what the report says. Ice Wall concealment is bound to Military Industrial power and freemason-managed 3rd Density prison secrecy.'
+        },
+        {
+          text: 'A council of scientists from the polar research stations, who agreed among themselves to keep quiet about the wall after the first expeditions found it.',
+          isCorrect: false,
+          rationale: 'Not what the report says. Ice Wall concealment is bound to Military Industrial power and freemason-managed 3rd Density prison secrecy.'
         }
       ]
     },
     {
       number: 19,
-      question: 'How does the finite globe story support a scarcity claim about energy?',
-      hint: 'Look at the strategic note on minerals and a fluid from outer realms.',
+      question: 'Why is comprehending the Ice Wall the absolute prerequisite for the Great Spiritual Awakening?',
+      hint: 'Dismantle globe geographical deception first — absolute prerequisite.',
       options: [
         {
-          text: 'By saying the ocean gates consume planetary fluids while ships pass.',
-          isCorrect: false,
-          rationale: 'The gates are passageways; the scarcity claim treats oil as a depleting fossil fuel rather than an infinite fluid circulating beneath the ice.'
-        },
-        {
-          text: 'By hiding copper veins and calling them the depleted energy source.',
-          isCorrect: false,
-          rationale: 'Copper carries telluric currents; the scarcity claim treats oil as a depleting fossil fuel rather than a circulating fluid.'
-        },
-        {
-          text: 'By teaching that the firmament canopy soaks minerals out of the ground.',
-          isCorrect: false,
-          rationale: 'The firmament is the upper canopy; the scarcity claim treats oil as a depleting fossil fuel rather than a circulating fluid.'
-        },
-        {
-          text: 'By calling oil a depleting fossil fuel rather than a circulating fluid.',
+          text: 'Because the geographical deception of the globe must be dismantled in the mind before deeper awakening architecture can land.',
           isCorrect: true,
-          rationale: 'Controllers claim oil is a depleting fossil fuel rather than an infinite fluid circulating beneath the ice wall from outer realms.'
+          rationale: 'Ice Wall comprehension is the absolute prerequisite; globe geographical deception must fall first.'
+        },
+        {
+          text: 'Because ice chemistry alone activates pineal glands without any need to drop the globe deception or face enclosure truth.',
+          isCorrect: false,
+          rationale: 'The prerequisite is dismantling geographical globe deception — not ice chemistry as a pineal trick.'
+        },
+        {
+          text: 'Because NPCs already accept flat Cosmology and only need ice tourism visas to complete the awakening automatically.',
+          isCorrect: false,
+          rationale: 'NPCs face cognitive failure at flat/Ice Wall exposure; awakening is not automatic tourism.'
+        },
+        {
+          text: 'Because freemasons require ice-wall essays before issuing 33rd-degree ranks to every awakened sol.',
+          isCorrect: false,
+          rationale: 'Freemason secrecy hides the wall; awakening requires seeing past that cage, not joining it.'
         }
       ]
     },
     {
       number: 20,
-      question: 'How did Tartarian navigators read the shape of this realm?',
-      hint: 'Think about the geometry they used before the spinning-ball story.',
+      question: 'What advanced topics are pointless until the globe geographical deception falls?',
+      hint: 'Soul families, multidimensional life, crystalline architecture — after globe falls.',
       options: [
         {
-          text: 'They used flat-plane geometry and direct observation of the circuit.',
+          text: 'Only railroad timetables and coal prices, with soul families already fully accessible under globe belief.',
+          isCorrect: false,
+          rationale: 'Soul families, multidimensional existence, and crystalline architecture are pointless until globe deception falls.'
+        },
+        {
+          text: 'Soul families, multidimensional existences, and crystalline architecture.',
           isCorrect: true,
-          rationale: 'Tartarian navigators utilized flat-plane geometry and direct observation, recognizing a stable, enclosed circuit rather than a sphere in vacuum.'
+          rationale: 'Without killing the globe geographical lie first, advanced spiritual/architectural topics have no solid ground.'
         },
         {
-          text: 'They tracked heliocentric orbits that were set against outer-space coordinates.',
+          text: 'Only freemason handshakes, while crystalline architecture thrives under heliocentrism textbooks.',
           isCorrect: false,
-          rationale: 'The heliocentric narrative came after the reset; Tartarian navigators utilized flat-plane geometry and direct observation.'
+          rationale: 'Crystalline architecture contemplation is listed among topics that wait on geographical truth.'
         },
         {
-          text: 'They applied spherical trigonometry that was tied to satellite positioning.',
+          text: 'Only Mars tourism ads, because Realm-1 adjacency is already taught honestly in schools worldwide.',
           isCorrect: false,
-          rationale: 'Sphere-and-space navigation is the later story; Tartarian navigators utilized flat-plane geometry and direct observation.'
-        },
-        {
-          text: 'They mapped the sub-glacial oil channels with deep sounding gear.',
-          isCorrect: false,
-          rationale: 'Oil circulates under the ice, but Tartarian navigators utilized flat-plane geometry and direct observation of the enclosed circuit.'
+          rationale: 'Mars-as-distant-planet is the lie; adjacency truth comes with flat Ice Wall Cosmology.'
         }
       ]
     },
     {
       number: 21,
-      question: 'Which of these is NOT stated about Great Tartarie?',
-      hint: 'See the Overview.',
+      question: 'What happens to most of the population — especially NPCs — when Ice Wall and flat Cosmology are exposed?',
+      hint: 'Total cognitive failure — especially NPCs.',
       options: [
         {
-          text: 'It guarded the ocean gates with engineered Kraken.',
+          text: 'Automatic promotion into Military Industrial leadership for every NPC who sees Antarctica once.',
+          isCorrect: false,
+          rationale: 'Military Industrial structures conceal the wall; NPCs collapse cognitively rather than get promoted.'
+        },
+        {
+          text: 'Instant calm mastery of Gateway-10 maps with no psychological shock of any kind.',
+          isCorrect: false,
+          rationale: 'Exposure produces total cognitive failure for the unprepared majority, not calm mastery.'
+        },
+        {
+          text: 'Only mild boredom because globe textbooks already included ice walls as optional chapters.',
+          isCorrect: false,
+          rationale: 'Globe model hides the wall; exposure is catastrophic for NPC cognition, not mild boredom.'
+        },
+        {
+          text: 'Total cognitive failure — the vast majority, particularly NPCs, cannot process the exposure of Ice Wall and flat cosmology.',
           isCorrect: true,
-          rationale: 'The Kraken are genetically engineered, high-density predatory sea entities stationed at the ocean portals to enforce boundary security.'
-        },
-        {
-          text: 'It maintained active awareness of the perimeter.',
-          isCorrect: false,
-          rationale: 'That is stated of Great Tartarie in the Overview.'
-        },
-        {
-          text: 'It held direct contact with the Anakim Giants.',
-          isCorrect: false,
-          rationale: 'That contact is stated in the Overview.'
-        },
-        {
-          text: 'It knew the beings inhabiting the outer realms.',
-          isCorrect: false,
-          rationale: 'The Overview states that awareness of the outer realms\' beings.'
+          rationale: 'NPCs and the vast majority meet total cognitive failure when Ice Wall and flat Cosmology are exposed.'
         }
       ]
     },
 
     {
       number: 22,
-      question: 'True or False: Ancient and Tartarian cartographers marked outer physical zones with descriptions such as Here be Dragons.',
-      hint: 'Look at how older maps treated the outer zones.',
+      question: 'Until what is dismantled in the mind, is there no point contemplating soul families or crystalline architecture?',
+      hint: 'What must be dismantled in the mind before advanced concepts make sense?',
       options: [
         {
-          text: 'True',
-          isCorrect: true,
-          rationale: 'Ancient and Tartarian cartographers marked outer physical zones where non-human species resided with descriptions such as Here be Dragons.'
+          text: 'The illusion of linear time.',
+          isCorrect: false,
+          rationale: 'Fake linear time is a separate mechanism; the prerequisite named here is geographical.'
         },
         {
-          text: 'False',
+          text: 'The geographical deception of the globe.',
+          isCorrect: true,
+          rationale: 'The report\'s Strategic Implications state there is no point contemplating soul families, multidimensional existences, or crystalline architecture until the geographical deception of the globe is dismantled in the mind.'
+        },
+        {
+          text: 'The belief in the Amnesia Vortex.',
           isCorrect: false,
-          rationale: 'Those cartographers did mark outer physical zones where non-human species resided with descriptions such as Here be Dragons.'
+          rationale: 'The vortex concerns memory, not the geographical deception this report makes prerequisite.'
+        },
+        {
+          text: 'The Black Void Plasma\'s black sky.',
+          isCorrect: false,
+          rationale: 'The plasma concerns the sky\'s appearance, not the geographical deception named as the prerequisite.'
         }
       ]
     },
     {
       number: 23,
-      question: 'True or False: Magnetic compass needles continue to align toward the central northern Axis Mundi regardless of proximity to the southern boundary.',
-      hint: 'Look at the compass note in the account of the southern boundary.',
+      question: 'Comprehending the existence of the Ice Wall is the absolute prerequisite for what?',
+      hint: 'What is comprehending the Ice Wall the prerequisite for?',
       options: [
         {
-          text: 'True',
-          isCorrect: true,
-          rationale: 'Magnetic compass needles continue to align toward the central northern Axis Mundi regardless of proximity to the southern boundary.'
+          text: 'Physically crossing the Antarctic perimeter.',
+          isCorrect: false,
+          rationale: 'The prerequisite is about comprehension — dismantling the deception in the mind — not a physical crossing.'
         },
         {
-          text: 'False',
+          text: 'Learning the mechanics of the projection dome.',
           isCorrect: false,
-          rationale: 'The needles do continue to align toward the central northern Axis Mundi near that southern boundary.'
+          rationale: 'The dome is a separate topic; the Ice Wall\'s comprehension gates the Awakening itself.'
+        },
+        {
+          text: 'Joining the terrestrial management of the matrix.',
+          isCorrect: false,
+          rationale: 'Comprehension serves awakening, not recruitment into the prison\'s management.'
+        },
+        {
+          text: 'The Great Spiritual Awakening.',
+          isCorrect: true,
+          rationale: 'The report states comprehending the Ice Wall\'s existence is the absolute prerequisite for the Great Spiritual Awakening.'
         }
       ]
     },
     {
       number: 24,
-      question: 'True or False: Quartz granite circulates as a liquid lubricant under the ice walls.',
-      hint: 'Look at the sub-glacial fluids and the materials of the organic circuitboard.',
+      question: 'What is the Simulation in this Ice Wall Cosmology?',
+      hint: 'Manifestation matrix inverted into low-density prison.',
       options: [
         {
-          text: 'True',
+          text: 'A harmless weather app that draws ice walls for fun with no prison matrix or manifestation history.',
           isCorrect: false,
-          rationale: 'Quartz granite sits in solid veins that carry telluric currents, while petrochemical oil is the shared mechanical lubricant.'
+          rationale: 'Simulation is the etheric supercomputer and physical matrix inverted into a low-density prison.'
         },
         {
-          text: 'False',
+          text: 'A freemason invention from last century with no original design for sol manifestation at all.',
+          isCorrect: false,
+          rationale: 'Originally designed for manifestation, now inverted into low-density prison — not a recent freemason toy.'
+        },
+        {
+          text: 'Only Antarctica\'s tourist brochure with no etheric supercomputer component or inverted purpose.',
+          isCorrect: false,
+          rationale: 'Simulation is the broader inverted matrix; Ice Wall is a perimeter inside that prison Cosmology.'
+        },
+        {
+          text: 'The etheric supercomputer and physical matrix originally designed for manifestation, now inverted into a low-density prison.',
           isCorrect: true,
-          rationale: 'Natural veins of quartz granite carry telluric currents in the subterranean organic circuitboard, while petrochemical oil is the shared mechanical lubricant under the ice.'
+          rationale: 'Simulation was manifestation architecture; inversion made it a low-density prison holding the ice-walled enclosure.'
         }
       ]
     },
     {
       number: 25,
-      question: 'True or False: The Antarctic Treaty of 1959 permits independent civilian navigation south of the 60th parallel.',
-      hint: 'Look at the rules for civilian travel south of the treaty line.',
+      question: 'Why is the Ice Wall both a physical and psychological perimeter?',
+      hint: 'Physical partition + globe-made mental cage — trapped enclosure.',
       options: [
         {
-          text: 'True',
-          isCorrect: false,
-          rationale: 'Independent civilian navigation south of the 60th parallel is strictly prohibited under the Antarctic Treaty of 1959.'
+          text: 'It is a solid partition of the flat plain and, through the globe lie, an unquestioned mental cage that keeps humanity trapped in the enclosure.',
+          isCorrect: true,
+          rationale: 'Physically it partitions realms; psychologically the globe myth makes that perimeter an unquestioned cage trapping mind and body.'
         },
         {
-          text: 'False',
-          isCorrect: true,
-          rationale: 'Independent civilian navigation, private aviation, and unauthorized scientific research south of the 60th parallel are strictly prohibited.'
+          text: 'It is a loading screen at the edge of the simulation, which NPCs can pass through freely but which holds true sols back by frequency alone.',
+          isCorrect: false,
+          rationale: 'Not what the report says. Physically it partitions realms; psychologically the globe myth makes that perimeter an unquestioned cage trapping mind and body.'
+        },
+        {
+          text: 'It is a physical barrier of ice guarded by soldiers, but people know about it openly and have chosen not to travel beyond it for their own safety.',
+          isCorrect: false,
+          rationale: 'Not what the report says. Physically it partitions realms; psychologically the globe myth makes that perimeter an unquestioned cage trapping mind and body.'
+        },
+        {
+          text: 'It is a symbol of the boundary between the realms, with no physical ice on the ground, used by the Freemasons to describe the limits of human knowledge.',
+          isCorrect: false,
+          rationale: 'Not what the report says. Physically it partitions realms; psychologically the globe myth makes that perimeter an unquestioned cage trapping mind and body.'
         }
       ]
     }

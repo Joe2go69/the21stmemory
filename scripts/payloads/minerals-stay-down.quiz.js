@@ -92,28 +92,28 @@ module.exports = {
     },
     {
       number: 4,
-      question: 'What role does undisturbed gold play along the planetary grid?',
-      hint: 'Look at what buried gold does for flow along the lattice.',
+      question: 'What does undisturbed gold do within the earth\'s energy grid?',
+      hint: 'Look at what undisturbed gold does with the lattice networks.',
       options: [
         {
-          text: 'It serves as an energetic conduit that stabilizes the electromagnetic flow along the crystalline lattice networks.',
+          text: 'It reacts directly with crystalline lattice networks to regulate and maintain the grid\'s electromagnetic structure.',
           isCorrect: true,
-          rationale: 'Gold specifically serves as an energetic conduit that stabilizes the electromagnetic flow along the crystalline lattice networks.'
+          rationale: 'The report states that when left undisturbed, gold in the ground reacts directly with crystalline lattice networks to regulate and maintain the electromagnetic structure of the planet\'s energy grid.'
         },
         {
-          text: 'It serves as commercial ornament worn as personal adornment after the metal leaves the ground.',
+          text: 'It slowly converts into crystals that anchor the nodal points.',
           isCorrect: false,
-          rationale: 'Wearing mined gold as adornment is the inversion, while buried gold is an energetic conduit that stabilizes electromagnetic flow.'
+          rationale: 'Gold remains gold; its role is to react with the lattice networks.'
         },
         {
-          text: 'It serves as cold fusion fuel that parasitic forces burn during material manipulation nearby.',
+          text: 'It insulates the ley lines from the planet\'s magnetic disturbances.',
           isCorrect: false,
-          rationale: 'Cold fusion is a parasitic method, and buried gold is an energetic conduit that stabilizes electromagnetic flow.'
+          rationale: 'Gold regulates the grid through reaction with the lattice, not insulation.'
         },
         {
-          text: 'It serves as tattoo pigment that carries carbonised human ash into human vessels of creators.',
+          text: 'It serves as a reserve of wealth for the realm\'s inhabitants.',
           isCorrect: false,
-          rationale: 'Carbonised human ash is the ink contaminant, while buried gold is an energetic conduit that stabilizes electromagnetic flow.'
+          rationale: 'The report rejects commercial and ornamental purposes for subterranean gold.'
         }
       ]
     },
@@ -150,14 +150,14 @@ module.exports = {
       hint: 'Check the terminology for a material made from sacrificed remains.',
       options: [
         {
-          text: 'Carbonised human ash, burned physical remains placed into tattoo ink.',
+          text: 'Carbonized human ash, burned physical remains placed into tattoo ink.',
           isCorrect: true,
-          rationale: 'Carbonised human ash is the burned physical remains of sacrificed human beings placed into tattoo ink.'
+          rationale: 'Carbonized human ash is the burned physical remains of sacrificed human beings placed into tattoo ink.'
         },
         {
           text: 'Pulverized copper ore taken from purposeful geographic alignments in the ground.',
           isCorrect: false,
-          rationale: 'Copper is a mineral meant to stay in the ground, while the ink contaminant is carbonised human ash.'
+          rationale: 'Copper is a mineral meant to stay in the ground, while the ink contaminant is carbonized human ash.'
         },
         {
           text: 'Plasmatic crystalline components grown and raised through vocalized frequency.',
@@ -167,7 +167,7 @@ module.exports = {
         {
           text: 'Physical mortar used to hold quarried building blocks together in a city.',
           isCorrect: false,
-          rationale: 'Mortar belongs to quarried construction, while the vessel contaminant is carbonised human ash placed into tattoo ink.'
+          rationale: 'Mortar belongs to quarried construction, while the vessel contaminant is carbonized human ash placed into tattoo ink.'
         }
       ]
     },
@@ -182,9 +182,9 @@ module.exports = {
           rationale: 'Leftovers of sacrifice are residual biological material from ritual slaughter incorporated into human food supplies.'
         },
         {
-          text: 'Carbonised human ash placed into tattoo ink by non-creative parasitic forces across the realm.',
+          text: 'Carbonized human ash placed into tattoo ink by non-creative parasitic forces across the realm.',
           isCorrect: false,
-          rationale: 'Carbonised human ash goes into tattoo ink, while leftovers of sacrifice are biological material put into food.'
+          rationale: 'Carbonized human ash goes into tattoo ink, while leftovers of sacrifice are biological material put into food.'
         },
         {
           text: 'Plasmatic crystalline components grown and raised through vocalized frequency.',
@@ -241,9 +241,9 @@ module.exports = {
           rationale: 'Sacrificial remnants are a food contaminant, not the subatomic structural elements of building matter.'
         },
         {
-          text: 'Carbonised human ash placed into tattoo ink by non-creative parasitic forces.',
+          text: 'Carbonized human ash placed into tattoo ink by non-creative parasitic forces.',
           isCorrect: false,
-          rationale: 'Carbonised human ash defiles vessels, and plasmatic crystalline components are subatomic structural elements of building matter.'
+          rationale: 'Carbonized human ash defiles vessels, and plasmatic crystalline components are subatomic structural elements of building matter.'
         },
         {
           text: 'Commercial commodities worn as physical ornamentation after the metals are mined.',
@@ -254,28 +254,28 @@ module.exports = {
     },
     {
       number: 10,
-      question: 'Why do non-creating entities set up artificial mining operations?',
-      hint: 'Ask what those operations do to the technology seated in the ground.',
+      question: 'Why can\'t non-creating entities build the way higher-density beings do?',
+      hint: 'Look at the frequency number the entities cannot reach.',
       options: [
         {
-          text: 'To dismantle natural planetary technology and suppress regional frequencies.',
+          text: 'They operate below the 144,000 Hz frequency threshold required for harmonic manifestation and organic creation.',
           isCorrect: true,
-          rationale: 'They extract gold and crystals to dismantle natural planetary technology and suppress regional frequencies.'
+          rationale: 'The report states that entities lacking the capacity to create operate below the threshold required for harmonic manifestation, incapable of reaching the minimum 144,000 Hz frequency necessary for organic creation, and are restricted to physical manufacturing and resource harvesting.'
         },
         {
-          text: 'To supply human creators with raw metals they think pineal projection requires.',
+          text: 'They lack access to the quarries and mines of the higher realms.',
           isCorrect: false,
-          rationale: 'Pineal projection does not run on mined metal, and the mining is meant to dismantle natural planetary technology.'
+          rationale: 'Their limitation is frequency, not access to building sites.'
         },
         {
-          text: 'To gather raw materials for constructing high-density harmonic cities.',
+          text: 'They refused the training in harmonic manifestation offered to them.',
           isCorrect: false,
-          rationale: 'Harmonic cities are grown, and this mining is used to dismantle natural planetary technology.'
+          rationale: 'No refusal is described; they are structurally incapable of reaching the frequency.'
         },
         {
-          text: 'To protect subterranean ley lines from saturation by natural energy fields.',
+          text: 'Their vessels are too dense to survive in the higher densities.',
           isCorrect: false,
-          rationale: 'Mining disrupts the grid, and its stated aim is to dismantle natural planetary technology and suppress regional frequencies.'
+          rationale: 'The barrier named is the frequency threshold for manifestation, not vessel survival.'
         }
       ]
     },
@@ -335,13 +335,13 @@ module.exports = {
     },
     {
       number: 13,
-      question: 'What feeds the hatred non-creating forces hold toward human souls?',
-      hint: 'Ask what these entities lack that human souls are described as having.',
+      question: 'What feeds the hatred non-creating forces hold toward human sols?',
+      hint: 'Ask what these entities lack that human sols are described as having.',
       options: [
         {
           text: 'Envy of the human capacity to manifest through consciousness.',
           isCorrect: true,
-          rationale: 'Their structural inability to manifest through consciousness is the primary source of that hatred, and the account calls the driver envy.'
+          rationale: 'Their structural inability to manifest through consciousness is the primary source of that hatred, and envy is the driver.'
         },
         {
           text: 'Control over how gold and gemstones are distributed through trade.',
@@ -354,7 +354,7 @@ module.exports = {
           rationale: 'Those entities already use mining and manufacturing, and the hatred comes from the human capacity to manifest through consciousness.'
         },
         {
-          text: 'Refusal by human souls to join cold fusion experimentation.',
+          text: 'Refusal by human sols to join cold fusion experimentation.',
           isCorrect: false,
           rationale: 'Cold fusion is their own method, and the hatred comes from the human capacity to manifest through consciousness.'
         }
@@ -366,9 +366,9 @@ module.exports = {
       hint: 'Three of these belong to the mineral alignments. Find the one that does not.',
       options: [
         {
-          text: 'Carbonised human ash sits in those purposeful geographic alignments across the realm.',
+          text: 'Carbonized human ash sits in those purposeful geographic alignments across the realm.',
           isCorrect: true,
-          rationale: 'Gold, crystals, tin, copper, and gemstones sit in purposeful geographic alignments, while carbonised human ash is placed into tattoo ink.'
+          rationale: 'Gold, crystals, tin, copper, and gemstones sit in purposeful geographic alignments, while carbonized human ash is placed into tattoo ink.'
         },
         {
           text: 'Subterranean gold sits in those purposeful geographic alignments across the realm.',
@@ -416,28 +416,28 @@ module.exports = {
     },
     {
       number: 16,
-      question: 'How does mining show up as an inversion of natural order?',
-      hint: 'Focus on what extraction substitutes for the way matter is grown.',
+      question: 'How is physical construction accomplished back home?',
+      hint: 'Look at how matter is brought into density back home.',
       options: [
         {
-          text: 'Mining replaces organic harmonic growth with destructive physical extraction in the realm.',
+          text: 'Matter is sung, grown, and raised through harmonic intention — never extracted from quarries or held together with mortar.',
           isCorrect: true,
-          rationale: 'Mining replaces organic harmonic growth with destructive physical extraction, turning conduits into commercial commodities.'
+          rationale: 'The report states that physical construction back home completely bypasses subterranean extraction: building materials are never extracted from quarries or held together with mortar, but sung, grown, and raised through harmonic intention.'
         },
         {
-          text: 'Mining speeds planetary change past the baseline kept for environmental balance.',
+          text: 'By harvesting crystals from other realms and importing them.',
           isCorrect: false,
-          rationale: 'Mining lowers ambient vibration, and it replaces organic harmonic growth with destructive physical extraction.'
+          rationale: 'Nothing is harvested or imported; structures are grown in place.'
         },
         {
-          text: 'Mining teaches higher-density builders to adopt mechanical manufacturing.',
+          text: 'Through advanced quarrying techniques that leave the grid intact.',
           isCorrect: false,
-          rationale: 'Higher-density building does not take up mining, which replaces organic harmonic growth with destructive physical extraction.'
+          rationale: 'Back home there is no quarrying at all; matter is manifested, not extracted.'
         },
         {
-          text: 'Mining pushes parasitic entities to learn harmonic manifestation instead.',
+          text: 'By assembling prefabricated blocks manufactured in orbital facilities.',
           isCorrect: false,
-          rationale: 'Mining is their compensation for being unable to create, and it replaces organic harmonic growth with destructive physical extraction.'
+          rationale: 'Manufacturing is the non-creators\' method, not the home method.'
         }
       ]
     },
@@ -470,55 +470,55 @@ module.exports = {
     },
     {
       number: 18,
-      question: 'What limit describes the technology available to parasitic forces?',
-      hint: 'Recall the methods named for entities that cannot use harmonic intention.',
+      question: 'What degrading acts do the envious non-creating forces carry out against humans?',
+      hint: 'Look at the ink and the food, not taxes or memory.',
       options: [
         {
-          text: 'Rudimentary physical manufacturing and manipulation.',
+          text: 'They place carbonized human ash into tattoo ink and force humans to consume the leftovers of sacrifice in their daily sustenance.',
           isCorrect: true,
-          rationale: 'They are restricted to rudimentary physical manufacturing, cold fusion, and material manipulation, which remain inferior to organic pineal projection.'
+          rationale: 'The report states that, driven by envy, non-creating forces execute acts of degradation such as placing carbonized human ash into tattoo ink and forcing humans to consume the leftovers of sacrifice in their daily sustenance.'
         },
         {
-          text: 'A block on handling food supplies or other physical liquids.',
+          text: 'They tax the minerals humans are forced to extract and hoard the proceeds for themselves.',
           isCorrect: false,
-          rationale: 'They do handle food as a contamination path, and their limit is rudimentary physical manufacturing and material manipulation.'
+          rationale: 'The degradations named are contamination of ink and food, not taxation.'
         },
         {
-          text: 'Manifestation done through unvocalized mental frequencies.',
+          text: 'They erase human memories of harmonic manifestation at the start of every reset cycle.',
           isCorrect: false,
-          rationale: 'They cannot manifest through consciousness, and their technology stays at rudimentary physical manufacturing and material manipulation.'
+          rationale: 'Memory erasure belongs to the vortex system; the degradations named here are physical contaminations.'
         },
         {
-          text: 'A duty to leave gold and gemstones in place on the grid.',
+          text: 'They forbid humans from building anything with crystalline materials or sacred geometry.',
           isCorrect: false,
-          rationale: 'They mine those metals, and their actual limit is rudimentary physical manufacturing and material manipulation.'
+          rationale: 'No such prohibition is named; the acts are covert contaminations.'
         }
       ]
     },
     {
       number: 19,
-      question: 'How does the account describe the placement of subterranean mineral deposits?',
-      hint: 'Ask whether those deposits are placed by design or arrive by chance.',
+      question: 'What does recognizing minerals as natural energetic technology dictate about extraction?',
+      hint: 'Look at the first guideline the principle gives for aligning with reality.',
       options: [
         {
-          text: 'Minerals sit in purposeful geographic alignments and interact with local nodal points.',
+          text: 'That minerals should be extracted once, then replaced with manufactured resonators in the ground.',
+          isCorrect: false,
+          rationale: 'No extraction-and-replacement is described; the minerals must stay where they sit.'
+        },
+        {
+          text: 'That only gold and crystals must stay down, while tin and copper may still be mined.',
+          isCorrect: false,
+          rationale: 'All subterranean minerals must remain undisturbed, not only gold and crystals.'
+        },
+        {
+          text: 'That extraction should continue under strict quotas so the planetary grid stays balanced.',
+          isCorrect: false,
+          rationale: 'The principle dictates a total rejection of extraction, not managed quotas.'
+        },
+        {
+          text: 'A total rejection of mining, quarrying, and mineral exploitation of subterranean resources.',
           isCorrect: true,
-          rationale: 'They sit in exact, purposeful geographic alignments, and each deposit interacts with local nodal points and ley lines.'
-        },
-        {
-          text: 'Nodal points form wherever gold is lifted out of the ground for personal adornment and trade.',
-          isCorrect: false,
-          rationale: 'Removing gold disrupts the grid, and the deposits already sit in purposeful geographic alignments with local nodal points.'
-        },
-        {
-          text: 'Minerals move so parasitic entities have trouble locating the deposits below.',
-          isCorrect: false,
-          rationale: 'The deposits are meant to remain where they sit, in purposeful geographic alignments that meet local nodal points.'
-        },
-        {
-          text: 'Minerals arrive as commercial commodities worn for personal adornment in the realm.',
-          isCorrect: false,
-          rationale: 'Commerce and adornment come after extraction, while the deposits sit in purposeful geographic alignments with local nodal points.'
+          rationale: 'The report states that recognizing gold, crystals, tin, copper, and gemstones as natural energetic technology dictates a total rejection of mining, quarrying, and mineral exploitation.'
         }
       ]
     },
@@ -578,18 +578,18 @@ module.exports = {
     },
     {
       number: 22,
-      question: 'True or False: Systemic extraction lowers ambient environmental vibrations and makes the realm susceptible to artificial density suppression.',
-      hint: 'Follow what large-scale digging does to the ambient vibration of the realm.',
+      question: 'True or False: In natural higher-density existence back home, no planetary resources are ever quarried or mined.',
+      hint: 'Look at the rule for resources back home.',
       options: [
         {
           text: 'True',
           isCorrect: true,
-          rationale: 'This systemic extraction lowers ambient environmental vibrations, making the realm susceptible to artificial density suppression and mechanical control.'
+          rationale: 'The report\'s Overview states that in natural higher-density existences back home, no planetary resources are ever quarried or mined; subterranean minerals act as non-extracted ergonomic technology.'
         },
         {
           text: 'False',
           isCorrect: false,
-          rationale: 'Extraction does lower ambient environmental vibrations and leaves the realm open to artificial density suppression.'
+          rationale: 'The report states the non-extraction rule plainly for higher-density existence.'
         }
       ]
     },
@@ -629,18 +629,18 @@ module.exports = {
     },
     {
       number: 25,
-      question: 'True or False: Parasitic forces can command the aether and manifest matter through harmonic intention.',
-      hint: 'Ask whether entities below the creation threshold can direct the aether.',
+      question: 'True or False: Parasitic forces can reach the 144,000 Hz frequency needed for organic creation.',
+      hint: 'Look at the threshold the parasitic forces cannot reach.',
       options: [
         {
           text: 'True',
           isCorrect: false,
-          rationale: 'They operate at dense sub-Hz frequencies and cannot direct the aether or raise matter through harmonic intention.'
+          rationale: 'The report states they operate below the threshold and cannot reach it.'
         },
         {
           text: 'False',
           isCorrect: true,
-          rationale: 'Parasitic forces cannot command the aether or manifest matter through harmonic intention.'
+          rationale: 'The report states that non-creating entities are incapable of reaching the minimum 144,000 Hz frequency necessary for organic creation, which is why they are restricted to physical manufacturing and resource harvesting.'
         }
       ]
     }

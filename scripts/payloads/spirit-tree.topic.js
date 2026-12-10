@@ -2,79 +2,69 @@ module.exports = {
   source: 'revelations',
   id: 'spirit-tree',
   title: 'Spirit Tree',
-  description: 'The Spirit Tree at the geographic center of the physical plane is the supermassive botanical antenna that channels aetheric energy through its root network into the subterranean mineral circuit.',
+  description: 'The Spirit Tree—interchangeably designated as Mt Meru, Black Rock, Hyperborea, and the geographic North Pole—is the foundational organic crystalline architecture at the central axis of Gateway-10.',
   images: {
     topic: { source: 'Spirit Tree.webp', target: 'spirit-tree.webp' },
     pdfPreview: { source: 'The_Aetheric_Circuit.webp', target: 'the-aetheric-circuit.webp' },
     infographic: { source: 'The_Central_Aetheric_Bio-Circuit.webp', target: 'the-central-aetheric-bio-circuit.webp' }
   },
   slide_deck_pdf_url: 'https://drive.google.com/file/d/1mlNbY8zDkqV2PkBRcEyPrreBYm0JHu5l/view?usp=sharing',
-  rumble_videos: [
+    rumble_videos: [
     {
-      title: 'Severed Roots of the World',
-      embed_url: 'https://rumble.com/embed/v7exxnw/?pub=4p0ieu',
-      description: 'Severed Roots of the World — The Spirit Tree\'s planetary root network once bound atmospheric aether into the subterranean geology of the realm.'
+      title: 'The Crystalline Core',
+      embed_url: 'https://rumble.com/embed/v7fpri8/?pub=4p0ieu',
+      description: 'The Crystalline Core — Crystalline leaves, trunk, and roots anchored ultra-high frequency energy across the lattice before the trunk was severed.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fwe2/6e/s8/6/2/T/q/b/2TqbB.qR4e.jpg'
     },
     {
-      title: 'Mount Meru\'s Severed Spirit Tree',
-      embed_url: 'https://rumble.com/embed/v7exxxy/?pub=4p0ieu',
-      description: 'Mount Meru\'s Severed Spirit Tree — The shattered central trunk remains as the mountain remnant at the plane\'s geographic center.'
-    },
-    {
-      title: 'How Mining Dismantled Earth\'s Planetary Motherboard',
-      embed_url: 'https://rumble.com/embed/v7exy7w/?pub=4p0ieu',
-      description: 'How Mining Dismantled Earth\'s Planetary Motherboard — Extracting subterranean metals severs the mineral clusters that completed the Spirit Tree\'s bio-circuit.'
+      title: 'The North Pole Emerald Palace',
+      embed_url: 'https://rumble.com/embed/v7fps7u/?pub=4p0ieu',
+      description: 'The North Pole Emerald Palace — The indestructible green-crystal palace on Black Rock remains a manifestation center parasites cannot enter.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fwe2/1e/s8/6/q/8/q/b/q8qbB.qR4e.jpg'
     }
   ],
   report: `# Spirit Tree
 
 ## Overview
-The Spirit Tree—alternatively designated as the Axis Mundi, Mt Meru, Hyperphoria, Northern Rock, Black Rock, and Eden—is the supermassive central botanical and energetic node situated at the exact geographic center of the physical plane. Existing as the primary anchor point of planetary architecture, this singular structure functioned as the central nexus connecting higher-density aetheric energy with the dense physical plane. While every individual realm within the physical plane possesses its own giant spirit tree at its respective center, the Spirit Tree located at the central node of Realm-3 was exceptionally colossal, dwarfing the central trees of all other realms. Its vast physical form and extraordinarily deep root network spanned across the entire realm, serving as the master antenna and physical conduit for biological and energetic conductivity.
+The Spirit Tree—interchangeably designated as Mt Meru, Black Rock, Hyperborea, and the geographic North Pole—is the foundational organic crystalline architecture situated at the exact central axis of the realm and the primary toroid field of Gateway-10. In its original uncompromised state, this colossal entity possessed crystalline leaves, a crystalline trunk, and expansive crystalline roots that anchored ultra-high frequency positive energy and distributed it across the universal crystalline lattice network.
 
-Although the original central structure of the Spirit Tree was subsequently shattered and reduced to a vast mountain remnant, its structural presence remains concealed in plain sight within modern visual imagery and institutional symbols. The true spatial architecture of the plane anchored by this central node is defined by Claudio Nocelli's diagrams, which demonstrate that the physical plane is an expansive flat plane measuring millions of miles in every direction under the Great Dome, rather than a spherical globe. Through its leaves, branches, massive trunk, and planetary root network, the Spirit Tree established an integrated circuitry that bound the atmospheric aether directly into the subterranean geology of the realm.
+Although hostiles targeted and severed the physical trunk—leaving what is currently recognized as a petrified tree stump—the location remains the most powerful energetic vortex on the physical plane. It houses the indestructible Emerald Palace and operates as the core projection hub for benevolent technologies across the realm.
 
 ## Key Terminology
-- **Spirit Tree** — The supermassive central biological antenna and master node located at the geographic center of the physical plane, responsible for channeling aetheric currents into the subterranean planetary circuit.
-- **Axis Mundi** — The central structural and energetic pillar of the physical plane, represented physically by the central Spirit Tree at Mt Meru.
-- **Aetheric Energy** — The high-density spiritual current and subtle life-force frequency that flows down from atmospheric fields through the leaves and branches of the Spirit Tree into the subterranean environment.
-- **Ley-Lined Mineral Clusters** — Subterranean networks of precious metals, gemstones, and natural micro-components aligned along telluric flow lines that receive down-channeled aetheric frequencies.
-- **Crystalline Composite Material** — Multi-mineral geological formations and deep cave systems that touch the root tips of the Spirit Tree, forming a unified conductive circuitboard.
-- **Claudio Nocelli's Diagrams** — The true schematics of the physical plane that illustrate a vast flat plain extending millions of miles from the central Axis Mundi under the Great Dome.
+- **Spirit Tree** — The primary central organic crystalline mechanism positioned at the hub of Gateway-10, responsible for generating and anchoring high-frequency positive energy across the entire realm network before its physical trunk was severed.
+- **Mt Meru** — The primary planetary designation for the central mountain and energetic valve located at the North Pole, serving as the central axis of the physical world.
+- **Black Rock** — The physical foundation and petrified core remnant of the original Spirit Tree situated at the geographic North Pole.
+- **Hyperborea** — The high-vibrational central landmass surrounding the central tree structure at the heart of the known world.
+- **Emerald Palace** — An indestructible Emerald Temple formed of green crystal located on Black Rock at the North Pole, functioning as a high-frequency manifestation center and healing sanctuary.
+- **Frequency-Dampening Ice** — Artificial, deep, ultra-low frequency cold ice layers projected over sacred central locations to suppress energetic emanations and block physical human access.
+- **Density Suppression Technology** — Projected technological fields and low-frequency overlays deployed to lower ambient vibrations, obscure unmoveable ancient architecture, and allow low-vibrational entities to operate on the physical plane.
 
 ## Core Revelations
-The fundamental revelation regarding the Spirit Tree is its operational identity as a giant organic antenna designed to harvest higher-density aether from the sky and inject it directly into the physical Earth. While standard realms across the physical plane each feature a central giant spirit tree, the central Axis Mundi of Realm-3 was uniquely colossal in scale, engineered as the primary node for the entire physical plane of existence. This massive stature allowed its branches to extend high into the atmospheric vault while its root system plunged deep into the crust, literally extending beneath most of the planet's landmass.
+Every geographical detail presented by mainstream media outlets as existing in Antarctica—with the sole exception of the sky-ice research facilities—is actually situated at the North Pole, precisely where the Spirit Tree originally stood. Media narratives intentionally inverted global geography to misdirect human attention away from the central axis of the world and hide the unmoveable crystalline structures remaining at the pole.
 
-A further core revelation is that the subterranean realm beneath the Spirit Tree is not inert rock, but a living organic motherboard grown millions of years ago. The root system of the Spirit Tree was intentionally interwoven with pre-placed hydrothermal deposits, disseminated deposits, magmatic reefs, and alluvial traps containing precious metals like gold, platinum, and copper. When these mineral clusters remain undisturbed in situ, the subterranean roots of the Spirit Tree wrap directly around these natural micro-components, creating a seamless bio-circuit that links atmospheric energy to subterranean crystalline cave systems.
+Parasitic forces are entirely incapable of approaching or entering the Spirit Tree site and the Emerald Palace. The intrinsic core harmonic of these crystalline edifices vibrates many octaves above the physical range and destruction capabilities of parasitic weaponry, rendering the structures completely immune to external attack.
 
-Furthermore, the destruction of the Spirit Tree's upper trunk left a massive stump that modern populations recognize geographically as a prominent central rock mountain. This central remnant, designated as Mt Meru or Northern Rock, continues to occupy the central focal point of the plane's true layout as depicted in Claudio Nocelli's diagrams. The global distribution of metals and minerals surrounding this central node proves that the planet was designed by intentional intelligence to operate as a self-sustaining energetic circuit rather than an accidental collection of geological debris.
+The recent visibility of the Emerald Palace and surrounding structures is not the result of natural ice melting or official archaeological excavations. Instead, the Galactic Ancestral Alliance (G.A.A) and White Hats deliberately deactivated specific frequency overlays after securing control of the system. These overlays were powered down to allow humanity to glimpse living reality, while intentionally leaving an element of doubt through mixed AI manipulations and special effects media to prevent widespread shock.
+
+The vast fields of gold statues located around these central sites do not represent historical excavations. Parasites extracted immense quantities of elemental gold to construct fields of idols, utilizing satanic idolatry and heavy ultra-low frequencies (ULF) in an attempt to damp and blanket the overwhelming ultra-high frequency (UHF) emanations radiating from the central node.
 
 ## Detailed Mechanics and Key Elements
-### Atmospheric Aether Channelling and Antenna Mechanics
-The physical mechanics of the Spirit Tree operated through a continuous down-drafting energy cycle. The leaves and branches of the tree functioned as a super-conductive antenna array capable of tuning into the refined, high-density aetheric currents of the upper atmosphere. As aetheric energy made contact with the foliage and branch network, the biological fabric of the tree transduced these high-frequency vibrations into stabilized telluric waves.
+Situated directly upon Black Rock, the Emerald Palace—immortalized in popular culture as the Emerald City in The Wizard of Oz—is a central crystalline healing sanctuary and manifestation center constructed over the primary energetic fountain of the world. Because parasites could neither destroy the palace nor endure its high vibrations, they deployed artificial density suppression technology. They projected heavy ULF blankets to drop the structure's physical perception down to a 3rd-density observational simulation, causing the palace to fade from standard human view while remaining fully intact at its native UHF vibration.
 
-These transduced currents were drawn downward through the main trunk and directed into the massive subterranean root network. The downward flow of energy proceeded through the soil layers, establishing a direct physical and energetic connection between the sky and the deepest subterranean geological strata.
+To further isolate the site, parasites blanketed the entire North Pole in deep, artificial, cold ice. This ice does not stem from natural climatic conditions, but operates as a physical frequency-dampener designed to deter human travel and prevent the discovery of high-technology artifacts strewn across Hyperborea.
 
-### Subterranean Root Circuitry and Mineral Interlock
-The subterranean footprint of the Spirit Tree extended across vast continental distances, establishing an intricate interlock with the Earth's natural mineral distribution. The roots grew directly around and through concentrated mineral seams, including:
+Because elemental gold naturally interacts with the crystalline lattice network to regulate electromagnetic structures, its extraction and conversion into gold idols served to corrupt planetary technology. Parasites used liquid-extraction processes similar to Red Mercury to pull gold from the earth and erect fields of strange idols around the Emerald Palace. These idols act as localized frequency-dampening fields, continually projecting low frequencies to smother the site's natural energetic output.
 
-- Ley-Lined Mineral Clusters: Concentrated veins of gold, silver, copper, and precious gemstones that act as natural resistors, capacitors, and conductive pathways.
-- Magmatic Reefs and Layered Intrusions: Ultra-wide horizontal sheets of Platinum Group Metals—such as platinum, palladium, rhodium, and iridium—that serve as massive planar conductive sheets within the organic motherboard.
-- Disseminated Micro-Component Deposits: Microscopic metal particles evenly scattered throughout massive rock bodies, functioning as distributed processing nodes within the subterranean substrate.
-- Crystalline Cave Systems: Vast underground caverns composed of multi-mineral crystalline composite material that receive direct electrical and aetheric contact from the tips of the Spirit Tree's root tendrils.
-
-When the aetheric energy flowing down the tree reached these subterranean geological formations, the energizing force of the ley lines completed a closed loop. The energy moved continuously from the leaves, down the trunk, through the root tendrils, into the ley-lined mineral clusters, and through the conductive crystalline cave systems, powering the entire plane's energetic ecosystem.
-
-### Geographic Center and Spatial Layout
-The Spirit Tree was situated at the precise geographic center of the physical plane, defining the origin point from which the flat plain extends outwards for millions of miles in all directions. This true spatial orientation is documented in Claudio Nocelli's diagrams, which accurately depict the flat plain bounded by the Great Dome rather than a curved planetary sphere. Because this central tree was the main node for the entire physical plane, its operational health directly regulated the energetic baseline and spiritual density of all surrounding lands.
+Additionally, the central valve at Mt Meru / Black Rock houses benevolent high-density technology. Operating from this central hub, benevolent forces utilize the location's supreme geographic placement to project high-dimensional holographic broadcasts across the entire realm enclosed within the ice wall.
 
 ## Broader Context and Interconnections
-The Spirit Tree served as the primary physical anchor for the overarching organic motherboard of Realm-3. Within this macro-system, the tree operated in direct harmony with the natural ley line networks, which acted as instant communication highways across the flat plain. The down-channeling of aether through the Spirit Tree energized these telluric highways, allowing instantaneous nodal data transfer between distant points on the plane.
-
-In addition, the Spirit Tree's central position at Mt Meru linked the physical terrain directly to the higher-density realms housed within the Cube architecture. Higher-density energies generated in adjacent Great Domes—such as the Dome of Titans, Sheol, Silence, 5 Peaks, Hiva, and Terra Incognita—interacted with the physical plane through the energetic portal anchored by the central Axis Mundi. The subterranean roots also interacted directly with planetary water systems; as aether passed into deep crystalline caves, it energized the rivers, streams, and waterfalls, which function as streams of pure data in higher densities.
+The Spirit Tree occupies the absolute center of the known lands (formerly Realm-2) and the central toroid field of Gateway-10. Because of its position at the central vortex of the entire gateway, any alteration to the Spirit Tree directly impacts all 178 connected realms.
 
 ## Strategic Implications
-The structural integrity and operational status of the Spirit Tree carry profound implications for planetary energetic health and human spiritual capability. The systematic extraction of subterranean metals—such as the removal of over 700 million metric tons of copper—directly degrades the subterranean circuit connected to the Spirit Tree's root network. Mining operations dismantle the natural micro-component clusters of the organic motherboard, effectively severing the physical connections that once allowed aetheric currents to circulate freely through the crust.
+Neutralization of Parasitic Suppression: Because the fundamental harmonic of the Spirit Tree's foundation and the Emerald Palace vibrates far above the reach of parasitic weapons, artificial ULF dampening fields are inherently temporary and fail to alter the permanent crystalline architecture.
 
-Furthermore, the disruption of the central Axis Mundi and the mining of its supporting mineral deposits directly contribute to the reduction of human spiritual perception. Without a fully functioning central Spirit Tree channeling high-density aether into an intact subterranean mineral network, the baseline frequency of the realm dropped into an inverted 3rd-density state. Restoring full understanding of the Spirit Tree as the plane's master node exposes the true flat layout of the realm depicted in Claudio Nocelli's diagrams and clarifies that the natural world was engineered to foster blissful peace, harmonic balance, and effortless spiritual progression.
+Systemic Overlay Deconstruction: As the Galactic Ancestral Alliance (G.A.A) systematically disables simulation overlays, the physical reality of Black Rock and Hyperborea will become fully visible, dismantling the technological fabrications that enforced 3rd-density perception.
+
+Restoration of Gateway Grid Energy: Unlocking the central valve at Mt Meru will re-energize the subterranean crystalline root system, restoring full ultra-high frequency flow across the global lattice membrane network and re-establishing natural realm homeostasis.
 `
 };

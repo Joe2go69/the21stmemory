@@ -178,33 +178,23 @@
   },
   {
    "number": 6,
-   "question": "Why do the controllers mandate the lie of the globe Earth?",
+   "question": "True or False: Gateway-10 comprises 178 interconnected, horizontal worlds.",
    "options": [
     {
      "label": "A",
-     "text": "To conceal the location of the Emerald Palace.",
-     "isCorrect": false,
-     "rationale": "The palace's concealment uses ice as a dampening agent; the globe lie's stated purpose is hiding the Ice Wall itself."
+     "text": "True",
+     "isCorrect": true,
+     "rationale": "The report defines Gateway-10 as the central physical plain comprising 178 interconnected, horizontal worlds."
     },
     {
      "label": "B",
-     "text": "To hide the existence of the Freemasons.",
+     "text": "False",
      "isCorrect": false,
-     "rationale": "The Freemasons guard the secret; the lie itself targets the realm's perimeter."
-    },
-    {
-     "label": "C",
-     "text": "To prevent humanity from discovering the projection dome.",
-     "isCorrect": false,
-     "rationale": "The dome is part of the sky illusion; the report ties the globe lie to the Ice Wall."
-    },
-    {
-     "label": "D",
-     "text": "Specifically to hide the Ice Wall, neutralizing the curiosity that would drive exploration beyond it.",
-     "isCorrect": true,
-     "rationale": "The report states the controllers mandate the globe lie to hide the Ice Wall, since a population that knew it was surrounded by a wall would be driven to explore beyond it; the globe model neutralizes that curiosity."
+     "rationale": "The report states Gateway-10 comprises 178 interconnected, horizontal worlds."
     }
-   ]
+   ],
+   "hint": "Check the Gateway-10 definition in Key Terminology.",
+   "correctAnswer": "A"
   },
   {
    "number": 7,
@@ -244,7 +234,7 @@
    "options": [
     {
      "label": "A",
-     "text": "It strengthens Twin Flame navigation so souls automatically walk through ice into Realm-1 each night.",
+     "text": "It strengthens Twin Flame navigation so sols automatically walk through ice into Realm-1 each night.",
      "isCorrect": false,
      "rationale": "The model kills curiosity about beyond-wall exploration rather than enabling night walks into Realm-1."
     },
@@ -272,7 +262,7 @@
   },
   {
    "number": 9,
-   "question": "True or False: According to the report, “Realm-3” refers to A physical, horizontal boundary constructed by parasitic controllers to partition the known lands from the rest of the flat, adjacent cosmic plains.",
+   "question": "True or False: According to the report, “Realm-3” refers to a physical, horizontal boundary constructed by parasitic controllers to partition the known lands from the rest of the flat, adjacent cosmic plains.",
    "options": [
     {
      "label": "A",
@@ -318,7 +308,9 @@
      "isCorrect": false,
      "rationale": "Realm-2 is the original plain at Gateway-10's center, not the Mars landmass."
     }
-   ]
+   ],
+   "correctAnswer": "A",
+   "hint": "What landmass is joined to Realm-1's outer ice wall?"
   },
   {
    "number": 11,
@@ -368,7 +360,9 @@
      "isCorrect": false,
      "rationale": "The concealment is linked to the Military Industrial Complex's highest levels; the blind spot named is the other worlds."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "What do high-ranking agents typically not know, despite knowing the world is flat?"
   },
   {
    "number": 13,
@@ -398,7 +392,9 @@
      "isCorrect": false,
      "rationale": "Their knowledge long predates the current takeover phase."
     }
-   ]
+   ],
+   "correctAnswer": "C",
+   "hint": "How long have 33rd-degree Freemasons known the true flat shape?"
   },
   {
    "number": 14,
@@ -434,66 +430,66 @@
   },
   {
    "number": 15,
-   "question": "What have 33rd-degree Freemasons known about the world's shape?",
+   "question": "What is Realm-2 in this account?",
    "options": [
     {
      "label": "A",
-     "text": "Every detail of all 178 Gateway-10 worlds, taught openly in every Military Industrial classroom.",
+     "text": "The currently inhabited segment of the flat Earth, artificially partitioned from the original plain.",
      "isCorrect": false,
-     "rationale": "Even high-ranking agents often know only flat enclosure, remaining blind to the other 177 worlds."
+     "rationale": "That describes Realm-3, the Known Lands, not Realm-2."
     },
     {
      "label": "B",
-     "text": "Nothing at all — they fully believe the globe and have never heard of flat enclosure for any length of time.",
+     "text": "An adjacent flat realm whose outer ice wall is physically joined to the landmass called Mars.",
      "isCorrect": false,
-     "rationale": "They have known the true flat shape for over a century while fiercely guarding the secret."
+     "rationale": "That describes Realm-1, the adjacent flat realm joined to Mars."
     },
     {
      "label": "C",
-     "text": "The true flat shape of the world for over a century — a compartmentalized secret fiercely guarded within the control structure.",
+     "text": "The original, wider physical plain at the center of Gateway-10 before the Antarctic partition was inserted.",
      "isCorrect": true,
-     "rationale": "33rd-degree freemasons have known flat Earth for over a century and guard that compartmentalized secret."
+     "rationale": "Realm-2 is the original, wider physical plain at the center of Gateway-10 before the insertion of the Antarctic partition."
     },
     {
      "label": "D",
-     "text": "Only that Antarctica is a Bluebeam movie set with no physical ice and no Realm-3 quarantine role.",
+     "text": "The etheric supercomputer and physical matrix originally designed for manifestation purposes.",
      "isCorrect": false,
-     "rationale": "They know flat enclosed world; Antarctica is real engineered partition, not a movie-set-only claim."
+     "rationale": "That describes the Simulation, not Realm-2."
     }
    ],
-   "hint": "Flat shape known 100+ years — fiercely guarded secret.",
+   "hint": "Check the Realm-2 definition in Key Terminology.",
    "correctAnswer": "C"
   },
   {
    "number": 16,
-   "question": "How deep does freemason knowledge go regarding Gateway-10 beyond the ice walls?",
+   "question": "How does the report define Cosmology?",
    "options": [
     {
      "label": "A",
-     "text": "They know the full layout of all 178 worlds and keep detailed maps in the Vatican archives, though they are forbidden to travel beyond the ice walls themselves.",
+     "text": "The study of distant spherical planets and their orbits through an empty vacuum of space.",
      "isCorrect": false,
-     "rationale": "Not what the report says. Compartmentalization: flat enclosure yes; full 177 adjacent worlds beyond ice walls usually no."
+     "rationale": "The report defines Cosmology by flat architecture, not spherical planets in a vacuum."
     },
     {
      "label": "B",
-     "text": "Even high-ranking terrestrial agents often know that the world is flat and enclosed but are blind to the other 177 worlds of Gateway-10 beyond the ice walls.",
+     "text": "The true mechanical and geographical layout of the physical plain, defined by flat architecture rather than spherical planets.",
      "isCorrect": true,
-     "rationale": "Compartmentalization: flat enclosure yes; full 177 adjacent worlds beyond ice walls usually no."
+     "rationale": "Cosmology is the true mechanical and geographical layout of the physical plain, defined by flat architecture rather than spherical planets."
     },
     {
      "label": "C",
-     "text": "They believe the globe model themselves, since the Custodians hid the flat shape from every degree of the brotherhood to prevent any leaks to the public.",
+     "text": "The science of measuring the curvature of the globe from the Antarctic coastline outward.",
      "isCorrect": false,
-     "rationale": "Not what the report says. Compartmentalization: flat enclosure yes; full 177 adjacent worlds beyond ice walls usually no."
+     "rationale": "The report rejects the globe model; Cosmology is not globe curvature measurement."
     },
     {
      "label": "D",
-     "text": "They know of the other worlds but not of the Ice Wall, believing that the worlds lie in the sky beyond the Projection Dome rather than across the plain.",
+     "text": "The mapping of the projection dome's star images onto the inner surface of the firmament.",
      "isCorrect": false,
-     "rationale": "Not what the report says. Compartmentalization: flat enclosure yes; full 177 adjacent worlds beyond ice walls usually no."
+     "rationale": "Star images belong to the projection dome, not to the report's definition of Cosmology."
     }
    ],
-   "hint": "Flat enclosure known — blind to other 177 worlds beyond.",
+   "hint": "Check the Cosmology definition in Key Terminology.",
    "correctAnswer": "B"
   },
   {
@@ -572,7 +568,7 @@
     },
     {
      "label": "B",
-     "text": "Because freemasons require ice-wall essays before issuing 33rd-degree ranks to every awakened soul.",
+     "text": "Because freemasons require ice-wall essays before issuing 33rd-degree ranks to every awakened sol.",
      "isCorrect": false,
      "rationale": "Freemason secrecy hides the wall; awakening requires seeing past that cage, not joining it."
     },
@@ -684,7 +680,9 @@
      "isCorrect": true,
      "rationale": "The report's Strategic Implications state there is no point contemplating soul families, multidimensional existences, or crystalline architecture until the geographical deception of the globe is dismantled in the mind."
     }
-   ]
+   ],
+   "correctAnswer": "D",
+   "hint": "What must be dismantled in the mind before advanced concepts make sense?"
   },
   {
    "number": 23,
@@ -714,7 +712,9 @@
      "isCorrect": false,
      "rationale": "The dome is a separate topic; the Ice Wall's comprehension gates the Awakening itself."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "What is comprehending the Ice Wall the prerequisite for?"
   },
   {
    "number": 24,
@@ -728,7 +728,7 @@
     },
     {
      "label": "B",
-     "text": "A freemason invention from last century with no original design for soul manifestation at all.",
+     "text": "A freemason invention from last century with no original design for sol manifestation at all.",
      "isCorrect": false,
      "rationale": "Originally designed for manifestation, now inverted into low-density prison — not a recent freemason toy."
     },
@@ -766,7 +766,7 @@
     },
     {
      "label": "C",
-     "text": "It is a loading screen at the edge of the simulation, which NPCs can pass through freely but which holds true souls back by frequency alone.",
+     "text": "It is a loading screen at the edge of the simulation, which NPCs can pass through freely but which holds true sols back by frequency alone.",
      "isCorrect": false,
      "rationale": "Not what the report says. Physically it partitions realms; psychologically the globe myth makes that perimeter an unquestioned cage trapping mind and body."
     },

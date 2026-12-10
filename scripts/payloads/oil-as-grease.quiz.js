@@ -65,7 +65,7 @@ module.exports = {
     },
     {
       number: 3,
-      question: 'Which paired structures leave the moving fluid free to cross?',
+      question: 'Which paired structures fail to stop the moving fluid as it crosses beneath them?',
       hint: 'Look in the overview where the reach of the moving fluid is described.',
       options: [
         {

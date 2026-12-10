@@ -9,16 +9,18 @@ module.exports = {
     infographic: { source: 'unbroken-flow-beneath-the-realm.webp', target: 'unbroken-flow-beneath-the-realm.webp' }
   },
   slide_deck_pdf_url: 'https://drive.google.com/file/d/1XY5Vn15ODmD9xuHDTe2IrkA3iEevU8HS/view?usp=sharing',
-  rumble_videos: [
+    rumble_videos: [
     {
       title: 'Gateway 10 Lubricant',
       embed_url: 'https://rumble.com/embed/v7fo2cw/?pub=4p0ieu',
-      description: 'Gateway 10 Lubricant — Oil flows under all 178 realms as the grease that lets them sit on their foundations.'
+      description: 'Gateway 10 Lubricant — Oil flows under all 178 realms as the grease that lets them sit on their foundations.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fww1/b4/s8/6/M/x/9/a/Mx9aB.qR4e.jpg'
     },
     {
       title: 'Oil Is Mechanical Grease Not Fossil Fuel',
       embed_url: 'https://rumble.com/embed/v7fo2re/?pub=4p0ieu',
-      description: 'Oil Is Mechanical Grease Not Fossil Fuel — Oil is a self-replenishing sub-plain lubricant, not dinosaur soup, and it is meant to stay in the ground.'
+      description: 'Oil Is Mechanical Grease Not Fossil Fuel — Oil is a self-replenishing sub-plain lubricant, not dinosaur soup, and it is meant to stay in the ground.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fwe2/27/s8/6/W/F/9/a/WF9aB.qR4e.jpg'
     }
   ],
   report: `# Oil as Grease
@@ -42,7 +44,6 @@ A central revelation regarding subterranean mechanics is that planetary resource
 
 Furthermore, artificial economic structures use resource extraction to cultivate artificial scarcity and enforce systemic dependency. By reinterpreting primordial planetary grease as a commercial commodity, parasitic control systems justify global industrial operations while actively damaging the physical integrity of the environment. Superficial reform promises or institutional lures—such as financial resets like GESARA, technological fixes like med-beds, or fake disclosure campaigns—do not alter or restore these compromised subterranean mechanics and serve only as distractions from fundamental physical truths.
 
-## Detailed Mechanics and Key Elements
 ### Sub-Plain Fluid Dynamics and Spatial Reach
 Oil operates across a vast, continuous subterranean network that unifies the entire physical expanse of Gateway-10. While surface realms are divided into distinct geographic zones by environmental boundaries like the ice wall and enclosed overhead by firmaments, the sub-plain fluid layer exists beneath these containment structures. Oil moves fluidly across all 178 realms of the gateway without interruption, acting as a shared mechanical foundation for every planet and realm situated upon the physical plain.
 

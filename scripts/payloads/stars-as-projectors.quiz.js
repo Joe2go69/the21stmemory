@@ -182,7 +182,7 @@ module.exports = {
           rationale: 'Ley Line pylons are ground infrastructure, while Black Void Plasma is a synthetic atmospheric barrier technology deployed around the firmament.'
         },
         {
-          text: 'It supplies steady thermal radiation that stabilizes biological life for living souls across the flat plain.',
+          text: 'It supplies steady thermal radiation that stabilizes biological life for living sols across the flat plain.',
           isCorrect: false,
           rationale: 'Black Void Plasma obscures the natural environment so the sky appears pitch black rather than its natural bright white.'
         }
@@ -190,28 +190,28 @@ module.exports = {
     },
     {
       number: 8,
-      question: 'Who disengages the power grid supplying the inner projection dome?',
-      hint: 'Look at who is said to take the inner dome offline during the transition.',
+      question: 'Who will disengage the power grid supplying the inner projection dome during the planetary transition?',
+      hint: 'The G.A.A. disengages the dome\'s power grid.',
       options: [
         {
-          text: 'The Galactic Ancestral Alliance, which powers the inner dome down during the planetary frequency transition.',
+          text: 'The Galactic Ancestral Alliance (G.A.A).',
           isCorrect: true,
-          rationale: 'The Galactic Ancestral Alliance will disengage the power grid supplying the inner projection dome during the upcoming planetary frequency transition.'
+          rationale: 'The report states the G.A.A. will disengage the power grid supplying the inner projection dome, starting the pixelation breakdown at Polaris.'
         },
         {
-          text: 'Project Blue Beam orchestrators, who stage elaborate public sky displays as a form of controlled disclosure theater.',
+          text: 'The parasitic controllers who operate Sky-Net-1.',
           isCorrect: false,
-          rationale: 'Project Blue Beam is named among controlled disclosure psyops, while the Galactic Ancestral Alliance disengages the power grid.'
+          rationale: 'The controllers maintain the projection system; its deactivation is carried out against them.'
         },
         {
-          text: 'The star grid itself, which offers rescue to biological entities for as long as the inner dome stays lit.',
+          text: 'Mainstream astrophysics institutions.',
           isCorrect: false,
-          rationale: 'The star grid itself will not offer rescue, but will instead be systematically powered down by the Galactic Ancestral Alliance.'
+          rationale: 'Institutional science defends the heliocentric model the dome sustains; it does not deactivate it.'
         },
         {
-          text: 'Disclosure Project operators, who present institutional contact with extraterrestrial fleets as salvation.',
+          text: 'The custodians of the central Emerald Palace.',
           isCorrect: false,
-          rationale: 'The Disclosure Project is grouped with deceptive psychological operations, while the Galactic Ancestral Alliance disengages the power grid.'
+          rationale: 'The Emerald Palace is part of the hidden crystalline architecture, not the agent that shuts the dome down.'
         }
       ]
     },
@@ -244,109 +244,109 @@ module.exports = {
     },
     {
       number: 10,
-      question: 'How is the atmospheric environment structured above the flat plain?',
-      hint: 'Recall how the outer barrier and the inner layer sit relative to each other.',
+      question: 'Where is the inner projection dome positioned?',
+      hint: 'Directly beneath the physical firmament.',
       options: [
         {
-          text: 'Dual concentric layers arranged like two fitted sieves, the projection dome beneath the firmament.',
+          text: 'Directly beneath the physical firmament.',
           isCorrect: true,
-          rationale: 'The atmospheric environment consists of dual concentric layers arranged like two fitted sieves or colanders, and the inner layer comprises the projection dome.'
+          rationale: 'The report places the star network in an inner projection dome positioned directly beneath the physical firmament.'
         },
         {
-          text: 'A single electromagnetic membrane tied directly down onto Ley Lines and nodal points across the plain.',
+          text: 'At ground level, across the nodal lattice.',
           isCorrect: false,
-          rationale: 'The atmosphere is dual concentric layers arranged like two fitted sieves, not a single membrane tied to Ley Lines.'
+          rationale: 'The nodal lattice is the ground-level architecture the projectors mask; the dome itself is overhead.'
         },
         {
-          text: 'A solid firmament suspended inside a spherical projection dome that faces out toward deep space.',
+          text: 'In orbit around the flat plain, in deep space.',
           isCorrect: false,
-          rationale: 'The physical firmament is the outer barrier, and the inner layer comprises the projection dome beneath it.'
+          rationale: 'Deep space is part of the projected illusion; the projectors operate within the lower atmosphere and the inner dome.'
         },
         {
-          text: 'An open atmospheric container surrounded on all sides by an infinite vacuum of cold dark space.',
+          text: 'Above the firmament, outside the realm.',
           isCorrect: false,
-          rationale: 'Space beyond the firmament is not a cold dark vacuum, and the environment is dual concentric layers arranged like two fitted sieves.'
+          rationale: 'The dome operates inside the enclosure, not beyond the firmament.'
         }
       ]
     },
     {
       number: 11,
-      question: 'What function does Venus serve in the celestial projection system?',
-      hint: 'Look at how the Moon receives the shell that observers see.',
+      question: 'What do the overlay projectors hide by casting dense sensory overlays over the flat plain?',
+      hint: 'Temples, Cathedrals, and the Emerald Palace on nodal points.',
       options: [
         {
-          text: 'A specialized holographic illumination generator that beams high-intensity light onto the surface of the Moon.',
+          text: 'High-vibrational crystalline architecture — Temples, Cathedrals, and the Emerald Palace — on high-energy nodal points.',
           isCorrect: true,
-          rationale: 'Planet Venus functions as a specialized holographic illumination generator designed to beam high-intensity light onto the surface of the Moon.'
+          rationale: 'The report states the projectors\' sensory overlays hide exactly this architecture, which then appears as empty landscape, ice wastes, or ordinary stone construction.'
         },
         {
-          text: 'The central structural anchor where pixelation decay starts when the inner dome is deactivated.',
+          text: 'The power grid supplying the inner projection dome with its operating current.',
           isCorrect: false,
-          rationale: 'The central structural anchor is Polaris, while Venus is a specialized holographic illumination generator aimed at the Moon.'
+          rationale: 'The grid supplies the dome; it is not the ground architecture masked by the overlays.'
         },
         {
-          text: 'A source of strong nuclear forces that keeps localized suns locked onto their circuit paths.',
+          text: 'The Baphomet Pylons erected along the Ley Lines to harvest terrestrial energy.',
           isCorrect: false,
-          rationale: 'Strong and weak nuclear forces are rejected for celestial illumination, and Venus is a specialized holographic illumination generator.'
+          rationale: 'The pylons are part of the ground-level suppression infrastructure, not what the overlays conceal.'
         },
         {
-          text: 'A launcher of synthetic asteroids and comets sent through external portal gateways as weapons.',
+          text: 'The true white light realm that lies behind the artificial dark sky.',
           isCorrect: false,
-          rationale: 'Portal gateways are tied to certain asteroids and comets, while Venus is a specialized holographic illumination generator for the Moon.'
+          rationale: 'The white light realm is concealed by the artificial dark sky itself and is revealed when the dome deactivates, not hidden by the ground overlays.'
         }
       ]
     },
     {
       number: 12,
-      question: 'How is the Moon defined in this celestial breakdown?',
-      hint: 'Separate the physical object from the shell that gives it a spherical look.',
+      question: 'In actual physics, what accounts for spatial positioning and object settling without gravity?',
+      hint: 'Density, buoyancy, and electromagnetic polarity.',
       options: [
         {
-          text: 'A physical technological station shielded behind a spherical holographic light projection.',
+          text: 'Density, buoyancy, and electromagnetic polarity.',
           isCorrect: true,
-          rationale: 'The Moon is a physical technological station shielded behind a spherical holographic light projection generated by Venus.'
+          rationale: 'The report states that density, buoyancy, and electromagnetic polarity completely account for spatial positioning and object settling, with no gravitational pull required.'
         },
         {
-          text: 'A natural rocky satellite captured and held in place by the earth gravitational pull.',
+          text: 'Gravitational pull from the flat plain\'s mass.',
           isCorrect: false,
-          rationale: 'Gravity has no measurable existence, and the Moon is a physical technological station shielded behind a spherical holographic light projection.'
+          rationale: 'Gravity is presented as a fictional construct invented to legitimize the spinning-globe model.'
         },
         {
-          text: 'A localized biological energy weapon launched inward through an external portal gateway.',
+          text: 'Thermodynamic transfer between celestial bodies.',
           isCorrect: false,
-          rationale: 'Localized biological energy weapons are one description of asteroids and comets, not of the Moon.'
+          rationale: 'The report states zero thermodynamic transfer occurs between stars and the terrestrial environment.'
         },
         {
-          text: 'A static overlay projector built and run in the same manner as the surrounding star array.',
+          text: 'The strong and weak nuclear forces.',
           isCorrect: false,
-          rationale: 'Stars act as fixed overlay projectors, while the Moon is a physical technological station shielded behind a spherical holographic light projection.'
+          rationale: 'Those forces are said to have no application to celestial illumination or positioning in this framework.'
         }
       ]
     },
     {
       number: 13,
-      question: 'What accounts for object settling and spatial positioning in place of gravity?',
-      hint: 'Consider what the mechanics use for position and settling once gravity is set aside.',
+      question: 'How do the hidden crystalline sites appear to third-density perception under the overlay grid?',
+      hint: 'Empty landscapes, ice wastes, ordinary stone — the overlays\' disguise.',
       options: [
         {
-          text: 'Density, buoyancy, and electromagnetic polarity acting together on physical matter.',
+          text: 'As empty landscapes, ice wastes, or standard third-density stone constructions, hiding the high-vibrational architecture beneath the overlays.',
           isCorrect: true,
-          rationale: 'Density, buoyancy, and electromagnetic polarity completely account for spatial positioning and object settling without requiring gravitational pull.'
+          rationale: 'The report states the overlay grid makes the hidden sites appear as empty landscapes, ice wastes, or standard third-density stone constructions.'
         },
         {
-          text: 'Pressure from Black Void Plasma wrapped around the firmament and bearing down on the plain.',
+          text: 'As swirling black voids that swallow the light around them, marking each nodal point with a dark scar on the land.',
           isCorrect: false,
-          rationale: 'Black Void Plasma obscures the sky, while density, buoyancy, and electromagnetic polarity account for object settling.'
+          rationale: 'Not what the report says. The hidden sites appear as empty landscapes, ice wastes, or ordinary stone constructions — not as black voids.'
         },
         {
-          text: 'Containment fields that hold solar paths, reapplied downward as a settling force on objects.',
+          text: 'As ordinary farmland and grazing fields that shift position with the seasons, moving the temples out of sight each year.',
           isCorrect: false,
-          rationale: 'Containment fields guide solar and lunar paths, while density, buoyancy, and electromagnetic polarity account for object settling.'
+          rationale: 'Not what the report says. The sites are masked in place by the overlays; they do not move with the seasons.'
         },
         {
-          text: 'Thermodynamic convection from stellar heat, drawing objects into place across the flat plain.',
+          text: 'As glowing crystalline temples shining openly above the nodal points, visible to every observer on the flat plain.',
           isCorrect: false,
-          rationale: 'Zero thermodynamic transfer occurs between stars and the terrestrial environment, and settling follows density, buoyancy, and electromagnetic polarity.'
+          rationale: 'Not what the report says. The overlays hide the crystalline sites by making them look like empty landscape or ordinary stone, not by lighting them up.'
         }
       ]
     },
@@ -433,72 +433,82 @@ module.exports = {
     },
     {
       number: 17,
-      question: 'True or False: GESARA debt forgiveness, med-beds, the Disclosure Project, and extraterrestrial fleets are deceptive psychological operations.',
-      hint: 'Review how narratives that promise physical or technological salvation are classified.',
+      question: 'How does the report characterize the light emitted by a star?',
+      hint: 'Cold, high-frequency projection — not thermal radiation.',
       options: [
         {
-          text: 'True',
-          isCorrect: true,
-          rationale: 'GESARA debt forgiveness, med-beds, institutional disclosure through the Disclosure Project, and extraterrestrial fleets are deceptive psychological operations meant to divert focus from the Great Spiritual Awakening.'
+          text: 'Heat conducted through the firmament from beyond the realm.',
+          isCorrect: false,
+          rationale: 'No thermodynamic transfer occurs between stars and the terrestrial environment in this framework.'
         },
         {
-          text: 'False',
+          text: 'Light reflected from the central Emerald Palace.',
           isCorrect: false,
-          rationale: 'Those narratives are deceptive psychological operations meant to divert focus from the Great Spiritual Awakening, not steps the alliance is carrying out.'
+          rationale: 'The Emerald Palace is part of the hidden ground architecture, not the source of starlight.'
+        },
+        {
+          text: 'A cold, high-frequency energetic projection rather than thermal radiation from atomic combustion.',
+          isCorrect: true,
+          rationale: 'The report states a star\'s light is a cold, high-frequency energetic projection, not thermal radiation resulting from atomic combustion.'
+        },
+        {
+          text: 'Thermal radiation produced by thermonuclear fusion in the star\'s core.',
+          isCorrect: false,
+          rationale: 'That is the mainstream account the report dismantles: stars possess no thermal mass and undergo no nuclear fusion.'
         }
       ]
     },
     {
       number: 18,
-      question: 'How are asteroids and comets categorized?',
-      hint: 'Review the two ways these sky objects are classified.',
+      question: 'Where do the atmospheric overlay projectors sit within the wider frequency suppression system?',
+      hint: 'Top tier above — ground infrastructure below.',
       options: [
         {
-          text: 'Projected visual events on the dome, or localized biological energy weapons from portal gateways.',
+          text: 'As the bottom tier, fed by the ground-level pylons that generate the atmospheric frequencies from below.',
+          isCorrect: false,
+          rationale: 'Not what the report says. The projectors are the top tier, not the bottom; the ground infrastructure complements them from below.'
+        },
+        {
+          text: 'As the top tier of a comprehensive frequency suppression system, complemented below by ground-level density suppression infrastructure.',
           isCorrect: true,
-          rationale: 'Asteroids and comets are projected visual events displayed across the projection dome to maintain cosmic threat narratives, or localized biological energy weapons launched through external portal gateways.'
+          rationale: 'The report names the atmospheric overlay projectors the top tier of a comprehensive frequency suppression system, complemented at ground level by density suppression infrastructure.'
         },
         {
-          text: 'Physical fragments breaking off the outer impenetrable firmament while the inner dome is failing.',
+          text: 'As a standalone system with no connection to any ground-level infrastructure or suppression tier below it.',
           isCorrect: false,
-          rationale: 'The firmament is the outer barrier, while asteroids and comets maintain cosmic threat narratives or arrive as localized biological energy weapons.'
+          rationale: 'Not what the report says. The projectors form the top tier of a comprehensive frequency suppression system, with ground-level infrastructure below.'
         },
         {
-          text: 'Thermonuclear debris left by gravitational collapse and scattered through infinite deep space.',
+          text: 'As a backup layer that switches on when the Baphomet Pylons along the Ley Lines stop harvesting energy.',
           isCorrect: false,
-          rationale: 'Deep-space collapse is rejected, and these bodies maintain cosmic threat narratives or move as localized biological energy weapons.'
-        },
-        {
-          text: 'Calibration pulses sent out from Polaris to tune the overlay nodes of the upper atmospheric grid.',
-          isCorrect: false,
-          rationale: 'Polaris is the central pivot of the dome failure, while asteroids and comets maintain cosmic threat narratives or act as localized biological energy weapons.'
+          rationale: 'Not what the report says. The pylons harvest terrestrial energy continuously; the projectors are the top tier, not a backup layer.'
         }
       ]
     },
     {
       number: 19,
-      question: 'What natural state exists directly beyond the physical firmament?',
-      hint: 'Review what the outer barrier has on its far side before any darkening technology.',
+      question: 'What will the collapse of the projection dome reveal behind the artificial dark sky?',
+      hint: 'The true white light realm behind the artificial dark sky.',
       options: [
         {
-          text: 'An expansive field of brilliant white light concealed by a synthetic dark barrier.',
+          text: 'The true white light realm.',
           isCorrect: true,
-          rationale: 'Beyond the firmament, true uncorrupted space is an expansive field of brilliant white light, concealed by the synthetic dark barrier.'
+          rationale: 'The report states the breakdown at Polaris will expose the underlying scaffolding and reveal the true white light realm behind the artificial dark sky.'
         },
         {
-          text: 'A cold pitch-black cosmic vacuum populated by distant thermonuclear bodies and galaxies.',
+          text: 'The physical surface of the firmament\'s exterior.',
           isCorrect: false,
-          rationale: 'The pitch-black void is the illusion, while true uncorrupted space is an expansive field of brilliant white light.'
+          rationale: 'What is revealed is the true white light realm concealed by the Black Void Plasma\'s artificial darkness.'
         },
         {
-          text: 'The overlay security matrix mounted on the inner face of the projection dome.',
+          text: 'A second, inner projection dome.',
           isCorrect: false,
-          rationale: 'That matrix sits on the inner projection dome beneath the firmament, while true uncorrupted space beyond it is brilliant white light.'
+          rationale: 'The dome that deactivates IS the inner projection dome; its collapse reveals the white light realm, not another dome.'
         },
         {
-          text: 'A pressurized gaseous ocean whose behavior follows thermodynamic transfer between bodies.',
+          text: 'Deep space filled with distant suns.',
           isCorrect: false,
-          rationale: 'Thermodynamic transfer is rejected, and true uncorrupted space beyond the firmament is brilliant white light.'
+          rationale: 'Distant suns are a false cosmological concept in this framework; deep space is part of the illusion.'
         }
       ]
     },
@@ -629,13 +639,13 @@ module.exports = {
     },
     {
       number: 25,
-      question: 'True or False: Informed souls are meant to meet the dome shutdown as the deliberate removal of an artificial perceptual fence and a calm transition through the Flash event.',
+      question: 'True or False: Informed sols are meant to meet the dome shutdown as the deliberate removal of an artificial perceptual fence and a calm transition through the Flash event.',
       hint: 'Review how the shutdown is framed for people who already understand the projection layer.',
       options: [
         {
           text: 'True',
           isCorrect: true,
-          rationale: 'Informed souls will comprehend the event as the deliberate removal of an artificial perceptual fence, enabling a calm transition through the Flash event of the Great Spiritual Awakening.'
+          rationale: 'Informed sols will comprehend the event as the deliberate removal of an artificial perceptual fence, enabling a calm transition through the Flash event of the Great Spiritual Awakening.'
         },
         {
           text: 'False',

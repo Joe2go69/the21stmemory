@@ -9,34 +9,37 @@ module.exports = {
     infographic: { source: 'Reclaiming_Reality_Beyond_Visual_Fabrication.webp', target: 'reclaiming-reality-beyond-visual-fabrication.webp' }
   },
   slide_deck_pdf_url: 'https://drive.google.com/file/d/1ar1bOT572Xl4oad7pEaRfU46XNMpIC4U/view?usp=sharing',
-  rumble_videos: [
+    rumble_videos: [
     {
       title: 'Bending Light & Sound',
       embed_url: 'https://rumble.com/embed/v7fmyu0/?pub=4p0ieu',
-      description: 'Bending Light & Sound — The firmament bends light and sound, and that optical bending is what physical eyes perceive as distance and visual reality.'
+      description: 'Bending Light & Sound — The overlay bends light and sound, and that optical bending is what physical eyes perceive as distance and visual reality.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fww1/d8/s8/6/o/3/W/a/o3WaB.qR4e.jpg'
     },
     {
       title: 'Seawater on a Curved Body',
       embed_url: 'https://rumble.com/embed/v7fmz1a/?pub=4p0ieu',
-      description: 'Seawater on a Curved Body — Gravity was fabricated to explain how seawater can adhere to a curved sphere rotating through space at nearly 1,000 miles per hour.'
+      description: 'Seawater on a Curved Body — Gravity was fabricated to explain how seawater can adhere to a curved sphere rotating through space at nearly 1,000 miles per hour.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fwe2/b0/s8/6/u/7/W/a/u7WaB.qR4e.jpg'
     },
     {
       title: 'Gravity Is a Manufactured Thought Form',
       embed_url: 'https://rumble.com/embed/v7fmzk8/?pub=4p0ieu',
-      description: 'Gravity Is a Manufactured Thought Form — Gravity is a manufactured thought-form with no actual existence in physical reality and no place in the layout of existence.'
+      description: 'Gravity Is a Manufactured Thought Form — Gravity is a manufactured thought-form with no actual existence in physical reality and no place in the layout of existence.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fwe2/a4/s8/6/-/f/X/a/-fXaB.qR4e.jpg'
     }
   ],
   report: `# Gravity Story
 
 ## Overview
-The Gravity Story—frequently designated as gravity, heliocentrism, or the spinning ball model—is a manufactured thought-form that possesses no actual existence in physical reality. It was fabricated specifically as an invented justification to explain how seawater can adhere to a curved physical sphere rotating through space at nearly 1,000 miles per hour. There is no science to gravity, and it has no place in the actual physical layout of existence. Rather than operating as a universal physical attraction force across a spatial void, physical optics and spatial perception are governed by the firmament, which bends light and sound. That optical bending caused by the firmament is what physical eyes perceive as distance and visual reality.
+The Gravity Story—frequently designated as gravity, heliocentrism, or the spinning ball model—is a manufactured thought-form that possesses no actual existence in physical reality. It was fabricated specifically as an invented justification to explain how seawater can adhere to a curved physical sphere rotating through space at nearly 1,000 miles per hour. There is no science to gravity, and it has no place in the actual physical layout of existence. Rather than operating as a universal physical attraction force across a spatial void, physical optics and spatial perception are governed by the overlay, which bends light and sound. That optical bending caused by the overlay is what physical eyes perceive as distance and visual reality.
 
 ## Key Terminology
 - **Gravity** — A fictional thought-form invented solely to explain how seawater can adhere to a ball spinning in space at nearly 1,000 miles per hour.
 - **Heliocentrism** — A fraudulent cosmological doctrine asserting that spherical worlds orbit distant suns across empty space.
 - **Spinning Ball** — The false physical construct alleging that the Earth is a rotating sphere moving anti-clockwise at just under 1,000 miles per hour.
 - **Thought-form** — A conceptual mental idea constructed within the human mind that has no empirical reality or scientific basis in the physical world.
-- **Firmament** — The structural overhead enclosure that actively bends light and sound, providing the visual perception experienced by physical human eyes.
+- **Firmament** — The structural overhead enclosure, beneath which the overlay actively bends light and sound, providing the visual perception experienced by physical human eyes.
 - **Horizontal Situation** — The true structural alignment of physical realms existing across an extended plane rather than spherical bodies suspended in vacuum space.
 
 ## Core Revelations
@@ -44,11 +47,11 @@ The physical world is not a rotating sphere suspended in deep space, and the con
 
 Gravity operates strictly as an unproven thought-form designed to bypass observational common sense. The belief that immense oceans stay bound to a sphere spinning at high velocity without flying off into space relies entirely on this conceptual fiction. In actual physical architecture, structural stability and celestial movement are regulated by electromagnetism, which controls localized suns and maintains their precise pathways across the sky.
 
-Human visual perception is directly created by the structural properties of the firmament. The firmament actively bends light and sound waves, and that specific curvature is what human eyes perceive as visual reality. Without the bending of light and sound by the firmament, physical eye perception as it exists would be impossible.
+Human visual perception is directly created by the overlay. The overlay actively bends light and sound waves, and that specific curvature is what human eyes perceive as visual reality. Without the bending of light and sound by the overlay, physical eye perception as it exists would be impossible.
 
 ## Detailed Mechanics and Key Elements
 ### Optical Perception and Firmament Mechanics
-Physical perception does not rely on light traveling through an infinite spatial vacuum, but on wave interaction with the firmament. The firmament acts as an overarching frequency barrier and optical lens that bends light and sound. Human physical eyes receive these bent waves, generating visual perspective and perception. If the physical realm were a globe without a firmament bending light and sound, giant structural pillars extending hundreds of miles into the atmosphere would be mandatory to support any atmospheric containment or optical field.
+Physical perception does not rely on light traveling through an infinite spatial vacuum, but on wave interaction with the overlay. The overlay acts as an overarching frequency barrier and optical lens that bends light and sound. Human physical eyes receive these bent waves, generating visual perspective and perception. If the physical realm were a globe without an overlay bending light and sound, giant structural pillars extending hundreds of miles into the atmosphere would be mandatory to support any atmospheric containment or optical field.
 
 ### Scientific Fabrication and Institutional Promulgation
 The gravitational narrative was introduced to replace direct observational reality with institutional indoctrination. Promoted through figures such as 33rd-degree Freemason Nicholas Copernicus, heliocentrism and gravity were built into academic curriculums to suppress knowledge of the flat, horizontal layout. Because a globe model inherently lacks boundaries in space, establishing the gravity thought-form prevented populations from investigating physical realities such as the ice wall. Academic institutions and scientific literature enforce this false framework to maintain the illusion of living on a spinning ball.
@@ -67,6 +70,6 @@ Furthermore, the heliocentric spinning ball model hides the true horizontal dist
 ## Strategic Implications
 Recognizing that gravity is an invented thought-form enables the complete uninstallation of false scientific and historical indoctrination. Deconstructing this narrative frees the mind from reliance on institutional authority and aligns perception with observable physical mechanics.
 
-Once gravity and heliocentrism are recognized as fictitious, individuals can accurately evaluate physical reality based on firmament optics, atmospheric electromagnetism, and horizontal spatial organization. Dismantling the gravity story removes the primary mental barrier to true perception, allowing human consciousness to discern reality without being misled by institutional deception.
+Once gravity and heliocentrism are recognized as fictitious, individuals can accurately evaluate physical reality based on overlay optics, atmospheric electromagnetism, and horizontal spatial organization. Dismantling the gravity story removes the primary mental barrier to true perception, allowing human consciousness to discern reality without being misled by institutional deception.
 `
 };

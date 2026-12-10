@@ -65,55 +65,55 @@ module.exports = {
     },
     {
       number: 3,
-      question: 'Where was the primary energetic anchor of the realm\'s central Gateway located?',
-      hint: 'Look at the center of the planetary circuit and the pillar rooted there.',
+      question: 'How far in advance did the parasitic entities plan the circuit\'s dismantling?',
+      hint: 'Over seventy thousand years — planned before the fall.',
       options: [
         {
-          text: 'At the Spirit Tree on Mt Meru, the crystalline pillar of the Gateway.',
+          text: 'Over seventy thousand years before they fell densities.',
           isCorrect: true,
-          rationale: 'The Spirit Tree is the central crystalline pillar and primary energetic anchor of the Gateway, located at Mt Meru.'
+          rationale: 'The report states the inversion and dismantling of the Organic Circuit was calculated over seventy thousand years before the parasitic entities fell densities.'
         },
         {
-          text: 'Inside the oil sub-plain beneath ancient cities across the Gateway base.',
+          text: 'Only after they had already fallen into the lower densities.',
           isCorrect: false,
-          rationale: 'Deep subterranean oil reserves lubricate the physical base, while the anchor is the Spirit Tree at Mt Meru.'
+          rationale: 'The planning happened while they still operated in higher light realms, long before the fall.'
         },
         {
-          text: 'Under stone altars crowning major settlements on suppressed nodal points.',
+          text: 'Roughly a century before the most recent reset began.',
           isCorrect: false,
-          rationale: 'Stone altars were parasitic caps over crystal interfaces, while the anchor is the Spirit Tree at Mt Meru.'
+          rationale: 'The pre-planning is measured in tens of thousands of years, not a single century.'
         },
         {
-          text: 'Within density suppression pylons spread along the surface rail network.',
+          text: 'There was no planning; the takeover was improvised.',
           isCorrect: false,
-          rationale: 'Power pylons harvest backed-up flow, while the anchor is the Spirit Tree at Mt Meru.'
+          rationale: 'The report describes a calculated, pre-planned takeover by 12th-density Custodians.'
         }
       ]
     },
     {
       number: 4,
-      question: 'How did the severing of the central Spirit Tree impact the planetary circuit?',
-      hint: 'Think about the condition of the central generator and the worlds tied to it.',
+      question: 'Why is the planetary farm characterized by extreme cruelty?',
+      hint: 'Envy — parasites cannot create, only manufacture.',
       options: [
         {
-          text: 'Energetic flow across connected worlds was restricted by a petrified stump.',
+          text: 'Because parasites cannot create, only manufacture — and their envy of organic life breeds the cruelty.',
           isCorrect: true,
-          rationale: 'Severing the Spirit Tree and replacing it with a petrified stump severely restricted energetic flow across all connected worlds.'
+          rationale: 'The report states that because parasitic species lack the capability to create and can only manufacture, they developed a profound hatred toward organic life — and this envy, not simple hunger for loosh, is why the farm is characterized by extreme cruelty.'
         },
         {
-          text: 'Manifestation work across source-side beings was shifted onto manufactured tools.',
+          text: 'Because cruelty raises the realm\'s ambient frequency.',
           isCorrect: false,
-          rationale: 'Source-side beings still manifest directly through pure consciousness, while the severing restricted energetic flow across connected worlds.'
+          rationale: 'Cruelty serves suppression, not frequency-raising; its root given here is envy.'
         },
         {
-          text: 'Frequency fences across the ley paths were brought down in the same act.',
+          text: 'Because the Custodians were ordered to maximize output.',
           isCorrect: false,
-          rationale: 'The petrified stump severely restricted energetic flow, while frequency fences were a separate parasitic overlay.'
+          rationale: 'No such order is named; the cruelty\'s root is the parasites\' envy.'
         },
         {
-          text: 'Crystalline pathways across the deep sub-plain were turned into oil reserves.',
+          text: 'Because harvested loosh tastes better when beings suffer.',
           isCorrect: false,
-          rationale: 'Oil already flows on the sub-plain, while the severing replaced the tree with a petrified stump and restricted energetic flow.'
+          rationale: 'The report says the cruelty is not a simple hunger for loosh at all.'
         }
       ]
     },
@@ -254,82 +254,82 @@ module.exports = {
     },
     {
       number: 10,
-      question: 'How did parasitic entities technologically suppress major nodal points?',
-      hint: 'Think about what was physically laid over fountains and along the lines.',
+      question: 'What does resource extraction do to the planetary machine?',
+      hint: 'Mining strips components placed in precise alignments.',
       options: [
         {
-          text: 'By placing stone altars on interfaces and laying asphalt, concrete, and rails along the lines.',
+          text: 'It strips components placed in precise alignments to fulfill energetic functions.',
           isCorrect: true,
-          rationale: 'Parasites used physical capping, installing stone altars over crystal interfaces while laying asphalt, concrete, and rail tracks directly along ley lines.'
+          rationale: 'The report states that quarrying and mining constitute a systematic stripping of the natural planetary machine, whose components — gold, crystal, tin, copper, gemstones — were placed in specific geographic alignments to fulfill precise energetic functions.'
         },
         {
-          text: 'By sending subterranean oil reserves down into the roots and feeding the central pillar from below.',
+          text: 'It improves the circuit by clearing blocked pathways.',
           isCorrect: false,
-          rationale: 'Oil flows on the sub-plain, while nodal suppression came from installing stone altars and laying rail tracks directly along ley lines.'
+          rationale: 'Extraction dismantles the machine; it never improves the circuit.'
         },
         {
-          text: 'By swapping mineral beds for fresh gold and setting raw gemstones into the nodes.',
+          text: 'It has no effect on the circuit\'s overall balance.',
           isCorrect: false,
-          rationale: 'Unextracted gold and gemstones are circuit conductors, while suppression meant installing stone altars and rail tracks directly along the lines.'
+          rationale: 'Extraction creates artificial dead zones and dismantles the ergonomic balance.'
         },
         {
-          text: 'By running atmospheric augmentation over the nodes and dousing local electric currents.',
+          text: 'It converts the circuit\'s energy into commercial wealth.',
           isCorrect: false,
-          rationale: 'Atmospheric augmentation systems powered Tartarian transit, while nodes were capped by installing stone altars and rail tracks directly along ley lines.'
+          rationale: 'The components\' purpose was energetic, not commercial or decorative.'
         }
       ]
     },
     {
       number: 11,
-      question: 'What role do deep subterranean oil reserves perform in the natural architecture of the Gateway?',
-      hint: 'Look at the sub-plain role that is separate from capping and pylons.',
+      question: 'Over what span were the circuit\'s mineral components placed in their alignments?',
+      hint: 'Over billions of years, in specific geographic alignments.',
       options: [
         {
-          text: 'They flow across the sub-plain to lubricate and stabilize the physical base of the realm.',
+          text: 'Over billions of years, in specific geographic alignments.',
           isCorrect: true,
-          rationale: 'Deep subterranean oil reserves flow unhindered across the sub-plain to lubricate and stabilize the physical base of the realm.'
+          rationale: 'The report states the components were placed in specific geographic alignments over billions of years to fulfill precise energetic functions rather than commercial or decorative uses.'
         },
         {
-          text: 'They serve as artificial frequency fences that settle in during a descent through lower densities.',
+          text: 'During a single construction era before the first reset.',
           isCorrect: false,
-          rationale: 'Frequency fences are artificial overlays, while oil reserves lubricate and stabilize the physical base.'
+          rationale: 'The placement span given is billions of years.'
         },
         {
-          text: 'They insulate surface power pylons from the backed-up electromagnetic flow along the lines.',
+          text: 'Gradually, by human mining companies over recent centuries.',
           isCorrect: false,
-          rationale: 'Power pylons harvest backed-up surface flow, while oil reserves lubricate and stabilize the physical base.'
+          rationale: 'The components were placed to fulfill energetic functions long before commercial mining.'
         },
         {
-          text: 'They hold harvested loosh gathered from crowded human population centers across the surface.',
+          text: 'Over the seventy thousand years of parasitic planning.',
           isCorrect: false,
-          rationale: 'Cruelty is driven by envy rather than loosh stored in oil, while oil reserves lubricate and stabilize the physical base.'
+          rationale: 'The seventy thousand years were the takeover\'s planning span, not the components\' placement.'
         }
       ]
     },
     {
       number: 12,
-      question: 'How did ancient Tartarian transit systems operate without burning synthetic fuels?',
-      hint: 'Recall the power source those locomotives actually drew on.',
+      question: 'What happens when gold is mined or gemstones are displaced?',
+      hint: 'Ergonomic balance dismantled — artificial dead zones open.',
       options: [
         {
-          text: 'They tapped active electromagnetic emanation paths with atmospheric augmentation.',
+          text: 'The circuit\'s ergonomic balance is dismantled, creating artificial dead zones.',
           isCorrect: true,
-          rationale: 'Self-powering locomotives used atmospheric augmentation systems and tapped active electromagnetic emanation paths of the underlying ley lines.'
+          rationale: 'The report states that mining gold, hoarding it for idolatry, or displacing gemstones dismantles the circuit\'s ergonomic balance, creating artificial dead zones.'
         },
         {
-          text: 'They drew dense charge from petrified roots left standing at the center of the circuit.',
+          text: 'The gold becomes a stronger conductor once refined.',
           isCorrect: false,
-          rationale: 'The petrified stump severely restricted flow, while Tartarian locomotives tapped active electromagnetic emanation paths.'
+          rationale: 'Unextracted gold is the active component; extraction is what breaks its function.'
         },
         {
-          text: 'They burned subterranean oil inside engines running on concrete track beds.',
+          text: 'The circuit compensates by generating new deposits.',
           isCorrect: false,
-          rationale: 'Concrete and oil combustion are later overlays, while Tartarian locomotives tapped active electromagnetic emanation paths.'
+          rationale: 'No such compensation is described; the balance is dismantled.'
         },
         {
-          text: 'They collected spill from density suppression pylons stationed along the lines.',
+          text: 'The nodal fountains increase their energetic output.',
           isCorrect: false,
-          rationale: 'Power pylons harvest suppressed flow, while Tartarian locomotives tapped active electromagnetic emanation paths.'
+          rationale: 'Displacement damages the circuit; it does not boost nodal output.'
         }
       ]
     },
@@ -416,28 +416,28 @@ module.exports = {
     },
     {
       number: 16,
-      question: 'What rises from major junctions on the planetary membrane?',
-      hint: 'Look at the junctions where the deep circuit meets the surface.',
+      question: 'What are Nodal Points?',
+      hint: 'Nodal Points = geographic junctions where energetic fountains emanate.',
       options: [
         {
-          text: 'Natural energy fountains once crowned by crystalline temples.',
+          text: 'Geographic junctions along the planetary membrane where natural energetic fountains emanate.',
           isCorrect: true,
-          rationale: 'At major nodal points, natural energy fountains emerge from the deep circuit, and those sites were crowned with crystalline temples.'
+          rationale: 'The report\'s Key Terminology defines Nodal Points as geographic junctions along the planetary membrane where natural energetic fountains emanate, originally anchored by crystalline temples.'
         },
         {
-          text: 'Commercial power stations fed by quarried copper and tin from the beds.',
+          text: 'Cities built to damp the circuit\'s positive vibration.',
           isCorrect: false,
-          rationale: 'Nodal points emit natural energy fountains, while commercial stations are not what crowns those junctions.'
+          rationale: 'Cities exploit the nodes; the nodes themselves are the membrane junctions.'
         },
         {
-          text: 'Density suppression fences broadcasting a lower tone across the surface.',
+          text: 'The power pylons positioned along the suppressed ley lines.',
           isCorrect: false,
-          rationale: 'Density suppression is a parasitic dampener, while nodal points emit natural energy fountains crowned by crystalline temples.'
+          rationale: 'Pylons are parasitic infrastructure, not the natural junctions themselves.'
         },
         {
-          text: 'Petrified stump fragments left where the old root network used to spread.',
+          text: 'The stone altars installed over the crystal interfaces.',
           isCorrect: false,
-          rationale: 'The petrified stump replaced the Spirit Tree, while nodal points emit natural energy fountains from the deep circuit.'
+          rationale: 'Altars are capping devices placed over interfaces, not the junctions themselves.'
         }
       ]
     },
@@ -470,28 +470,28 @@ module.exports = {
     },
     {
       number: 18,
-      question: 'What did surface pylons collect once the lines were capped?',
-      hint: 'Look at why that surface hardware was sited on the capped lines.',
+      question: 'What must happen for organic reality to be restored?',
+      hint: 'Mining must cease; dampening overlays must be deactivated.',
       options: [
         {
-          text: 'Backed-up energetic flow that had stalled inside the suppressed circuit beneath them.',
+          text: 'Mineral mining must cease completely and the artificial frequency-dampening overlays must be deactivated.',
           isCorrect: true,
-          rationale: 'Infrastructure such as power pylons was positioned specifically to harvest backed-up energetic flow from the suppressed circuit.'
+          rationale: 'The report\'s Strategic Implications state that restoration of organic reality requires the complete cessation of mineral mining and the deactivation of artificial frequency-dampening overlays.'
         },
         {
-          text: 'Fresh crystalline charge meant to reopen manifestation at the old temples.',
+          text: 'Humanity must rebuild the crystalline temples at every node by hand.',
           isCorrect: false,
-          rationale: 'Crystalline temples housed interfaces for manifestation, while infrastructure such as power pylons was positioned to harvest backed-up flow.'
+          rationale: 'The report says the original architecture re-emerges naturally once the fences are dismantled.'
         },
         {
-          text: 'Subterranean oil pushed upward to lubricate the rail beds and the cities.',
+          text: 'The parasites must be negotiated with to raise the frequency.',
           isCorrect: false,
-          rationale: 'Oil lubricates the sub-plain, while infrastructure such as power pylons was positioned to harvest backed-up flow.'
+          rationale: 'Restoration is framed as cessation and deactivation, not negotiation.'
         },
         {
-          text: 'Memory current from the Spirit Tree roots restored after the stump was set.',
+          text: 'Gold must be returned to the vaults of the central banks.',
           isCorrect: false,
-          rationale: 'The Spirit Tree roots feed ley lines, while infrastructure such as power pylons was positioned to harvest backed-up flow.'
+          rationale: 'Hoarded gold is part of the problem; restoration requires mining to stop, not re-vaulting.'
         }
       ]
     },
@@ -524,28 +524,28 @@ module.exports = {
     },
     {
       number: 20,
-      question: 'In higher densities, what is true of the Spirit Tree\'s body and root network?',
-      hint: 'Look at the center pillar\'s body in higher densities and the path its roots take.',
+      question: 'What characterizes source-side beings\' creative capacity?',
+      hint: 'Design, create, and manifest directly through pure consciousness.',
       options: [
         {
-          text: 'Trunk, leaves, and roots are crystalline, and the root network feeds directly into the lines.',
+          text: 'They can design, create, and manifest complex architecture and vehicles directly through pure consciousness.',
           isCorrect: true,
-          rationale: 'In higher densities the trunk, leaves, and extensive root system are crystalline, and the root network feeds directly into subterranean ley lines as the primary power generator.'
+          rationale: 'The report states that source-side beings possess the divine capacity to design, create, and manifest complex physical architecture, vehicles, and structures directly through pure consciousness.'
         },
         {
-          text: 'Trunk, leaves, and roots are petrified stone, and the root network stores oil for the sub-plain.',
+          text: 'They can only design structures, leaving construction to others.',
           isCorrect: false,
-          rationale: 'The trunk and extensive root system are crystalline in higher densities, and the root network feeds directly into ley lines rather than storing oil.'
+          rationale: 'Their capacity covers design, creation, and manifestation in full.'
         },
         {
-          text: 'Trunk, leaves, and roots are metallic, and the root network powers the rail pylons.',
+          text: 'They lost the ability to create when the densities fell.',
           isCorrect: false,
-          rationale: 'The extensive root system is crystalline, and the root network feeds directly into subterranean ley lines rather than powering pylons.'
+          rationale: 'It is the parasites whose manifestation capability perished with negativity; source-side beings retain theirs.'
         },
         {
-          text: 'Trunk, leaves, and roots are living wood, and the root network ends at the stone altars.',
+          text: 'They manufacture complex structures in factories like the parasites do.',
           isCorrect: false,
-          rationale: 'The extensive root system is crystalline, and the root network feeds directly into subterranean ley lines rather than ending at stone altars.'
+          rationale: 'Manufacture is the parasites\' limitation; source-side beings create directly.'
         }
       ]
     },
@@ -583,13 +583,13 @@ module.exports = {
       options: [
         {
           text: 'True',
-          isCorrect: true,
-          rationale: 'The planetary circuit sat the Spirit Tree, also recognized as Hyperborea or Mt Meru.'
+          isCorrect: false,
+          rationale: 'False — the report says the Spirit Tree is the central crystalline pillar and primary energetic anchor of the Gateway, located at Mt Meru; \'located at\' is not \'is\', and Hyperborea appears nowhere in the report.'
         },
         {
           text: 'False',
-          isCorrect: false,
-          rationale: 'The planetary circuit sat the Spirit Tree, and that pillar is recognized as Hyperborea or Mt Meru.'
+          isCorrect: true,
+          rationale: 'Correct — the Spirit Tree is located at Mt Meru, not recognized as Mt Meru, and Hyperborea is not named in the report.'
         }
       ]
     },
@@ -629,18 +629,18 @@ module.exports = {
     },
     {
       number: 25,
-      question: 'True or False: Power pylons were positioned to restore energetic flow through the ley lines.',
-      hint: 'Look at the job given to power pylons on the suppressed circuit.',
+      question: 'True or False: The parasites\' cruelty stems simply from their hunger for loosh.',
+      hint: 'Cruelty stems from envy, not simple hunger for loosh.',
       options: [
         {
           text: 'True',
           isCorrect: false,
-          rationale: 'Power pylons harvest backed-up flow from the suppressed circuit rather than restoring it.'
+          rationale: 'The report explicitly says the cruelty comes from envy, rather than a simple hunger for loosh.'
         },
         {
           text: 'False',
           isCorrect: true,
-          rationale: 'Infrastructure such as power pylons was positioned specifically to harvest backed-up energetic flow, not to restore it.'
+          rationale: 'The report states the farm\'s extreme cruelty stems from the parasites\' envy — they cannot create, only manufacture — rather than a simple hunger for loosh.'
         }
       ]
     }

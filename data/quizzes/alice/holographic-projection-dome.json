@@ -28,7 +28,7 @@
     },
     {
      "label": "B",
-     "text": "Firmament — The outer structural membrane of the realm that bends light and sound, an absolute necessity for granting physical eyes their perception of the world.",
+     "text": "Firmament — The outer structural membrane of the realm, beneath which the overlay bends light and sound, an absolute necessity for granting physical eyes their perception of the world.",
      "isCorrect": false,
      "rationale": "This pairing matches the report's definition of “Firmament”."
     },
@@ -114,34 +114,34 @@
   },
   {
    "number": 4,
-   "question": "What does the Firmament do that the Projection Dome does not replace?",
+   "question": "What does the overlay beneath the Firmament do that the Projection Dome does not replace?",
    "options": [
     {
      "label": "A",
-     "text": "It is the outer structural membrane that bends light and sound, which is necessary for physical eyes to perceive the world.",
+     "text": "It is the overlay beneath the outer structural membrane that bends light and sound, which is necessary for physical eyes to perceive the world.",
      "isCorrect": true,
-     "rationale": "Firmament is outer membrane for light/sound bending and physical sight; the dome is the inner projection layer."
+     "rationale": "The overlay beneath the firmament bends light and sound for physical sight; the dome is the inner projection layer."
     },
     {
      "label": "B",
      "text": "It is a decorative layer above the dome that can be taken down without any change to what people see and hear.",
      "isCorrect": false,
-     "rationale": "Not what the report says. Firmament is outer membrane for light/sound bending and physical sight; the dome is the inner projection layer."
+     "rationale": "Not what the report says. The overlay beneath the firmament bends light and sound for physical sight; the dome is the inner projection layer."
     },
     {
      "label": "C",
      "text": "It generates Venus as a natural planet, giving it the heat and gravity that the Projection Dome cannot create for it.",
      "isCorrect": false,
-     "rationale": "Not what the report says. Firmament is outer membrane for light/sound bending and physical sight; the dome is the inner projection layer."
+     "rationale": "Not what the report says. The overlay beneath the firmament bends light and sound for physical sight; the dome is the inner projection layer."
     },
     {
      "label": "D",
-     "text": "It displays the fake UFOs for the Project Bluebeam rehearsals, while the Projection Dome handles light and sound for the whole realm.",
+     "text": "It displays the fake UFOs for the Project Bluebeam rehearsals, while the overlay handles light and sound for the whole realm.",
      "isCorrect": false,
-     "rationale": "Not what the report says. Firmament is outer membrane for light/sound bending and physical sight; the dome is the inner projection layer."
+     "rationale": "Not what the report says. The overlay beneath the firmament bends light and sound for physical sight; the dome is the inner projection layer."
     }
    ],
-   "hint": "Outer membrane — bend light/sound so eyes can see.",
+   "hint": "Overlay beneath the outer membrane — bend light/sound so eyes can see.",
    "correctAnswer": "A"
   },
   {
@@ -210,33 +210,23 @@
   },
   {
    "number": 7,
-   "question": "What is a perceived asteroid in this framework, and what actually causes physical craters?",
+   "question": "True or False: According to the report, the Holographic Projection Dome is a vital technological barrier positioned just inside the Firmament, acting as a projection screen that enforces a false consensus-based physical reality.",
    "options": [
     {
      "label": "A",
-     "text": "The asteroid visual is merely a projection on the dome; real craters are caused by biological weapons delivered into the realm via portals.",
+     "text": "True",
      "isCorrect": true,
-     "rationale": "The report states genuine celestial threats such as asteroids are a myth — the visual is a projection on the dome, while actual craters come from biological weapons delivered via portals."
+     "rationale": "Correct — the report calls the inner dome a vital technological barrier just inside the Firmament, a projection screen enforcing a false consensus-based physical reality."
     },
     {
      "label": "B",
-     "text": "A genuine rock hurtling in from deep space, and craters are its impact sites.",
+     "text": "False",
      "isCorrect": false,
-     "rationale": "The report rejects this outright: the depths of space are fake and the asteroid is a projected visual, not a physical rock."
-    },
-    {
-     "label": "C",
-     "text": "A projection on the dome, and craters are caused by fragments of the Firmament falling to the surface.",
-     "isCorrect": false,
-     "rationale": "The asteroid visual is indeed a projection, but the report attributes real craters to biological weapons delivered via portals, not falling Firmament fragments."
-    },
-    {
-     "label": "D",
-     "text": "A holographic sleeve projected by Sky-Net-1, and craters are natural geological formations.",
-     "isCorrect": false,
-     "rationale": "Sky-Net-1 projects the overlays perceived as stars; craters are not natural formations but the result of biological weapons delivered via portals."
+     "rationale": "False — the report does place the inner dome just inside the Firmament as a vital technological barrier and projection screen for the false consensus reality."
     }
-   ]
+   ],
+   "hint": "Vital barrier just inside the Firmament — projection screen for the false reality.",
+   "correctAnswer": "A"
   },
   {
    "number": 8,
@@ -304,34 +294,34 @@
   },
   {
    "number": 10,
-   "question": "What is the outer layer's essential job?",
+   "question": "What must the overlay beneath the outer layer do for physical sight?",
    "options": [
     {
      "label": "A",
      "text": "It melts from Polaris each night and reforms by morning, which keeps the dome cool enough to run the star projections across the sky.",
      "isCorrect": false,
-     "rationale": "Not what the report says. Outer Firmament is mandatory for light/sound bending and physical perception itself."
+     "rationale": "Not what the report says. The overlay beneath the outer Firmament is mandatory for light/sound bending and physical perception itself."
     },
     {
      "label": "B",
-     "text": "It projects the fake stars, while the inner layer of the dome bends light and sound so that physical eyes are able to perceive the world.",
+     "text": "It projects the fake stars, while the overlay bends light and sound so that physical eyes are able to perceive the world.",
      "isCorrect": false,
-     "rationale": "Not what the report says. Outer Firmament is mandatory for light/sound bending and physical perception itself."
+     "rationale": "Not what the report says. The overlay beneath the outer Firmament is mandatory for light/sound bending and physical perception itself."
     },
     {
      "label": "C",
      "text": "It generates the Black Void Plasma that keeps the Dark Matter Field dark, hiding the bright white light that lies beyond the realm.",
      "isCorrect": false,
-     "rationale": "Not what the report says. Outer Firmament is mandatory for light/sound bending and physical perception itself."
+     "rationale": "Not what the report says. The overlay beneath the outer Firmament is mandatory for light/sound bending and physical perception itself."
     },
     {
      "label": "D",
-     "text": "The Firmament must bend light and sound to enable physical sight; without it, perception in this reality would be impossible.",
+     "text": "The overlay beneath the Firmament must bend light and sound to enable physical sight; without it, perception in this reality would be impossible.",
      "isCorrect": true,
-     "rationale": "Outer Firmament is mandatory for light/sound bending and physical perception itself."
+     "rationale": "The overlay beneath the outer Firmament is mandatory for light/sound bending and physical perception itself."
     }
    ],
-   "hint": "Outer Firmament — bend light/sound or no physical sight.",
+   "hint": "Overlay beneath the outer Firmament — bend light/sound or no physical sight.",
    "correctAnswer": "D"
   },
   {
@@ -456,29 +446,31 @@
    "options": [
     {
      "label": "A",
-     "text": "The outer Firmament bends light and sound to enable physical sight, while the inner Projection Dome projects the celestial imagery.",
+     "text": "The overlay beneath the Firmament bends light and sound to enable physical sight, while the inner Projection Dome projects the celestial imagery.",
      "isCorrect": true,
-     "rationale": "The report describes a dual-layer system like two colanders: the Firmament bends light and sound so perception is possible, and the dome beneath it projects the visual cosmos."
+     "rationale": "The report describes a dual-layer system like two colanders: the overlay beneath the Firmament bends light and sound so perception is possible, and the dome beneath it projects the visual cosmos."
     },
     {
      "label": "B",
-     "text": "The outer Firmament projects the celestial imagery, while the inner dome bends light and sound.",
+     "text": "The outer Firmament projects the celestial imagery, while the overlay bends light and sound.",
      "isCorrect": false,
-     "rationale": "The functions run the other way: the Firmament is the outer layer that bends light and sound; the inner dome does the projecting."
+     "rationale": "The functions run the other way: the overlay beneath the Firmament bends light and sound; the inner dome does the projecting."
     },
     {
      "label": "C",
      "text": "Both layers project imagery, one for day and one for night.",
      "isCorrect": false,
-     "rationale": "Only the inner Projection Dome projects imagery; the outer Firmament's role is bending light and sound to enable sight."
+     "rationale": "Only the inner Projection Dome projects imagery; the overlay's role is bending light and sound to enable sight."
     },
     {
      "label": "D",
-     "text": "Both layers bend light and sound, and the stars themselves supply the imagery.",
+     "text": "The overlay bends light and sound, and the stars themselves supply the imagery.",
      "isCorrect": false,
-     "rationale": "The perceived stars are part of the projected illusion on the dome, not a source of real imagery, and only the Firmament bends light and sound."
+     "rationale": "The perceived stars are part of the projected illusion on the dome, not a source of real imagery, and only the overlay bends light and sound."
     }
-   ]
+   ],
+   "hint": "Overlay beneath the outer Firmament enables sight; inner dome projects the imagery.",
+   "correctAnswer": "A"
   },
   {
    "number": 16,
@@ -498,7 +490,7 @@
     },
     {
      "label": "C",
-     "text": "The Firmament had grown too thin to bend light properly, so projections from above and below were needed to hold the image of the world together for the population.",
+     "text": "The overlay had grown too thin to bend light properly, so projections from above and below were needed to hold the image of the world together for the population.",
      "isCorrect": false,
      "rationale": "Not what the report says. High-frequency crystalline original reality required dual masking projections so the suppressed simulation could hold."
     },
@@ -738,7 +730,7 @@
   },
   {
    "number": 24,
-   "question": "True or False: According to the report, “Simulation” refers to the outer structural membrane of the realm that bends light and sound, an absolute necessity for granting physical eyes their perception of the world.",
+   "question": "True or False: According to the report, “Simulation” refers to the outer structural membrane of the realm, beneath which the overlay bends light and sound, an absolute necessity for granting physical eyes their perception of the world.",
    "options": [
     {
      "label": "A",

@@ -57,9 +57,9 @@ module.exports = {
           rationale: 'The shell hides the craft. The highest concentration of negative frequencies goes out at the full moon.'
         },
         {
-          text: 'The pause as the craft dematerialises',
+          text: 'The pause as the craft dematerializes',
           isCorrect: false,
-          rationale: 'Dematerialising is how the craft phases. The peak broadcast is during a full moon.'
+          rationale: 'dematerializing is how the craft phases. The peak broadcast is during a full moon.'
         }
       ]
     },
@@ -84,7 +84,7 @@ module.exports = {
           rationale: 'Harvesting is a job of the craft. The word comes from the operational influence of the lunar stage.'
         },
         {
-          text: 'Phasing travel across gateway-10 that shifts the craft away',
+          text: 'Phasing travel across Gateway-10 that shifts the craft away',
           isCorrect: false,
           rationale: 'Phasing moves the craft. The word comes from the operational influence of the lunar stage.'
         }
@@ -111,7 +111,7 @@ module.exports = {
           rationale: 'The source is a covert station hidden behind a spherical projection, not a hall on the ground.'
         },
         {
-          text: 'A gateway-10 opening standing in the night sky overhead',
+          text: 'A Gateway-10 opening standing in the night sky overhead',
           isCorrect: false,
           rationale: 'Gateway-10 is the route the craft phases across. The broadcast comes from a station hidden behind a spherical projection.'
         }
@@ -150,24 +150,24 @@ module.exports = {
       hint: 'Look in the core section for the jobs named for this craft.',
       options: [
         {
-          text: 'A frequency control centre, a command node, and a harvesting facility',
+          text: 'A frequency control center, a command node, and a harvesting facility',
           isCorrect: true,
-          rationale: 'The underlying craft operates as a multi-functional frequency control centre, command node, and harvesting facility.'
+          rationale: 'The underlying craft operates as a multi-functional frequency control center, command node, and harvesting facility.'
         },
         {
           text: 'A holographic shell, a lunar stage, and a spherical projection',
           isCorrect: false,
-          rationale: 'Those are the mask and the cycle. The craft is a frequency control centre, command node, and harvesting facility.'
+          rationale: 'Those are the mask and the cycle. The craft is a frequency control center, command node, and harvesting facility.'
         },
         {
           text: 'An orbital cycle, a signal spike, and a lunar disturbance',
           isCorrect: false,
-          rationale: 'Those describe the broadcast pattern. The craft is a frequency control centre, command node, and harvesting facility.'
+          rationale: 'Those describe the broadcast pattern. The craft is a frequency control center, command node, and harvesting facility.'
         },
         {
           text: 'A luminescent sphere, a full moon mark, and an optical shield',
           isCorrect: false,
-          rationale: 'The sphere and the shield are the mask. The craft is a frequency control centre, command node, and harvesting facility.'
+          rationale: 'The sphere and the shield are the mask. The craft is a frequency control center, command node, and harvesting facility.'
         }
       ]
     },
@@ -209,7 +209,7 @@ module.exports = {
           rationale: 'These negative frequencies directly impact planetary populations, manipulating mental states and maintaining energetic suppression.'
         },
         {
-          text: 'They open gateway-10 and carry the craft across to other worlds',
+          text: 'They open Gateway-10 and carry the craft across to other worlds',
           isCorrect: false,
           rationale: 'Crossing worlds is the craft phasing. The frequencies manipulate mental states and maintain energetic suppression.'
         },
@@ -285,24 +285,24 @@ module.exports = {
       hint: 'Look in the phasing section for how the craft changes place.',
       options: [
         {
-          text: 'It materialises and dematerialises in situ',
+          text: 'It materializes and dematerializes in situ',
           isCorrect: true,
-          rationale: 'The craft can materialise and dematerialise in situ, phasing between this realm and other target worlds across gateway-10.'
+          rationale: 'The craft can materialize and dematerialize in situ, phasing between this realm and other target worlds across Gateway-10.'
         },
         {
           text: 'It slides along the shell into the next realm',
           isCorrect: false,
-          rationale: 'The shell is camouflage, not a road. The craft materialises and dematerialises in situ.'
+          rationale: 'The shell is camouflage, not a road. The craft materializes and dematerializes in situ.'
         },
         {
           text: 'It waits in the facility until the full moon',
           isCorrect: false,
-          rationale: 'The full moon is a broadcast peak. Movement is to materialise and dematerialise in situ.'
+          rationale: 'The full moon is a broadcast peak. Movement is to materialize and dematerialize in situ.'
         },
         {
           text: 'It stays masked in the projection and holds still',
           isCorrect: false,
-          rationale: 'The projection hides it. The craft still materialises and dematerialises in situ.'
+          rationale: 'The projection hides it. The craft still materializes and dematerializes in situ.'
         }
       ]
     },
@@ -354,7 +354,7 @@ module.exports = {
           rationale: 'Harvesting is inside the craft. The shell is visual optical camouflage cast around the space station.'
         },
         {
-          text: 'The pathway the craft uses to phase across gateway-10',
+          text: 'The pathway the craft uses to phase across Gateway-10',
           isCorrect: false,
           rationale: 'Gateway-10 is the phasing route. The shell is visual optical camouflage cast around the space station.'
         }
@@ -376,7 +376,7 @@ module.exports = {
           rationale: 'The spikes come from the station. The hologram keeps the craft masked behind a continuous spherical illusion.'
         },
         {
-          text: 'It carries the craft across gateway-10 over toward another world',
+          text: 'It carries the craft across Gateway-10 over toward another world',
           isCorrect: false,
           rationale: 'Crossing worlds is the craft phasing. The hologram keeps it masked behind a continuous spherical illusion.'
         },
@@ -462,7 +462,7 @@ module.exports = {
           rationale: 'Harvesting stays a job of the craft. The word shifts the cause to technological intervention.'
         },
         {
-          text: 'It moves the cause from the Venus hologram across into gateway-10 travel paths',
+          text: 'It moves the cause from the Venus hologram across into Gateway-10 travel paths',
           isCorrect: false,
           rationale: 'The hologram and the phasing are parts of the system. The word shifts the cause to technological intervention.'
         }
@@ -484,9 +484,9 @@ module.exports = {
           rationale: 'Recognition does not switch the hologram off. It is a foundational key to recognizing and neutralizing external frequency control.'
         },
         {
-          text: 'A seal that closes gateway-10 against the incoming phasing craft',
+          text: 'A seal that closes Gateway-10 against the incoming phasing craft',
           isCorrect: false,
-          rationale: 'Recognition does not close gateway-10. It is a foundational key to recognizing and neutralizing the control.'
+          rationale: 'Recognition does not close Gateway-10. It is a foundational key to recognizing and neutralizing the control.'
         },
         {
           text: 'A reversal of the station orbit around this realm from above it',
@@ -557,12 +557,12 @@ module.exports = {
         {
           text: 'The holographic shell, used as the drive that phases the craft',
           isCorrect: true,
-          rationale: 'The holographic shell is visual optical camouflage. The craft materialises and dematerialises in situ when it phases.'
+          rationale: 'The holographic shell is visual optical camouflage. The craft materializes and dematerializes in situ when it phases.'
         },
         {
-          text: 'A frequency control centre assigned across all the lunar stages',
+          text: 'A frequency control center assigned across all the lunar stages',
           isCorrect: false,
-          rationale: 'That role is real. The craft operates as a frequency control centre.'
+          rationale: 'That role is real. The craft operates as a frequency control center.'
         },
         {
           text: 'A command node housed inside the same off-world craft',
@@ -629,18 +629,18 @@ module.exports = {
     },
     {
       number: 25,
-      question: 'True or False: This frequency control can be deployed across multiple worlds connected through gateway-10.',
+      question: 'True or False: This frequency control can be deployed across multiple worlds connected through Gateway-10.',
       hint: 'Look in the broader section for where else the vessel can run the signal.',
       options: [
         {
           text: 'True',
           isCorrect: true,
-          rationale: 'Interdimensional mobility lets the frequency control mechanism be deployed across multiple worlds connected through gateway-10.'
+          rationale: 'Interdimensional mobility lets the frequency control mechanism be deployed across multiple worlds connected through Gateway-10.'
         },
         {
           text: 'False',
           isCorrect: false,
-          rationale: 'The broader section says the mechanism is deployed across multiple worlds connected through gateway-10.'
+          rationale: 'The broader section says the mechanism is deployed across multiple worlds connected through Gateway-10.'
         }
       ]
     }

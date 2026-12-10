@@ -9,16 +9,18 @@ module.exports = {
     infographic: { source: 'Engineered_Settlements_Subdue_Planetary_Nodes.webp', target: 'engineered-settlements-subdue-planetary-nodes.webp' }
   },
   slide_deck_pdf_url: 'https://drive.google.com/file/d/1GnfZMo09wrKWCJUfRSwoAMmJN2VUofa1/view?usp=sharing',
-  rumble_videos: [
+    rumble_videos: [
     {
       title: 'Villages on Nodes',
       embed_url: 'https://rumble.com/embed/v7fq100/?pub=4p0ieu',
-      description: 'Villages on Nodes — Foundational settlements were planted on planetary nodes so those sites would swell into population hubs ahead of harvest.'
+      description: 'Villages on Nodes — Foundational settlements were planted on planetary nodes so those sites would swell into population hubs ahead of harvest.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fwe2/13/s8/6/g/U/t/b/gUtbB.qR4e.jpg'
     },
     {
       title: 'Why Cities Were Built Over Energy Nodes',
       embed_url: 'https://rumble.com/embed/v7fq1hc/?pub=4p0ieu',
-      description: 'Why Cities Were Built Over Energy Nodes — Expanding construction over suppressed nodes lets human populations keep nodal frequencies dampened ahead of harvest.'
+      description: 'Why Cities Were Built Over Energy Nodes — Expanding construction over suppressed nodes lets human populations keep nodal frequencies dampened ahead of harvest.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fwe2/37/s8/6/2/3/t/b/23tbB.qR4e.jpg'
     }
   ],
   report: `# Villages on Nodes

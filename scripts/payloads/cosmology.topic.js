@@ -9,21 +9,24 @@ module.exports = {
     infographic: { source: 'architecture-of-central-plain-gateway.webp', target: 'architecture-of-central-plain-gateway.webp' }
   },
   slide_deck_pdf_url: 'https://drive.google.com/file/d/1IQdPNSEU0pO21TZPrVrsOWIcpkKnijSu/view?usp=sharing',
-  rumble_videos: [
+    rumble_videos: [
     {
       title: 'Mars Lies Beyond the Ice Wall',
       embed_url: 'https://rumble.com/embed/v7hhjdu/?pub=4p0ieu',
-      description: 'Mars Lies Beyond the Ice Wall — Mars is the closest realm on the flat plain, joined to this realm\'s outer ice wall, not a planet in the sky.'
+      description: 'Mars Lies Beyond the Ice Wall — Mars is the closest realm on the flat plain, joined to this realm\'s outer ice wall, not a planet in the sky.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fww1/cb/s8/6/y/j/N/m/yjNmB.eaa.jpg'
     },
     {
       title: 'Magnetic Cube Cloister',
       embed_url: 'https://rumble.com/embed/v7hhkqk/?pub=4p0ieu',
-      description: 'Magnetic Cube Cloister — A firmament cube cloisters the plain from the magnetic fields outside, at the entrance and exit of a stable wormhole.'
+      description: 'Magnetic Cube Cloister — A firmament cube cloisters the plain from the magnetic fields outside, at the entrance and exit of a stable wormhole.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fww1/ae/s8/6/Y/K/N/m/YKNmB.qR4e.jpg'
     },
     {
       title: 'One supermassive flat plain',
       embed_url: 'https://rumble.com/embed/v7hhllu/?pub=4p0ieu',
-      description: 'One supermassive flat plain — Gateway-10 holds 178 worlds spread out together on one supermassive flat plain under the firmament.'
+      description: 'One supermassive flat plain — Gateway-10 holds 178 worlds spread out together on one supermassive flat plain under the firmament.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fwe2/b4/s8/6/y/2/N/m/y2NmB.qR4e.jpg'
     }
   ],
   report: `# Cosmology

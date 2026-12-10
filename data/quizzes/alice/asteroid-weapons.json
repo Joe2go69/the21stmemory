@@ -108,7 +108,9 @@
      "isCorrect": false,
      "rationale": "The delivery route named in the report is interdimensional portals, not launches from beyond the Ice Wall."
     }
-   ]
+   ],
+   "correctAnswer": "C",
+   "hint": "Think about how strikes get through a barrier nothing natural can breach."
   },
   {
    "number": 4,
@@ -234,7 +236,9 @@
      "isCorrect": false,
      "rationale": "Projections are the dome's concealment layer, not what the payloads release on impact."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "What do the payloads release when they detonate on impact?"
   },
   {
    "number": 8,
@@ -328,37 +332,41 @@
      "isCorrect": true,
      "rationale": "The report states the realm is operated as a livestock facility requiring fertile grow-space, so sterilizing weapons are never deployed — a nuclear detonation would create a thousand-year wasteland unusable for harvesting."
     }
-   ]
+   ],
+   "correctAnswer": "D",
+   "hint": "What does the central farm need the ground to stay?"
   },
   {
    "number": 11,
-   "question": "What produced the ancient glass deposits and vitrified structures often cited as evidence of historic nuclear warfare?",
+   "question": "What does the atmospheric projection dome show to hide portal weapon deployments?",
    "options": [
     {
      "label": "A",
-     "text": "Nuclear detonations during an earlier reset's final war.",
+     "text": "Live telescope feeds of genuine asteroids approaching from deep space beyond the firmament.",
      "isCorrect": false,
-     "rationale": "The report states nuclear weapons have never been manufactured or used."
+     "rationale": "The dome shows simulated phenomena, not genuine asteroids; the firmament blocks all real space debris."
     },
     {
      "label": "B",
-     "text": "Natural meteor impacts superheating the ground on entry.",
+     "text": "A clear and unobstructed view of the true white space that lies behind the firmament.",
      "isCorrect": false,
-     "rationale": "Natural meteors cannot enter the realm at all; the firmament blocks them."
+     "rationale": "The dome conceals the white space behind it; it does not display the true sky."
     },
     {
      "label": "C",
-     "text": "Directed energy weapons that alter subatomic and molecular cohesion, without radioactive contamination.",
+     "text": "Simulated celestial phenomena and trailing fireballs that pass as meteoric myths over the realm.",
      "isCorrect": true,
-     "rationale": "The report attributes vitrification to directed energy weapons that alter subatomic and molecular cohesion without generating radioactive contamination."
+     "rationale": "The projection dome displays simulated celestial phenomena and trailing fireballs to obscure portal weapon deployments behind meteoric myths."
     },
     {
      "label": "D",
-     "text": "Heat radiated by the projection dome's failing projectors.",
+     "text": "Warning beacons that alert surface populations whenever a portal opens above their city.",
      "isCorrect": false,
-     "rationale": "The dome's projectors display visuals; they do not vitrify structures on the ground."
+     "rationale": "The dome hides portal strikes rather than warning populations about them."
     }
-   ]
+   ],
+   "hint": "Look at the projection dome definition in Key Terminology.",
+   "correctAnswer": "C"
   },
   {
    "number": 12,
@@ -388,7 +396,9 @@
      "isCorrect": false,
      "rationale": "Projected fleets are a separate deception; the paranoia tactic is the manufacture of threats like nuclear war and meteor extinction."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "Check the paranoia tactic definition in Key Terminology."
   },
   {
    "number": 13,
@@ -430,28 +440,28 @@
      "label": "A",
      "text": "They stop people from building a device that could crack the dome.",
      "isCorrect": false,
-     "rationale": "The panics keep collective frequency suppressed, and the firmament is the impenetrable physical dome."
+     "rationale": "Building a device to crack the dome is not the stated effect; the panics manufacture threats so fear produces compliance."
     },
     {
      "label": "B",
      "text": "They push people onto institutional medicine as their main support.",
      "isCorrect": false,
-     "rationale": "The stated effect is to keep their collective frequency suppressed, not to assign them to one medical system."
+     "rationale": "The stated effect is fear producing compliance, not assigning people to one medical system."
     },
     {
      "label": "C",
-     "text": "They keep the collective frequency suppressed.",
+     "text": "They manufacture existential threats so fear produces compliance.",
      "isCorrect": true,
-     "rationale": "Meteor threats, viral outbreaks, and nuclear escalation are used to keep their collective frequency suppressed."
+     "rationale": "Manufactured existential threats such as nuclear war and meteoric extinction induce widespread fear and compliance."
     },
     {
      "label": "D",
      "text": "They mutate bodies so people are easier for falling rocks to harm.",
      "isCorrect": false,
-     "rationale": "The panics keep collective frequency suppressed, and natural space debris cannot enter the realm."
+     "rationale": "The panics manufacture threats so fear produces compliance, and natural space debris cannot enter the realm."
     }
    ],
-   "hint": "Review the line about meteor threats, outbreaks, and nuclear escalation.",
+   "hint": "Review the paranoia tactic definition: manufactured threats that induce fear and compliance.",
    "correctAnswer": "C"
   },
   {
@@ -546,7 +556,9 @@
      "isCorrect": true,
      "rationale": "The report's Strategic Implications state that craters stand as historical evidence of targeted biological warfare strikes delivered through portals."
     }
-   ]
+   ],
+   "correctAnswer": "D",
+   "hint": "What does the Strategic Implications section say the craters stand as evidence of?"
   },
   {
    "number": 18,
@@ -614,34 +626,34 @@
   },
   {
    "number": 20,
-   "question": "What does reclassifying the craters change about the geological record?",
+   "question": "What does recognizing nuclear blasts as a fabricated psychological threat dismantle?",
    "options": [
     {
      "label": "A",
-     "text": "They stand as evidence of targeted biological warfare strikes.",
+     "text": "The existential panic that global controllers use to enforce societal submission.",
      "isCorrect": true,
-     "rationale": "Physical craters across the globe stand as historical evidence of targeted biological warfare strikes rather than random astronomical collisions."
+     "rationale": "The report states that recognizing nuclear blasts as fabricated dismantles the existential panic used by global controllers to enforce societal submission."
     },
     {
      "label": "B",
-     "text": "They show that old cultures mined with nuclear charges.",
+     "text": "The solid firmament barrier that prevents natural space debris from entering the realm.",
      "isCorrect": false,
-     "rationale": "Nuclear weapons have never been manufactured or used, and the craters record targeted biological warfare strikes."
+     "rationale": "The firmament is a physical barrier, not something dismantled by recognizing the nuclear threat as fabricated."
     },
     {
      "label": "C",
-     "text": "They show that off-world pull caused the shifts in the crust.",
+     "text": "The portal network that delivers biological payloads through the atmospheric barrier.",
      "isCorrect": false,
-     "rationale": "The firmament blocks outside objects, and the craters are evidence of targeted biological warfare strikes."
+     "rationale": "The portal network delivers the weapons; recognizing the nuclear myth does not dismantle it."
     },
     {
      "label": "D",
-     "text": "They show the crust was built mostly from sheets of melted glass.",
+     "text": "The fertile grow-space that parasitic controllers need to sustain human reproduction.",
      "isCorrect": false,
-     "rationale": "Glass deposits are tied to directed energy weapons, while the craters are evidence of targeted biological warfare strikes."
+     "rationale": "Grow-space is what the controllers protect, not what recognition dismantles."
     }
    ],
-   "hint": "Read the holes as records of a weapon, not of a random skyfall.",
+   "hint": "Look at the second paragraph of Strategic Implications.",
    "correctAnswer": "A"
   },
   {
@@ -672,7 +684,9 @@
      "isCorrect": true,
      "rationale": "The report states the controllers rely on human populations for energy, labor, and loosh, so weapons are limited to targeted biological agents and directed energy devices that leave grow-space usable."
     }
-   ]
+   ],
+   "correctAnswer": "D",
+   "hint": "What would sterilizing weapons destroy that the parasites need most?"
   },
   {
    "number": 22,

@@ -9,16 +9,18 @@ module.exports = {
     infographic: { source: 'Atmospheric_Grid_Operation_and_Dissolution.webp', target: 'atmospheric-grid-operation-and-dissolution.webp' }
   },
   slide_deck_pdf_url: 'https://drive.google.com/file/d/1j_EZfXh1n0YKfN0v3BKVXoDbvIXRd2pP/view?usp=sharing',
-  rumble_videos: [
+    rumble_videos: [
     {
       title: 'Stars as Projectors',
       embed_url: 'https://rumble.com/embed/v7fnske/?pub=4p0ieu',
-      description: 'Stars as Projectors — Overlay devices in the inner dome radiate frequency fields that project celestial illusions and mask the ancient architecture of the flat plain.'
+      description: 'Stars as Projectors — Overlay devices in the inner dome radiate frequency fields that project celestial illusions and mask the ancient architecture of the flat plain.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fwe2/39/s8/6/u/r/6/a/ur6aB.qR4e.jpg'
     },
     {
       title: 'The Night Sky Is a Projection Dome',
       embed_url: 'https://rumble.com/embed/v7fnssk/?pub=4p0ieu',
-      description: 'The Night Sky Is a Projection Dome — The inner membrane beneath the firmament displays the Sky-Net-1 star matrix, and deactivation begins at Polaris as the grid pixelates toward the horizon.'
+      description: 'The Night Sky Is a Projection Dome — The inner membrane beneath the firmament displays the Sky-Net-1 star matrix, and deactivation begins at Polaris as the grid pixelates toward the horizon.',
+      poster_url: 'https://hugh.cdn.rumble.cloud/video/fww1/3f/s8/6/6/v/6/a/6v6aB.qR4e.jpg'
     }
   ],
   report: `# Stars as Projectors
@@ -46,8 +48,6 @@ The fundamental understanding of the night sky requires the complete dismantling
 
 Celestial mechanics are governed exclusively by electromagnetism. Localized suns are constructed and sustained through electromagnetic resonance and are guided along precise circuit trajectories across the firmament via electromagnetic containment fields. Gravity plays no role in keeping bodies suspended or in motion; it exists merely as an unproven theoretical concept created to legitimize the model of a spinning globe traveling through a vacuum.
 
-Furthermore, all mainstream narratives promising physical or technological salvation—such as GESARA debt forgiveness, med-beds, institutional disclosure through the Disclosure Project, or extraterrestrial fleets—are deceptive psychological operations meant to divert focus from the true mechanics of the Great Spiritual Awakening. The star grid itself will not offer rescue, but will instead be systematically powered down by the Galactic Ancestral Alliance (GAA) during the upcoming planetary frequency transition.
-
 ## Detailed Mechanics and Key Elements
 ### Frequency Overlay and Perceptual Masking
 The primary function of the overlay projectors is the continuous emission of modulated frequency waves that alter human cognitive and visual perception. By casting dense sensory overlays over the flat plain, these projectors hide high-vibrational, ancient crystalline architecture—such as Temples, Cathedrals, and the central Emerald Palace—which sit directly on high-energy nodal points. Because lower-density biological entities cannot perceive structures vibrating at higher octaves without direct energetic alignment, the overlay grid ensures these sites appear as empty landscapes, ice wastes, or standard third-density stone constructions.
@@ -58,26 +58,16 @@ Mainstream scientific literature defines stars as massive plasma spheres held to
 ### Electrodynamic Containment vs. Gravitational Fallacy
 The movement of actual localized light sources across the sky relies entirely on electrodynamic principles. Electromagnetism provides both the repulsive and attractive forces required to maintain solar and lunar paths at precise altitudes above the flat earth plane. The concept of gravity was introduced to solve the structural impossibilities of heliocentrism, such as explaining how atmospheric pressure and surface water could remain attached to a rapidly spinning sphere. In actual physics, density, buoyancy, and electromagnetic polarity completely account for spatial positioning and object settling without requiring gravitational pull.
 
-### Structural Architecture of the Projection Dome
-The atmospheric environment consists of dual concentric layers arranged like two fitted sieves or colanders. The outer barrier is the physical, impenetrable firmament, while the inner layer comprises the projection dome where the Sky-Net-1 star array is mounted. Beyond the firmament, space is not a cold, dark vacuum; true uncorrupted space is an expansive field of brilliant white light. To conceal this brilliant background, parasitic forces deployed Black Void Plasma around the firmament, creating the illusion of a pitch-black cosmic void surrounding the projection dome.
-
 ### Deconstruction and Pixelation Dissolution
-During the culmination of the planetary transition, the Galactic Ancestral Alliance (GAA) will disengage the power grid supplying the inner projection dome. As the inner layer deactivates, the artificial night sky will experience severe structural failure. Starting at the central pivot star Polaris, the star projections will break down into visual pixelation, cascading downward toward the horizon in a melting effect. This collapse will expose the underlying structural scaffolding and reveal the true white light realm behind the artificial dark sky.
+During the culmination of the planetary transition, the Galactic Ancestral Alliance (G.A.A) will disengage the power grid supplying the inner projection dome. As the inner layer deactivates, the artificial night sky will experience severe structural failure. Starting at the central pivot star Polaris, the star projections will break down into visual pixelation, cascading downward toward the horizon in a melting effect. This collapse will expose the underlying structural scaffolding and reveal the true white light realm behind the artificial dark sky.
 
 ## Broader Context and Interconnections
-### Celestial Projection Variants and Localized Bodies
-While stars act as static or fixed overlay projectors, other celestial phenomena operate as targeted projection systems or localized technological apparatuses:
-
-- **Planet Venus** — Functions as a specialized holographic illumination generator (historically termed the "Morning Star") designed to beam high-intensity light onto the surface of the Moon.
-- **The Moon** — A physical technological station shielded behind a spherical holographic light projection generated by Venus.
-- **Asteroids and Comets** — Projected visual events displayed across the projection dome to maintain cosmic threat narratives, or localized biological energy weapons launched through external portal gateways.
-
 ### Ground-Level Density Suppression Integration
 The atmospheric overlay projectors do not operate in isolation; they form the top tier of a comprehensive frequency suppression system. At ground level, this is complemented by density suppression infrastructure, including tarmac roadways, concrete coverings over nodal points, and Baphomet Pylons erected along Ley Lines to harvest terrestrial energy and suppress human consciousness below the 144,000 Hz activation threshold.
 
 ## Strategic Implications
 Recognizing that stars are overlay projectors completely invalidates the foundational paradigms of secular science, astronomy, and institutional control. By identifying the night sky as a technological projection layer rather than an infinite open void, biological entities can detach from heliocentric conditioning and prepare for atmospheric deconstruction.
 
-Understanding these mechanics ensures that individuals remain immune to controlled disclosure psyops, such as staged Project Blue Beam sky displays or false extraterrestrial intervention narratives. When the projection dome is deactivated and the visual grid melts away from Polaris, informed souls will comprehend the event as the deliberate removal of an artificial perceptual fence, enabling a calm transition through the Flash event of the Great Spiritual Awakening.
+Understanding these mechanics ensures that individuals remain immune to controlled disclosure psyops, such as staged Project Blue Beam sky displays or false extraterrestrial intervention narratives. When the projection dome is deactivated and the visual grid melts away from Polaris, informed sols will comprehend the event as the deliberate removal of an artificial perceptual fence, enabling a calm transition through the Flash event of the Great Spiritual Awakening.
 `
 };
