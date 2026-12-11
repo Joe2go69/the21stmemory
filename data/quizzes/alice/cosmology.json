@@ -4,12 +4,12 @@
   "sourceId": "alice",
   "topicTitle": "Cosmology",
   "title": "Cosmology",
-  "subtitle": "Test your understanding of Cosmology — the flat plain of Gateway-10, the three firmaments, and the sky carried on the projection dome.",
+  "subtitle": "Test your understanding of Cosmology — Sector-21, the Cube, 178 worlds, three firmaments, the projected sky, and sung creation.",
   "totalQuestions": 25,
   "extractedAt": "2026-12-10T02:15:28.809Z",
   "reflection": {
     "title": "Reflection",
-    "body": "The realm is one plain under three firmaments, and Realm-3 sits at the center of that plain. The black sky, the named stars, and the globe are the screen hung over a neighborhood of worlds. What sits past the ice wall is on the same plain, and the field behind the curtain is bright white light."
+    "body": "One plain, 178 worlds, three firmaments, and Realm-3 at the center. The black sky is a curtain, the neighbors are across oceans, and the field behind the curtain is bright white light."
   },
   "relatedTopic": {
     "href": "/dive/alice/cosmology.html",
@@ -18,754 +18,802 @@
   "questions": [
     {
       "number": 1,
-      "question": "What physical structure cloisters Gateway-10 at the entrance and exit of its stable wormhole?",
+      "question": "Where is Gateway-10?",
       "options": [
         {
           "label": "A",
-          "text": "A spherical shell of Black Void Plasma hung over the wormhole mouth.",
+          "text": "Two-thirds out in an arm of an average spiral galaxy",
           "isCorrect": false,
-          "rationale": "Black Void Plasma is the blackout curtain of the sky, while the cloister at the wormhole is a cube made by firmament technology."
+          "rationale": "No. Sector-21 of the magnetic field."
         },
         {
           "label": "B",
-          "text": "A toroidal barrier seated at Mt. Meru in the middle of Realm-3.",
+          "text": "Outside the Cube, in the unshielded magnetic field",
           "isCorrect": false,
-          "rationale": "The toroidal field has its epicentre at Mt. Meru, and the cube is what cloisters the wormhole from the magnetic fields outside."
+          "rationale": "No. Sector-21 of the magnetic field."
         },
         {
           "label": "C",
-          "text": "A cube made by firmament technology.",
-          "isCorrect": true,
-          "rationale": "A firmament technology creates a cube to cloister this area from the powerful magnetic fields outside it, at the entrance and exit of a stable wormhole."
+          "text": "In Realm-1, in front of the flood portal there",
+          "isCorrect": false,
+          "rationale": "No. Sector-21 of the magnetic field."
         },
         {
           "label": "D",
-          "text": "A massive ice ring set around the outer perimeter of Realm-1.",
-          "isCorrect": false,
-          "rationale": "Ice rings divide realms on the plain, and the wormhole entrance and exit are cloistered by a firmament cube."
-        }
-      ],
-      "hint": "Look at what firmament technology does at the edge of the gateway.",
-      "correctAnswer": "C"
-    },
-    {
-      "number": 2,
-      "question": "Where is Realm-3 situated within the architectural layout of Gateway-10?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Hung in the air directly under the third firmament, off the floor of the plain.",
-          "isCorrect": false,
-          "rationale": "Realm-3 is the center of the physical plain, not a realm suspended under a firmament."
-        },
-        {
-          "label": "B",
-          "text": "At the physical center of the plain, at the epicentre of the huge toroidal field.",
+          "text": "In Sector-21, at the end of a stable wormhole",
           "isCorrect": true,
-          "rationale": "Realm-3 stands at the very center of the Gateway's physical plain, at the epicentre of the huge toroidal field, where Mt. Meru stands."
-        },
-        {
-          "label": "C",
-          "text": "Along the outer edge, past the Antarctic ice partition that closes Realm-1.",
-          "isCorrect": false,
-          "rationale": "Realm-1 is the outer ring, and Realm-3 is the red dot at the center of the plain."
-        },
-        {
-          "label": "D",
-          "text": "In the middle ring, between the outer ring and the central red dot.",
-          "isCorrect": false,
-          "rationale": "Realm-2 is the middle ring, and Realm-3 is the center, made by the flood and the freeze."
+          "rationale": "Correct. Sector-21 of the magnetic field."
         }
       ],
-      "hint": "Look at how the three realms sit on the plain.",
-      "correctAnswer": "B"
-    },
-    {
-      "number": 3,
-      "question": "What was the primary purpose of installing the frequency fence on the projection dome 8,000 years ago?",
-      "options": [
-        {
-          "label": "A",
-          "text": "To pull seawater against the plain the way a spinning globe is said to hold an ocean.",
-          "isCorrect": false,
-          "rationale": "Gravity is the fiction used for a spinning globe, and the frequency fence is there to stop sols leaving."
-        },
-        {
-          "label": "B",
-          "text": "To paint the constellations across the black night sky for the security network.",
-          "isCorrect": false,
-          "rationale": "The dome carries the projected sky, and the frequency fence is there to stop sols leaving the sealed system."
-        },
-        {
-          "label": "C",
-          "text": "To stop sols leaving the sealed system, set above the frequency a sol vibrates at.",
-          "isCorrect": true,
-          "rationale": "The dome was installed 8,000 years ago to stop any sols leaving, and it carries a frequency fence set above the frequency a sol vibrates at."
-        },
-        {
-          "label": "D",
-          "text": "To hold the sun portal on a steady path during a 48-hour or 96-hour day.",
-          "isCorrect": false,
-          "rationale": "Day length is changed by delaying the sun's approach on an advanced console, not by the frequency fence."
-        }
-      ],
-      "hint": "Look at why the nearest firmament was installed.",
-      "correctAnswer": "C"
-    },
-    {
-      "number": 4,
-      "question": "What is the true physical nature of the sun located inside the firmament?",
-      "options": [
-        {
-          "label": "A",
-          "text": "A burning ball of dense gas sitting in the dark field beyond the ice wall.",
-          "isCorrect": false,
-          "rationale": "The sun is a portal inside the firmament, not a burning ball of gas."
-        },
-        {
-          "label": "B",
-          "text": "A portal that draws the sol like a magnet.",
-          "isCorrect": true,
-          "rationale": "The sun is not a burning ball of gas; it is a portal, and the white light is the sun, drawing the sol like a magnet, the little blue light pulled like an electromagnetic pulse."
-        },
-        {
-          "label": "C",
-          "text": "A hologram cast from the Morning Star console onto an empty patch of the dome.",
-          "isCorrect": false,
-          "rationale": "Venus, the Morning Star, projects the moon, and the sun itself is a portal."
-        },
-        {
-          "label": "D",
-          "text": "A metallic station that broadcasts the security stars across Black Void Plasma.",
-          "isCorrect": false,
-          "rationale": "The metallic station sits under the moon hologram, and the sun is a portal."
-        }
-      ],
-      "hint": "Look at what the white light is when someone dies.",
-      "correctAnswer": "B"
-    },
-    {
-      "number": 5,
-      "question": "How is the holographic image of the moon cast into the sky?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Venus, the Morning Star, casts it over a metallic spherical station.",
-          "isCorrect": true,
-          "rationale": "Venus, the Morning Star, is the projector casting the holographic moon image over a large spherical space-station-looking structure."
-        },
-        {
-          "label": "B",
-          "text": "Sky-Net-1 beams it down onto the Black Void Plasma curtain.",
-          "isCorrect": false,
-          "rationale": "Sky-Net-1 is the network of security-system-like stars, and Venus casts the holographic moon image."
-        },
-        {
-          "label": "C",
-          "text": "Condensation between the upper firmaments bends sunlight into a disk.",
-          "isCorrect": false,
-          "rationale": "Clouds are condensation in the sealed system, and the moon image is cast by Venus."
-        },
-        {
-          "label": "D",
-          "text": "Mt. Meru throws it upward from the epicentre of the toroidal field.",
-          "isCorrect": false,
-          "rationale": "Mt. Meru stands at the epicentre on the plain, and Venus casts the holographic moon image."
-        }
-      ],
-      "hint": "Look at who projects the moon and what that image covers.",
-      "correctAnswer": "A"
-    },
-    {
-      "number": 6,
-      "question": "True or False: What is called space, hidden behind the black night sky, is bright white light.",
-      "options": [
-        {
-          "label": "A",
-          "text": "True",
-          "isCorrect": true,
-          "rationale": "What is called space is bright white light, hidden behind a black curtain, and the Dark Matter Field itself is bright white light."
-        },
-        {
-          "label": "B",
-          "text": "False",
-          "isCorrect": false,
-          "rationale": "The black night sky is Black Void Plasma, and the field behind that curtain is bright white light."
-        }
-      ],
-      "hint": "Look at what the black curtain is said to hide.",
-      "correctAnswer": "A"
-    },
-    {
-      "number": 7,
-      "question": "What is the primary operational role of Black Void Plasma in the firmament sky?",
-      "options": [
-        {
-          "label": "A",
-          "text": "A downward pressure that pins the oceans to the surface of the plain.",
-          "isCorrect": false,
-          "rationale": "Gravity is the fiction used for water on a spinning sphere, and Black Void Plasma is the sky's blackout curtain."
-        },
-        {
-          "label": "B",
-          "text": "A material that hardens into the ice walls between the outer realms.",
-          "isCorrect": false,
-          "rationale": "The ice came from seawater that was flooded and frozen, and Black Void Plasma is the blackout curtain of the sky."
-        },
-        {
-          "label": "C",
-          "text": "A sponge that takes in radiation pouring off the sun portal.",
-          "isCorrect": false,
-          "rationale": "Black Void Plasma blackens the sky so projected lights can be shown, and it is not described as soaking up solar radiation."
-        },
-        {
-          "label": "D",
-          "text": "A blackout curtain for the projected lights.",
-          "isCorrect": true,
-          "rationale": "The black night sky is Custodian Black Void Plasma, a blackout curtain hung so the projected lights can be shown."
-        }
-      ],
-      "hint": "Look at why the night sky was blackened.",
+      "hint": "A sector.",
       "correctAnswer": "D"
     },
     {
-      "number": 8,
-      "question": "True or False: Sky-Net-1 is the network of security-system-like stars in the night sky.",
+      "number": 2,
+      "question": "What is Dark Matter?",
       "options": [
         {
           "label": "A",
-          "text": "True",
-          "isCorrect": true,
-          "rationale": "Sky-Net-1 is the network of security-system-like stars in the night sky, and the pinpoints of light called stars are other worlds on the plain."
+          "text": "Condensation building up inside a sealed system",
+          "isCorrect": false,
+          "rationale": "No. Dark Matter is a bright magnetic field."
         },
         {
           "label": "B",
-          "text": "False",
+          "text": "Black Void Plasma spread over every gateway",
           "isCorrect": false,
-          "rationale": "The terminology names Sky-Net-1 as the network of security-system-like stars in the night sky."
+          "rationale": "No. Dark Matter is a bright magnetic field."
+        },
+        {
+          "label": "C",
+          "text": "A powerful magnetic field, the known universe, bright white",
+          "isCorrect": true,
+          "rationale": "Correct. Dark Matter is a bright magnetic field."
+        },
+        {
+          "label": "D",
+          "text": "Black empty vacuum between distant spinning spheres",
+          "isCorrect": false,
+          "rationale": "No. Dark Matter is a bright magnetic field."
         }
       ],
-      "hint": "Look at the name given to the stars in the terminology.",
+      "hint": "Not dark.",
+      "correctAnswer": "C"
+    },
+    {
+      "number": 3,
+      "question": "What would the field do to a lone vessel?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Freeze it like seawater pumped into Realm-3",
+          "isCorrect": false,
+          "rationale": "No. It would tear a vessel apart subatomically."
+        },
+        {
+          "label": "B",
+          "text": "Tear it to pieces instantly at the subatomic level",
+          "isCorrect": true,
+          "rationale": "Correct. It would tear a vessel apart subatomically."
+        },
+        {
+          "label": "C",
+          "text": "Carry it gently between worlds on the plain",
+          "isCorrect": false,
+          "rationale": "No. It would tear a vessel apart subatomically."
+        },
+        {
+          "label": "D",
+          "text": "Charge its crystals and form a grid around it",
+          "isCorrect": false,
+          "rationale": "No. It would tear a vessel apart subatomically."
+        }
+      ],
+      "hint": "Why cubes exist.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 4,
+      "question": "What is the Cube made of?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Crystalline plasma, the same material as a firmament",
+          "isCorrect": true,
+          "rationale": "Correct. Crystalline plasma."
+        },
+        {
+          "label": "B",
+          "text": "Frozen seawater held in place with technology",
+          "isCorrect": false,
+          "rationale": "No. Crystalline plasma."
+        },
+        {
+          "label": "C",
+          "text": "Gold lattice extracted from sacred sites below",
+          "isCorrect": false,
+          "rationale": "No. Crystalline plasma."
+        },
+        {
+          "label": "D",
+          "text": "Sands fused together with cold fusion alone",
+          "isCorrect": false,
+          "rationale": "No. Crystalline plasma."
+        }
+      ],
+      "hint": "Firmament material.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 5,
+      "question": "What are tesseracts here?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Realms within realms, separated by ice rings",
+          "isCorrect": false,
+          "rationale": "No. Cubes within cubes."
+        },
+        {
+          "label": "B",
+          "text": "Domes outside the Great Dome, seven in number",
+          "isCorrect": false,
+          "rationale": "No. Cubes within cubes."
+        },
+        {
+          "label": "C",
+          "text": "Layers of overlay bending sound, light and touch",
+          "isCorrect": false,
+          "rationale": "No. Cubes within cubes."
+        },
+        {
+          "label": "D",
+          "text": "Cubes within cubes, a cube around each world too",
+          "isCorrect": true,
+          "rationale": "Correct. Cubes within cubes."
+        }
+      ],
+      "hint": "Nested.",
+      "correctAnswer": "D"
+    },
+    {
+      "number": 6,
+      "question": "How were the plains formed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Temples singing stone up from the Super-Ocean",
+          "isCorrect": false,
+          "rationale": "No. Cold-fused sands, roundish plains."
+        },
+        {
+          "label": "B",
+          "text": "Asteroid weapons flattening spheres over time",
+          "isCorrect": false,
+          "rationale": "No. Cold-fused sands, roundish plains."
+        },
+        {
+          "label": "C",
+          "text": "Different sands fused with cold fusion, roundish plains",
+          "isCorrect": true,
+          "rationale": "Correct. Cold-fused sands, roundish plains."
+        },
+        {
+          "label": "D",
+          "text": "Oceans freezing, then thawing into flat land",
+          "isCorrect": false,
+          "rationale": "No. Cold-fused sands, roundish plains."
+        }
+      ],
+      "hint": "Sands.",
+      "correctAnswer": "C"
+    },
+    {
+      "number": 7,
+      "question": "What holds a plain stabilized?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The frequency fence in the projection dome",
+          "isCorrect": false,
+          "rationale": "No. Cube-perimeter magnetic fields."
+        },
+        {
+          "label": "B",
+          "text": "Magnetic fields from the inside perimeters of the cube",
+          "isCorrect": true,
+          "rationale": "Correct. Cube-perimeter magnetic fields."
+        },
+        {
+          "label": "C",
+          "text": "Gravity pulling it toward the Gateway's center",
+          "isCorrect": false,
+          "rationale": "No. Cube-perimeter magnetic fields."
+        },
+        {
+          "label": "D",
+          "text": "Pillars rising hundreds of miles into the sky",
+          "isCorrect": false,
+          "rationale": "No. Cube-perimeter magnetic fields."
+        }
+      ],
+      "hint": "Floating, rigid.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 8,
+      "question": "Who created the planets?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The Builder Race, the Anunnaki, for Source-Creation",
+          "isCorrect": true,
+          "rationale": "Correct. Builder Race for Source-Creation."
+        },
+        {
+          "label": "B",
+          "text": "The Nibirans, as their effort in the inversion",
+          "isCorrect": false,
+          "rationale": "No. Builder Race for Source-Creation."
+        },
+        {
+          "label": "C",
+          "text": "Freemasons, following books written a century ago",
+          "isCorrect": false,
+          "rationale": "No. Builder Race for Source-Creation."
+        },
+        {
+          "label": "D",
+          "text": "No one; planets are accidental balls of gas",
+          "isCorrect": false,
+          "rationale": "No. Builder Race for Source-Creation."
+        }
+      ],
+      "hint": "Artificial.",
       "correctAnswer": "A"
     },
     {
       "number": 9,
-      "question": "What causes real asteroid impacts and craters on the physical plain?",
+      "question": "How many worlds does the plain house?",
       "options": [
         {
           "label": "A",
-          "text": "Pieces of broken stations dropping out of the second firmament onto the plain.",
+          "text": "65 worlds, the rest being pictures on the dome",
           "isCorrect": false,
-          "rationale": "The craters come from biological home-made asteroids sent through portals, not from wreckage falling out of a firmament."
+          "rationale": "No. 178 worlds."
         },
         {
           "label": "B",
-          "text": "Bolts thrown down by the frequency fence when a sol presses against the dome.",
+          "text": "14,000 worlds, one for every civilization there on the plain",
           "isCorrect": false,
-          "rationale": "The frequency fence stops sols leaving, and the real craters come from portal-sent asteroids that are weapons."
+          "rationale": "No. 178 worlds."
         },
         {
           "label": "C",
-          "text": "Natural rock falling through gaps in the firmament from a dark vacuum outside.",
+          "text": "Seven worlds, one inside each outer dome",
           "isCorrect": false,
-          "rationale": "Asteroids on the dome are projections, and the real craters come from parasites opening portals from outside the firmament."
+          "rationale": "No. 178 worlds."
         },
         {
           "label": "D",
-          "text": "Biological asteroids sent through portals from outside the firmament.",
+          "text": "178 worlds spread out together on one flat plain",
           "isCorrect": true,
-          "rationale": "Asteroid craters are caused by parasites opening portals from outside the firmament and sending in biological home-made asteroids at high speed, and an asteroid is a weapon."
+          "rationale": "Correct. 178 worlds."
         }
       ],
-      "hint": "Look at how real craters are made, apart from the lights on the dome.",
+      "hint": "One plain.",
       "correctAnswer": "D"
     },
     {
       "number": 10,
-      "question": "Why was the concept of gravity invented?",
+      "question": "What connects the worlds?",
       "options": [
         {
           "label": "A",
-          "text": "As the reason clouds condense under the nearest firmament.",
+          "text": "Roads following the crystalline lattice network",
           "isCorrect": false,
-          "rationale": "Clouds are the condensation that builds up in a sealed system, and gravity is the fiction about water on a spinning sphere."
+          "rationale": "No. One shared Super-Ocean."
         },
         {
           "label": "B",
-          "text": "As the name for the magnetic pull seated at Mt. Meru.",
+          "text": "Passageways under every firmament on the plain",
           "isCorrect": false,
-          "rationale": "Mt. Meru is the epicentre of the toroidal field, and gravity exists as a thought form to explain heliocentrism."
+          "rationale": "No. One shared Super-Ocean."
         },
         {
           "label": "C",
-          "text": "As a fictional excuse for sea water sticking to a sphere spinning in space.",
+          "text": "One shared Super-Ocean, vast oceans dividing them",
           "isCorrect": true,
-          "rationale": "Gravity is a fictional excuse to explain why sea water can adhere to a sphere spinning in space at just under 1,000 miles per hour."
+          "rationale": "Correct. One shared Super-Ocean."
         },
         {
           "label": "D",
-          "text": "As the measure of the step from a physical density up into light-form.",
+          "text": "Orbits carrying each world around a local sun",
           "isCorrect": false,
-          "rationale": "The physical densities run from 3rd to 9th, and gravity is a thought form with no science behind it."
+          "rationale": "No. One shared Super-Ocean."
         }
       ],
-      "hint": "Look at the excuse given for water on a spinning sphere.",
+      "hint": "Water.",
       "correctAnswer": "C"
     },
     {
       "number": 11,
-      "question": "How was Realm-3 physically constructed during the first ice age?",
+      "question": "What does a world contain?",
       "options": [
         {
           "label": "A",
-          "text": "Mt. Meru pushed land outward until the plain settled into three concentric rings.",
+          "text": "A sun, but no moon of its own overhead",
           "isCorrect": false,
-          "rationale": "The rings were made by flooding and freezing seawater, and Mt. Meru stands at the epicentre of the field."
+          "rationale": "No. Two realms, several Inner-Earths."
         },
         {
           "label": "B",
-          "text": "11th-density beings cut the ice with sound and stacked it into the central realm.",
-          "isCorrect": false,
-          "rationale": "Realm-3 was made by the flood and the freeze, and sound in the aether belongs to manifestation in the higher densities."
+          "text": "Two realms within each, and several Inner-Earths",
+          "isCorrect": true,
+          "rationale": "Correct. Two realms, several Inner-Earths."
         },
         {
           "label": "C",
-          "text": "Seawater pumped into the central red dot and frozen.",
-          "isCorrect": true,
-          "rationale": "The parasites flooded the realm with seawater from Realm-1 into Realm-2, then pumped that water into the red dot and froze it, and that was the first ice age."
+          "text": "One realm, with no inner earths at all",
+          "isCorrect": false,
+          "rationale": "No. Two realms, several Inner-Earths."
         },
         {
           "label": "D",
-          "text": "A wormhole collapse dumped seawater into the toroidal field on its own.",
+          "text": "Three firmaments and a fake dome, every time",
           "isCorrect": false,
-          "rationale": "The flood was the parasites pumping seawater from Realm-1, not a collapse of the wormhole."
+          "rationale": "No. Two realms, several Inner-Earths."
         }
       ],
-      "hint": "Look at the flood and the freeze that made the central realm.",
-      "correctAnswer": "C"
+      "hint": "Surface and inner.",
+      "correctAnswer": "B"
     },
     {
       "number": 12,
-      "question": "What happened to Atlantis when seawater was drained back into Realm-1?",
+      "question": "Where is Realm-3?",
       "options": [
         {
           "label": "A",
-          "text": "It was flooded for a time, because it sits in Realm-1 in front of the portal, and it was not sunk for good.",
+          "text": "The very center of the Gateway's physical plain",
           "isCorrect": true,
-          "rationale": "Atlantis sits in Realm-1, right in front of the portal, so when the seawater was pumped back, Atlantis was flooded entirely, temporarily, not sunk permanently."
+          "rationale": "Correct. Realm-3 is the center."
         },
         {
           "label": "B",
-          "text": "It was lifted onto the projection dome and kept there as a sky picture.",
+          "text": "The outer ring of the dartboard, beyond Realm-1",
           "isCorrect": false,
-          "rationale": "Atlantis is in Realm-1 in front of the portal, and the dome is what carries the projected sky."
+          "rationale": "No. Realm-3 is the center."
         },
         {
           "label": "C",
-          "text": "It was struck by biological asteroids sent in through a portal at high speed.",
+          "text": "Joined to Mars at the edge of the flat plain",
           "isCorrect": false,
-          "rationale": "Atlantis was flooded when seawater was pumped back into Realm-1, and the asteroid weapons are a separate matter."
+          "rationale": "No. Realm-3 is the center."
         },
         {
           "label": "D",
-          "text": "It was left under the central ice of Realm-3 and stayed there.",
+          "text": "In Sector-21 but outside the Cube's shielding",
           "isCorrect": false,
-          "rationale": "Atlantis sits in Realm-1 and was flooded temporarily, not sunk permanently under Realm-3."
+          "rationale": "No. Realm-3 is the center."
         }
       ],
-      "hint": "Look at where Atlantis sits relative to the portal.",
+      "hint": "Red dot.",
       "correctAnswer": "A"
     },
     {
       "number": 13,
-      "question": "True or False: Mars sits in the sky as a distant world, separated from this realm by a dark vacuum.",
+      "question": "What is Mt. Meru?",
       "options": [
         {
           "label": "A",
-          "text": "True",
+          "text": "A volcano regulating pressure in the terrarium",
           "isCorrect": false,
-          "rationale": "Mars is not in the sky. It is the closest realm on the flat plain, literally joined to this realm's outer ice wall."
+          "rationale": "No. The Spirit Tree's broken trunk."
         },
         {
           "label": "B",
-          "text": "False",
+          "text": "The highest pillar under the firmament network",
+          "isCorrect": false,
+          "rationale": "No. The Spirit Tree's broken trunk."
+        },
+        {
+          "label": "C",
+          "text": "A temple amplified a hundredfold by its node",
+          "isCorrect": false,
+          "rationale": "No. The Spirit Tree's broken trunk."
+        },
+        {
+          "label": "D",
+          "text": "The broken trunk of the original Spirit Tree",
           "isCorrect": true,
-          "rationale": "Mars is not in the sky. Mars is the closest realm to us on the flat plain, literally joined to this realm's outer ice wall."
+          "rationale": "Correct. The Spirit Tree's broken trunk."
         }
       ],
-      "hint": "Look at where Mars is placed on the plain.",
-      "correctAnswer": "B"
+      "hint": "Black Rock.",
+      "correctAnswer": "D"
     },
     {
       "number": 14,
-      "question": "What is the primary strategic role of maintaining the globe model deception?",
+      "question": "How was fake Realm-3 made?",
       "options": [
         {
           "label": "A",
-          "text": "It conceals the console that delays the sun's approach.",
+          "text": "A cube lowered over the center of the Gateway",
           "isCorrect": false,
-          "rationale": "The console changes the length of the day, and the globe model is what prevents looking beyond the ice wall."
+          "rationale": "No. Seawater pumped in and frozen."
         },
         {
           "label": "B",
-          "text": "It hides the 14,000 civilizations that share the Super-Ocean.",
+          "text": "Overlays projected until land appeared solid",
           "isCorrect": false,
-          "rationale": "Those civilizations live on the plain, and the globe model is what prevents looking beyond the ice wall."
+          "rationale": "No. Seawater pumped in and frozen."
         },
         {
           "label": "C",
-          "text": "It keeps sols under the frequency the projection dome was set to.",
-          "isCorrect": false,
-          "rationale": "The frequency fence stops sols leaving, and the globe model blocks the question of what lies beyond the ice wall."
+          "text": "Realm-1 seawater pumped into the red dot and frozen",
+          "isCorrect": true,
+          "rationale": "Correct. Seawater pumped in and frozen."
         },
         {
           "label": "D",
-          "text": "It stops anyone looking into what may lie beyond the ice wall.",
-          "isCorrect": true,
-          "rationale": "The globe model is what prevents looking into what may lie beyond the ice wall."
+          "text": "Sands cold-fused into a new roundish plain there",
+          "isCorrect": false,
+          "rationale": "No. Seawater pumped in and frozen."
         }
       ],
-      "hint": "Look at what the globe model keeps people from asking.",
-      "correctAnswer": "D"
+      "hint": "Flood and freeze.",
+      "correctAnswer": "C"
     },
     {
       "number": 15,
-      "question": "How are physical structures created in the higher densities, above the mostly light-form 10th?",
+      "question": "Where is Atlantis?",
       "options": [
         {
           "label": "A",
-          "text": "An operator types the form into the console that also delays the sun.",
+          "text": "Under the Emerald Temple on Hyperborea itself",
           "isCorrect": false,
-          "rationale": "The console delays the sun's approach, and higher-density forms are projected from the pineal gland into the aether."
+          "rationale": "No. Atlantis is in Realm-1."
         },
         {
           "label": "B",
-          "text": "Black Void Plasma is pressed until it hardens into a crystalline shell.",
-          "isCorrect": false,
-          "rationale": "Black Void Plasma is the sky's blackout curtain, and higher-density forms are sung into being through the aether."
+          "text": "In Realm-1, in front of the flood portal, flooded for a time",
+          "isCorrect": true,
+          "rationale": "Correct. Atlantis is in Realm-1."
         },
         {
           "label": "C",
-          "text": "Projected from the pineal gland into the aether.",
-          "isCorrect": true,
-          "rationale": "What is desired is projected from the pineal gland into the aether, and the aether ordains the physical parts of reality, sung, grown, and raised at the subatomic level."
+          "text": "In Realm-3, sunken permanently under known oceans",
+          "isCorrect": false,
+          "rationale": "No. Atlantis is in Realm-1."
         },
         {
           "label": "D",
-          "text": "Builders haul stone and water out of Realm-1 and assemble the form by hand.",
+          "text": "On Mars, joined to this realm's outer ice wall",
           "isCorrect": false,
-          "rationale": "In the higher densities the plain is not built by manual labor. It is projected from the pineal gland into the aether."
+          "rationale": "No. Atlantis is in Realm-1."
         }
       ],
-      "hint": "Look at how the plain is sung into being.",
-      "correctAnswer": "C"
-    },
-    {
-      "number": 16,
-      "question": "What actual physical structures account for the conventional concept of the Van Allen Belts?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Rings of radioactive asteroid weapons parked above the dome.",
-          "isCorrect": false,
-          "rationale": "Asteroids on the dome are projections, and the belts are the story told for the three firmaments."
-        },
-        {
-          "label": "B",
-          "text": "Voltage poured out by the security stars of Sky-Net-1.",
-          "isCorrect": false,
-          "rationale": "Sky-Net-1 is the star network, and the Van Allen Belts are the story told because there are three firmaments."
-        },
-        {
-          "label": "C",
-          "text": "Heat bouncing off the metallic station under the moon hologram.",
-          "isCorrect": false,
-          "rationale": "The three firmaments are why the belts are presented as three, and the moon covers a metallic station."
-        },
-        {
-          "label": "D",
-          "text": "The three firmaments over the plain.",
-          "isCorrect": true,
-          "rationale": "The Van Allen Belts are presented as impenetrable belts of radiation because there are three firmaments."
-        }
-      ],
-      "hint": "Count the membranes that stand over the plain.",
-      "correctAnswer": "D"
-    },
-    {
-      "number": 17,
-      "question": "How can a standard day be extended to 48 or 96 hours?",
-      "options": [
-        {
-          "label": "A",
-          "text": "By moving Venus so the moon hologram covers the sun portal.",
-          "isCorrect": false,
-          "rationale": "Venus casts the holographic moon image, and day length is changed by delaying the sun's approach."
-        },
-        {
-          "label": "B",
-          "text": "By spinning the toroidal field faster around Mt. Meru.",
-          "isCorrect": false,
-          "rationale": "The toroidal field has its epicentre at Mt. Meru, and the day is lengthened by delaying the sun's approach on a console."
-        },
-        {
-          "label": "C",
-          "text": "By delaying the sun's approach on an advanced console.",
-          "isCorrect": true,
-          "rationale": "A 24-hour day can be made into a 48-hour day, or a 96-hour day, simply by delaying the sun's approach on an advanced console."
-        },
-        {
-          "label": "D",
-          "text": "By pushing the projection dome outward with more Black Void Plasma.",
-          "isCorrect": false,
-          "rationale": "Black Void Plasma is the blackout curtain, and the day is lengthened on an advanced console."
-        }
-      ],
-      "hint": "Look at the control used on the sun's path.",
-      "correctAnswer": "C"
-    },
-    {
-      "number": 18,
-      "question": "What physical object sits beneath the projected holographic surface of the moon?",
-      "options": [
-        {
-          "label": "A",
-          "text": "A crystalline peak rising out of Realm-2 through the nearest firmament.",
-          "isCorrect": false,
-          "rationale": "Under the moon image is a metallic space station, and Mt. Meru is the peak at the epicentre on the plain."
-        },
-        {
-          "label": "B",
-          "text": "A metallic space station that would look like the Death Star from Star Wars.",
-          "isCorrect": true,
-          "rationale": "The station underneath looks like the Death Star from Star Wars, so a holographic display is projected from the moon's surface."
-        },
-        {
-          "label": "C",
-          "text": "A packed sphere of firmament plasma left over from the cube.",
-          "isCorrect": false,
-          "rationale": "The cube cloisters the wormhole, and under the moon hologram is a metallic space station."
-        },
-        {
-          "label": "D",
-          "text": "The white-light portal that draws a departing sol.",
-          "isCorrect": false,
-          "rationale": "The sun is that portal, and the moon covers a metallic space station."
-        }
-      ],
-      "hint": "Look at what the moon image was put there to hide.",
+      "hint": "Not sunken.",
       "correctAnswer": "B"
     },
     {
-      "number": 19,
-      "question": "How are the 178 worlds of Gateway-10 separated and connected across the plain?",
+      "number": 16,
+      "question": "Why are there three Van Allen Belts?",
       "options": [
         {
           "label": "A",
-          "text": "Walls of frozen gas stand between the lands and block the water.",
-          "isCorrect": false,
-          "rationale": "The worlds are divided by vast oceans and connected by one shared Super-Ocean."
+          "text": "Because there are three firmaments over the plain",
+          "isCorrect": true,
+          "rationale": "Correct. Three firmaments."
         },
         {
           "label": "B",
-          "text": "Vast oceans divide them, and one shared Super-Ocean connects them.",
-          "isCorrect": true,
-          "rationale": "The worlds are divided on the plain by vast oceans, connected by one shared Super-Ocean, and separate civilizations live on the plain, all one people."
+          "text": "Because the cube has three magnetic perimeters",
+          "isCorrect": false,
+          "rationale": "No. Three firmaments."
         },
         {
           "label": "C",
-          "text": "Each world keeps its own wormhole through the projection dome.",
+          "text": "Because realms sit in three different time-loops at once",
           "isCorrect": false,
-          "rationale": "The worlds are spread out together on the plain and connected by one shared Super-Ocean."
+          "rationale": "No. Three firmaments."
         },
         {
           "label": "D",
-          "text": "Dark-matter rifts cut the toroidal field into separate lands.",
+          "text": "Because the dome screen has three hexagon layers",
           "isCorrect": false,
-          "rationale": "The Dark Matter Field is bright white light behind the sky, and the worlds are divided by vast oceans."
+          "rationale": "No. Three firmaments."
         }
       ],
-      "hint": "Look at what divides the worlds and what they share.",
+      "hint": "A kernel of truth.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 17,
+      "question": "How is a firmament created?",
+      "options": [
+        {
+          "label": "A",
+          "text": "From the sky down, sprayed over the plain at night",
+          "isCorrect": false,
+          "rationale": "No. Ground up from a cold base."
+        },
+        {
+          "label": "B",
+          "text": "By freezing condensation until it hardens overhead",
+          "isCorrect": false,
+          "rationale": "No. Ground up from a cold base."
+        },
+        {
+          "label": "C",
+          "text": "By singing it in harmonic tones at a temple",
+          "isCorrect": false,
+          "rationale": "No. Ground up from a cold base."
+        },
+        {
+          "label": "D",
+          "text": "From the ground up, from a cold base, crystalline plasma",
+          "isCorrect": true,
+          "rationale": "Correct. Ground up from a cold base."
+        }
+      ],
+      "hint": "Cold base.",
+      "correctAnswer": "D"
+    },
+    {
+      "number": 18,
+      "question": "What are volcanoes and clouds?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Projections on the dome, like comets and stars",
+          "isCorrect": false,
+          "rationale": "No. Regulators and condensation."
+        },
+        {
+          "label": "B",
+          "text": "Nodes where temples amplify the fountain below",
+          "isCorrect": false,
+          "rationale": "No. Regulators and condensation."
+        },
+        {
+          "label": "C",
+          "text": "Pressure regulators, and condensation on the firmament",
+          "isCorrect": true,
+          "rationale": "Correct. Regulators and condensation."
+        },
+        {
+          "label": "D",
+          "text": "Vents of gravity, and vapor gravity cannot pull down",
+          "isCorrect": false,
+          "rationale": "No. Regulators and condensation."
+        }
+      ],
+      "hint": "A terrarium.",
+      "correctAnswer": "C"
+    },
+    {
+      "number": 19,
+      "question": "Which worlds have no firmament of their own?",
+      "options": [
+        {
+          "label": "A",
+          "text": "None; the outer membrane covers each dish alike",
+          "isCorrect": false,
+          "rationale": "No. Some 4th-density worlds have none."
+        },
+        {
+          "label": "B",
+          "text": "Some 4th-density worlds, mostly animal life, in the Great Dome",
+          "isCorrect": true,
+          "rationale": "Correct. Some 4th-density worlds have none."
+        },
+        {
+          "label": "C",
+          "text": "Every world beyond the ice wall of this realm",
+          "isCorrect": false,
+          "rationale": "No. Some 4th-density worlds have none."
+        },
+        {
+          "label": "D",
+          "text": "Realm-3, since its dome is a fake one",
+          "isCorrect": false,
+          "rationale": "No. Some 4th-density worlds have none."
+        }
+      ],
+      "hint": "A weaker atmosphere.",
       "correctAnswer": "B"
     },
     {
       "number": 20,
-      "question": "What restriction applies to a sol in light form when encountering the projection dome?",
+      "question": "How can a day become 96 hours?",
       "options": [
         {
           "label": "A",
-          "text": "It is thrown back to the epicentre at Mt. Meru.",
-          "isCorrect": false,
-          "rationale": "A light-form sol can only observe through the dome, not act, unless it is an 11th-density being."
+          "text": "By delaying the sun's approach on an advanced console",
+          "isCorrect": true,
+          "rationale": "Correct. Delay the sun's approach."
         },
         {
           "label": "B",
-          "text": "It is dropped straight into a 3rd-density body on the plain.",
+          "text": "By slowing the sphere's spin below 1,000 mph",
           "isCorrect": false,
-          "rationale": "The dome does not mint a body. A light-form sol can only observe through it, not act, unless it is an 11th-density being."
+          "rationale": "No. Delay the sun's approach."
         },
         {
           "label": "C",
-          "text": "It is taken into Sky-Net-1 and used to feed the star network.",
+          "text": "By switching the projection dome off at Polaris",
           "isCorrect": false,
-          "rationale": "Sky-Net-1 is the security-star network, and a light-form sol at the dome can observe, not act, short of 11th density."
+          "rationale": "No. Delay the sun's approach."
         },
         {
           "label": "D",
-          "text": "It can only observe through the dome, not act, unless it is an 11th-density being.",
-          "isCorrect": true,
-          "rationale": "A sol in light form can only observe through it, not act, unless it is an 11th-density being."
+          "text": "By opening passageways under the firmament",
+          "isCorrect": false,
+          "rationale": "No. Delay the sun's approach."
         }
       ],
-      "hint": "Look at what a light-form sol can and cannot do at the dome.",
-      "correctAnswer": "D"
+      "hint": "A console.",
+      "correctAnswer": "A"
     },
     {
       "number": 21,
-      "question": "Why do clouds form in the atmosphere above Realm-3?",
+      "question": "What is the sun?",
       "options": [
         {
           "label": "A",
-          "text": "Black Void Plasma turns the air into droplets and lets them fall.",
+          "text": "A burning ball of gas held together by gravity",
           "isCorrect": false,
-          "rationale": "Black Void Plasma is the blackout curtain, and clouds are condensation in the sealed system."
+          "rationale": "No. The sun is a portal."
         },
         {
           "label": "B",
-          "text": "Cold off the Antarctic ice meets heat from the sun portal and makes the droplets.",
+          "text": "A projection on hexagons, like Halley's Comet",
           "isCorrect": false,
-          "rationale": "Clouds are the condensation that builds up in a sealed system, which is why a firmament is required for them."
+          "rationale": "No. The sun is a portal."
         },
         {
           "label": "C",
-          "text": "Moisture condenses because the firmament makes the plain a sealed system.",
-          "isCorrect": true,
-          "rationale": "Without a firmament there would be no clouds, because clouds are the condensation that builds up in a sealed system."
+          "text": "A base with exits where ships come and go",
+          "isCorrect": false,
+          "rationale": "No. The sun is a portal."
         },
         {
           "label": "D",
-          "text": "The toroidal field at Mt. Meru lifts vapor off the Super-Ocean.",
-          "isCorrect": false,
-          "rationale": "The toroidal field is the field whose epicentre is Mt. Meru, and clouds are condensation in the sealed system."
+          "text": "Crystalline plasma and a portal, inside the firmament",
+          "isCorrect": true,
+          "rationale": "Correct. The sun is a portal."
         }
       ],
-      "hint": "Look at what a firmament does to moisture.",
-      "correctAnswer": "C"
+      "hint": "White light.",
+      "correctAnswer": "D"
     },
     {
       "number": 22,
-      "question": "Which figure is synonymous with Venus, the Morning Star, who casts the lunar hologram?",
+      "question": "What is Venus?",
       "options": [
         {
           "label": "A",
-          "text": "A director seated over the Sky-Net-1 security stars.",
+          "text": "A negative station sitting inside the firmament here",
           "isCorrect": false,
-          "rationale": "Sky-Net-1 is the star network, and Venus is synonymous with Lucifer, the Light Bearer."
+          "rationale": "No. Venus is a protected world."
         },
         {
           "label": "B",
-          "text": "The keeper of the Dome of Sheol.",
+          "text": "A name with no world behind it on the plain",
           "isCorrect": false,
-          "rationale": "The Dome of Sheol is another dome in the Gateway, and Venus is synonymous with Lucifer, the Light Bearer."
+          "rationale": "No. Venus is a protected world."
         },
         {
           "label": "C",
-          "text": "Lucifer, the Light Bearer.",
+          "text": "A world parasites avoid, because its technology would harm them",
           "isCorrect": true,
-          "rationale": "Venus, the Morning Star, is synonymous with Lucifer, the Light Bearer."
+          "rationale": "Correct. Venus is a protected world."
         },
         {
           "label": "D",
-          "text": "The builder credited with raising Mt. Meru.",
+          "text": "The projector casting the moon's image every night",
           "isCorrect": false,
-          "rationale": "Mt. Meru is the epicentre of the toroidal field, and Venus is synonymous with Lucifer, the Light Bearer."
+          "rationale": "No. Venus is a protected world."
         }
       ],
-      "hint": "Look at the other name given for the Morning Star.",
+      "hint": "Lands of Venus.",
       "correctAnswer": "C"
     },
     {
       "number": 23,
-      "question": "True or False: The physical densities run from the 3rd to the 9th, and above them the densities are light-form.",
+      "question": "How are things made in higher light realms?",
       "options": [
         {
           "label": "A",
-          "text": "True",
-          "isCorrect": true,
-          "rationale": "The physical densities run from 3rd to 9th. The 10th is mostly light-form, and above it no physical vessel is needed."
+          "text": "Cold-fused from sands inside a cube housing",
+          "isCorrect": false,
+          "rationale": "No. Sung into being through the aether."
         },
         {
           "label": "B",
-          "text": "False",
+          "text": "Sung, grown and raised, desire projected into the aether",
+          "isCorrect": true,
+          "rationale": "Correct. Sung into being through the aether."
+        },
+        {
+          "label": "C",
+          "text": "Mined, then built by manual labor over many years",
           "isCorrect": false,
-          "rationale": "The report says the physical densities run from 3rd to 9th, with the light-form densities above them."
+          "rationale": "No. Sung into being through the aether."
+        },
+        {
+          "label": "D",
+          "text": "Projected by stars as overlays over the plain",
+          "isCorrect": false,
+          "rationale": "No. Sung into being through the aether."
         }
       ],
-      "hint": "Look at where physical vessels stop and light-form begins.",
-      "correctAnswer": "A"
+      "hint": "Harmonic tones.",
+      "correctAnswer": "B"
     },
     {
       "number": 24,
-      "question": "What is required in the higher densities to manifest a large flying crystalline city?",
+      "question": "When does plasma crystalline form?",
       "options": [
         {
           "label": "A",
-          "text": "Black Void Plasma drawn down from the upper firmament and cast in a mold.",
-          "isCorrect": false,
-          "rationale": "Black Void Plasma is the sky curtain, and the city is raised through cerebral link with the aether."
+          "text": "As crystals charge and the grid forms, before the first flash",
+          "isCorrect": true,
+          "rationale": "Correct. Plasma crystalline forms with the grid."
         },
         {
           "label": "B",
-          "text": "Particle strikes poured out of the sun portal onto a seed crystal.",
+          "text": "At the third flash, when the portal first appears",
           "isCorrect": false,
-          "rationale": "The sun is a portal, and the flying city takes dozens of people in cerebral link with the aether."
+          "rationale": "No. Plasma crystalline forms with the grid."
         },
         {
           "label": "C",
-          "text": "People in cerebral link with each other and with the aether.",
-          "isCorrect": true,
-          "rationale": "A couch takes milliseconds, and a full crystalline city that flies in the air takes dozens of people in cerebral link with each other and with the aether."
+          "text": "8,000 years ago, with the fake third firmament",
+          "isCorrect": false,
+          "rationale": "No. Plasma crystalline forms with the grid."
         },
         {
           "label": "D",
-          "text": "Consoles at Mt. Meru of the kind that delay the sun's approach.",
+          "text": "After healing, when sanctuaries are no longer needed",
           "isCorrect": false,
-          "rationale": "Consoles delay the sun, and a full crystalline city takes dozens of people in cerebral link with the aether."
+          "rationale": "No. Plasma crystalline forms with the grid."
         }
       ],
-      "hint": "Look at what a small object takes, then what a city takes.",
-      "correctAnswer": "C"
+      "hint": "Grid first.",
+      "correctAnswer": "A"
     },
     {
       "number": 25,
-      "question": "Which of these is NOT a dome standing in the Gateway?",
+      "question": "Where do those not lifted stay?",
       "options": [
         {
           "label": "A",
-          "text": "The Dome of Silence, one of the domes that stand in the Gateway.",
+          "text": "On parallel worlds set apart from this realm for their healing",
           "isCorrect": false,
-          "rationale": "The Dome of Silence is named with the Dome of Titans, the Dome of Sheol, and the Dome of 5 Peaks."
+          "rationale": "No. They stay in the upgraded aether."
         },
         {
           "label": "B",
-          "text": "The Dome of Titans, one of the domes that stand in the Gateway.",
+          "text": "Inside the dome, looping after each death again",
           "isCorrect": false,
-          "rationale": "Other domes stand in the Gateway, and the Dome of Titans is one of them."
+          "rationale": "No. They stay in the upgraded aether."
         },
         {
           "label": "C",
-          "text": "The Dome of Sheol, one of the domes that stand in the Gateway.",
+          "text": "In the Dark Matter field outside the Cube's shielding",
           "isCorrect": false,
-          "rationale": "The Dome of Sheol is named with the other domes that stand in the Gateway."
+          "rationale": "No. They stay in the upgraded aether."
         },
         {
           "label": "D",
-          "text": "The Dome of Atlantis, one of the domes that stand in the Gateway.",
+          "text": "Until healed in the upgraded aether, not third density",
           "isCorrect": true,
-          "rationale": "Other domes stand in the Gateway — the Dome of Titans, the Dome of Sheol, the Dome of Silence, the Dome of 5 Peaks — while Atlantis sits in Realm-1."
+          "rationale": "Correct. They stay in the upgraded aether."
         }
       ],
-      "hint": "Look at the other domes named beside Realm-3.",
+      "hint": "Upgraded.",
       "correctAnswer": "D"
     }
   ]

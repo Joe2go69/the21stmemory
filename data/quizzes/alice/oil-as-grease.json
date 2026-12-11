@@ -4,12 +4,12 @@
   "sourceId": "alice",
   "topicTitle": "Oil as Grease",
   "title": "Oil as Grease",
-  "subtitle": "Test your understanding of Oil as Grease — the self-replenishing lubricant under Gateway-10, and why pulling it from the ground breaks the realm.",
+  "subtitle": "Test your understanding of Oil as Grease — this world's lubricant, weakened grids, and the scarcity lie.",
   "totalQuestions": 25,
   "extractedAt": "2026-11-04T09:12:56.882Z",
   "reflection": {
     "title": "Reflection",
-    "body": "Oil is the grease under the realms. It is meant to stay in the ground so the realms can sit on their foundations. Gold and crystals belong there too, each with a job of its own. Pumping, mining, and selling those materials damages the layout. Resets, med-beds, and disclosure campaigns do not put the grease back. Stability holds when the materials stay in the places the architecture gave them."
+    "body": "You won't see oil anywhere in any world, in any simulations — just in this world. It was taken out to weaken and compress the grids."
   },
   "relatedTopic": {
     "href": "/dive/alice/oil-as-grease.html",
@@ -18,99 +18,99 @@
   "questions": [
     {
       "number": 1,
-      "question": "What is subterranean oil, in the account of Gateway-10?",
+      "question": "What is subterranean oil?",
       "options": [
         {
           "label": "A",
-          "text": "A synthetic liquid pressed from the air by high atmospheric pressure",
+          "text": "A synthetic liquid pressed from the air by high atmospheric pressure above the dome",
           "isCorrect": false,
-          "rationale": "Oil is embedded in the foundational sub-structure, not pressed out of the air."
+          "rationale": "No. Oil is the earth's lubricant and is meant to stay in the ground."
         },
         {
           "label": "B",
-          "text": "A primordial sub-plain lubricant that greases the base of the realms",
+          "text": "The earth's lubricant, meant to stay in the ground at the realm's base here",
           "isCorrect": true,
-          "rationale": "Oil functions as a primordial sub-plain lubricant engineered to grease the base of all realms."
+          "rationale": "Oil is the earth's lubricant and is meant to stay in the ground."
         },
         {
           "label": "C",
-          "text": "A trapped pocket of fluid sitting in one upper crustal basin",
+          "text": "A scarce fuel cooked from ancient biological decay under the ground below",
           "isCorrect": false,
-          "rationale": "The fluid moves continuously across the sub-plain under the realms, rather than sitting in one upper basin."
+          "rationale": "No. Oil is the earth's lubricant and is meant to stay in the ground."
         },
         {
           "label": "D",
-          "text": "A scarce fuel cooked from ancient biological decay under the ground",
+          "text": "A crystalline conductor that carries ley line current through the lattices",
           "isCorrect": false,
-          "rationale": "Ancient biological decay is the dinosaur-soup story, which hides perpetual planetary grease."
+          "rationale": "No. Oil is the earth's lubricant and is meant to stay in the ground."
         }
       ],
-      "hint": "Look in the opening account of what this material is for.",
+      "hint": "Grease, not fuel.",
       "correctAnswer": "B"
     },
     {
       "number": 2,
-      "question": "How many realms share the physical plain called Gateway-10?",
+      "question": "Where is oil seen?",
       "options": [
         {
           "label": "A",
-          "text": "Three hundred sixty-five realms laid across the plain",
+          "text": "In every world of the gateway, pumped and burned the same way as here",
           "isCorrect": false,
-          "rationale": "The plain comprises 178 interconnected realms, not a count taken from the days of a year."
+          "rationale": "No. You won't see oil anywhere in any world, in any simulations — just in this world."
         },
         {
           "label": "B",
-          "text": "Two hundred realms laid out across the physical plain",
+          "text": "Back home above all, where craft and temples run on it every day there",
           "isCorrect": false,
-          "rationale": "A round two hundred is not the count. The plain comprises 178 interconnected realms."
+          "rationale": "No. You won't see oil anywhere in any world, in any simulations — just in this world."
         },
         {
           "label": "C",
-          "text": "One hundred seventy-eight interconnected realms",
+          "text": "Just in this world — not anywhere in any other world, in any simulations",
           "isCorrect": true,
-          "rationale": "Gateway-10 is the vast physical plain of existence comprising 178 interconnected realms."
+          "rationale": "You won't see oil anywhere in any world, in any simulations — just in this world."
         },
         {
           "label": "D",
-          "text": "One hundred forty-four realms laid across the plain",
+          "text": "On Mars and the center realm together, traded across the outer ice wall by pipeline",
           "isCorrect": false,
-          "rationale": "The report gives the expanse as 178 interconnected realms bounded by firmaments and ice walls."
+          "rationale": "No. You won't see oil anywhere in any world, in any simulations — just in this world."
         }
       ],
-      "hint": "Look for the count given for the full span of Gateway-10.",
+      "hint": "Just in this world.",
       "correctAnswer": "C"
     },
     {
       "number": 3,
-      "question": "Which paired structures fail to stop the moving fluid as it crosses beneath them?",
+      "question": "What happened to the grids when oil was taken out?",
       "options": [
         {
           "label": "A",
-          "text": "The central toroid field and the fluid interface under the realms",
+          "text": "They charged early, the way quartz crystals charge before the first flash",
           "isCorrect": false,
-          "rationale": "The central toroid field and the fluid interface are where the realms sit, not outer stops on the flow."
+          "rationale": "No. They took it out of the ground to weaken the grids, compress the grids."
         },
         {
           "label": "B",
-          "text": "The ley lines and the crystalline lattice networks under the realms",
+          "text": "They spread into neighboring realms and strengthened every Spirit Tree there",
           "isCorrect": false,
-          "rationale": "Ley lines and crystalline lattice networks run with the fluid. They are not the boundaries it crosses."
+          "rationale": "No. They took it out of the ground to weaken the grids, compress the grids."
         },
         {
           "label": "C",
-          "text": "The ice wall and the overhead dome of the firmament, which do not stop the flow",
-          "isCorrect": true,
-          "rationale": "Oil moves continuously across boundaries without restriction from the ice wall or the overhead dome of the firmament."
+          "text": "They froze into a cold base and raised a new firmament over the Known Lands",
+          "isCorrect": false,
+          "rationale": "No. They took it out of the ground to weaken the grids, compress the grids."
         },
         {
           "label": "D",
-          "text": "The ergonomic network and the subterranean foundations under the realms",
-          "isCorrect": false,
-          "rationale": "Those are the layout the grease serves, not the surface covers the fluid crosses."
+          "text": "They were weakened and compressed, like components pulled from a circuit board",
+          "isCorrect": true,
+          "rationale": "They took it out of the ground to weaken the grids, compress the grids."
         }
       ],
-      "hint": "Look in the overview where the reach of the moving fluid is described.",
-      "correctAnswer": "C"
+      "hint": "Components out of a phone.",
+      "correctAnswer": "D"
     },
     {
       "number": 4,
@@ -118,478 +118,478 @@
       "options": [
         {
           "label": "A",
-          "text": "It supports a public effort to leave subterranean minerals in place",
-          "isCorrect": false,
-          "rationale": "The depletion story serves parasitic control systems, not a public effort to leave minerals in place."
+          "text": "It hides the earth's lubricant behind decomposed dinosaurs and a running-out lie",
+          "isCorrect": true,
+          "rationale": "Oil is not made from decomposed dinosaurs; the running-out story is a lie."
         },
         {
           "label": "B",
-          "text": "It hides perpetual grease and builds up a false picture of depletion",
-          "isCorrect": true,
-          "rationale": "Dinosaur soup was concocted to conceal perpetual planetary grease and to establish an artificial construct of depletion."
+          "text": "It supports a public effort to leave subterranean minerals in place below",
+          "isCorrect": false,
+          "rationale": "No. Oil is not made from decomposed dinosaurs; the running-out story is a lie."
         },
         {
           "label": "C",
           "text": "It explains a real decay process that builds subterranean carbon deposits",
           "isCorrect": false,
-          "rationale": "The decay story is the cover. Oil does not originate from organic decomposition."
+          "rationale": "No. Oil is not made from decomposed dinosaurs; the running-out story is a lie."
         },
         {
           "label": "D",
-          "text": "It steers extraction away from oil and toward conductive metals instead",
+          "text": "It steers extraction away from oil and toward conductive metals instead here",
           "isCorrect": false,
-          "rationale": "The story hides perpetual planetary grease. It does not shift extraction off oil and onto metals."
+          "rationale": "No. Oil is not made from decomposed dinosaurs; the running-out story is a lie."
         }
       ],
-      "hint": "Look at why a story of ancient biological decay was attached to this fluid.",
-      "correctAnswer": "B"
+      "hint": "Not decomposed dinosaurs.",
+      "correctAnswer": "A"
     },
     {
       "number": 5,
-      "question": "Why do the oil fields renew themselves?",
+      "question": "What else must stay in the ground with the oil?",
       "options": [
         {
           "label": "A",
-          "text": "Ley line current turns subterranean rock into liquid grease",
+          "text": "The Black Sun's loosh, spun counterclockwise in the depths of Sheol below the lands",
           "isCorrect": false,
-          "rationale": "Ley lines work with conductive metals. They do not turn rock into the sub-plain lubricant."
+          "rationale": "No. Everything has got to stay in the ground — precious metals, quartz, crystals and oil."
         },
         {
           "label": "B",
-          "text": "Surface organic matter keeps decaying and filtering down into the strata",
-          "isCorrect": false,
-          "rationale": "Organic decay is the rejected origin. The fields are naturally self-replenishing by continuous flow."
+          "text": "All the precious metals, and all the quartz and crystals in the ground too",
+          "isCorrect": true,
+          "rationale": "Everything has got to stay in the ground — precious metals, quartz, crystals and oil."
         },
         {
           "label": "C",
-          "text": "The sub-plain keeps the fluid circulating under Gateway-10 without pause",
-          "isCorrect": true,
-          "rationale": "Oil fields are naturally self-replenishing because the fluid continuously flows through the foundational sub-plain of Gateway-10."
+          "text": "Frozen rock bases, laid under every firmament to replace the ice walls",
+          "isCorrect": false,
+          "rationale": "No. Everything has got to stay in the ground — precious metals, quartz, crystals and oil."
         },
         {
           "label": "D",
-          "text": "Geothermal heat rapidly turns raw carbon into fresh petroleum pockets",
+          "text": "The moon station's dish, buried between collections from suffering worlds",
           "isCorrect": false,
-          "rationale": "Renewal comes from continuous flow through the foundational sub-plain, not from heat cooking carbon."
+          "rationale": "No. Everything has got to stay in the ground — precious metals, quartz, crystals and oil."
         }
       ],
-      "hint": "Look in the overview for why the fields do not run down.",
-      "correctAnswer": "C"
+      "hint": "A circuit board.",
+      "correctAnswer": "B"
     },
     {
       "number": 6,
-      "question": "What job does this material do when it is left at the base?",
+      "question": "Why was oil taken out of the ground?",
       "options": [
         {
           "label": "A",
-          "text": "A combustion stock that feeds subterranean propulsion under the realms",
+          "text": "To save the realms from flooding when the shared ocean rose under the ice walls",
           "isCorrect": false,
-          "rationale": "Left in place, the material is a fluid interface, not a stock for combustion or propulsion."
+          "rationale": "No. Extraction weakened and compressed the grids."
         },
         {
           "label": "B",
-          "text": "A thermal wrap that shields ley lines from heat off the upper dome",
+          "text": "Because lubricant was lacking back home and craft could not run without it",
           "isCorrect": false,
-          "rationale": "The job at the base is a fluid interface for the realms, not a wrap against dome heat."
+          "rationale": "No. Extraction weakened and compressed the grids."
         },
         {
           "label": "C",
-          "text": "A fluid interface that lets realms sit and operate smoothly on their foundations",
+          "text": "To weaken the grids and compress the grids, pulling components from a circuit board",
           "isCorrect": true,
-          "rationale": "Subterranean oil serves as the fluid interface that allows planetary realms to sit and operate smoothly upon their subterranean foundations."
+          "rationale": "Extraction weakened and compressed the grids."
         },
         {
           "label": "D",
-          "text": "A pressure balance that holds the firmament above the ocean basins",
+          "text": "To charge the quartz crystals, which needed oil before they could hold any memory",
           "isCorrect": false,
-          "rationale": "The firmament is an overhead cover. The fluid interface lets realms sit on their foundations."
+          "rationale": "No. Extraction weakened and compressed the grids."
         }
       ],
-      "hint": "Look at the purpose given for leaving this material at the base.",
+      "hint": "The ground is like a circuit board.",
       "correctAnswer": "C"
     },
     {
       "number": 7,
-      "question": "What does the shared law require of oil, gold, and gemstones?",
+      "question": "What rule covers oil, gold, crystals and gemstones?",
       "options": [
         {
           "label": "A",
-          "text": "Those materials are meant to stay in place beneath the ground",
+          "text": "Everything has got to stay in the ground, where it serves a purpose here",
           "isCorrect": true,
-          "rationale": "Oil is strictly intended to remain in situ beneath the ground, under the same primordial law that applies to gold."
+          "rationale": "Everything has got to stay in the ground."
         },
         {
           "label": "B",
-          "text": "Those materials may be taken when ley lines stand in a set alignment",
+          "text": "Materials may be taken when ley lines stand in a set alignment over the realm",
           "isCorrect": false,
-          "rationale": "No alignment opens a window for removal. The materials are meant to remain in situ beneath the ground."
+          "rationale": "No. Everything has got to stay in the ground."
         },
         {
           "label": "C",
-          "text": "Those materials may be taken if a matching synthetic fluid is put back",
+          "text": "Materials may be taken if a matching synthetic fluid is put back below",
           "isCorrect": false,
-          "rationale": "A substitute put back does not meet the primordial law. The materials remain in situ beneath the ground."
+          "rationale": "No. Everything has got to stay in the ground."
         },
         {
           "label": "D",
-          "text": "Those materials may be taken for public works that are not sold",
+          "text": "Materials may be taken for public works that are not sold on the plain",
           "isCorrect": false,
-          "rationale": "The primordial law that applies to gold requires the materials to remain in situ beneath the ground."
+          "rationale": "No. Everything has got to stay in the ground."
         }
       ],
-      "hint": "Read the sentence that sets one law over oil, gold, and the lattices.",
+      "hint": "In the ground for a reason.",
       "correctAnswer": "A"
     },
     {
       "number": 8,
-      "question": "What is natural technology in this account?",
+      "question": "What is natural technology here?",
       "options": [
         {
           "label": "A",
-          "text": "Unextracted oil, gold, and crystalline structures that keep planetary balance",
+          "text": "Oil, gold and crystals in the ground — advanced technology in place here",
           "isCorrect": true,
-          "rationale": "Natural technology encompasses oil, gold, and crystalline structures. That framework maintains planetary balance when left unextracted in the ground."
+          "rationale": "It is all very advanced, natural technology, and none of it should be removed."
         },
         {
           "label": "B",
-          "text": "Industrial machines built to draw subterranean fluid for a cleaner fuel supply",
+          "text": "Industrial machines built to draw subterranean fluid for cleaner fuel supply",
           "isCorrect": false,
-          "rationale": "Machines that draw the fluid subvert the framework. Natural technology stays unextracted in the ground."
+          "rationale": "No. It is all very advanced, natural technology, and none of it should be removed."
         },
         {
           "label": "C",
-          "text": "Medical devices offered by institutions as a repair for human health",
+          "text": "Medical devices offered by institutions as a repair for human health here",
           "isCorrect": false,
-          "rationale": "Med-beds are an institutional lure. Natural technology is the unextracted framework in the ground."
+          "rationale": "No. It is all very advanced, natural technology, and none of it should be removed."
         },
         {
           "label": "D",
-          "text": "Financial reset protocols that move extracted wealth across the realms",
+          "text": "Financial reset protocols that move extracted wealth across the realms there",
           "isCorrect": false,
-          "rationale": "Resets such as GESARA are distractions. Natural technology is oil, gold, and crystalline structures left unextracted."
+          "rationale": "No. It is all very advanced, natural technology, and none of it should be removed."
         }
       ],
-      "hint": "Look at the glossary entry that names this framework.",
+      "hint": "None of it by accident.",
       "correctAnswer": "A"
     },
     {
       "number": 9,
-      "question": "What fails when this material is taken up out of place?",
+      "question": "What did taking the oil out do?",
       "options": [
         {
           "label": "A",
-          "text": "Pumping oil out breaks the ergonomic equilibrium of the realm at its base",
+          "text": "It weakened the grids and compressed the grids of this realm's ground here",
           "isCorrect": true,
-          "rationale": "Extracting oil from its natural location violates the ergonomic equilibrium of the realm."
+          "rationale": "They took it out of the ground to weaken the grids, compress the grids."
         },
         {
           "label": "B",
-          "text": "The ice wall spreads across the surface and seals the neighboring realms off",
+          "text": "The ice wall spread across the surface and sealed neighboring realms off",
           "isCorrect": false,
-          "rationale": "The ice wall is a fixed surface boundary. Pumping oil violates the ergonomic equilibrium of the realm."
+          "rationale": "No. They took it out of the ground to weaken the grids, compress the grids."
         },
         {
           "label": "C",
-          "text": "The overhead firmament loses its support and falls inward on the realm",
+          "text": "The overhead firmament lost its cold base and fell inward on the realm",
           "isCorrect": false,
-          "rationale": "The harm named is to the ergonomic equilibrium of the realm, not a firmament falling inward."
+          "rationale": "No. They took it out of the ground to weaken the grids, compress the grids."
         },
         {
           "label": "D",
-          "text": "Crystalline lattices lose their conductivity across the surface realms",
+          "text": "The shared ocean froze solid below the ice walls of the Great Dome there",
           "isCorrect": false,
-          "rationale": "Conductivity along ley lines is the loss tied to mining gold, not to pumping the grease."
+          "rationale": "No. They took it out of the ground to weaken the grids, compress the grids."
         }
       ],
-      "hint": "Look at what fails when this material is pumped away from the base.",
+      "hint": "Components from a board.",
       "correctAnswer": "A"
     },
     {
       "number": 10,
-      "question": "What do gold and the other precious metals do under the realms?",
+      "question": "What does gold do in the ground?",
       "options": [
         {
           "label": "A",
-          "text": "Heavy ballast that holds the central toroid field still on the sub-plain",
+          "text": "Heavy ballast that holds the central toroid field still under the plain",
           "isCorrect": false,
-          "rationale": "Metals are conductive elements for planetary electromagnetics, not ballast for the central toroid field."
+          "rationale": "No. Gold reacts with the crystalline lattice networks, the ley lines."
         },
         {
           "label": "B",
-          "text": "Heat anchors that send atmospheric warmth up into the surface realms",
+          "text": "A heat anchor that sends atmospheric warmth up into the surface realms",
           "isCorrect": false,
-          "rationale": "Metals are not heat anchors. They are conductive elements that stabilize planetary electromagnetics."
+          "rationale": "No. Gold reacts with the crystalline lattice networks, the ley lines."
         },
         {
           "label": "C",
-          "text": "Conductive elements that work with ley lines to steady planetary electromagnetics",
+          "text": "It reacts with crystalline lattice networks, the ley lines, energetically",
           "isCorrect": true,
-          "rationale": "Gold and precious metals function as conductive elements that interact energetically with crystalline lattice networks and ley lines to stabilize planetary electromagnetics."
+          "rationale": "Gold reacts with the crystalline lattice networks, the ley lines."
         },
         {
           "label": "D",
-          "text": "Fluid buffers that soak up structural friction under the foundations",
+          "text": "A fluid buffer that soaks up structural friction under the foundations",
           "isCorrect": false,
-          "rationale": "The physical fluid buffer is subterranean oil. Metals stabilize planetary electromagnetics."
+          "rationale": "No. Gold reacts with the crystalline lattice networks, the ley lines."
         }
       ],
-      "hint": "Look at the bullet that assigns metals their part in the layout.",
+      "hint": "Ley lines.",
       "correctAnswer": "C"
     },
     {
       "number": 11,
-      "question": "What do crystals and gemstones do in the underground layout?",
+      "question": "What does the running-out story produce?",
       "options": [
         {
           "label": "A",
-          "text": "Natural resonators that anchor energy within the earth",
-          "isCorrect": true,
-          "rationale": "Crystals and gemstones act as natural resonators and energetic anchors within the subterranean architecture."
+          "text": "Honest rationing agreed between the realms on the flat plain together",
+          "isCorrect": false,
+          "rationale": "No. They lie about it so they can say it's running out, which means price hikes."
         },
         {
           "label": "B",
-          "text": "Mechanical ballasts that balance weight across the realms",
+          "text": "A rush to return gold and crystals to the ground before the grids repair",
           "isCorrect": false,
-          "rationale": "Gemstones are natural resonators and energetic anchors, not weights that balance the realms."
+          "rationale": "No. They lie about it so they can say it's running out, which means price hikes."
         },
         {
           "label": "C",
-          "text": "Filtration channels that clean grease before it surfaces",
+          "text": "New ice walls, because dry realms need colder bases under firmaments",
           "isCorrect": false,
-          "rationale": "They do not filter grease. They act as natural resonators and energetic anchors."
+          "rationale": "No. They lie about it so they can say it's running out, which means price hikes."
         },
         {
           "label": "D",
-          "text": "Insulating barriers that block current from the ley lines",
-          "isCorrect": false,
-          "rationale": "They are not barriers against ley lines. They are natural resonators and energetic anchors."
+          "text": "Price hikes, from a lie told so they can say the oil is running out here",
+          "isCorrect": true,
+          "rationale": "They lie about it so they can say it's running out, which means price hikes."
         }
       ],
-      "hint": "Look at the bullet that assigns gemstones their part in the layout.",
-      "correctAnswer": "A"
+      "hint": "Scarcity is the tell.",
+      "correctAnswer": "D"
     },
     {
       "number": 12,
-      "question": "What does taking gold out of the ground do to the planetary system?",
+      "question": "Why is gold part of the planet's technology?",
       "options": [
         {
           "label": "A",
-          "text": "It ends the self-replenishing flow of the sub-plain fluid network below",
+          "text": "It freezes the shared ocean solid below the ice walls of the plain here",
           "isCorrect": false,
-          "rationale": "The self-replenishing flow belongs to the oil. Gold removal hits electromagnetic interactions across subterranean ley lines."
+          "rationale": "No. A crucial part of the electromagnetic structure of the planet's ergonomic technology."
         },
         {
           "label": "B",
-          "text": "It stops the continuous circulation of grease beneath the firmament",
+          "text": "It lifts the firmament off its cold base at the Antarctic ice wall ring",
           "isCorrect": false,
-          "rationale": "Circulation of grease is the oil layer. Gold mining disrupts electromagnetic interactions across subterranean ley lines."
+          "rationale": "No. A crucial part of the electromagnetic structure of the planet's ergonomic technology."
         },
         {
           "label": "C",
-          "text": "It raises mechanical friction along the surface edge of the ice wall",
+          "text": "It raises mechanical friction along the surface edge of the ice wall there",
           "isCorrect": false,
-          "rationale": "Friction at the base follows loss of grease. Gold mining disrupts electromagnetic interactions across subterranean ley lines."
+          "rationale": "No. A crucial part of the electromagnetic structure of the planet's ergonomic technology."
         },
         {
           "label": "D",
-          "text": "It disrupts electromagnetic interactions across subterranean ley lines",
+          "text": "It is crucial to the electromagnetic structure of ergonomic technology",
           "isCorrect": true,
-          "rationale": "Mining gold disrupts the electromagnetic interactions across subterranean ley lines."
+          "rationale": "A crucial part of the electromagnetic structure of the planet's ergonomic technology."
         }
       ],
-      "hint": "Look in the core section at what removing this metal disturbs.",
+      "hint": "Electromagnetic structure.",
       "correctAnswer": "D"
     },
     {
       "number": 13,
-      "question": "Which field is the seat of physical balance for the bodies on this plain?",
+      "question": "What is oil seen doing in other worlds and simulations?",
       "options": [
         {
           "label": "A",
-          "text": "The outer ice wall perimeter, where the bodies rest in physical equilibrium",
+          "text": "It fuels craft between gateways and is traded openly across the plain",
           "isCorrect": false,
-          "rationale": "The ice wall divides surface zones. Bodies rest within the central toroid field."
+          "rationale": "No. You won't see oil anywhere in any world, in any simulations — just in this world."
         },
         {
           "label": "B",
-          "text": "The central toroid field, where planetary bodies rest in physical equilibrium",
+          "text": "Nothing — you won't see oil anywhere in any world; just in this world",
           "isCorrect": true,
-          "rationale": "Oil maintains the physical equilibrium of planetary bodies resting within the central toroid field."
+          "rationale": "You won't see oil anywhere in any world, in any simulations — just in this world."
         },
         {
           "label": "C",
-          "text": "The overhead firmament dome, where the bodies rest in physical equilibrium",
+          "text": "It is pumped into oceans to keep shared water moving under ice walls",
           "isCorrect": false,
-          "rationale": "The firmament is the overhead cover. Physical equilibrium is within the central toroid field."
+          "rationale": "No. You won't see oil anywhere in any world, in any simulations — just in this world."
         },
         {
           "label": "D",
-          "text": "The crystalline lattice matrix, where the bodies rest in physical equilibrium",
+          "text": "It is burned in temples, because crystalline worlds need heat from below",
           "isCorrect": false,
-          "rationale": "The lattices are part of natural technology. The bodies rest within the central toroid field."
+          "rationale": "No. You won't see oil anywhere in any world, in any simulations — just in this world."
         }
       ],
-      "hint": "Look in the lubrication section for the field the bodies are seated in.",
+      "hint": "Just in this world.",
       "correctAnswer": "B"
     },
     {
       "number": 14,
-      "question": "Why do parasitic control systems push a story that resources are running out?",
+      "question": "What are petrol and diesel made from here?",
       "options": [
         {
           "label": "A",
-          "text": "To shield subterranean mechanics from unwatched industrial mining",
+          "text": "Quartz crystals charged with memory before the first of the three flashes",
           "isCorrect": false,
-          "rationale": "The systems run the extraction. They do not use the story to shield subterranean mechanics."
+          "rationale": "No. Petrochemical compounds such as petrol and diesel are made out of the grease."
         },
         {
           "label": "B",
-          "text": "To pay for research into how ley lines carry their current underground",
+          "text": "Frozen rock created to remain frozen under firmaments across the realms",
           "isCorrect": false,
-          "rationale": "The aim is to cultivate artificial scarcity and enforce systemic dependency, not to fund ley-line study."
+          "rationale": "No. Petrochemical compounds such as petrol and diesel are made out of the grease."
         },
         {
           "label": "C",
-          "text": "To cultivate artificial scarcity and enforce systemic dependency on extraction",
+          "text": "The grease of planetary architecture — this world's own oil, taken out",
           "isCorrect": true,
-          "rationale": "Artificial economic structures use resource extraction to cultivate artificial scarcity and enforce systemic dependency."
+          "rationale": "Petrochemical compounds such as petrol and diesel are made out of the grease."
         },
         {
           "label": "D",
-          "text": "To move the realms toward using sub-plain grease as a known technology",
+          "text": "Black Void Plasma drawn down from the blackout curtain over the lands",
           "isCorrect": false,
-          "rationale": "The story hides the grease. It is used to cultivate artificial scarcity and enforce systemic dependency."
+          "rationale": "No. Petrochemical compounds such as petrol and diesel are made out of the grease."
         }
       ],
-      "hint": "Look in the core section at what the running-out story is built to lock in.",
+      "hint": "Petrochemical compounds.",
       "correctAnswer": "C"
     },
     {
       "number": 15,
-      "question": "What is the first strategic step once this fluid is understood as grease?",
+      "question": "What is repairing now?",
       "options": [
         {
           "label": "A",
-          "text": "Speeding mining so conductive metals can be gathered before they fade",
+          "text": "The projection dome, repainting comets and twinkling lights on the curtain",
           "isCorrect": false,
-          "rationale": "Speeding the mining compounds the damage. Subterranean extraction is intrinsically destructive."
+          "rationale": "No. The main stage is repairing now; the ground is starting to kick up again."
         },
         {
           "label": "B",
-          "text": "Building synthetic chemical stand-ins for the oil taken from the ground",
+          "text": "The Black Sun battery, spinning loosh fresher in the depths of Sheol below",
           "isCorrect": false,
-          "rationale": "Stand-ins do not replace the imperative to recognize that subterranean extraction is intrinsically destructive."
+          "rationale": "No. The main stage is repairing now; the ground is starting to kick up again."
         },
         {
           "label": "C",
-          "text": "Drilling deeper wells so the work can pass localized ice wall friction below",
+          "text": "The ice wall, refrozen in place with technology around the Known Lands",
           "isCorrect": false,
-          "rationale": "Deeper drilling is more extraction. The imperative is that subterranean extraction is intrinsically destructive."
+          "rationale": "No. The main stage is repairing now; the ground is starting to kick up again."
         },
         {
           "label": "D",
-          "text": "Recognizing that subterranean extraction damages the stability of the realm",
+          "text": "The main stage where the simulations sit; the ground is starting up again",
           "isCorrect": true,
-          "rationale": "The primary strategic imperative is the immediate recognition that subterranean extraction is intrinsically destructive to the structural stability of the realm."
+          "rationale": "The main stage is repairing now; the ground is starting to kick up again."
         }
       ],
-      "hint": "Look at the opening line of the strategic section.",
+      "hint": "The main stage.",
       "correctAnswer": "D"
     },
     {
       "number": 16,
-      "question": "What follows when copper, tin, and oil are taken for sale or industry?",
+      "question": "What can the parasites not do?",
       "options": [
         {
           "label": "A",
-          "text": "The planetary body speeds its rotation inside the central toroid field",
+          "text": "Open portals through firmaments or send manufactured asteroids in at speed",
           "isCorrect": false,
-          "rationale": "The result is structural and energetic imbalance, not a faster spin inside the central toroid field."
+          "rationale": "No. They can't create; they have to manufacture."
         },
         {
           "label": "B",
-          "text": "The firmament thins and begins to shed radiation into the air above",
+          "text": "Build cold fusion devices and energy weapons for their own operations here",
           "isCorrect": false,
-          "rationale": "The firmament is not described as shedding radiation. The loss is structural and energetic imbalance."
+          "rationale": "No. They can't create; they have to manufacture."
         },
         {
           "label": "C",
-          "text": "The ergonomic network of the local realm gets compromised",
+          "text": "Create — they have to manufacture, and can never manifest by consciousness",
           "isCorrect": true,
-          "rationale": "Taken for commercial sale, industrial processing, or ornament, the materials subject the localized environment to structural and energetic imbalance."
+          "rationale": "They can't create; they have to manufacture."
         },
         {
           "label": "D",
-          "text": "The grease flow leaves this realm and shifts into the neighboring ones",
+          "text": "Repeat ice-wall technology over a realm with a reinforced dome above it",
           "isCorrect": false,
-          "rationale": "The grease keeps its reach across the realms. Removal brings structural and energetic imbalance."
+          "rationale": "No. They can't create; they have to manufacture."
         }
       ],
-      "hint": "Look at the result named when these materials are sold, processed, or worn.",
+      "hint": "Manufacture is not creation.",
       "correctAnswer": "C"
     },
     {
       "number": 17,
-      "question": "How do the fluid and the mineral deposits split their work?",
+      "question": "How do oil and gold split their work?",
       "options": [
         {
           "label": "A",
-          "text": "Oil wraps the lattices beside metals that dissolve into cutting grease",
+          "text": "Oil wraps the lattices beside metals that dissolve into cutting grease here",
           "isCorrect": false,
-          "rationale": "Metals stay conductive elements. Oil provides mechanical lubrication at the base level."
+          "rationale": "No. Oil lubricates the base, and gold reacts with the crystalline lattice networks."
         },
         {
           "label": "B",
           "text": "Oil carries the current beside metals that buffer the fluid at the base",
           "isCorrect": false,
-          "rationale": "That swaps the jobs. Oil provides mechanical lubrication at the base level, and metals carry the electromagnetic current."
+          "rationale": "No. Oil lubricates the base, and gold reacts with the crystalline lattice networks."
         },
         {
           "label": "C",
-          "text": "Oil holds base grease beside the electromagnetic stability of buried metals",
+          "text": "Oil lubricates the base; gold reacts with the ley lines in the ground",
           "isCorrect": true,
-          "rationale": "Oil provides mechanical lubrication at the base level, while gold and crystalline deposits maintain the electromagnetic current."
+          "rationale": "Oil lubricates the base, and gold reacts with the crystalline lattice networks."
         },
         {
           "label": "D",
-          "text": "Oil makes thermal heat beside gemstones that soak charge off the dome overhead",
+          "text": "Oil makes thermal heat beside gemstones that soak charge off the dome there",
           "isCorrect": false,
-          "rationale": "Oil provides mechanical lubrication at the base level, not thermal heat, and gemstones are resonators."
+          "rationale": "No. Oil lubricates the base, and gold reacts with the crystalline lattice networks."
         }
       ],
-      "hint": "Look in the broader section where the fluid and the minerals are set side by side.",
+      "hint": "Lubricant and ley lines.",
       "correctAnswer": "C"
     },
     {
       "number": 18,
-      "question": "Why does burning pumped oil break the primordial layout?",
+      "question": "Why might they stop oil?",
       "options": [
         {
           "label": "A",
-          "text": "It harms the firmament by sending subterranean carbon up into the overhead dome",
+          "text": "The firmament is harmed by subterranean carbon sent up into the dome above",
           "isCorrect": false,
-          "rationale": "The break is industrial combustion of essential structural components, not carbon sent into the dome."
+          "rationale": "No. That might be a reason why they are going to stop oil."
         },
         {
           "label": "B",
-          "text": "It turns an essential structural fluid buffer into a commodity pulled from the ground",
+          "text": "They took all the precious and all the oil — that might be the reason",
           "isCorrect": true,
-          "rationale": "Pumping oil out for industrial combustion converts essential structural components into economic exploitation and removes the physical fluid buffer."
+          "rationale": "That might be a reason why they are going to stop oil."
         },
         {
           "label": "C",
-          "text": "It drains the metallic particles that ley lines need in order to keep their current",
+          "text": "Ley lines have drained the metallic particles they need for their current",
           "isCorrect": false,
-          "rationale": "Metallic current belongs to mined gold and copper. Burning oil removes the physical fluid buffer."
+          "rationale": "No. That might be a reason why they are going to stop oil."
         },
         {
           "label": "D",
-          "text": "It blocks organic matter from decaying in its usual way beneath the ice wall",
+          "text": "Organic matter has stopped decaying beneath the ice wall of Antarctica",
           "isCorrect": false,
-          "rationale": "Organic decay is not the origin of the fluid. The harm is removal of the physical fluid buffer."
+          "rationale": "No. That might be a reason why they are going to stop oil."
         }
       ],
-      "hint": "Look at what industrial burning does to a part meant to stay at the base.",
+      "hint": "All the precious, all the oil.",
       "correctAnswer": "B"
     },
     {
@@ -598,9 +598,9 @@
       "options": [
         {
           "label": "A",
-          "text": "The continuous circulatory flow of sub-plain grease under Gateway-10",
+          "text": "The circuit board of precious metals, quartz and crystals in the ground",
           "isCorrect": false,
-          "rationale": "The flow is a permanent fact. The discard is false paradigms of energy scarcity and fossil fuel origins."
+          "rationale": "The discard is false paradigms of energy scarcity and fossil fuel origins."
         },
         {
           "label": "B",
@@ -626,127 +626,127 @@
     },
     {
       "number": 20,
-      "question": "Who takes gold and pumps oil against this infrastructure?",
+      "question": "What sits in the same ground as the oil?",
       "options": [
         {
           "label": "A",
-          "text": "Ley line networks, adjusting the alignment of the central toroid field",
+          "text": "Ley line networks adjusting the alignment of the central toroid field alone",
           "isCorrect": false,
-          "rationale": "Ley lines are part of the infrastructure. Parasitic control systems are what target it."
+          "rationale": "No. All the precious metals, quartz and crystals are needed in the ground."
         },
         {
           "label": "B",
-          "text": "Parasitic control systems, seeking economic exploitation and dependency",
+          "text": "Gold, quartz and crystals of the grids, components of one circuit board",
           "isCorrect": true,
-          "rationale": "Parasitic control systems justify global industrial operations while converting essential structural components into sources of economic exploitation."
+          "rationale": "All the precious metals, quartz and crystals are needed in the ground."
         },
         {
           "label": "C",
-          "text": "Natural technology frameworks, seeking to balance the planetary mechanics",
+          "text": "Frozen rock bases laid under firmaments to replace ice walls everywhere",
           "isCorrect": false,
-          "rationale": "Natural technology is the unextracted framework. Parasitic control systems do the extracting."
+          "rationale": "No. All the precious metals, quartz and crystals are needed in the ground."
         },
         {
           "label": "D",
-          "text": "Firmament preservation groups, keeping the upper dome in equilibrium",
+          "text": "The Death Star station's receiver, buried between loosh collections elsewhere",
           "isCorrect": false,
-          "rationale": "No preservation group is named as the extractor. Parasitic control systems pump the oil and take the gold."
+          "rationale": "No. All the precious metals, quartz and crystals are needed in the ground."
         }
       ],
-      "hint": "Look at who the broader section says goes after this infrastructure.",
+      "hint": "One circuit board.",
       "correctAnswer": "B"
     },
     {
       "number": 21,
-      "question": "Which of these is NOT a real role in this subterranean layout?",
+      "question": "Why is there no mining back home?",
       "options": [
         {
           "label": "A",
-          "text": "Gold, cast as a conductive element along subterranean ley lines",
+          "text": "Every metal was extracted long ago and the ground of other worlds is empty now",
           "isCorrect": false,
-          "rationale": "That role is real. Gold functions as a conductive element with crystalline lattice networks and ley lines."
+          "rationale": "No. Manifestation by consciousness makes mining unnecessary."
         },
         {
           "label": "B",
-          "text": "Crystals, cast as natural resonators in the subterranean architecture",
-          "isCorrect": false,
-          "rationale": "That role is real. Crystals act as natural resonators and energetic anchors within the subterranean architecture."
+          "text": "Complex apparatus, buildings and craft are manifested by consciousness itself there",
+          "isCorrect": true,
+          "rationale": "Manifestation by consciousness makes mining unnecessary."
         },
         {
           "label": "C",
-          "text": "Oil, cast as the mechanical grease at the base of the realms",
+          "text": "The Custodians forbid it, and their fleets patrol every gateway to enforce that",
           "isCorrect": false,
-          "rationale": "That role is real. Subterranean oil is the mechanical grease and physical fluid buffer for the base of all realms."
+          "rationale": "No. Manifestation by consciousness makes mining unnecessary."
         },
         {
           "label": "D",
-          "text": "Oil, cast as the conductor that steadies planetary electromagnetics",
-          "isCorrect": true,
-          "rationale": "Gold and precious metals stabilize planetary electromagnetics. Oil is the mechanical grease and physical fluid buffer."
+          "text": "Frozen rock bases make digging impossible under every firmament on the plain",
+          "isCorrect": false,
+          "rationale": "No. Manifestation by consciousness makes mining unnecessary."
         }
       ],
-      "hint": "Match each line to the material bullets. One line gives a material the wrong job.",
-      "correctAnswer": "D"
+      "hint": "The parasites cannot create.",
+      "correctAnswer": "B"
     },
     {
       "number": 22,
-      "question": "True or False: Oil reduces friction and structural stress at the base interface of the realms.",
+      "question": "True or False: Taking components out of the ground is like taking circuits out of a phone.",
       "options": [
         {
           "label": "A",
           "text": "True",
           "isCorrect": true,
-          "rationale": "As a sub-plain lubricant, oil reduces friction and structural stress at the base interface of the realms."
+          "rationale": "Remove components and the phone stops working; the earth is like a circuit board."
         },
         {
           "label": "B",
           "text": "False",
           "isCorrect": false,
-          "rationale": "The lubrication account says oil reduces friction and structural stress at the base interface of the realms."
+          "rationale": "Remove components and the phone stops working; the earth is like a circuit board."
         }
       ],
-      "hint": "Look in the section that sets lubrication against biological decay.",
+      "hint": "A working board.",
       "correctAnswer": "A"
     },
     {
       "number": 23,
-      "question": "True or False: Oil comes from decomposed organic matter and can run out through ordinary natural use.",
+      "question": "True or False: Oil is made from decomposed dinosaurs.",
       "options": [
         {
           "label": "A",
           "text": "True",
           "isCorrect": false,
-          "rationale": "Oil does not originate from organic decomposition, and its volume is not subject to permanent depletion through natural usage."
+          "rationale": "Oil is not made from decomposed dinosaurs; it is the earth's lubricant."
         },
         {
           "label": "B",
           "text": "False",
           "isCorrect": true,
-          "rationale": "Oil does not originate from organic decomposition, and its volume is not subject to permanent depletion through natural usage."
+          "rationale": "Oil is not made from decomposed dinosaurs; it is the earth's lubricant."
         }
       ],
-      "hint": "Look at the overview claims about origin and about whether use runs the supply down.",
+      "hint": "Jurassic story.",
       "correctAnswer": "B"
     },
     {
       "number": 24,
-      "question": "True or False: GESARA, med-beds, and disclosure campaigns restore the subterranean mechanics that extraction has damaged.",
+      "question": "True or False: The ground and its grids are repairing and starting up again now.",
       "options": [
         {
           "label": "A",
           "text": "True",
-          "isCorrect": false,
-          "rationale": "Financial resets like GESARA, technological fixes like med-beds, and fake disclosure campaigns do not alter or restore these compromised subterranean mechanics."
+          "isCorrect": true,
+          "rationale": "The main stage is repairing, the ground kicking up, evolving and shifting."
         },
         {
           "label": "B",
           "text": "False",
-          "isCorrect": true,
-          "rationale": "Financial resets like GESARA, technological fixes like med-beds, and fake disclosure campaigns do not alter or restore these compromised subterranean mechanics."
+          "isCorrect": false,
+          "rationale": "The main stage is repairing, the ground kicking up, evolving and shifting."
         }
       ],
-      "hint": "Look in the core section on resets, medical fixes, and disclosure.",
-      "correctAnswer": "B"
+      "hint": "The main stage.",
+      "correctAnswer": "A"
     },
     {
       "number": 25,

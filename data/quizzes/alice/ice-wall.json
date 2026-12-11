@@ -1,784 +1,784 @@
 {
- "id": "ice-wall",
- "topicId": "ice-wall",
- "sourceId": "alice",
- "topicTitle": "Ice Wall",
- "title": "Ice Wall",
- "subtitle": "Test your grasp of the Ice Wall — Antarctic Realm-3 partition, Mars adjacency, freemason flat secrecy, Emerald Palace ice dampening, and globe-cage psychology.",
- "totalQuestions": 25,
- "extractedAt": "2026-07-15T05:53:24.373Z",
- "reflection": {
-  "title": "Reflection",
-  "body": "The Ice Wall is not a polar trivia card — it is the physical and psychological fence of Gateway-10. Antarctica carves Realm-3 out of Realm-2; Mars sits on Realm-1's outer ice; the globe myth exists to kill curiosity about what lies beyond. Sit with what you missed, then return to the Ice Wall deep-dive. Freemasons have known flat enclosure for over a century and still do not see all 177 worlds. North Pole ice hides the Emerald Palace while Mt Meru holography covers the partitioned realm. Until the geographical globe lie falls, soul families and crystalline architecture are noise. Acknowledge the wall — or NPC-level cognitive failure owns the reveal."
- },
- "relatedTopic": {
-  "href": "/dive/alice/ice-wall.html",
-  "label": "Return to Ice Wall deep-dive"
- },
- "questions": [
-  {
-   "number": 1,
-   "question": "What is the Ice Wall?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Only a freemason map legend with no physical existence, drawn solely for library textbooks and tourism ads.",
-     "isCorrect": false,
-     "rationale": "It is a physical boundary; freemasons hide flat enclosure rather than invent a purely fictional map symbol."
-    },
-    {
-     "label": "B",
-     "text": "A natural ring of empty vacuum that proves Earth is a spinning sphere with no adjacent realms beyond space.",
-     "isCorrect": false,
-     "rationale": "Globe vacuum is the manufactured lie; the wall is solid partition on a flat plain, not empty space proof."
-    },
-    {
-     "label": "C",
-     "text": "A physical horizontal boundary built by parasitic controllers to partition the known lands from the rest of the flat adjacent cosmic plains.",
-     "isCorrect": true,
-     "rationale": "The Ice Wall is a controller-built horizontal partition between known lands and the wider flat cosmic plains."
-    },
-    {
-     "label": "D",
-     "text": "A temporary cloud bank over the North Pole that dissolves every summer without partitioning any realm.",
-     "isCorrect": false,
-     "rationale": "Antarctic partition and realm quarantine are structural; this is not a seasonal cloud bank."
-    }
-   ],
-   "hint": "Physical horizontal partition of flat adjacent plains.",
-   "correctAnswer": "C"
+  "id": "ice-wall",
+  "topicId": "ice-wall",
+  "sourceId": "alice",
+  "topicTitle": "Ice Wall",
+  "title": "Ice Wall",
+  "subtitle": "Test your grasp of the Ice Wall — flood and freeze, cold base, named portals, lands behind it, and frozen rock.",
+  "totalQuestions": 25,
+  "extractedAt": "2026-07-15T05:53:24.373Z",
+  "reflection": {
+    "title": "Reflection",
+    "body": "Antarctica is a made thing, kept frozen, with Atlantis, giants and Mars on the same plain and ocean beyond it. The globe story exists so nobody asks about the perimeter."
   },
-  {
-   "number": 2,
-   "question": "Which of these does NOT correctly pair a term from the report with its meaning?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Realm-1 — An adjacent flat realm; its outer ice wall is physically joined to the landmass humanity is falsely taught to perceive as the distant planet Mars.",
-     "isCorrect": false,
-     "rationale": "This pairing matches the report's definition of “Realm-1”."
-    },
-    {
-     "label": "B",
-     "text": "Gateway-10 — The etheric supercomputer and physical matrix originally designed for manifestation, now inverted into a low-density prison.",
-     "isCorrect": true,
-     "rationale": "That description belongs to “Simulation”. The report defines “Gateway-10” as: The central physical plain of existence comprising 178 interconnected, horizontal worlds."
-    },
-    {
-     "label": "C",
-     "text": "Antarctica — The specific fake ice wall engineered to sever human reality from the broader physical plain, artificially creating Realm-3.",
-     "isCorrect": false,
-     "rationale": "This pairing matches the report's definition of “Antarctica”."
-    },
-    {
-     "label": "D",
-     "text": "Ice Wall — A physical, horizontal boundary constructed by parasitic controllers to partition the known lands from the rest of the flat, adjacent cosmic plains.",
-     "isCorrect": false,
-     "rationale": "This pairing matches the report's definition of “Ice Wall”."
-    }
-   ],
-   "hint": "Three pairings match the report’s Key Terminology; one borrows another term’s description.",
-   "correctAnswer": "B"
+  "relatedTopic": {
+    "href": "/dive/alice/ice-wall.html",
+    "label": "Return to Ice Wall deep-dive"
   },
-  {
-   "number": 3,
-   "question": "Why did 4th-density controllers erect the Ice Wall boundaries?",
-   "options": [
+  "questions": [
     {
-     "label": "A",
-     "text": "To prove heliocentrism by fencing off only the equator while leaving poles fully open for globe navigation.",
-     "isCorrect": false,
-     "rationale": "The globe lie hides the wall; Antarctica partitions Realm-3 rather than proving orbital spheres."
+      "number": 1,
+      "question": "What is the ice wall?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A map legend with no physical existence, drawn for textbooks and tourism ads",
+          "isCorrect": false,
+          "rationale": "No. Antarctica is an ice wall, kept frozen with technology to this day."
+        },
+        {
+          "label": "B",
+          "text": "A natural ring of empty vacuum around a spinning sphere with distant suns",
+          "isCorrect": false,
+          "rationale": "No. Antarctica is an ice wall, kept frozen with technology to this day."
+        },
+        {
+          "label": "C",
+          "text": "The frozen ring around this realm, made and kept frozen with technology",
+          "isCorrect": true,
+          "rationale": "Antarctica is an ice wall, kept frozen with technology to this day."
+        },
+        {
+          "label": "D",
+          "text": "A seasonal cloud bank over the North Pole that dissolves each summer there",
+          "isCorrect": false,
+          "rationale": "No. Antarctica is an ice wall, kept frozen with technology to this day."
+        }
+      ],
+      "hint": "Antarctica, made and kept frozen.",
+      "correctAnswer": "C"
     },
     {
-     "label": "B",
-     "text": "To create seasonal ski tourism that funds free crystalline temples at every Node without suppression.",
-     "isCorrect": false,
-     "rationale": "The wall is a control perimeter; North Pole ice also dampens UHF structures like the Emerald Palace."
+      "number": 2,
+      "question": "Which pairing is wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mars — a distant planet joined to Realm-1 far beyond the final dome here",
+          "isCorrect": true,
+          "rationale": "Mars is literally joined to this realm's outer ice wall."
+        },
+        {
+          "label": "B",
+          "text": "Realm-3 — the Known Lands inside the Antarctic ice wall and firmament",
+          "isCorrect": false,
+          "rationale": "No. Mars is literally joined to this realm's outer ice wall."
+        },
+        {
+          "label": "C",
+          "text": "Cold base — the frozen footing a firmament created ground-up requires",
+          "isCorrect": false,
+          "rationale": "No. Mars is literally joined to this realm's outer ice wall."
+        },
+        {
+          "label": "D",
+          "text": "Realm-2 — the wider realm beyond the wall, where Atlantis is situated",
+          "isCorrect": false,
+          "rationale": "No. Mars is literally joined to this realm's outer ice wall."
+        }
+      ],
+      "hint": "Mars and the outer wall.",
+      "correctAnswer": "A"
     },
     {
-     "label": "C",
-     "text": "To stop human consciousness from expanding and physically exploring the vast adjacent realms of existence on the flat plain.",
-     "isCorrect": true,
-     "rationale": "Artificial ice boundaries block consciousness expansion and physical exploration of adjacent flat realms."
+      "number": 3,
+      "question": "What does the third enclosure trap, and where?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The shared ocean, sealed away from the worlds of the Great Dome outside",
+          "isCorrect": false,
+          "rationale": "No. The fake third firmament traps the sol between the ice wall and the closest firmament."
+        },
+        {
+          "label": "B",
+          "text": "Quartz crystals, kept uncharged under the ground of the Known Lands here",
+          "isCorrect": false,
+          "rationale": "No. The fake third firmament traps the sol between the ice wall and the closest firmament."
+        },
+        {
+          "label": "C",
+          "text": "The sol, between the ice wall and the closest firmament, looping in rebirth",
+          "isCorrect": true,
+          "rationale": "The fake third firmament traps the sol between the ice wall and the closest firmament."
+        },
+        {
+          "label": "D",
+          "text": "The Black Sun, spun counterclockwise in Sheol at lower frequencies below",
+          "isCorrect": false,
+          "rationale": "No. The fake third firmament traps the sol between the ice wall and the closest firmament."
+        }
+      ],
+      "hint": "The exercise yard.",
+      "correctAnswer": "C"
     },
     {
-     "label": "D",
-     "text": "To help humanity freely migrate into all 178 worlds with open curiosity and no quarantine of the Known Lands.",
-     "isCorrect": false,
-     "rationale": "Walls prevent expansion and exploration of adjacent realms — they quarantine, not liberate."
+      "number": 4,
+      "question": "What is Antarctica?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The ice wall ringing Realm-3, kept frozen in place with technology here",
+          "isCorrect": true,
+          "rationale": "Antarctica is an ice wall; inside it is Realm-3, the Known Lands."
+        },
+        {
+          "label": "B",
+          "text": "The outer boundary of Realm-1, openly labelled as Mars for schoolchildren",
+          "isCorrect": false,
+          "rationale": "No. Antarctica is an ice wall; inside it is Realm-3, the Known Lands."
+        },
+        {
+          "label": "C",
+          "text": "A hologram with no physical ice, used for sky theater at the South Pole",
+          "isCorrect": false,
+          "rationale": "No. Antarctica is an ice wall; inside it is Realm-3, the Known Lands."
+        },
+        {
+          "label": "D",
+          "text": "A natural continent with no part in partitioning Realm-2 from Realm-3",
+          "isCorrect": false,
+          "rationale": "No. Antarctica is an ice wall; inside it is Realm-3, the Known Lands."
+        }
+      ],
+      "hint": "The ring itself.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 5,
+      "question": "Why were people told they live on a globe?",
+      "options": [
+        {
+          "label": "A",
+          "text": "There cannot be an ice wall on a globe, so the wall stays unasked about",
+          "isCorrect": true,
+          "rationale": "There can't be an ice wall on a globe."
+        },
+        {
+          "label": "B",
+          "text": "To encourage mass expeditions beyond Antarctica with open Gateway-10 maps",
+          "isCorrect": false,
+          "rationale": "No. There can't be an ice wall on a globe."
+        },
+        {
+          "label": "C",
+          "text": "To teach the 178 worlds in every university physics course on the plain",
+          "isCorrect": false,
+          "rationale": "No. There can't be an ice wall on a globe."
+        },
+        {
+          "label": "D",
+          "text": "To restore Realm-2 as public housing while deleting ice barriers everywhere",
+          "isCorrect": false,
+          "rationale": "No. There can't be an ice wall on a globe."
+        }
+      ],
+      "hint": "Curiosity about the other side.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 6,
+      "question": "True or False: Each ice wall has its own firmament, and here there are three firmaments.",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true,
+          "rationale": "Each ice wall has its own firmament; here there are three firmaments."
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": false,
+          "rationale": "Each ice wall has its own firmament; here there are three firmaments."
+        }
+      ],
+      "hint": "Dartboard geography.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 7,
+      "question": "What would people want if they knew there was an ice wall?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A briefing from Freemasons, after which curiosity about the wall would end",
+          "isCorrect": false,
+          "rationale": "No. If you knew there was an ice wall, you'd want to know what was on the other side."
+        },
+        {
+          "label": "B",
+          "text": "Relocation to the Emerald Palace without unlearning any scientific pillars",
+          "isCorrect": false,
+          "rationale": "No. If you knew there was an ice wall, you'd want to know what was on the other side."
+        },
+        {
+          "label": "C",
+          "text": "To know what was on the other side of it — everyone would want to know",
+          "isCorrect": true,
+          "rationale": "If you knew there was an ice wall, you'd want to know what was on the other side."
+        },
+        {
+          "label": "D",
+          "text": "A globe model kept in place, with the perimeter left unasked about here",
+          "isCorrect": false,
+          "rationale": "No. If you knew there was an ice wall, you'd want to know what was on the other side."
+        }
+      ],
+      "hint": "Everyone would.",
+      "correctAnswer": "C"
+    },
+    {
+      "number": 8,
+      "question": "What lies over the ice wall, close by?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Empty vacuum and distant suns many light-years and parsecs away from here",
+          "isCorrect": false,
+          "rationale": "No. Intelligent life is very close by, not in the depths of space, but over the ice wall."
+        },
+        {
+          "label": "B",
+          "text": "The Cube's computer frame, with no worlds between it and the Known Lands",
+          "isCorrect": false,
+          "rationale": "No. Intelligent life is very close by, not in the depths of space, but over the ice wall."
+        },
+        {
+          "label": "C",
+          "text": "Terra Incognita, the non-physical dome entered by the sol in the Cube",
+          "isCorrect": false,
+          "rationale": "No. Intelligent life is very close by, not in the depths of space, but over the ice wall."
+        },
+        {
+          "label": "D",
+          "text": "Intelligent life very close by, on the same plain and the same ocean here",
+          "isCorrect": true,
+          "rationale": "Intelligent life is very close by, not in the depths of space, but over the ice wall."
+        }
+      ],
+      "hint": "Not the depths of space.",
+      "correctAnswer": "D"
+    },
+    {
+      "number": 9,
+      "question": "True or False: The first and second enclosures are projection domes like the third.",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": false,
+          "rationale": "The first and second are not projection domes; the third is more updated and reinforced."
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": true,
+          "rationale": "The first and second are not projection domes; the third is more updated and reinforced."
+        }
+      ],
+      "hint": "Reinforced and updated.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 10,
+      "question": "Where is Mars in the true layout?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A distant sphere beyond the Cube, reached through the stable wormhole mouth",
+          "isCorrect": false,
+          "rationale": "No. Mars is literally joined to this realm's outer ice wall."
+        },
+        {
+          "label": "B",
+          "text": "The non-physical dome inside the Great Dome, entered by the sol and nothing else",
+          "isCorrect": false,
+          "rationale": "No. Mars is literally joined to this realm's outer ice wall."
+        },
+        {
+          "label": "C",
+          "text": "The closest realm to this one on the flat plain, literally joined to its outer ice wall",
+          "isCorrect": true,
+          "rationale": "Mars is literally joined to this realm's outer ice wall."
+        },
+        {
+          "label": "D",
+          "text": "A realm under the shared ocean, sealed below the ground of the Known Lands",
+          "isCorrect": false,
+          "rationale": "No. Mars is literally joined to this realm's outer ice wall."
+        }
+      ],
+      "correctAnswer": "C",
+      "hint": "Joined, not distant."
+    },
+    {
+      "number": 11,
+      "question": "True or False: A missile fired at the third dome is like elastic — it just spits it out.",
+      "options": [
+        {
+          "label": "A",
+          "text": "True",
+          "isCorrect": true,
+          "rationale": "Fire a missile at it and it is like elastic; it just spits it out."
+        },
+        {
+          "label": "B",
+          "text": "False",
+          "isCorrect": false,
+          "rationale": "Fire a missile at it and it is like elastic; it just spits it out."
+        }
+      ],
+      "hint": "Reinforced dome.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 12,
+      "question": "How was this ice wall made?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The realm was flooded 150 meters, frozen, thawed a week or two later, the wall kept frozen",
+          "isCorrect": true,
+          "rationale": "150 meters of flood, the ice age freeze, a thaw, and technology keeping the wall frozen."
+        },
+        {
+          "label": "B",
+          "text": "Rock was created to stay frozen and laid in a ring before any flood touched the realm",
+          "isCorrect": false,
+          "rationale": "No. 150 meters of flood, the ice age freeze, a thaw, and technology keeping the wall frozen."
+        },
+        {
+          "label": "C",
+          "text": "The ocean froze on its own over millions of years while the firmament formed above it",
+          "isCorrect": false,
+          "rationale": "No. 150 meters of flood, the ice age freeze, a thaw, and technology keeping the wall frozen."
+        },
+        {
+          "label": "D",
+          "text": "Giants piled Antarctic ice by hand to guard the Ancestral Republic from the Known Lands",
+          "isCorrect": false,
+          "rationale": "No. 150 meters of flood, the ice age freeze, a thaw, and technology keeping the wall frozen."
+        }
+      ],
+      "correctAnswer": "A",
+      "hint": "Flood, freeze, thaw."
+    },
+    {
+      "number": 13,
+      "question": "Why does a firmament need an ice wall under it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The ice reflects the projection dome's pictures so comets can be seen at night here",
+          "isCorrect": false,
+          "rationale": "No. The crystalline plasma firmament is created ground-up and requires a cold base."
+        },
+        {
+          "label": "B",
+          "text": "A firmament is created from the ground up and requires a cold base to initiate from",
+          "isCorrect": true,
+          "rationale": "The crystalline plasma firmament is created ground-up and requires a cold base."
+        },
+        {
+          "label": "C",
+          "text": "Cold keeps the Black Sun's loosh fresh at the bottom of the valve in Sheol below",
+          "isCorrect": false,
+          "rationale": "No. The crystalline plasma firmament is created ground-up and requires a cold base."
+        },
+        {
+          "label": "D",
+          "text": "The wall holds the shared ocean back so no water can pass beneath any realm at all",
+          "isCorrect": false,
+          "rationale": "No. The crystalline plasma firmament is created ground-up and requires a cold base."
+        }
+      ],
+      "correctAnswer": "B",
+      "hint": "Temperature at the base."
+    },
+    {
+      "number": 14,
+      "question": "What happens to the air when the closest firmament is removed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It stays sealed inside Antarctica while Realm-2 air is kept beyond the wall",
+          "isCorrect": false,
+          "rationale": "No. The air within the ice wall will mix with the fifth-density-and-above air of Realm-2."
+        },
+        {
+          "label": "B",
+          "text": "It drains into the shared ocean below the ice walls of the Great Dome here",
+          "isCorrect": false,
+          "rationale": "No. The air within the ice wall will mix with the fifth-density-and-above air of Realm-2."
+        },
+        {
+          "label": "C",
+          "text": "It mixes with the fifth-density-and-above air of Realm-2 beyond the wall",
+          "isCorrect": true,
+          "rationale": "The air within the ice wall will mix with the fifth-density-and-above air of Realm-2."
+        },
+        {
+          "label": "D",
+          "text": "It turns to Black Void Plasma and paints the sky black over the plain again",
+          "isCorrect": false,
+          "rationale": "No. The air within the ice wall will mix with the fifth-density-and-above air of Realm-2."
+        }
+      ],
+      "hint": "Fifth density and above.",
+      "correctAnswer": "C"
+    },
+    {
+      "number": 15,
+      "question": "What is Realm-2?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The Known Lands inside Antarctica, under the closest firmament overhead",
+          "isCorrect": false,
+          "rationale": "No. Atlantis is in Realm-2 behind the ice wall."
+        },
+        {
+          "label": "B",
+          "text": "The realm whose outer ice wall Mars is joined to, beyond the final dome",
+          "isCorrect": false,
+          "rationale": "No. Atlantis is in Realm-2 behind the ice wall."
+        },
+        {
+          "label": "C",
+          "text": "The wider realm beyond the ice wall, where Atlantis and the giants are",
+          "isCorrect": true,
+          "rationale": "Atlantis is in Realm-2 behind the ice wall."
+        },
+        {
+          "label": "D",
+          "text": "The non-physical dome inside the Great Dome, entered by the sol itself",
+          "isCorrect": false,
+          "rationale": "No. Atlantis is in Realm-2 behind the ice wall."
+        }
+      ],
+      "hint": "Behind the wall.",
+      "correctAnswer": "C"
+    },
+    {
+      "number": 16,
+      "question": "How does this circle environment look from above?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A spiral galaxy, with this realm two-thirds out in one of its arms here",
+          "isCorrect": false,
+          "rationale": "No. From above it looks like a dartboard, Earth in the center bullseye."
+        },
+        {
+          "label": "B",
+          "text": "A dartboard — Earth the bullseye, Antarctica the ring, realms beyond it",
+          "isCorrect": true,
+          "rationale": "From above it looks like a dartboard, Earth in the center bullseye."
+        },
+        {
+          "label": "C",
+          "text": "A cube of six sides, its dimensions trebled into eighteen inside Sector-21",
+          "isCorrect": false,
+          "rationale": "No. From above it looks like a dartboard, Earth in the center bullseye."
+        },
+        {
+          "label": "D",
+          "text": "A frisbee of pods with no rings, realms or firmaments anywhere inside it",
+          "isCorrect": false,
+          "rationale": "No. From above it looks like a dartboard, Earth in the center bullseye."
+        }
+      ],
+      "hint": "Bullseye and rings.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 17,
+      "question": "Where is the Emerald Palace actually situated?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Behind the Antarctic ice wall in Realm-2, beside Atlantis and the Ancestral Republic",
+          "isCorrect": false,
+          "rationale": "No. The green crystal temple is at the North Pole, where Black Rock is."
+        },
+        {
+          "label": "B",
+          "text": "At the North Pole, where Black Rock is, not in Antarctica as media places it",
+          "isCorrect": true,
+          "rationale": "The green crystal temple is at the North Pole, where Black Rock is."
+        },
+        {
+          "label": "C",
+          "text": "Inside Terra Incognita, the non-physical dome the sol can enter by itself",
+          "isCorrect": false,
+          "rationale": "No. The green crystal temple is at the North Pole, where Black Rock is."
+        },
+        {
+          "label": "D",
+          "text": "On Mars, joined to this realm's outer ice wall across the shared ocean plain",
+          "isCorrect": false,
+          "rationale": "No. The green crystal temple is at the North Pole, where Black Rock is."
+        }
+      ],
+      "hint": "Everything placed in Antarctica points north.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 18,
+      "question": "Who repeated the ice-wall technology over this realm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The Draconians by themselves, using a dome new to every species before then",
+          "isCorrect": false,
+          "rationale": "No. The Anuk, Custodians and Greys repeated the technology; not the Draconians."
+        },
+        {
+          "label": "B",
+          "text": "The Nibirans, as their one contribution beside the Black Void Plasma curtain",
+          "isCorrect": false,
+          "rationale": "No. The Anuk, Custodians and Greys repeated the technology; not the Draconians."
+        },
+        {
+          "label": "C",
+          "text": "The Anuk, the Custodians and the Greys — it was not the Draconians who did it",
+          "isCorrect": true,
+          "rationale": "The Anuk, Custodians and Greys repeated the technology; not the Draconians."
+        },
+        {
+          "label": "D",
+          "text": "The giants behind the wall, keeping their Lemurian oath to protect new humans",
+          "isCorrect": false,
+          "rationale": "No. The Anuk, Custodians and Greys repeated the technology; not the Draconians."
+        }
+      ],
+      "hint": "Taken from the first and second walls.",
+      "correctAnswer": "C"
+    },
+    {
+      "number": 19,
+      "question": "What is the way out of the Matrix properly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Understanding the shape of the Earth, with life close by over the ice wall",
+          "isCorrect": true,
+          "rationale": "The only way to exit the Matrix properly is to understand the shape of the Earth."
+        },
+        {
+          "label": "B",
+          "text": "An essay for Freemasons before ranks are issued to awakened sols on Earth",
+          "isCorrect": false,
+          "rationale": "No. The only way to exit the Matrix properly is to understand the shape of the Earth."
+        },
+        {
+          "label": "C",
+          "text": "Ice tourism visas, after which awakening follows without unlearning science",
+          "isCorrect": false,
+          "rationale": "No. The only way to exit the Matrix properly is to understand the shape of the Earth."
+        },
+        {
+          "label": "D",
+          "text": "Ice chemistry by itself, without dropping the globe deception from the mind",
+          "isCorrect": false,
+          "rationale": "No. The only way to exit the Matrix properly is to understand the shape of the Earth."
+        }
+      ],
+      "hint": "Shape first.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 20,
+      "question": "What are the named exits through the ice wall?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The portal to Asgard, Byrds passage, the Summer Gate and Morris pass",
+          "isCorrect": true,
+          "rationale": "Asgard, Byrds passage, the Summer Gate and Morris pass are the named exits."
+        },
+        {
+          "label": "B",
+          "text": "Terra Incognita, Hiva, the Dome of Portals and the entrance of the wormhole",
+          "isCorrect": false,
+          "rationale": "No. Asgard, Byrds passage, the Summer Gate and Morris pass are the named exits."
+        },
+        {
+          "label": "C",
+          "text": "Polaris, the Summer Gate, Black Rock and the dish on the moon station above",
+          "isCorrect": false,
+          "rationale": "No. Asgard, Byrds passage, the Summer Gate and Morris pass are the named exits."
+        },
+        {
+          "label": "D",
+          "text": "The Paluxy River, Atlantis, Lemuria and the Ancestral Republic in Realm-2",
+          "isCorrect": false,
+          "rationale": "No. Asgard, Byrds passage, the Summer Gate and Morris pass are the named exits."
+        }
+      ],
+      "hint": "Giants helped escapees through them.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 21,
+      "question": "What is behind the ice wall in Realm-2?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An empty black void of distant suns, with no lands or peoples anywhere beyond",
+          "isCorrect": false,
+          "rationale": "No. Atlantis is in Realm-2, with the giants and the Ancestral Republic."
+        },
+        {
+          "label": "B",
+          "text": "Atlantis, the giants who swore an oath in Lemuria, and the Ancestral Republic",
+          "isCorrect": true,
+          "rationale": "Atlantis is in Realm-2, with the giants and the Ancestral Republic."
+        },
+        {
+          "label": "C",
+          "text": "The Cube's computer frame and the magnetic field that stabilizes the Great Dome",
+          "isCorrect": false,
+          "rationale": "No. Atlantis is in Realm-2, with the giants and the Ancestral Republic."
+        },
+        {
+          "label": "D",
+          "text": "Sunken reset cities and empty lands, with Atlantis placed inside Realm-3",
+          "isCorrect": false,
+          "rationale": "No. Atlantis is in Realm-2, with the giants and the Ancestral Republic."
+        }
+      ],
+      "hint": "Sailors saw dragons from there.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 22,
+      "question": "Without understanding the shape of the Earth, what is there little point contemplating?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The illusion of linear time and the loops it makes around the Known Lands",
+          "isCorrect": false,
+          "rationale": "No. Little point contemplating ascension, soul family, or crystalline palaces and Spirit Trees."
+        },
+        {
+          "label": "B",
+          "text": "The Black Void Plasma's black sky and the white field behind the curtain",
+          "isCorrect": false,
+          "rationale": "No. Little point contemplating ascension, soul family, or crystalline palaces and Spirit Trees."
+        },
+        {
+          "label": "C",
+          "text": "The Amnesia Vortex and the memory it kept from sols in the rebirth cycle",
+          "isCorrect": false,
+          "rationale": "No. Little point contemplating ascension, soul family, or crystalline palaces and Spirit Trees."
+        },
+        {
+          "label": "D",
+          "text": "Ascension, soul family, crystalline palaces and Spirit Trees in detail",
+          "isCorrect": true,
+          "rationale": "Little point contemplating ascension, soul family, or crystalline palaces and Spirit Trees."
+        }
+      ],
+      "hint": "Details that rest on locality.",
+      "correctAnswer": "D"
+    },
+    {
+      "number": 23,
+      "question": "What ends the enclosure at the third flash?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Frozen rock laid under a new firmament to replace the Antarctic ice wall",
+          "isCorrect": false,
+          "rationale": "No. The dome is permanently gone only after the third flash, and the ice wall goes."
+        },
+        {
+          "label": "B",
+          "text": "The portal; the third realm's dome is gone and the ice wall goes too",
+          "isCorrect": true,
+          "rationale": "The dome is permanently gone only after the third flash, and the ice wall goes."
+        },
+        {
+          "label": "C",
+          "text": "A missile strike that the reinforced dome spits out like elastic overhead",
+          "isCorrect": false,
+          "rationale": "No. The dome is permanently gone only after the third flash, and the ice wall goes."
+        },
+        {
+          "label": "D",
+          "text": "The giants opening Byrds passage for escapees from the Known Lands again",
+          "isCorrect": false,
+          "rationale": "No. The dome is permanently gone only after the third flash, and the ice wall goes."
+        }
+      ],
+      "hint": "Portal third.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 24,
+      "question": "Why are ice walls no longer needed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rock is now created to remain frozen however warm it is, so walls are being replaced",
+          "isCorrect": true,
+          "rationale": "Frozen rock replaces the ice wall's cold base."
+        },
+        {
+          "label": "B",
+          "text": "Firmaments no longer need any base at all and float on the toroid field alone",
+          "isCorrect": false,
+          "rationale": "No. Frozen rock replaces the ice wall's cold base."
+        },
+        {
+          "label": "C",
+          "text": "The shared ocean has drained away, leaving nothing for a frozen ring to hold back",
+          "isCorrect": false,
+          "rationale": "No. Frozen rock replaces the ice wall's cold base."
+        },
+        {
+          "label": "D",
+          "text": "Every realm has been given a projection dome, making cold bases unnecessary now",
+          "isCorrect": false,
+          "rationale": "No. Frozen rock replaces the ice wall's cold base."
+        }
+      ],
+      "hint": "Technology improved in 6,032 years.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 25,
+      "question": "Why is the Ice Wall both a physical and psychological perimeter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is a symbol of the boundary between the realms, with no physical ice on the ground, used by the Freemasons to describe the limits of human knowledge.",
+          "isCorrect": false,
+          "rationale": "No. Physically it partitions realms; psychologically the globe myth makes that perimeter an unquestioned cage trapping mind and body."
+        },
+        {
+          "label": "B",
+          "text": "It is a physical barrier of ice guarded by soldiers, but people know about it openly and have chosen not to travel beyond it for their own safety.",
+          "isCorrect": false,
+          "rationale": "No. Physically it partitions realms; psychologically the globe myth makes that perimeter an unquestioned cage trapping mind and body."
+        },
+        {
+          "label": "C",
+          "text": "It is a loading screen at the edge of the simulation, which NPCs can pass through freely but which holds true sols back by frequency alone.",
+          "isCorrect": false,
+          "rationale": "No. Physically it partitions realms; psychologically the globe myth makes that perimeter an unquestioned cage trapping mind and body."
+        },
+        {
+          "label": "D",
+          "text": "It is a solid partition of the flat plain and, through the globe lie, an unquestioned mental cage that keeps humanity trapped in the enclosure.",
+          "isCorrect": true,
+          "rationale": "Physically it partitions realms; psychologically the globe myth makes that perimeter an unquestioned cage trapping mind and body."
+        }
+      ],
+      "hint": "Physical partition + globe-made mental cage — trapped enclosure.",
+      "correctAnswer": "D"
     }
-   ],
-   "hint": "Block expansion and exploration of adjacent flat realms.",
-   "correctAnswer": "C"
-  },
-  {
-   "number": 4,
-   "question": "What is Antarctica in this framework?",
-   "options": [
-    {
-     "label": "A",
-     "text": "The specific fake ice wall engineered to sever human reality from the broader plain, artificially creating Realm-3 (the Known Lands).",
-     "isCorrect": true,
-     "rationale": "Antarctica is the engineered fake ice wall that carves quarantined Realm-3 out of original Realm-2."
-    },
-    {
-     "label": "B",
-     "text": "Only the outer ice boundary of Realm-1 that freemasons openly label as Mars for schoolchildren.",
-     "isCorrect": false,
-     "rationale": "Mars is joined to Realm-1's outer ice wall; Antarctica is the fake wall carving Realm-3 from Realm-2."
-    },
-    {
-     "label": "C",
-     "text": "A Project Bluebeam hologram with no physical ice, used only for UFO theater at the South Pole.",
-     "isCorrect": false,
-     "rationale": "Antarctica is a physical engineered partition, not mere Bluebeam sky theater."
-    },
-    {
-     "label": "D",
-     "text": "A natural continent of ordinary wildlife with no role in partitioning Realm-2 from Realm-3 or fencing Gateway-10.",
-     "isCorrect": false,
-     "rationale": "Antarctica is the engineered fake ice wall that severs human reality and creates Realm-3 quarantine."
-    }
-   ],
-   "hint": "Fake ice wall — severs human reality, creates Realm-3.",
-   "correctAnswer": "A"
-  },
-  {
-   "number": 5,
-   "question": "Why was the entire globe Earth lie engineered?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Specifically to conceal the Ice Wall so humanity stays intellectually and physically trapped inside the designated enclosure.",
-     "isCorrect": true,
-     "rationale": "The globe model exists to hide the Ice Wall and keep humanity trapped in the enclosure without curiosity to cross it."
-    },
-    {
-     "label": "B",
-     "text": "To encourage mass expeditions beyond Antarctica with freemason funding and open Gateway-10 maps for all NPCs.",
-     "isCorrect": false,
-     "rationale": "The globe neutralizes curiosity about what lies beyond the wall rather than funding exploration."
-    },
-    {
-     "label": "C",
-     "text": "To teach honest Cosmology of 178 horizontal worlds in every university physics course without compartmentalization.",
-     "isCorrect": false,
-     "rationale": "Even freemasons stay partly ignorant of full Gateway-10; globe science hides flat enclosure basics."
-    },
-    {
-     "label": "D",
-     "text": "To restore Realm-2 as public housing while deleting all ice barriers from the flat plain forever.",
-     "isCorrect": false,
-     "rationale": "Realm-3 quarantine via Antarctica is the control state; globe myth protects that partition."
-    }
-   ],
-   "hint": "Globe lie hides the Ice Wall — traps minds and bodies.",
-   "correctAnswer": "A"
-  },
-  {
-   "number": 6,
-   "question": "True or False: Gateway-10 comprises 178 interconnected, horizontal worlds.",
-   "options": [
-    {
-     "label": "A",
-     "text": "True",
-     "isCorrect": true,
-     "rationale": "The report defines Gateway-10 as the central physical plain comprising 178 interconnected, horizontal worlds."
-    },
-    {
-     "label": "B",
-     "text": "False",
-     "isCorrect": false,
-     "rationale": "The report states Gateway-10 comprises 178 interconnected, horizontal worlds."
-    }
-   ],
-   "hint": "Check the Gateway-10 definition in Key Terminology.",
-   "correctAnswer": "A"
-  },
-  {
-   "number": 7,
-   "question": "What would happen if the population knew an ice wall surrounded them instead of empty space?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Only freemasons would care, while NPCs automatically forget ice within fifteen minutes of any briefing.",
-     "isCorrect": false,
-     "rationale": "The controllers fear population-wide curiosity and exploration, not freemason-only interest."
-    },
-    {
-     "label": "B",
-     "text": "Everyone would instantly relocate to the Emerald Palace without needing to unlearn any scientific pillars.",
-     "isCorrect": false,
-     "rationale": "Emerald Palace is dampened/hidden at the North Pole; awakening still requires unlearning globe science."
-    },
-    {
-     "label": "C",
-     "text": "It would naturally incite mass curiosity and an unstoppable drive to explore what lies beyond that boundary.",
-     "isCorrect": true,
-     "rationale": "Ice-wall awareness sparks mass curiosity and drive to explore beyond — exactly why the globe myth is forced."
-    },
-    {
-     "label": "D",
-     "text": "Nothing — curiosity would die immediately and everyone would prefer the globe model forever without exploration drive.",
-     "isCorrect": false,
-     "rationale": "Knowing the wall would incite mass curiosity and unstoppable drive to explore beyond it."
-    }
-   ],
-   "hint": "Mass curiosity + unstoppable drive to explore beyond.",
-   "correctAnswer": "C"
-  },
-  {
-   "number": 8,
-   "question": "How does the globe model function as a cage around the Ice Wall?",
-   "options": [
-    {
-     "label": "A",
-     "text": "It strengthens Twin Flame navigation so sols automatically walk through ice into Realm-1 each night.",
-     "isCorrect": false,
-     "rationale": "The model kills curiosity about beyond-wall exploration rather than enabling night walks into Realm-1."
-    },
-    {
-     "label": "B",
-     "text": "It only confuses railroad schedules without affecting intellectual or physical exploration of adjacent plains.",
-     "isCorrect": false,
-     "rationale": "The globe keeps humanity intellectually and physically trapped in the designated enclosure."
-    },
-    {
-     "label": "C",
-     "text": "It advertises the wall as a public park boundary with free tickets beyond Antarctica for every tourist.",
-     "isCorrect": false,
-     "rationale": "The globe neutralizes curiosity, turning the physical perimeter into an unquestioned psychological cage."
-    },
-    {
-     "label": "D",
-     "text": "It neutralizes curiosity about the perimeter, transforming the physical Ice Wall into an unquestioned psychological cage.",
-     "isCorrect": true,
-     "rationale": "Globe myth kills the urge to question or cross the wall — physical perimeter becomes psychological cage."
-    }
-   ],
-   "hint": "Globe kills curiosity — wall becomes unquestioned mental cage.",
-   "correctAnswer": "D"
-  },
-  {
-   "number": 9,
-   "question": "True or False: According to the report, “Realm-3” refers to a physical, horizontal boundary constructed by parasitic controllers to partition the known lands from the rest of the flat, adjacent cosmic plains.",
-   "options": [
-    {
-     "label": "A",
-     "text": "True",
-     "isCorrect": false,
-     "rationale": "False — that description belongs to “Ice Wall”. The report defines “Realm-3” as: Also known as the \"Known Lands,\" this is the currently inhabited segment of the flat Earth, artificially partitioned from the original Realm-2."
-    },
-    {
-     "label": "B",
-     "text": "False",
-     "isCorrect": true,
-     "rationale": "Correct — that description belongs to “Ice Wall”, not “Realm-3”."
-    }
-   ],
-   "hint": "Recall how the report's Key Terminology defines “Realm-3”.",
-   "correctAnswer": "B"
-  },
-  {
-   "number": 10,
-   "question": "What is the landmass humanity is taught to call Mars, in the true layout?",
-   "options": [
-    {
-     "label": "A",
-     "text": "A landmass physically joined to the outer ice wall of Realm-1.",
-     "isCorrect": true,
-     "rationale": "The report's Key Terminology defines Realm-1 as the adjacent realm whose outer ice wall is physically joined to the landmass humanity is falsely taught to perceive as the distant planet Mars."
-    },
-    {
-     "label": "B",
-     "text": "A spherical planet millions of miles away in the sky.",
-     "isCorrect": false,
-     "rationale": "That is the taught deception; in the true layout Mars is an adjacent landmass."
-    },
-    {
-     "label": "C",
-     "text": "A projection on the inner dome with no physical landmass.",
-     "isCorrect": false,
-     "rationale": "Mars is a real adjacent landmass joined to Realm-1's wall, not a mere projection."
-    },
-    {
-     "label": "D",
-     "text": "The original expanse of Realm-2 before partitioning.",
-     "isCorrect": false,
-     "rationale": "Realm-2 is the original plain at Gateway-10's center, not the Mars landmass."
-    }
-   ],
-   "correctAnswer": "A",
-   "hint": "What landmass is joined to Realm-1's outer ice wall?"
-  },
-  {
-   "number": 11,
-   "question": "True or False: According to the report, “Cosmology” refers to the specific fake ice wall engineered to sever human reality from the broader physical plain, artificially creating Realm-3.",
-   "options": [
-    {
-     "label": "A",
-     "text": "True",
-     "isCorrect": false,
-     "rationale": "False — that description belongs to “Antarctica”. The report defines “Cosmology” as: The true mechanical and geographical layout of the physical plain, defined by flat architecture rather than spherical planets."
-    },
-    {
-     "label": "B",
-     "text": "False",
-     "isCorrect": true,
-     "rationale": "Correct — that description belongs to “Antarctica”, not “Cosmology”."
-    }
-   ],
-   "hint": "Recall how the report's Key Terminology defines “Cosmology”.",
-   "correctAnswer": "B"
-  },
-  {
-   "number": 12,
-   "question": "What do even high-ranking terrestrial agents typically NOT know, despite knowing the world is flat and enclosed?",
-   "options": [
-    {
-     "label": "A",
-     "text": "That Antarctica is an artificial ice wall.",
-     "isCorrect": false,
-     "rationale": "The partition is part of what the terrestrial management does know and guard."
-    },
-    {
-     "label": "B",
-     "text": "That the other 177 worlds of Gateway-10 exist beyond the ice walls.",
-     "isCorrect": true,
-     "rationale": "The report states the secret is compartmentalized: even high-ranking agents know only that the world is flat and enclosed, remaining blind to the other 177 worlds beyond the ice walls."
-    },
-    {
-     "label": "C",
-     "text": "That the globe Earth is a manufactured lie.",
-     "isCorrect": false,
-     "rationale": "Knowing the flat truth is precisely what these agents do hold; the compartmentalization hides the wider Gateway-10."
-    },
-    {
-     "label": "D",
-     "text": "That the Military Industrial Complex manages the prison matrix.",
-     "isCorrect": false,
-     "rationale": "The concealment is linked to the Military Industrial Complex's highest levels; the blind spot named is the other worlds."
-    }
-   ],
-   "correctAnswer": "B",
-   "hint": "What do high-ranking agents typically not know, despite knowing the world is flat?"
-  },
-  {
-   "number": 13,
-   "question": "How long have 33rd-Degree Freemasons known the true flat shape of the world?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Since the last reset began in 1728.",
-     "isCorrect": false,
-     "rationale": "The report dates their knowledge to over a century, not to the reset's start."
-    },
-    {
-     "label": "B",
-     "text": "For roughly thirty years.",
-     "isCorrect": false,
-     "rationale": "The report gives a longer span: over a century."
-    },
-    {
-     "label": "C",
-     "text": "For over a century.",
-     "isCorrect": true,
-     "rationale": "The report states 33rd-Degree Freemasons have known the true flat shape of the world for over a century, while fiercely guarding the compartmentalized secret."
-    },
-    {
-     "label": "D",
-     "text": "Only since the G.A.A. took control of the system.",
-     "isCorrect": false,
-     "rationale": "Their knowledge long predates the current takeover phase."
-    }
-   ],
-   "correctAnswer": "C",
-   "hint": "How long have 33rd-degree Freemasons known the true flat shape?"
-  },
-  {
-   "number": 14,
-   "question": "How does reality outside the ice wall compare to inside?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Outside is a continuation of the globe model, with more open ocean and spinning planets, which the dome hides from the people living within it.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. Beyond the wall is a stark contrast — nothing like the suppressed enclosure humanity inhabits."
-    },
-    {
-     "label": "B",
-     "text": "Outside is empty, since the Freemasons removed the other 177 worlds after a century of secrecy and left the enclosed plain alone in a vast dark expanse with nothing beyond it.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. Beyond the wall is a stark contrast — nothing like the suppressed enclosure humanity inhabits."
-    },
-    {
-     "label": "C",
-     "text": "Outside is fundamentally different from the heavily suppressed reality within; living beyond the barrier is nothing like living inside the enclosure.",
-     "isCorrect": true,
-     "rationale": "Beyond the wall is a stark contrast — nothing like the suppressed enclosure humanity inhabits."
-    },
-    {
-     "label": "D",
-     "text": "Outside is the same as the human enclosure in every way, with the same suppression and the same density, simply under a different dome and sun.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. Beyond the wall is a stark contrast — nothing like the suppressed enclosure humanity inhabits."
-    }
-   ],
-   "hint": "Fundamentally different outside — nothing like the enclosure.",
-   "correctAnswer": "C"
-  },
-  {
-   "number": 15,
-   "question": "What is Realm-2 in this account?",
-   "options": [
-    {
-     "label": "A",
-     "text": "The currently inhabited segment of the flat Earth, artificially partitioned from the original plain.",
-     "isCorrect": false,
-     "rationale": "That describes Realm-3, the Known Lands, not Realm-2."
-    },
-    {
-     "label": "B",
-     "text": "An adjacent flat realm whose outer ice wall is physically joined to the landmass called Mars.",
-     "isCorrect": false,
-     "rationale": "That describes Realm-1, the adjacent flat realm joined to Mars."
-    },
-    {
-     "label": "C",
-     "text": "The original, wider physical plain at the center of Gateway-10 before the Antarctic partition was inserted.",
-     "isCorrect": true,
-     "rationale": "Realm-2 is the original, wider physical plain at the center of Gateway-10 before the insertion of the Antarctic partition."
-    },
-    {
-     "label": "D",
-     "text": "The etheric supercomputer and physical matrix originally designed for manifestation purposes.",
-     "isCorrect": false,
-     "rationale": "That describes the Simulation, not Realm-2."
-    }
-   ],
-   "hint": "Check the Realm-2 definition in Key Terminology.",
-   "correctAnswer": "C"
-  },
-  {
-   "number": 16,
-   "question": "How does the report define Cosmology?",
-   "options": [
-    {
-     "label": "A",
-     "text": "The study of distant spherical planets and their orbits through an empty vacuum of space.",
-     "isCorrect": false,
-     "rationale": "The report defines Cosmology by flat architecture, not spherical planets in a vacuum."
-    },
-    {
-     "label": "B",
-     "text": "The true mechanical and geographical layout of the physical plain, defined by flat architecture rather than spherical planets.",
-     "isCorrect": true,
-     "rationale": "Cosmology is the true mechanical and geographical layout of the physical plain, defined by flat architecture rather than spherical planets."
-    },
-    {
-     "label": "C",
-     "text": "The science of measuring the curvature of the globe from the Antarctic coastline outward.",
-     "isCorrect": false,
-     "rationale": "The report rejects the globe model; Cosmology is not globe curvature measurement."
-    },
-    {
-     "label": "D",
-     "text": "The mapping of the projection dome's star images onto the inner surface of the firmament.",
-     "isCorrect": false,
-     "rationale": "Star images belong to the projection dome, not to the report's definition of Cosmology."
-    }
-   ],
-   "hint": "Check the Cosmology definition in Key Terminology.",
-   "correctAnswer": "B"
-  },
-  {
-   "number": 17,
-   "question": "How is ice used at the North Pole beyond the Antarctic perimeter story?",
-   "options": [
-    {
-     "label": "A",
-     "text": "North Pole ice permanently destroys Mt Meru holography so no projection inside the wall is ever possible.",
-     "isCorrect": false,
-     "rationale": "Benevolent holography still operates from the North Pole central valve across the partitioned realm."
-    },
-    {
-     "label": "B",
-     "text": "North Pole ice only refrigerates freemason food stores with no link to Nodes, temples, or frequency dampening.",
-     "isCorrect": false,
-     "rationale": "Ice is used as a dampening agent on high-frequency structures and energetic centers."
-    },
-    {
-     "label": "C",
-     "text": "Deep cold ice dampens and hides ultra-high-frequency structures such as the Emerald Palace so humans cannot locate true energetic centers.",
-     "isCorrect": true,
-     "rationale": "North Pole ice acts as dampening cover for UHF structures like the Emerald Palace, hiding true energetic centers."
-    },
-    {
-     "label": "D",
-     "text": "North Pole ice is identical to Antarctica's role as Realm-3's sole partition with no separate dampening function.",
-     "isCorrect": false,
-     "rationale": "Antarctica partitions Realm-3; North Pole ice separately dampens UHF structures like the Emerald Palace."
-    }
-   ],
-   "hint": "North Pole ice dampens UHF structures (e.g. Emerald Palace).",
-   "correctAnswer": "C"
-  },
-  {
-   "number": 18,
-   "question": "What terrestrial power structures are linked to concealing the Ice Wall?",
-   "options": [
-    {
-     "label": "A",
-     "text": "The highest levels of the Military Industrial Complex and terrestrial management of the 3rd-density prison matrix, including 33rd-degree freemason secrecy.",
-     "isCorrect": true,
-     "rationale": "Ice Wall concealment is bound to Military Industrial power and freemason-managed 3rd Density prison secrecy."
-    },
-    {
-     "label": "B",
-     "text": "The national weather services, which publish false maps of Antarctica to keep people from planning journeys south of the official coastline of the continent.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. Ice Wall concealment is bound to Military Industrial power and freemason-managed 3rd Density prison secrecy."
-    },
-    {
-     "label": "C",
-     "text": "The cruise and shipping companies, which keep their routes far from the southern edge of the plain to protect their trade with the governments of the north.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. Ice Wall concealment is bound to Military Industrial power and freemason-managed 3rd Density prison secrecy."
-    },
-    {
-     "label": "D",
-     "text": "A council of scientists from the polar research stations, who agreed among themselves to keep quiet about the wall after the first expeditions found it.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. Ice Wall concealment is bound to Military Industrial power and freemason-managed 3rd Density prison secrecy."
-    }
-   ],
-   "hint": "Military Industrial Complex + freemason 3rd Density prison secrecy.",
-   "correctAnswer": "A"
-  },
-  {
-   "number": 19,
-   "question": "Why is comprehending the Ice Wall the absolute prerequisite for the Great Spiritual Awakening?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Because the geographical deception of the globe must be dismantled in the mind before deeper awakening architecture can land.",
-     "isCorrect": true,
-     "rationale": "Ice Wall comprehension is the absolute prerequisite; globe geographical deception must fall first."
-    },
-    {
-     "label": "B",
-     "text": "Because freemasons require ice-wall essays before issuing 33rd-degree ranks to every awakened sol.",
-     "isCorrect": false,
-     "rationale": "Freemason secrecy hides the wall; awakening requires seeing past that cage, not joining it."
-    },
-    {
-     "label": "C",
-     "text": "Because NPCs already accept flat Cosmology and only need ice tourism visas to complete the awakening automatically.",
-     "isCorrect": false,
-     "rationale": "NPCs face cognitive failure at flat/Ice Wall exposure; awakening is not automatic tourism."
-    },
-    {
-     "label": "D",
-     "text": "Because ice chemistry alone activates pineal glands without any need to drop the globe deception or face enclosure truth.",
-     "isCorrect": false,
-     "rationale": "The prerequisite is dismantling geographical globe deception — not ice chemistry as a pineal trick."
-    }
-   ],
-   "hint": "Dismantle globe geographical deception first — absolute prerequisite.",
-   "correctAnswer": "A"
-  },
-  {
-   "number": 20,
-   "question": "What advanced topics are pointless until the globe geographical deception falls?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Only Mars tourism ads, because Realm-1 adjacency is already taught honestly in schools worldwide.",
-     "isCorrect": false,
-     "rationale": "Mars-as-distant-planet is the lie; adjacency truth comes with flat Ice Wall Cosmology."
-    },
-    {
-     "label": "B",
-     "text": "Only railroad timetables and coal prices, with soul families already fully accessible under globe belief.",
-     "isCorrect": false,
-     "rationale": "Soul families, multidimensional existence, and crystalline architecture are pointless until globe deception falls."
-    },
-    {
-     "label": "C",
-     "text": "Soul families, multidimensional existences, and crystalline architecture.",
-     "isCorrect": true,
-     "rationale": "Without killing the globe geographical lie first, advanced spiritual/architectural topics have no solid ground."
-    },
-    {
-     "label": "D",
-     "text": "Only freemason handshakes, while crystalline architecture thrives under heliocentrism textbooks.",
-     "isCorrect": false,
-     "rationale": "Crystalline architecture contemplation is listed among topics that wait on geographical truth."
-    }
-   ],
-   "hint": "Soul families, multidimensional life, crystalline architecture — after globe falls.",
-   "correctAnswer": "C"
-  },
-  {
-   "number": 21,
-   "question": "What happens to most of the population — especially NPCs — when Ice Wall and flat Cosmology are exposed?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Total cognitive failure — the vast majority, particularly NPCs, cannot process the exposure of Ice Wall and flat cosmology.",
-     "isCorrect": true,
-     "rationale": "NPCs and the vast majority meet total cognitive failure when Ice Wall and flat Cosmology are exposed."
-    },
-    {
-     "label": "B",
-     "text": "Automatic promotion into Military Industrial leadership for every NPC who sees Antarctica once.",
-     "isCorrect": false,
-     "rationale": "Military Industrial structures conceal the wall; NPCs collapse cognitively rather than get promoted."
-    },
-    {
-     "label": "C",
-     "text": "Only mild boredom because globe textbooks already included ice walls as optional chapters.",
-     "isCorrect": false,
-     "rationale": "Globe model hides the wall; exposure is catastrophic for NPC cognition, not mild boredom."
-    },
-    {
-     "label": "D",
-     "text": "Instant calm mastery of Gateway-10 maps with no psychological shock of any kind.",
-     "isCorrect": false,
-     "rationale": "Exposure produces total cognitive failure for the unprepared majority, not calm mastery."
-    }
-   ],
-   "hint": "Total cognitive failure — especially NPCs.",
-   "correctAnswer": "A"
-  },
-  {
-   "number": 22,
-   "question": "Until what is dismantled in the mind, is there no point contemplating soul families or crystalline architecture?",
-   "options": [
-    {
-     "label": "A",
-     "text": "The illusion of linear time.",
-     "isCorrect": false,
-     "rationale": "Fake linear time is a separate mechanism; the prerequisite named here is geographical."
-    },
-    {
-     "label": "B",
-     "text": "The Black Void Plasma's black sky.",
-     "isCorrect": false,
-     "rationale": "The plasma concerns the sky's appearance, not the geographical deception named as the prerequisite."
-    },
-    {
-     "label": "C",
-     "text": "The belief in the Amnesia Vortex.",
-     "isCorrect": false,
-     "rationale": "The vortex concerns memory, not the geographical deception this report makes prerequisite."
-    },
-    {
-     "label": "D",
-     "text": "The geographical deception of the globe.",
-     "isCorrect": true,
-     "rationale": "The report's Strategic Implications state there is no point contemplating soul families, multidimensional existences, or crystalline architecture until the geographical deception of the globe is dismantled in the mind."
-    }
-   ],
-   "correctAnswer": "D",
-   "hint": "What must be dismantled in the mind before advanced concepts make sense?"
-  },
-  {
-   "number": 23,
-   "question": "Comprehending the existence of the Ice Wall is the absolute prerequisite for what?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Joining the terrestrial management of the matrix.",
-     "isCorrect": false,
-     "rationale": "Comprehension serves awakening, not recruitment into the prison's management."
-    },
-    {
-     "label": "B",
-     "text": "The Great Spiritual Awakening.",
-     "isCorrect": true,
-     "rationale": "The report states comprehending the Ice Wall's existence is the absolute prerequisite for the Great Spiritual Awakening."
-    },
-    {
-     "label": "C",
-     "text": "Physically crossing the Antarctic perimeter.",
-     "isCorrect": false,
-     "rationale": "The prerequisite is about comprehension — dismantling the deception in the mind — not a physical crossing."
-    },
-    {
-     "label": "D",
-     "text": "Learning the mechanics of the projection dome.",
-     "isCorrect": false,
-     "rationale": "The dome is a separate topic; the Ice Wall's comprehension gates the Awakening itself."
-    }
-   ],
-   "correctAnswer": "B",
-   "hint": "What is comprehending the Ice Wall the prerequisite for?"
-  },
-  {
-   "number": 24,
-   "question": "What is the Simulation in this Ice Wall Cosmology?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Only Antarctica's tourist brochure with no etheric supercomputer component or inverted purpose.",
-     "isCorrect": false,
-     "rationale": "Simulation is the broader inverted matrix; Ice Wall is a perimeter inside that prison Cosmology."
-    },
-    {
-     "label": "B",
-     "text": "A freemason invention from last century with no original design for sol manifestation at all.",
-     "isCorrect": false,
-     "rationale": "Originally designed for manifestation, now inverted into low-density prison — not a recent freemason toy."
-    },
-    {
-     "label": "C",
-     "text": "A harmless weather app that draws ice walls for fun with no prison matrix or manifestation history.",
-     "isCorrect": false,
-     "rationale": "Simulation is the etheric supercomputer and physical matrix inverted into a low-density prison."
-    },
-    {
-     "label": "D",
-     "text": "The etheric supercomputer and physical matrix originally designed for manifestation, now inverted into a low-density prison.",
-     "isCorrect": true,
-     "rationale": "Simulation was manifestation architecture; inversion made it a low-density prison holding the ice-walled enclosure."
-    }
-   ],
-   "hint": "Manifestation matrix inverted into low-density prison.",
-   "correctAnswer": "D"
-  },
-  {
-   "number": 25,
-   "question": "Why is the Ice Wall both a physical and psychological perimeter?",
-   "options": [
-    {
-     "label": "A",
-     "text": "It is a symbol of the boundary between the realms, with no physical ice on the ground, used by the Freemasons to describe the limits of human knowledge.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. Physically it partitions realms; psychologically the globe myth makes that perimeter an unquestioned cage trapping mind and body."
-    },
-    {
-     "label": "B",
-     "text": "It is a physical barrier of ice guarded by soldiers, but people know about it openly and have chosen not to travel beyond it for their own safety.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. Physically it partitions realms; psychologically the globe myth makes that perimeter an unquestioned cage trapping mind and body."
-    },
-    {
-     "label": "C",
-     "text": "It is a loading screen at the edge of the simulation, which NPCs can pass through freely but which holds true sols back by frequency alone.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. Physically it partitions realms; psychologically the globe myth makes that perimeter an unquestioned cage trapping mind and body."
-    },
-    {
-     "label": "D",
-     "text": "It is a solid partition of the flat plain and, through the globe lie, an unquestioned mental cage that keeps humanity trapped in the enclosure.",
-     "isCorrect": true,
-     "rationale": "Physically it partitions realms; psychologically the globe myth makes that perimeter an unquestioned cage trapping mind and body."
-    }
-   ],
-   "hint": "Physical partition + globe-made mental cage — trapped enclosure.",
-   "correctAnswer": "D"
-  }
- ]
+  ]
 }

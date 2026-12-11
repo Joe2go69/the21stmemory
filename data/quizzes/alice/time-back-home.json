@@ -4,12 +4,12 @@
   "sourceId": "alice",
   "topicTitle": "Time Back Home",
   "title": "Time Back Home",
-  "subtitle": "Test your understanding of Time Back Home — the 96-hour day, dusk as the darkest state, time bending, and the zero-accident condition.",
+  "subtitle": "Test your understanding of Time Back Home — the long day, dusk as the darkest state, time bending, and no lateness or accidents.",
   "totalQuestions": 25,
   "extractedAt": "2026-11-03T11:23:31.735Z",
   "reflection": {
     "title": "Reflection",
-    "body": "Time back home runs nearly 96 hours to the day. Dusk is as dark as it gets, and sovereign sols bend time without friction, lateness, or accident."
+    "body": "Daylight back home is just under four days, about three days and eighteen hours, and it changes. Dusk is as dark as it gets, and sovereign sols bend time without friction, lateness, or accident."
   },
   "relatedTopic": {
     "href": "/dive/alice/time-back-home.html",
@@ -18,35 +18,35 @@
   "questions": [
     {
       "number": 1,
-      "question": "How long is a single complete day cycle within the natural temporal framework of original reality?",
+      "question": "How is daylight back home stated?",
       "options": [
         {
           "label": "A",
-          "text": "A locked 24-hour day paced by clocks and digital phone schedules.",
+          "text": "A precise 3.9 Earth days every cycle, exactly ninety-six hours and unchanging at all.",
           "isCorrect": false,
-          "rationale": "The 24-hour day is the compressed schedule enforced under 3rd density conditions."
+          "rationale": "No. Just under four days, about three days and eighteen hours, and it changes; not exact."
         },
         {
           "label": "B",
-          "text": "Twelve Earth days of continuous illumination without any dusk at all.",
-          "isCorrect": false,
-          "rationale": "The natural day is a few Earth days long and still settles into dusk."
+          "text": "Just under four days, about three days and eighteen hours, and it changes; not exact.",
+          "isCorrect": true,
+          "rationale": "Just under four days, about three days and eighteen hours, and it changes; not exact."
         },
         {
           "label": "C",
-          "text": "About 3.9 Earth days, or nearly 96 hours, for one full day.",
-          "isCorrect": true,
-          "rationale": "One single day spans approximately 3.9 Earth days, or nearly 96 hours."
+          "text": "Twenty-four hours split into bright noon and pitch-black night, kept by watches and schedules.",
+          "isCorrect": false,
+          "rationale": "No. Just under four days, about three days and eighteen hours, and it changes; not exact."
         },
         {
           "label": "D",
-          "text": "A 48-hour split with equal bands of light and absolute darkness.",
+          "text": "About twelve days of daylight, then fire-lit darkness until the next long cycle begins again.",
           "isCorrect": false,
-          "rationale": "Original reality does not split the day into matching stretches of light and pitch-black night."
+          "rationale": "No. Just under four days, about three days and eighteen hours, and it changes; not exact."
         }
       ],
-      "hint": "Compare the uncompressed diurnal rhythm with the shortened day used in 3rd density.",
-      "correctAnswer": "C"
+      "hint": "Keep the approximation.",
+      "correctAnswer": "B"
     },
     {
       "number": 2,
@@ -77,7 +77,7 @@
           "rationale": "A frequency shadow is not the named minimum light of the home environment."
         }
       ],
-      "hint": "Think about the lowest light the environment is said to reach.",
+      "hint": "Think about the lowest light the environment reaches.",
       "correctAnswer": "A"
     },
     {
@@ -109,7 +109,7 @@
           "rationale": "Pitch darkness is an inversion, not as uncorrupted potential."
         }
       ],
-      "hint": "Ask what kind of field pitch-black night is said to be.",
+      "hint": "Ask what kind of field pitch-black night is.",
       "correctAnswer": "A"
     },
     {
@@ -126,7 +126,7 @@
           "label": "B",
           "text": "A heavy iron chain dragging along behind a moving surface vessel.",
           "isCorrect": false,
-          "rationale": "The account stresses elastic tension rather than a dragging chain."
+          "rationale": "It is elastic tension rather than a dragging chain."
         },
         {
           "label": "C",
@@ -152,7 +152,7 @@
           "label": "A",
           "text": "A mathematical process calculated on high-density technology nodes.",
           "isCorrect": false,
-          "rationale": "Time bending is not described as a calculated technological operation."
+          "rationale": "Time bending is not a calculated technological operation."
         },
         {
           "label": "B",
@@ -178,35 +178,35 @@
     },
     {
       "number": 6,
-      "question": "What governs physical safety and scheduling in original reality?",
+      "question": "What is true of lateness and accidents back home?",
       "options": [
         {
           "label": "A",
-          "text": "Predictive guidance nodes that forecast each coming collision.",
+          "text": "Accidents are rare but ordinary, and schedules exist to keep lateness from spreading too far.",
           "isCorrect": false,
-          "rationale": "Safety comes from synchronization with soul consciousness, not from forecast nodes."
+          "rationale": "No. No one is ever late, nothing takes longer than expected, and there are no accidents."
         },
         {
           "label": "B",
-          "text": "Crystalline digital clocks that hold every route to a fixed hour.",
+          "text": "Twins avoid accidents; everyone else needs clocks, watches and careful linear planning.",
           "isCorrect": false,
-          "rationale": "Digital timekeeping belongs to the 3rd density overlay, not to the home law."
+          "rationale": "No. No one is ever late, nothing takes longer than expected, and there are no accidents."
         },
         {
           "label": "C",
-          "text": "Mandatory sync rules imposed at every phase of the diurnal cycle.",
-          "isCorrect": false,
-          "rationale": "Temporal flow is self-regulated by sovereign intent, not by imposed sync rules."
+          "text": "No one is ever late, nothing takes longer than expected, and there are no accidents.",
+          "isCorrect": true,
+          "rationale": "No one is ever late, nothing takes longer than expected, and there are no accidents."
         },
         {
           "label": "D",
-          "text": "The Zero-Accident Condition, under which physical accidents never occur.",
-          "isCorrect": true,
-          "rationale": "The Zero-Accident Condition is the structural law under which nobody is ever late, nothing takes longer than anticipated, and physical accidents never occur."
+          "text": "Lateness is impossible in 3D too, because local time bubbles keep every person on schedule.",
+          "isCorrect": false,
+          "rationale": "No. No one is ever late, nothing takes longer than expected, and there are no accidents."
         }
       ],
-      "hint": "Look for the structural law tied to lateness, delay, and mishaps.",
-      "correctAnswer": "D"
+      "hint": "Plain condition, no coined term.",
+      "correctAnswer": "C"
     },
     {
       "number": 7,
@@ -274,67 +274,67 @@
     },
     {
       "number": 9,
-      "question": "How do bound sol partners resolve temporal separation if one partner leaves physical form?",
+      "question": "How is the twin survivor scenario framed?",
       "options": [
         {
           "label": "A",
-          "text": "The remaining partner bends time to match the exact temporal coordinates.",
-          "isCorrect": true,
-          "rationale": "The remaining partner executes temporal adjustment, bending time to match the exact temporal coordinates of the deceased partner."
+          "text": "As routine practice: the survivor bends time to exact coordinates whenever a partner passes.",
+          "isCorrect": false,
+          "rationale": "No. Hypothetical only: twins decide to Go together, and the survivor case would never happen."
         },
         {
           "label": "B",
-          "text": "A node network wipes both memories back to one shared starting point.",
-          "isCorrect": false,
-          "rationale": "The resolution is temporal adjustment, not a wipe back to a shared start."
+          "text": "Hypothetical only: twins decide to Go together, and the survivor case would never happen.",
+          "isCorrect": true,
+          "rationale": "Hypothetical only: twins decide to Go together, and the survivor case would never happen."
         },
         {
           "label": "C",
-          "text": "The remaining partner waits out the rest of a solitary lifespan.",
+          "text": "As impossible because time bending itself is a metaphor with no everyday reality at all.",
           "isCorrect": false,
-          "rationale": "There is no prolonged or lonely waiting period between bound sols."
+          "rationale": "No. Hypothetical only: twins decide to Go together, and the survivor case would never happen."
         },
         {
           "label": "D",
-          "text": "Both partners are placed back into 3rd density to share a clock.",
+          "text": "As a watch-and-schedule system, so partners can synchronize linear appointments after death.",
           "isCorrect": false,
-          "rationale": "Re-entry into linear 3rd density is not the resolution given for bound sols."
+          "rationale": "No. Hypothetical only: twins decide to Go together, and the survivor case would never happen."
         }
       ],
-      "hint": "Ask what the remaining partner does with temporal coordinates.",
-      "correctAnswer": "A"
+      "hint": "A 3rd-density scenario for explanation.",
+      "correctAnswer": "B"
     },
     {
       "number": 10,
-      "question": "What original energetic infrastructure was replaced by artificial timekeeping and scarcity paradigms?",
+      "question": "How long is sleep back home, and why?",
       "options": [
         {
           "label": "A",
-          "text": "The crystalline node networks of the high-frequency field.",
-          "isCorrect": true,
-          "rationale": "The parasitic control grid replaced natural high-frequency crystalline node networks with artificial timekeeping and artificial scarcity paradigms."
+          "text": "Half of every long day, because the vessel is exhausted by schedules, poisons and linear work.",
+          "isCorrect": false,
+          "rationale": "No. A couple or few hours; the vessel is not worn or poisoned, and meditation preserves energy."
         },
         {
           "label": "B",
-          "text": "Linear temporal overlay matrices installed as the first home grid.",
+          "text": "No sleep or meditation at all, since connection with the higher self is unnecessary back home.",
           "isCorrect": false,
-          "rationale": "The linear overlay is part of the replacement, not the original network."
+          "rationale": "No. A couple or few hours; the vessel is not worn or poisoned, and meditation preserves energy."
         },
         {
           "label": "C",
-          "text": "Gravitational planetary alignment grids beneath the home realm.",
-          "isCorrect": false,
-          "rationale": "The replaced infrastructure is the crystalline node network, not a gravity grid."
+          "text": "A couple or few hours; the vessel is not worn or poisoned, and meditation preserves energy.",
+          "isCorrect": true,
+          "rationale": "A couple or few hours; the vessel is not worn or poisoned, and meditation preserves energy."
         },
         {
           "label": "D",
-          "text": "Mechanical pendulum time towers standing in for the home field.",
+          "text": "Exactly eight hours by watch, with pitch-black night required to make the vessel recover.",
           "isCorrect": false,
-          "rationale": "Time towers belong to the artificial schedule-locking line, not the original field."
+          "rationale": "No. A couple or few hours; the vessel is not worn or poisoned, and meditation preserves energy."
         }
       ],
-      "hint": "Name the high-frequency network the control grid is said to have replaced.",
-      "correctAnswer": "A"
+      "hint": "Meditation and higher self.",
+      "correctAnswer": "C"
     },
     {
       "number": 11,
@@ -408,13 +408,13 @@
           "label": "A",
           "text": "Hourglasses, then pocket chronometers, wall clocks, and automated alarm bells.",
           "isCorrect": false,
-          "rationale": "That sequence is not the progression given for schedule locking."
+          "rationale": "That sequence is not the progression of schedule locking."
         },
         {
           "label": "B",
           "text": "Sundials, then water clocks, pendulum clocks, atomic clocks, and quantum monitors.",
           "isCorrect": false,
-          "rationale": "The stated line runs from tower clocks through watches to mobile phone screens."
+          "rationale": "The stated line runs from clocks through watches to mobile phone screens."
         },
         {
           "label": "C",
@@ -424,12 +424,12 @@
         },
         {
           "label": "D",
-          "text": "Tower clocks to pocket watches, wristwatches, digital clocks, and mobile phone screens.",
+          "text": "Clocks to pocket watches, wristwatches, digital clocks, and mobile phone screens.",
           "isCorrect": true,
-          "rationale": "Schedule locking evolves from historical tower clocks to pocket watches, wristwatches, digital clocks, and mobile phone screens."
+          "rationale": "Schedule locking evolves from clocks to pocket watches, wristwatches, digital clocks, and mobile phone screens."
         }
       ],
-      "hint": "Follow the devices from public towers down to the personal screen.",
+      "hint": "Follow the devices from clocks down to the personal screen.",
       "correctAnswer": "D"
     },
     {
@@ -440,7 +440,7 @@
           "label": "A",
           "text": "When temporal coordinates slip during an extreme bending exercise out in the field.",
           "isCorrect": false,
-          "rationale": "Time bending is not described as a source of miscalculation or injury."
+          "rationale": "Time bending is not a source of miscalculation or injury."
         },
         {
           "label": "B",
@@ -450,9 +450,9 @@
         },
         {
           "label": "C",
-          "text": "During direct conflict against parasitic entities attempting to subjugate.",
+          "text": "In battles with the parasites over the sols in here.",
           "isCorrect": true,
-          "rationale": "Harm, injury, or combat-related damage has been encountered during direct conflict against parasitic entities attempting to subjugate higher-density realms."
+          "rationale": "The only time someone would expect to be injured, wounded or harmed would have been in battles with the parasites over the sols in here."
         },
         {
           "label": "D",
@@ -472,7 +472,7 @@
           "label": "A",
           "text": "Several solar bodies circle the home realm and do not set at dusk.",
           "isCorrect": false,
-          "rationale": "The account ties the light to energetic emanation, not to extra suns."
+          "rationale": "The light is energetic emanation, not extra suns."
         },
         {
           "label": "B",
@@ -530,99 +530,99 @@
     },
     {
       "number": 17,
-      "question": "What paradigm inversion follows from the 3rd density belief in pitch-black night?",
+      "question": "What is the only time that needs to be known back home?",
       "options": [
         {
           "label": "A",
-          "text": "The belief that light comes from technological apparatuses nearby.",
+          "text": "The hour and minute, checked on watches so no one misses a linear appointment or journey.",
           "isCorrect": false,
-          "rationale": "The stated inversion is the dark-versus-light value split, not the source of lamps."
+          "rationale": "No. A year, on the Cube timeline; there are no watches and no schedule to keep."
         },
         {
           "label": "B",
-          "text": "The assumption that temporal flow runs faster in darkness.",
-          "isCorrect": false,
-          "rationale": "The inversion named here is a moral split between dark and light."
+          "text": "A year, on the Cube timeline; there are no watches and no schedule to keep.",
+          "isCorrect": true,
+          "rationale": "A year, on the Cube timeline; there are no watches and no schedule to keep."
         },
         {
           "label": "C",
-          "text": "An inverted paradigm that frames dark as bad and light as good.",
-          "isCorrect": true,
-          "rationale": "The 3rd density concept that night must turn pitch black represents an inverted paradigm where dark is cast as bad and light as good."
+          "text": "Twenty-five to thirty time zones, so every country can stay distorted in the same way.",
+          "isCorrect": false,
+          "rationale": "No. A year, on the Cube timeline; there are no watches and no schedule to keep."
         },
         {
           "label": "D",
-          "text": "The requirement that physical sleep arrive on every 96-hour mark.",
+          "text": "A precise ninety-six-hour day, divided into schedules for work, sleep and meditation.",
           "isCorrect": false,
-          "rationale": "Sleep timing is not the inversion paired with pitch-black night."
+          "rationale": "No. A year, on the Cube timeline; there are no watches and no schedule to keep."
         }
       ],
-      "hint": "Look at the value judgment paired with artificial darkness.",
-      "correctAnswer": "C"
+      "hint": "No watches.",
+      "correctAnswer": "B"
     },
     {
       "number": 18,
-      "question": "Which of these is NOT a strategic implication of recognizing Time Back Home?",
+      "question": "How is a year back home reckoned?",
       "options": [
         {
           "label": "A",
-          "text": "Disengage from manufactured panic surrounding schedules and aging.",
+          "text": "Exactly 365 Earth days, because the long daylight cycle makes no difference to a year.",
           "isCorrect": false,
-          "rationale": "Deconstruction of chronological anxiety includes leaving manufactured panic surrounding schedules and aging."
+          "rationale": "No. About 3.9 times 365, offered as an approximation rather than a precise duration."
         },
         {
           "label": "B",
-          "text": "Expose pitch-black night as a tool of parasitic frequency dampening.",
+          "text": "A hundred thousand years exactly, the same figure as the occupation code recurrence.",
           "isCorrect": false,
-          "rationale": "Identification of frequency inversions exposes pitch-black night as parasitic frequency dampening."
+          "rationale": "No. About 3.9 times 365, offered as an approximation rather than a precise duration."
         },
         {
           "label": "C",
-          "text": "Build mechanical clocks geared to run on a longer 96-hour day back home.",
+          "text": "About 3.9 times 365, offered as an approximation rather than a precise duration.",
           "isCorrect": true,
-          "rationale": "The implications are to disengage from manufactured panic, to name parasitic frequency dampening, and to prepare for full memory integration."
+          "rationale": "About 3.9 times 365, offered as an approximation rather than a precise duration."
         },
         {
           "label": "D",
-          "text": "Prepare for restoration of inherent abilities upon full memory integration.",
+          "text": "450 to 500 years, which is the length of one year rather than a 5th-density lifespan.",
           "isCorrect": false,
-          "rationale": "Restoration of temporal authority prepares for inherent abilities upon full memory integration."
+          "rationale": "No. About 3.9 times 365, offered as an approximation rather than a precise duration."
         }
       ],
-      "hint": "Set aside the project that is not among the closing points.",
+      "hint": "I would go with that.",
       "correctAnswer": "C"
     },
     {
       "number": 19,
-      "question": "What named principle sets the lowest ambient light the environment can reach?",
+      "question": "What happens between lives back home?",
       "options": [
         {
           "label": "A",
-          "text": "The Dusk Inversion Boundary for the floor of ambient light.",
-          "isCorrect": true,
-          "rationale": "The Dusk Inversion Boundary dictates that ambient light never fades beyond dusk."
+          "text": "Immediate rebirth within minutes, formatted blank and returned to a new vessel by Greys.",
+          "isCorrect": false,
+          "rationale": "No. Much time in other light realms, with rebirth when happy or when the other half is ready."
         },
         {
           "label": "B",
-          "text": "The Zero-Accident Condition, applied here to daily light levels.",
+          "text": "A lonely wait in pitch-black darkness until a schedule assigns the next linear lifetime.",
           "isCorrect": false,
-          "rationale": "That condition concerns lateness and mishaps, not the floor of ambient light."
+          "rationale": "No. Much time in other light realms, with rebirth when happy or when the other half is ready."
         },
         {
           "label": "C",
-          "text": "The Crystalline Node Threshold, applied to daily light levels.",
+          "text": "No choice at all; the other half's readiness does not matter to when rebirth happens.",
           "isCorrect": false,
-          "rationale": "Crystalline nodes are infrastructure, not the named light-floor principle."
+          "rationale": "No. Much time in other light realms, with rebirth when happy or when the other half is ready."
         },
         {
           "label": "D",
-          "text": "The Linear Time Overlay, applied here to daily light levels.",
-          "isCorrect": false,
-          "rationale": "The overlay is the chronological control mechanism, not the light-floor principle."
+          "text": "Much time in other light realms, with rebirth when happy or when the other half is ready.",
+          "isCorrect": true,
+          "rationale": "Much time in other light realms, with rebirth when happy or when the other half is ready."
         }
       ],
-      "hint": "Use the terminology name for the floor of environmental light.",
-      "correctAnswer": "A"
+      "hint": "Not immediate.",
+      "correctAnswer": "D"
     },
     {
       "number": 20,
@@ -745,7 +745,7 @@
           "rationale": "Safety and harmony are treated as native properties, not as later additions."
         }
       ],
-      "hint": "Ask what the account treats as native to an uncorrupted realm.",
+      "hint": "Ask what is native to an uncorrupted realm.",
       "correctAnswer": "A"
     },
     {

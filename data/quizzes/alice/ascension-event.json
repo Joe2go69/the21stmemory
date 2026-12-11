@@ -9,7 +9,7 @@
   "extractedAt": "2026-12-11T07:59:48.715Z",
   "reflection": {
     "title": "Reflection",
-    "body": "The charging light prepares the crystals. The first two flashes return memory and vessel. The third flash forms the portal. Staying to heal is a stay in the upgraded aether, and the awakening phase has already ended."
+    "body": "The charging light prepares the crystals, and plasma crystalline forms with the grid before the first flash. The first two flashes return memory and vessel. At the third flash the portal opens and appears. Staying to heal is a stay in the upgraded aether, and the awakening phase has already ended."
   },
   "relatedTopic": {
     "href": "/dive/alice/ascension-event.html",
@@ -42,7 +42,7 @@
           "label": "D",
           "text": "It lifts resonated human sols into the ships waiting above the portal.",
           "isCorrect": false,
-          "rationale": "Those sols are lifted at the third flash, when the portal forms."
+          "rationale": "Those sols are lifted at the third flash, when the portal opens and appears."
         }
       ],
       "hint": "Think about what that first light does to the quartz crystals.",
@@ -88,7 +88,7 @@
           "label": "A",
           "text": "The sol drops the original vessel and moves into a synthetic body.",
           "isCorrect": false,
-          "rationale": "The sol claims its original vessel, and the synthetic majority disappears."
+          "rationale": "The sol claims its original vessel, and the NPC majority disappears."
         },
         {
           "label": "B",
@@ -124,9 +124,9 @@
         },
         {
           "label": "B",
-          "text": "The aether and crystals form plasma crystalline, and that plasma crystalline forms the portal.",
+          "text": "The portal that formed with the grid before the first flash opens and appears.",
           "isCorrect": true,
-          "rationale": "At the third flash the aether and crystals form plasma crystalline, and that plasma crystalline forms the portal."
+          "rationale": "At the third flash the portal opens and appears, and then the brother activates it. Plasma crystalline formed with the grid before the first flash."
         },
         {
           "label": "C",
@@ -141,7 +141,7 @@
           "rationale": "That backward leg is the first flash, not the third."
         }
       ],
-      "hint": "Look at what the aether and the crystals form at the end of the sequence.",
+      "hint": "Separate when the plasma crystalline forms from when the portal opens.",
       "correctAnswer": "B"
     },
     {
@@ -178,7 +178,7 @@
     },
     {
       "number": 6,
-      "question": "What occurs to the synthetic majority, 97% of the population, during the Ascension Event?",
+      "question": "What occurs to the NPC majority, 97% of the population, during the Ascension Event?",
       "options": [
         {
           "label": "A",
@@ -196,13 +196,13 @@
           "label": "C",
           "text": "They are sorted into healing sanctuaries by trauma and frequency.",
           "isCorrect": false,
-          "rationale": "Healing sanctuaries are for human sols who stay, not for the synthetic majority."
+          "rationale": "Healing sanctuaries are for human sols who stay, not for the NPC majority."
         },
         {
           "label": "D",
           "text": "They disappear when the overlay collapses and the flash hits, including NPC children.",
           "isCorrect": true,
-          "rationale": "The NPC and synthetic majority disappears when the overlay collapses and the flash hits."
+          "rationale": "The NPC majority — 97% of the population — disappears when the overlay collapses and the flash hits."
         }
       ],
       "hint": "Think about what happens to NPCs when the overlay collapses.",
@@ -240,9 +240,9 @@
         },
         {
           "label": "B",
-          "text": "They are part of the synthetic majority that vanishes when the sun is activated from outside.",
+          "text": "They are part of the NPC majority that vanishes when the sun is activated from outside.",
           "isCorrect": false,
-          "rationale": "Deep sleepers are human sols, and the synthetic majority is the group that disappears."
+          "rationale": "Deep sleepers are human sols, and the NPC majority is the group that disappears."
         },
         {
           "label": "C",
@@ -280,7 +280,7 @@
           "label": "C",
           "text": "The body turns into a synthetic shell so it can hold the higher frequencies.",
           "isCorrect": false,
-          "rationale": "The synthetic majority disappears, and the sol claims its original vessel."
+          "rationale": "The NPC majority disappears, and the sol claims its original vessel."
         },
         {
           "label": "D",
@@ -298,9 +298,9 @@
       "options": [
         {
           "label": "A",
-          "text": "Enough memory returns to start healing, and more returns as the sol heals.",
+          "text": "A thousand years of memory and more returns, with more returning as the sol heals.",
           "isCorrect": true,
-          "rationale": "A lot comes back, enough to start healing, and more returns as the sol heals."
+          "rationale": "A thousand years of memory and more returns in the flash, with more returning as the sol heals."
         },
         {
           "label": "B",
@@ -312,7 +312,7 @@
           "label": "C",
           "text": "Prior 3D memories are wiped so the upgraded realm starts from a clean slate.",
           "isCorrect": false,
-          "rationale": "A lot of memory comes back, enough to start healing, rather than being wiped."
+          "rationale": "A thousand years of memory and more returns in the flash, rather than being wiped."
         },
         {
           "label": "D",
@@ -412,9 +412,9 @@
         },
         {
           "label": "D",
-          "text": "Synthetic caretakers of the Great Dome",
+          "text": "NPC caretakers of the Great Dome",
           "isCorrect": false,
-          "rationale": "Healed humans become the caretakers later, and the synthetic majority disappears."
+          "rationale": "Healed humans become the caretakers later, and the NPC majority disappears."
         }
       ],
       "hint": "Look for the groups named with the brother and the sun.",
@@ -432,9 +432,9 @@
         },
         {
           "label": "B",
-          "text": "In an upgraded aether, divided among healing sanctuaries and parallel healing worlds.",
+          "text": "In an upgraded aether, divided among healing sanctuaries for different traumas.",
           "isCorrect": true,
-          "rationale": "They remain in the upgraded aether, divided among healing sanctuaries and parallel healing worlds."
+          "rationale": "They remain in the upgraded aether, divided among healing sanctuaries for different traumas."
         },
         {
           "label": "C",
@@ -502,9 +502,9 @@
         },
         {
           "label": "C",
-          "text": "Synthetic caretakers working under low-frequency orders.",
+          "text": "NPC caretakers working under low-frequency orders from the old overlay.",
           "isCorrect": false,
-          "rationale": "The synthetic majority disappears, and no one is bossed around during the healing."
+          "rationale": "The NPC majority disappears, and no one is bossed around during the healing."
         },
         {
           "label": "D",
@@ -614,7 +614,7 @@
           "label": "B",
           "text": "They shut the third-flash portal so the starseeds who came in to help remain standing on the ground.",
           "isCorrect": false,
-          "rationale": "The third flash forms the portal, and starseeds who came to help go home through it."
+          "rationale": "At the third flash the portal opens, and starseeds who came to help go home through it."
         },
         {
           "label": "C",
@@ -670,9 +670,9 @@
       "options": [
         {
           "label": "A",
-          "text": "They take on the trauma left by the synthetic majority.",
+          "text": "They take on the trauma left by the NPC majority.",
           "isCorrect": false,
-          "rationale": "The synthetic majority disappears, and resonated sols are lifted rather than assigned that trauma."
+          "rationale": "The NPC majority disappears, and resonated sols are lifted rather than assigned that trauma."
         },
         {
           "label": "B",
