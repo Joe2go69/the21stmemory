@@ -29,7 +29,9 @@ module.exports = {
   comic: {
     title: 'When the Dome Comes Off',
     source: 'When_the_Dome_Comes_Off.webp',
-    drive_url: 'https://drive.google.com/file/d/1fWLWHrIOqJu5TpF451l106wxx8ATtcy4/view?usp=sharing'
+    drive_url: 'https://drive.google.com/file/d/1fWLWHrIOqJu5TpF451l106wxx8ATtcy4/view?usp=sharing',
+    pages: 12,
+    blurb: 'Lira and Tavi stand on the 178,000-year track and look up at the dome. Every sol has walked that loop — and they are ready to see how it ends.'
   },
   report: `# Spiritual Awakening
 
