@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "alice",
+      "topicId": "spiritual-awakening",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Spiritual Awakening",
+      "description": "The Great Spiritual Awakening is the period in which the revelations are spoon-fed at great speed into a lethargic and apathetic awareness.",
+      "topic_image": "images/alice/spiritual-awakening.webp",
+      "path": "dive/alice/spiritual-awakening.html",
+      "added": "2026-12-10T19:18:00-07:00"
+    },
+    {
       "sourceId": "breakdown",
       "topicId": "thuban-and-polaris",
       "series": "Mega Breakdown Board Notes & Highlights",
@@ -109,19 +119,19 @@
       "topic_image": "images/ascension/et-activation.webp",
       "path": "dive/ascension/et-activation.html",
       "added": "2026-12-07T19:06:22-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "inter-dimensional-anchors",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Inter-dimensional Anchors",
-      "description": "Inter-dimensional Anchors are higher-frequency spheres, invisible to 3D eyes, that hold the portals between overlays and keep positive layers from fracturing.",
-      "topic_image": "images/breakdown/inter-dimensional-anchors.webp",
-      "path": "dive/breakdown/inter-dimensional-anchors.html",
-      "added": "2026-12-06T18:57:50-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "alice",
+      "topicId": "spiritual-awakening",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Spiritual Awakening",
+      "description": "The Great Spiritual Awakening is the period in which the revelations are spoon-fed at great speed into a lethargic and apathetic awareness.",
+      "topic_image": "images/alice/spiritual-awakening.webp",
+      "path": "dive/alice/spiritual-awakening.html",
+      "added": "2026-12-10T19:18:00-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "thuban-and-polaris",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/star-forts-and-obelisks.webp",
       "path": "dive/breakdown/star-forts-and-obelisks.html",
       "added": "2026-12-08T21:43:35-07:00"
-    },
-    {
-      "sourceId": "revelations",
-      "topicId": "going-home",
-      "series": "A Brief Synopsis of Revelations",
-      "title": "Going Home",
-      "description": "For the people going home, water appears above their heads: a crystalline electromagnetic membrane that draws those on the right frequency up through a Plasma Portal.",
-      "topic_image": "images/revelations/going-home.webp",
-      "path": "dive/revelations/going-home.html",
-      "added": "2026-12-08T20:10:00-07:00"
     }
   ],
   "featured": [

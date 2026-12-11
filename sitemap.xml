@@ -673,13 +673,6 @@
   </url>
 
   <url>
-    <loc>https://21stmemory.com/quiz/alice/spiritual-awakening.html</loc>
-    <lastmod>2026-10-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
-  </url>
-
-  <url>
     <loc>https://21stmemory.com/quiz/alice/star-seeds.html</loc>
     <lastmod>2026-10-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -3236,7 +3229,7 @@
 
   <url>
     <loc>https://21stmemory.com/dive/alice/spiritual-awakening.html</loc>
-    <lastmod>2026-08-24</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5607,13 +5600,25 @@
   </url>
   <url>
     <loc>https://21stmemory.com/comics/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://21stmemory.com/quiz/breakdown/thuban-and-polaris.html</loc>
     <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://21stmemory.com/comics/when-the-dome-comes-off.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://21stmemory.com/quiz/alice/spiritual-awakening.html</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
