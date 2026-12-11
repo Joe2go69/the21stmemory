@@ -642,10 +642,10 @@
             {
               "id": "axis-laburnum",
               "title": "Axis Laburnum",
-              "description": "Axis Laburnum",
-              "topic_image": "images/breakdown/placeholder.webp",
-              "is_placeholder": true,
-              "added": "2026-10-14"
+              "description": "The Axis Laburnum is the vertical current of order that runs through the worlds and keeps the heavens aligned with the earth.",
+              "topic_image": "images/breakdown/axis-laburnum.webp",
+              "is_placeholder": false,
+              "added": "2026-12-10T21:02:05-07:00"
             }
           ]
         },

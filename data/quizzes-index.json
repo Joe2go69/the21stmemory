@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T02:26:49.090Z",
-  "total": 398,
+  "generatedAt": "2026-12-11T04:08:22.028Z",
+  "total": 399,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 126
+      "count": 127
     },
     {
       "id": "ascension",
@@ -2394,6 +2394,21 @@
       "key": "breakdown/atmospheric-pop",
       "topicImage": "images/breakdown/atmospheric-pop.webp",
       "order": 21
+    },
+    {
+      "id": "axis-laburnum",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Axis Laburnum",
+      "subtitle": "Test your understanding of Axis Laburnum — the living harmonic bridge, Aru-el-nai, and the mask of Polaris.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/axis-laburnum.html",
+      "diveHref": "dive/breakdown/axis-laburnum.html",
+      "key": "breakdown/axis-laburnum",
+      "topicImage": "images/breakdown/axis-laburnum.webp",
+      "order": 74
     },
     {
       "id": "background-fragments",
