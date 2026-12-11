@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "alice",
+      "topicId": "ascension-event",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Ascension Event",
+      "description": "The Ascension Event is the flash that ends the present 3D world.",
+      "topic_image": "images/alice/ascension-event.webp",
+      "path": "dive/alice/ascension-event.html",
+      "added": "2026-12-11T00:51:12-07:00"
+    },
+    {
       "sourceId": "breakdown",
       "topicId": "axis-laburnum",
       "series": "Mega Breakdown Board Notes & Highlights",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/hyperborea-valve.webp",
       "path": "dive/breakdown/hyperborea-valve.html",
       "added": "2026-12-07T22:25:27-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "inner-earth-layers",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Inner Earth Layers",
-      "description": "Inner Earth Layers are interwoven, frequency-based realities stacked within the Cube rather than a hollow cavity beneath a spherical planet.",
-      "topic_image": "images/breakdown/inner-earth-layers.webp",
-      "path": "dive/breakdown/inner-earth-layers.html",
-      "added": "2026-12-07T21:32:15-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "alice",
+      "topicId": "ascension-event",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Ascension Event",
+      "description": "The Ascension Event is the flash that ends the present 3D world.",
+      "topic_image": "images/alice/ascension-event.webp",
+      "path": "dive/alice/ascension-event.html",
+      "added": "2026-12-11T00:51:12-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "axis-laburnum",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/star-nodes.webp",
       "path": "dive/breakdown/star-nodes.html",
       "added": "2026-12-09T16:45:03-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "simulation-reality",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Simulation Reality",
-      "description": "The realm is a simulation in the literal sense: the aether is the software, the pineal gland is the hardware, and the projection dome is the monitor.",
-      "topic_image": "images/alice/simulation-reality.webp",
-      "path": "dive/alice/simulation-reality.html",
-      "added": "2026-12-08T23:12:00-07:00"
     }
   ],
   "featured": [
