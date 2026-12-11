@@ -4,12 +4,12 @@
   "sourceId": "ascension",
   "topicTitle": "Other-World Conductors",
   "title": "Other-World Conductors",
-  "subtitle": "Test your understanding of Other-World Conductors — quartz building materials in Pleiadia and Andromeda, and the resonance that opens the way home.",
+  "subtitle": "Test your understanding of Other-World Conductors — power-relay cities, living materials, Tartaria, and homes back home.",
   "totalQuestions": 25,
   "extractedAt": "2026-11-02T08:57:00.127Z",
   "reflection": {
     "title": "Reflection",
-    "body": "In realms such as Pleiadia and Andromeda, quartz is a living structural medium. Conductors woven into that crystal supply plasma, frequencies, and the resonance that opens the way home. Re-establishing that interaction brings local conditions toward the baseline those realms already keep."
+    "body": "Cities relay power, conductors run through architecture, and homes resonate with the aether. The implanted quartz set, not ordinary building material, does the portal work here."
   },
   "relatedTopic": {
     "href": "/dive/ascension/other-world-conductors.html",
@@ -50,67 +50,67 @@
     },
     {
       "number": 2,
-      "question": "What primary material forms the physical environments of Pleiadia and Andromeda?",
+      "question": "What is a city in other worlds and other simulations?",
       "options": [
         {
           "label": "A",
-          "text": "Dense granite fitted with external frequency transceivers.",
+          "text": "A concrete center powered by separate external grids",
           "isCorrect": false,
-          "rationale": "The structural medium is quartz crystal, not granite fitted with outside devices."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "Refined metallic alloys threaded with liquid core channels.",
+          "text": "A sealed district with no conductors in its architecture",
           "isCorrect": false,
-          "rationale": "Those realms build from quartz crystal, not from metallic alloys."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "Inert ceramic blocks tied to a central broadcasting grid.",
-          "isCorrect": false,
-          "rationale": "High-vibrational civilizations do not utilize inert construction media for their environments."
+          "text": "A power relay that runs itself and needs to be cared for",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "D",
-          "text": "Quartz crystal that carries embedded internal conductors.",
-          "isCorrect": true,
-          "rationale": "In realms such as Pleiadia and Andromeda, quartz crystal serves as standard, everyday building material, with conductors carried in that quartz."
+          "text": "A built-up area of shops where everyone lives all the time",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Look for the structural medium used as everyday building material in both realms.",
-      "correctAnswer": "D"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "C"
     },
     {
       "number": 3,
-      "question": "What do the crystalline building matrices store and conduct?",
+      "question": "What do living conductors carry?",
       "options": [
         {
           "label": "A",
-          "text": "Low-frequency waves, liquid mercury, and mineral salts.",
+          "text": "Stored plasma and crystalline water for artificial life support",
           "isCorrect": false,
-          "rationale": "Those industrial substances are not the load described for quartz building materials."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "Plasma, crystalline water, and aetheric frequencies.",
-          "isCorrect": true,
-          "rationale": "Embedded crystalline conductors are capable of storing and conducting plasma, crystalline water, and higher-density aetheric frequencies for the realm."
+          "text": "Electrical wiring added after the building is finished",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "Synthetic gases, photonic dust, and radioactive isotopes.",
+          "text": "Aetheric frequencies kept apart from the building material",
           "isCorrect": false,
-          "rationale": "The conducted set is plasma, crystalline water, and higher-density aetheric frequencies."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "D",
-          "text": "Thermal heat, ionized copper particles, and kinetic force.",
-          "isCorrect": false,
-          "rationale": "The matrix stores and conducts plasma, crystalline water, and higher-density aetheric frequencies."
+          "text": "Sound and light currents through stone, crystal, and related materials",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         }
       ],
-      "hint": "Name the liquid, the energetic state, and the subtle field held in the quartz.",
-      "correctAnswer": "B"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "D"
     },
     {
       "number": 4,
@@ -178,195 +178,195 @@
     },
     {
       "number": 6,
-      "question": "Why do these realms not need artificial life-support networks or external power grids?",
+      "question": "How do conductors affect the inside of a building?",
       "options": [
         {
           "label": "A",
-          "text": "Orbital craft broadcast power into antennas mounted on every structure.",
+          "text": "The inside still matches the outside temperature exactly",
           "isCorrect": false,
-          "rationale": "External power grids are set aside because the quartz itself supplies operational power."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "The quartz turns absorbed heat into mechanical rotation for the realm.",
+          "text": "Conductors cool the building in winter and heat it in summer",
           "isCorrect": false,
-          "rationale": "The supply is energetic frequencies, plasma, and harmonic stabilization, not a heat engine."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "Inhabitant vessels draw no energetic or elemental supply from the walls.",
-          "isCorrect": false,
-          "rationale": "Living vessels still receive energetic frequencies, plasma, and positive elements from the structures."
+          "text": "It is cool inside when hot outside, and conductors warm it when freezing",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "D",
-          "text": "They supply conditions, harmonic stabilization, and operational power.",
-          "isCorrect": true,
-          "rationale": "By carrying innate conductors, the building materials directly supply all necessary environmental conditions, harmonic stabilization, and operational power required by inhabitant vessels."
+          "text": "Separate machines must be installed before any comfort is possible",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Notice what the building materials themselves already provide.",
-      "correctAnswer": "D"
-    },
-    {
-      "number": 7,
-      "question": "What application of quartz crystal conductors preserves data and original vessel blueprints?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Quantum circuits inside metallic power cores.",
-          "isCorrect": false,
-          "rationale": "The named application is memory technology working through crystalline media."
-        },
-        {
-          "label": "B",
-          "text": "Memory technology through the crystalline media.",
-          "isCorrect": true,
-          "rationale": "Memory technology represents a direct functional application of quartz crystal conductors, keeping data and original vessel blueprints."
-        },
-        {
-          "label": "C",
-          "text": "Magnetic shielding around external power grids.",
-          "isCorrect": false,
-          "rationale": "Preserving vessel blueprints is memory technology, not magnetic shielding."
-        },
-        {
-          "label": "D",
-          "text": "Thermal coating spread across structural surfaces.",
-          "isCorrect": false,
-          "rationale": "Blueprint storage is memory technology, not a thermal coating."
-        }
-      ],
-      "hint": "Find the name given to storing and sending patterns through crystalline media.",
-      "correctAnswer": "B"
-    },
-    {
-      "number": 8,
-      "question": "What follows when energized quartz conductors meet incoming positive frequency pulses?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Conductive properties fade until the quartz returns to an inert state.",
-          "isCorrect": false,
-          "rationale": "The pulses meet an exact harmonic signature and trigger widespread resonant amplification, rather than shutting the quartz down."
-        },
-        {
-          "label": "B",
-          "text": "A magnetic shell forms and cuts the realm off from surrounding space.",
-          "isCorrect": false,
-          "rationale": "The result is portal resonance, not a shell that cuts the realm off."
-        },
-        {
-          "label": "C",
-          "text": "Widespread resonant amplification opens the conditions for transport portals.",
-          "isCorrect": true,
-          "rationale": "When fully energized, these conductors trigger widespread resonant amplification, creating the conditions required to open transport portals."
-        },
-        {
-          "label": "D",
-          "text": "The crystal fractures once the incoming pulses pass a tension limit.",
-          "isCorrect": false,
-          "rationale": "The conductors amplify and open transport portals; the account does not describe the quartz fracturing."
-        }
-      ],
-      "hint": "Recall the change in field strength when the harmonic signature meets those pulses.",
+      "hint": "Keep the order and the actors straight.",
       "correctAnswer": "C"
     },
     {
-      "number": 9,
-      "question": "Who oversees the solar frequency emissions and new aetheric fields that meet these conductors?",
+      "number": 7,
+      "question": "Which metals ran through Tartarian building materials?",
       "options": [
         {
           "label": "A",
-          "text": "Sirian and Arcturian engineer orders above.",
+          "text": "Iron and steel, placed in frames after construction",
           "isCorrect": false,
-          "rationale": "The guardians named for this oversight are Pleiadian and Andromedan guardians."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "Pleiadian and Andromedan guardian orders.",
-          "isCorrect": true,
-          "rationale": "Activation interacts with new aetheric fields and solar frequency emissions overseen by Pleiadian and Andromedan guardians."
+          "text": "Aluminum wiring hidden inside concrete and plastic walls",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "Local keeper orders stationed on the surface.",
+          "text": "No metals at all, because the buildings were solid quartz",
           "isCorrect": false,
-          "rationale": "Solar frequency emissions in this account are overseen by Pleiadian and Andromedan guardians."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "D",
-          "text": "Orion and Lyran architect orders above.",
-          "isCorrect": false,
-          "rationale": "Oversight of these solar frequency emissions belongs to Pleiadian and Andromedan guardians."
+          "text": "Copper, silver, gold, and tin through blocks, windows, and glass",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         }
       ],
-      "hint": "Look in the broader section where activation meets solar frequency emissions.",
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "D"
+    },
+    {
+      "number": 8,
+      "question": "Which crystals do the portal work in the third realm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The particular implanted quartz set, spaced out as conductors and memory tech",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
+        },
+        {
+          "label": "B",
+          "text": "Every ordinary building conductor in every other-world city",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "C",
+          "text": "Copper domes and spires acting without quartz or new aether",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "D",
+          "text": "Crystalline homes back home, lifted from their own nodes",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        }
+      ],
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 9,
+      "question": "How do arches, domes, spirals, and star forts work?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They store vessel blueprints apart from sound and light",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "B",
+          "text": "They resonate like sound bowls, amplifying frequency",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
+        },
+        {
+          "label": "C",
+          "text": "They are decoration with no part in the material working",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "D",
+          "text": "They block cosmic current from reaching the ground grids",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        }
+      ],
+      "hint": "Keep the order and the actors straight.",
       "correctAnswer": "B"
     },
     {
       "number": 10,
-      "question": "What key property makes quartz crystal the structural medium across higher realms?",
+      "question": "Which materials are named as living conductors?",
       "options": [
         {
           "label": "A",
-          "text": "An extreme hardness that resists chemical surface wear.",
+          "text": "Concrete, plastic, steel, and glass in heavy separate frames",
           "isCorrect": false,
-          "rationale": "The stated role is high-capacity frequency and memory conduction, not hardness."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "A surface that blocks light and holds interior shade.",
+          "text": "Plasma, crystalline water, and stored aetheric frequencies",
           "isCorrect": false,
-          "rationale": "The crystal conducts frequencies; it is not selected to block light."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "A high capacity for frequency and memory conduction.",
+          "text": "Stone, crystal, granite, red frequency bricks, copper domes, quartz inlay",
           "isCorrect": true,
-          "rationale": "Quartz crystal is the primary crystalline structural medium, functioning as a high-capacity frequency and memory conductor."
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "D",
-          "text": "A lighter mass than timber used for ordinary frames.",
+          "text": "Quartz alone, with every other material excluded from building",
           "isCorrect": false,
-          "rationale": "Quartz is chosen as a high-capacity frequency and memory conductor, not for a weight comparison with timber."
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Focus on what the crystal can carry, store, and pass on.",
+      "hint": "Keep the order and the actors straight.",
       "correctAnswer": "C"
     },
     {
       "number": 11,
-      "question": "What is the result of re-establishing interaction with quartz crystal conductors?",
+      "question": "How are homes back home powered?",
       "options": [
         {
           "label": "A",
-          "text": "Solar radiation is turned away from the populated zones.",
+          "text": "By external power stations sending current through added wiring",
           "isCorrect": false,
-          "rationale": "Conductors work with solar frequency emissions; they are not described as deflecting that radiation."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "Local ground dissolves away from its physical structure.",
+          "text": "By mined precious metals burned inside the crystalline walls",
           "isCorrect": false,
-          "rationale": "The interaction aligns local realm conditions with a baseline physical reality, rather than dissolving the ground."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "Local conditions align with Pleiadia and Andromeda.",
-          "isCorrect": true,
-          "rationale": "Re-establishing interaction with quartz crystal conductors aligns local realm conditions with the baseline reality of Pleiadia and Andromeda."
+          "text": "By artificial life-support networks under every massive home",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "D",
-          "text": "Metallic shelter units get assembled across the surface lands.",
-          "isCorrect": false,
-          "rationale": "The result is alignment with the baseline reality of Pleiadia and Andromeda, not a program of metal shelters."
+          "text": "Directly from the aether, with the building materials energizing the home",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         }
       ],
-      "hint": "Read the strategic close on bringing local conditions into line.",
-      "correctAnswer": "C"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "D"
     },
     {
       "number": 12,
@@ -402,223 +402,259 @@
     },
     {
       "number": 13,
-      "question": "How do quartz crystal conductors assist living vessels in these realms?",
+      "question": "What are energy-flow buildings aligned to?",
       "options": [
         {
           "label": "A",
-          "text": "They replace organic tissue with quartz fiber inside the vessel.",
+          "text": "Underground cables that keep cosmic current away from them",
           "isCorrect": false,
-          "rationale": "Support stays in the building materials; the account does not describe replacing vessel tissue."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "They supply energetic frequencies, plasma, and positive elements.",
+          "text": "Leylines and star maps, pulling cosmic current into ground grids",
           "isCorrect": true,
-          "rationale": "Every structure continuously supplies all necessary energetic frequencies, plasma, and positive elements required by living vessels."
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "C",
-          "text": "They hold vessels still so vibrational movement cannot take place.",
+          "text": "Random street plans with no relation to current or place",
           "isCorrect": false,
-          "rationale": "The conductors carry harmonic resonance for vessels; they are not a restraint on vibration."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "D",
-          "text": "They draw vital charge out of vessels to keep the walls running.",
+          "text": "The sun's daily path, not leylines or star maps",
           "isCorrect": false,
-          "rationale": "The structures supply energetic frequencies, plasma, and positive elements to living vessels."
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Follow the direction of supply between the structure and the inhabitant.",
+      "hint": "Keep the order and the actors straight.",
       "correctAnswer": "B"
     },
     {
       "number": 14,
-      "question": "What bridges dimensional realms and supplies infrastructure for universal resonance?",
+      "question": "Which examples remain here as crystal instruments?",
       "options": [
         {
           "label": "A",
-          "text": "Quartz conductors vibrating at their innate harmonic frequency.",
-          "isCorrect": true,
-          "rationale": "By vibrating at their innate harmonic frequency, these conductors bridge dimensional realms and provide infrastructure for universal resonance."
+          "text": "Copper domes, with no bridges, forts, or aqueducts named",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "Hand adjustments made to a planet's rotational velocity.",
+          "text": "Plastic-clad towers built of hammers, metal, concrete, and glass",
           "isCorrect": false,
-          "rationale": "Dimensional bridging is frequency resonance of quartz crystal conductors, not a change in spin."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "Dense iron grids buried beneath the planetary crust.",
-          "isCorrect": false,
-          "rationale": "The infrastructure named is quartz crystal conductors, not buried iron grids."
+          "text": "Old cathedrals, star forts, bridges, obelisks, red brick power stations, aqueducts",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "D",
-          "text": "Telecommunication towers placed along high mountain peaks.",
+          "text": "Modern office blocks, shopping lines, and concrete housing estates",
           "isCorrect": false,
-          "rationale": "The bridge is quartz crystal conductors vibrating at their innate harmonic frequency."
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Look in the core revelations for what carries universal resonance.",
-      "correctAnswer": "A"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "C"
     },
     {
       "number": 15,
-      "question": "How is baseline energetic reality sustained in Andromeda?",
+      "question": "How are precious materials for homes back home obtained?",
       "options": [
         {
           "label": "A",
-          "text": "A locked weather pattern that stays fixed in place.",
+          "text": "They are mined and then assembled by heavy construction",
           "isCorrect": false,
-          "rationale": "Baseline energetic reality is sustained by conductor-bearing quartz, not by frozen weather."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "Energy shipments gathered from lower-density worlds.",
+          "text": "They are imported as finished quartz blocks from Andromeda",
           "isCorrect": false,
-          "rationale": "The realm sustains baseline energetic reality from its own quartz conductors, not from imported shipments."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "Continuous fuel combustion inside subterranean power cores.",
+          "text": "They are cut from crystalline mountains by machine crews",
           "isCorrect": false,
-          "rationale": "Andromeda sustains baseline energetic reality through quartz-based building materials, not fuel combustion."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "D",
-          "text": "Quartz building materials embedded with active conductors.",
+          "text": "They are sung, grown, and raised, not mined",
           "isCorrect": true,
-          "rationale": "Andromeda is an exalted dimensional realm utilizing quartz-based building materials embedded with conductors to sustain baseline energetic reality."
+          "rationale": "This is what the corrected report states."
         }
       ],
-      "hint": "Recall the building material that carries conductors in that realm.",
+      "hint": "Keep the order and the actors straight.",
       "correctAnswer": "D"
     },
     {
       "number": 16,
-      "question": "True or False: Other-World Conductors need separate secondary wiring inside quartz walls.",
+      "question": "Where do the conductors run in other-world architecture?",
       "options": [
         {
           "label": "A",
-          "text": "True",
-          "isCorrect": false,
-          "rationale": "They are not separate wiring or secondary installations; they are woven into the quartz."
+          "text": "Through the architecture and building materials themselves",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "B",
-          "text": "False",
-          "isCorrect": true,
-          "rationale": "Within Pleiadia and Andromeda, these conductors are not separate wiring; they are intrinsically woven into the primary material matrix."
+          "text": "In separate secondary wiring added inside finished walls",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "C",
+          "text": "Outside the buildings, in grids that do not touch the material",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "D",
+          "text": "Under the cities, with architecture kept completely inert",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Review how conductors sit inside the quartz building material.",
-      "correctAnswer": "B"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "A"
     },
     {
       "number": 17,
-      "question": "True or False: Quartz crystal conductors possess an exact harmonic signature.",
+      "question": "What do walls do in true sol realms?",
       "options": [
         {
           "label": "A",
-          "text": "True",
-          "isCorrect": true,
-          "rationale": "Quartz crystal conductors possess an exact harmonic signature that interacts directly with incoming positive frequency pulses."
+          "text": "They turn to quartz whenever a frequency pulse arrives",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "False",
+          "text": "They shift color and texture with resonance",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
+        },
+        {
+          "label": "C",
+          "text": "They stay heavy, separate, and fixed in one dead form",
           "isCorrect": false,
-          "rationale": "The mechanics state that quartz crystal conductors possess an exact harmonic signature."
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "D",
+          "text": "They hold an exact harmonic signature for portal transit",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Review the resonant alignment section for the conductors' own signature.",
-      "correctAnswer": "A"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "B"
     },
     {
       "number": 18,
-      "question": "What is the operational advantage of building with this crystalline material science?",
+      "question": "What is true of other-world cities?",
       "options": [
         {
           "label": "A",
-          "text": "Buildings shift their visible color for simple variety.",
+          "text": "They need artificial life support to give people anything",
           "isCorrect": false,
-          "rationale": "The advantage is complete operational self-sufficiency, not a change of color."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "Outside noise is kept out of the structural interiors.",
+          "text": "They are entire quartz environments with no precious metal",
           "isCorrect": false,
-          "rationale": "The stated advantage is operational self-sufficiency, not acoustic isolation."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "Hauling costs for the building media drop off sharply.",
-          "isCorrect": false,
-          "rationale": "The advantage described is energetic self-sufficiency, not a hauling budget."
+          "text": "Everything is beneficial, crystal and precious metal, just what is needed",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "D",
-          "text": "Life-support in the structure gives operational self-sufficiency.",
-          "isCorrect": true,
-          "rationale": "Advanced construction and environmental sustainment are integrated into crystalline material science, providing complete operational self-sufficiency."
+          "text": "They are lines of shops built without limit or care",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Ask what changes when life-support is part of the wall itself.",
-      "correctAnswer": "D"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "C"
     },
     {
       "number": 19,
-      "question": "True or False: Original vessel blueprints can be stored and transmitted through crystalline media.",
+      "question": "Where is a home back home likely to stand?",
       "options": [
         {
           "label": "A",
-          "text": "True",
-          "isCorrect": true,
-          "rationale": "Memory technology allows data and original vessel blueprints to be stored and transmitted through crystalline media."
+          "text": "Far from water, away from every node and ground grid",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "False",
+          "text": "Inside a city shop district where everyone stays all the time",
           "isCorrect": false,
-          "rationale": "Original vessel blueprints are among what quartz crystal conductors store and transmit."
-        }
-      ],
-      "hint": "Check the broader section on memory technology.",
-      "correctAnswer": "A"
-    },
-    {
-      "number": 20,
-      "question": "What does harmonic stabilization do inside quartz-built environments?",
-      "options": [
-        {
-          "label": "A",
-          "text": "It balances impedance along ordinary transmission lines.",
-          "isCorrect": false,
-          "rationale": "These environments set external power grids aside; harmonic stabilization is not line impedance."
-        },
-        {
-          "label": "B",
-          "text": "It stops buildings from swaying when strong atmospheric wind hits.",
-          "isCorrect": false,
-          "rationale": "Harmonic stabilization is an energetic supply for vessels, not a brace against wind."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "It holds the energetic equilibrium inhabitant vessels require.",
-          "isCorrect": true,
-          "rationale": "The building materials directly supply harmonic stabilization and operational power required by inhabitant vessels."
+          "text": "On concrete foundations that isolate it from the aether",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "D",
-          "text": "It locks mechanical clocks onto the same structural beat.",
-          "isCorrect": false,
-          "rationale": "Harmonic stabilization serves inhabitant vessels, not mechanical clocks."
+          "text": "On or replicating a node, near water, likely a waterfall or three",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         }
       ],
-      "hint": "Think about the steady condition the conductors keep for inhabitant vessels.",
-      "correctAnswer": "C"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "D"
+    },
+    {
+      "number": 20,
+      "question": "What may touching living material feel like?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A soft pulse, like the wall is breathing",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
+        },
+        {
+          "label": "B",
+          "text": "Cold inert stone with no pulse or response at all",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "C",
+          "text": "A high-voltage shock from separate electrical wiring",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "D",
+          "text": "Harmonic stabilization locking the vessel in place",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        }
+      ],
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "A"
     },
     {
       "number": 21,
@@ -686,75 +722,99 @@
     },
     {
       "number": 23,
-      "question": "What is the baseline construction standard in Pleiadia?",
+      "question": "Why do Tartarian buildings have domes and spires?",
       "options": [
         {
           "label": "A",
-          "text": "Steel frames faced with decorative crystal panels.",
+          "text": "The domes were later decoration over solid quartz walls",
           "isCorrect": false,
-          "rationale": "Construction there is conductor-bearing quartz crystal, not a steel frame with crystal facing."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "Habitats held aloft by compressed gas fields.",
+          "text": "Spires kept conductors out of the blocks and glass",
           "isCorrect": false,
-          "rationale": "The standard is solid quartz crystal carrying conductors, not gas habitats."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "Chambers cut from dense basalt under the ground.",
+          "text": "Copper was banned, so stone ornament replaced the material",
           "isCorrect": false,
-          "rationale": "Pleiadian structures are formed from conductor-bearing quartz crystal, not basalt chambers."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "D",
-          "text": "Structures made of conductor-bearing quartz crystal.",
+          "text": "Conductors ran through their materials, and the domes are copper",
           "isCorrect": true,
-          "rationale": "Pleiadia is a realm where all physical structures and environments are composed of conductor-bearing quartz crystal."
+          "rationale": "This is what the corrected report states."
         }
       ],
-      "hint": "Remember what every physical structure in that realm is made from.",
+      "hint": "Keep the order and the actors straight.",
       "correctAnswer": "D"
     },
     {
       "number": 24,
-      "question": "True or False: Other-World Conductors behave as passive structural elements.",
+      "question": "Are other-world building materials dead material?",
       "options": [
         {
           "label": "A",
-          "text": "True",
-          "isCorrect": false,
-          "rationale": "They are contrasted with passive structural elements because they generate, transmit, and supply requirements."
+          "text": "No — conductors run through them and the architecture takes part in life",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "B",
-          "text": "False",
-          "isCorrect": true,
-          "rationale": "Rather than acting as passive structural elements, these conductors actively generate, transmit, and supply requirements needed to sustain life and operational systems."
+          "text": "Yes — structures are shells needing separate systems forced through them",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "C",
+          "text": "Yes — the implanted quartz set can carry any current",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "D",
+          "text": "No — because every building is a portal to another realm",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Review the overview's account of what these conductors do.",
-      "correctAnswer": "B"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "A"
     },
     {
       "number": 25,
-      "question": "True or False: Re-establishing interaction with quartz crystal conductors facilitates complete homecoming.",
+      "question": "When does plasma crystalline form in the third realm?",
       "options": [
         {
           "label": "A",
-          "text": "True",
-          "isCorrect": true,
-          "rationale": "That interaction makes the necessary energetic frequencies available to facilitate complete homecoming."
+          "text": "Whenever ordinary building conductors reach resonant amplification",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "False",
+          "text": "As the crystals charge and the grid forms; the portal opens at the third flash",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
+        },
+        {
+          "label": "C",
+          "text": "At the third flash, after the portal has already opened",
           "isCorrect": false,
-          "rationale": "The strategic close says this interaction facilitates complete homecoming."
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "D",
+          "text": "Before the crystals come out of the ground on their timer",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Review the strategic section on bringing local conditions into line.",
-      "correctAnswer": "A"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "B"
     }
   ]
 }

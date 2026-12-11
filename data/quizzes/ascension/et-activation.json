@@ -146,34 +146,34 @@
     },
     {
       "number": 5,
-      "question": "What event constitutes the Boom within the chain of activation events?",
+      "question": "What is the boom?",
       "options": [
         {
           "label": "A",
-          "text": "The spoken command released to the Andromedans and the Pleiadians waiting outside the realm",
+          "text": "The crystals answering the sun and activating it in turn",
           "isCorrect": false,
-          "rationale": "That spoken command is the word, which releases the ETs to fire the sun before the boom lands."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "The impact of dome activation as it hits the subterranean quartz crystals",
+          "text": "The boom for the activation; dome activation, the boom hitting the quartz crystals",
           "isCorrect": true,
-          "rationale": "The boom is the activation's own impact: dome activation, and the boom hits the quartz crystals."
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "C",
-          "text": "The physical collapse of the third realm atmospheric boundary under the solar flash",
+          "text": "Dome activation hitting subterranean crystals before they rise",
           "isCorrect": false,
-          "rationale": "Dome activation hits the quartz crystals and the grid forms; the boundary is not described as collapsing."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "D",
-          "text": "The arrival of the transport craft waiting above the portal once the three flashes have finished",
+          "text": "The firing's impact, releasing the forces waiting outside",
           "isCorrect": false,
-          "rationale": "Transportation waits above the portal after the brother activates it, which is later than the boom."
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Think about the impact that meets the ground conductors during dome activation.",
+      "hint": "Keep the order and the actors straight.",
       "correctAnswer": "B"
     },
     {
@@ -242,23 +242,35 @@
     },
     {
       "number": 8,
-      "question": "True or False: The portal can open before the quartz crystals come out of the ground.",
+      "question": "Can the portal open before the crystals come out?",
       "options": [
         {
           "label": "A",
-          "text": "True",
-          "isCorrect": false,
-          "rationale": "The crystals rise on their timer first, and the portal waits on that rising."
+          "text": "No — the portal cannot open until they come out of the ground",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "B",
-          "text": "False",
-          "isCorrect": true,
-          "rationale": "The portal cannot open until they come out of the ground, and the crystals cannot be rushed."
+          "text": "Yes — plasma crystalline opens it while crystals stay buried",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "C",
+          "text": "Yes — operational devices above the sun open it first",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "D",
+          "text": "No — because the dome collapses in the second flash",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Think about the ground half of the chain and when the portal is allowed to open.",
-      "correctAnswer": "B"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "A"
     },
     {
       "number": 9,
@@ -294,35 +306,35 @@
     },
     {
       "number": 10,
-      "question": "What specific shift occurs during the second flash of the sequence?",
+      "question": "What is the second flash?",
       "options": [
         {
           "label": "A",
-          "text": "It sends the quartz crystals back down into the earth again.",
+          "text": "Backward again, with a second upload of ancestral memory",
           "isCorrect": false,
-          "rationale": "The crystals appear out of the earth on their timer and stay as the ground half of the grid."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "It signals the fleets to start the invasion the public will take for an attack.",
+          "text": "Into a restored vessel as the endpoint, without returning to now",
           "isCorrect": false,
-          "rationale": "The ships and the perceived invasion are scare events that run before the firing, not during this flash."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "It calls out the word to the Andromedans and the Pleiadians.",
-          "isCorrect": false,
-          "rationale": "The brother gives the word before the sun is fired, which is earlier than any flash."
+          "text": "Forward, memories download-upload, then back into the now and center",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "D",
-          "text": "It takes everyone forward by restoring additional memory.",
-          "isCorrect": true,
-          "rationale": "The second takes everyone forward, more memory, after the first flash has taken everyone back."
+          "text": "Forward to the future self, where everyone stays for the portal",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Think about how memory moves on this flash compared with the one before it.",
-      "correctAnswer": "D"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "C"
     },
     {
       "number": 11,
@@ -454,107 +466,131 @@
     },
     {
       "number": 15,
-      "question": "True or False: The krystal holds memory, like water, plasma and krystalline.",
+      "question": "What holds memory like the quartz crystal?",
       "options": [
         {
           "label": "A",
-          "text": "True",
-          "isCorrect": true,
-          "rationale": "The crystals are memory tech: the krystal holds memory, like water, plasma and krystalline."
+          "text": "A separate memory bank outside the crystal network",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "False",
+          "text": "The new aether alone, until it is poured into quartz",
           "isCorrect": false,
-          "rationale": "That likeness is stated for the krystal itself: memory held as water, plasma and krystalline do."
-        }
-      ],
-      "hint": "Think about what the ground conductors hold, and what that holding is likened to.",
-      "correctAnswer": "A"
-    },
-    {
-      "number": 16,
-      "question": "What forms when the new aether and implanted quartz crystals interact during sun activation?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Memory and vessel",
-          "isCorrect": false,
-          "rationale": "Memory and vessel are what the first flash takes everyone back through, not the product of aether and crystal."
-        },
-        {
-          "label": "B",
-          "text": "Plasma and krystalline",
-          "isCorrect": true,
-          "rationale": "The new aether and the crystals together form plasma and krystalline when the sun activation hits them."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "Dome activation and the portal",
+          "text": "Copper domes and spires in ordinary building material",
           "isCorrect": false,
-          "rationale": "Dome activation is the boom hitting the crystals, and the portal opens later, after the flashes."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "D",
-          "text": "The word and the boom",
-          "isCorrect": false,
-          "rationale": "The word and the boom are two of the brother's acts, not a substance formed by aether and crystal."
+          "text": "Water and plasma; crystal holds memory like water and plasma",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         }
       ],
-      "hint": "Think about the two states named when the new aether meets those crystals.",
-      "correctAnswer": "B"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "D"
     },
     {
-      "number": 17,
-      "question": "True or False: The electromagnetic grid covers the realm, but some sols still escape it.",
+      "number": 16,
+      "question": "When does plasma crystalline form?",
       "options": [
         {
           "label": "A",
-          "text": "True",
-          "isCorrect": false,
-          "rationale": "Once the pulses react to the quartz crystals, the grid does not leave a group of sols outside it."
+          "text": "As the crystals charge and the grid forms; the portal appears and opens at the third flash",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "B",
-          "text": "False",
-          "isCorrect": true,
-          "rationale": "The electromagnetic grid covers the whole realm, and no sol escapes that grid."
+          "text": "At the third flash, when the atmosphere converts after the portal opens",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "C",
+          "text": "Before the timed crystals come out of the ground after the scare events",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "D",
+          "text": "During the second flash, as pixelation collapses the dome completely",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Think about the reach of the grid the pulses form across the realm.",
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 17,
+      "question": "Who escapes the EMP grid?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The Resonating Army stands outside its collaborating grid",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "B",
+          "text": "No sol escapes the magnetic pulse across the whole realm",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
+        },
+        {
+          "label": "C",
+          "text": "Sols on the wrong vibration escape before the flashes",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "D",
+          "text": "Children and animals escape because of the golden ticket",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        }
+      ],
+      "hint": "Keep the order and the actors straight.",
       "correctAnswer": "B"
     },
     {
       "number": 18,
-      "question": "What public stage-setting events occur prior to the activation sequence?",
+      "question": "What comes before the activation?",
       "options": [
         {
           "label": "A",
-          "text": "Ship sightings, a perceived alien attack, lockdowns, and major revelations",
-          "isCorrect": true,
-          "rationale": "The scare events run first: the ships seen beforehand, the alien invasion the public will take for a real attack, then the lockdown and the revelations."
+          "text": "The dome collapsing and the portal appearing in the sky",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "B",
-          "text": "A quiet unification of the two realms, with the portal already open and the crystals still buried",
+          "text": "The charging light and the first flash back to memory",
           "isCorrect": false,
-          "rationale": "The two realms become one after the chain, and the portal cannot open while the crystals are still in the ground."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "Subterranean blasts and a shattered crystal network",
-          "isCorrect": false,
-          "rationale": "The crystals appear intact on their timer, and the sun is activated so that it flashes."
+          "text": "The four scare events, including ships taken for an invasion",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "D",
-          "text": "A clearing of the regional skies, with the ships withdrawn, the lockdown lifted, and the revelations held back",
+          "text": "Ship sightings, lockdowns, and revelations setting the stage",
           "isCorrect": false,
-          "rationale": "The ships are seen beforehand, and the lockdown and the revelations set the stage rather than being withdrawn."
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Think about what the public is shown, and what is put in place, before the firing.",
-      "correctAnswer": "A"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "C"
     },
     {
       "number": 19,
@@ -622,55 +658,67 @@
     },
     {
       "number": 21,
-      "question": "True or False: The mother and the father are the parents who created each sol.",
+      "question": "Who has the golden ticket?",
       "options": [
         {
           "label": "A",
-          "text": "True",
+          "text": "Everyone who understood the ships before the event",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "B",
+          "text": "Children and animals, no matter what",
           "isCorrect": true,
-          "rationale": "Behind the process stand a mother and a father, the parents who created each sol."
-        },
-        {
-          "label": "B",
-          "text": "False",
-          "isCorrect": false,
-          "rationale": "Creating each sol belongs to that mother and father, ahead of Thalon, Werni and Ikaij."
-        }
-      ],
-      "hint": "Think about the first generation standing behind the process, and what they made.",
-      "correctAnswer": "A"
-    },
-    {
-      "number": 22,
-      "question": "Why can off-world extraterrestrial forces not fire the sun on their own accord?",
-      "options": [
-        {
-          "label": "A",
-          "text": "They lack the power needed to start a solar flash from outside the realm.",
-          "isCorrect": false,
-          "rationale": "The forces out there hold the power to fire the sun, and what they wait on is the word."
-        },
-        {
-          "label": "B",
-          "text": "They are blocked by Space Force defenses overhead.",
-          "isCorrect": false,
-          "rationale": "Space Force backs supervision of the Known Lands after the lift, and it does not block the firing."
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "C",
-          "text": "They must wait until all three flashes have run and the portal stands open.",
+          "text": "Sols with the DNA strand and right vibration",
           "isCorrect": false,
-          "rationale": "The sun firing is what leads into the flashes, so the flashes cannot be the thing the fleets wait on."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "D",
-          "text": "They must wait for the word held and delivered by Thalon's brother.",
-          "isCorrect": true,
-          "rationale": "The forces out there hold the power to fire the sun, and the brother holds the word. The word is the one act the firing waits on."
+          "text": "The Resonating Army and trusted people in supervision",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Think about what the fleets already hold, and what they still wait to receive.",
-      "correctAnswer": "D"
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 22,
+      "question": "What bounds the brother's acts?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An actual green button that is his personal call to press",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "B",
+          "text": "Space Force coordination of the ignition from above the sun",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        },
+        {
+          "label": "C",
+          "text": "The Ancestrals know the moment and the councils are aligned together",
+          "isCorrect": true,
+          "rationale": "This is what the corrected report states."
+        },
+        {
+          "label": "D",
+          "text": "The ETs cannot fire on their own accord without his release",
+          "isCorrect": false,
+          "rationale": "This does not match the corrected report."
+        }
+      ],
+      "hint": "Keep the order and the actors straight.",
+      "correctAnswer": "C"
     },
     {
       "number": 23,
@@ -706,34 +754,34 @@
     },
     {
       "number": 24,
-      "question": "How do the solar light and the subterranean quartz crystals interact during activation?",
+      "question": "How do the sun's light and the crystals meet?",
       "options": [
         {
           "label": "A",
-          "text": "They answer each other as activation flows through the sky and the ground together.",
+          "text": "The flash reacts to the new aether and its pulses react to the quartz crystals",
           "isCorrect": true,
-          "rationale": "The quartz crystals will activate the sun, because the sun's light and the crystals answer each other, and the activation runs through both."
+          "rationale": "This is what the corrected report states."
         },
         {
           "label": "B",
-          "text": "They draw the solar light down into the ground until the realm drops into darkness ahead of the three flashes.",
+          "text": "They answer each other, and the crystals activate the sun in turn",
           "isCorrect": false,
-          "rationale": "The first light is a bright light that holds, and the flashes that follow cover the whole realm."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "C",
-          "text": "They break the crystalline lattice so the stored memory can leave the quartz and enter the grid.",
+          "text": "Subterranean crystals fire the sun before coming out of the ground",
           "isCorrect": false,
-          "rationale": "The light charges the crystals with memory, and the crystals answer the sun rather than breaking apart."
+          "rationale": "This does not match the corrected report."
         },
         {
           "label": "D",
-          "text": "They turn the solar rays back out through the dome.",
+          "text": "The mothership's beam is spliced onto the brother's word as one act",
           "isCorrect": false,
-          "rationale": "The pulses react to the quartz crystals and form the grid across the realm, rather than sending the light away."
+          "rationale": "This does not match the corrected report."
         }
       ],
-      "hint": "Think about the two directions the activation runs through at the same time.",
+      "hint": "Keep the order and the actors straight.",
       "correctAnswer": "A"
     },
     {
