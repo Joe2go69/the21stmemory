@@ -223,6 +223,11 @@ function initDeepDiveSectionNavSticky() {
   if (document.querySelector('.section-nav-sticky')) return;
   const heroPills = document.getElementById('jump-to-pills');
   if (!heroPills) return;
+  heroPills.querySelectorAll('[data-jump-section="infographics-section"]').forEach((btn) => {
+    if (!btn.querySelector('.pill-label-short')) {
+      btn.innerHTML = '<span class="pill-label-full">Infographics</span><span class="pill-label-short">Graphics</span>';
+    }
+  });
 
   const sectionIds = [...heroPills.querySelectorAll('[data-jump-section]')]
     .map((btn) => btn.getAttribute('data-jump-section'))
@@ -234,8 +239,8 @@ function initDeepDiveSectionNavSticky() {
   sticky.setAttribute('aria-label', 'Topic sections');
   sticky.innerHTML = `<div class="dive-section-seg dive-section-seg--sticky">${sectionIds
     .map((id) => {
-      const label = heroPills.querySelector(`[data-jump-section="${id}"]`)?.textContent?.trim() || id;
-      return `<button type="button" data-jump-section="${id}" class="btn-jump-pill">${escapeHtml(label)}</button>`;
+      const label = heroPills.querySelector(`[data-jump-section="${id}"]`)?.innerHTML || id;
+      return `<button type="button" data-jump-section="${id}" class="btn-jump-pill">${label}</button>`;
     })
     .join('')}</div>`;
   document.body.appendChild(sticky);
@@ -358,7 +363,7 @@ function renderJumpPills(flags) {
   const pills = [];
   if (flags.hasMediaPanel) {
     pills.push(`
-      <button type="button" data-jump-section="infographics-section" class="btn-jump-pill" aria-label="Scroll to infographics and slide decks section">Infographics</button>`);
+      <button type="button" data-jump-section="infographics-section" class="btn-jump-pill" aria-label="Scroll to infographics and slide decks section"><span class="pill-label-full">Infographics</span><span class="pill-label-short">Graphics</span></button>`);
   }
   if (flags.hasVideos) {
     pills.push(`

@@ -872,6 +872,11 @@ function initPrintReport() {
 function initSectionNavSticky() {
   const heroPills = document.getElementById('jump-to-pills');
   if (!heroPills) return;
+  heroPills.querySelectorAll('[data-jump-section="infographics-section"]').forEach((btn) => {
+    if (!btn.querySelector('.pill-label-short')) {
+      btn.innerHTML = '<span class="pill-label-full">Infographics</span><span class="pill-label-short">Graphics</span>';
+    }
+  });
 
   const sectionIds = [...heroPills.querySelectorAll('[data-jump-section]')]
     .map((btn) => btn.getAttribute('data-jump-section'))
@@ -886,7 +891,7 @@ function initSectionNavSticky() {
   sticky.innerHTML = `<div class="dive-section-seg dive-section-seg--sticky">${sectionIds
     .map((id) => {
       const label =
-        heroPills.querySelector(`[data-jump-section="${id}"]`)?.textContent?.trim() || id;
+        heroPills.querySelector(`[data-jump-section="${id}"]`)?.innerHTML || id;
       return `<button type="button" data-jump-section="${id}" class="btn-jump-pill">${label}</button>`;
     })
     .join('')}</div>`;

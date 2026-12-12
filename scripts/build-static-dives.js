@@ -627,7 +627,7 @@ function renderJumpPills(flags) {
   const pills = [];
   if (flags.hasMediaPanel) {
     pills.push(
-      `<button type="button" data-jump-section="infographics-section" class="btn-jump-pill">Infographics</button>`
+      `<button type="button" data-jump-section="infographics-section" class="btn-jump-pill"><span class="pill-label-full">Infographics</span><span class="pill-label-short">Graphics</span></button>`
     );
   }
   if (flags.hasComic) {
@@ -1114,7 +1114,6 @@ ${heroBanner}
             </div>
           </div>
         </div>
-        ${flags.hasComic ? renderComicCard(topic.comic) : ''}
         ${renderPrevNext({ prev, next, sourceId })}
         ${continueBlock}
       </div>
@@ -1168,10 +1167,10 @@ ${jsonLd}
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}.deep-dive-hero,.deep-dive-hero-bg{background-color:#0F0A1F}.deep-dive-hero{min-height:22rem}@media (min-width:768px){.deep-dive-hero{min-height:30rem}}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=22" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=23" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=22">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=23">
 </head>
 <body class="cosmic-bg page-interior" data-dive-static="true" data-source="${escapeAttr(sourceId)}" data-topic="${escapeAttr(topic.id)}">
     <div id="reading-progress" class="reading-progress" aria-hidden="true" hidden>
@@ -1201,7 +1200,7 @@ ${bodyMain}
     <script src="${ASSET_BASE}assets/js/icons.js" defer></script>
     <script src="${ASSET_BASE}assets/js/topics-utils.js?v=1" defer></script>
     <script src="${ASSET_BASE}assets/js/shared.js" defer></script>
-    <script src="${ASSET_BASE}assets/js/dive-static.js?v=3" defer></script>
+    <script src="${ASSET_BASE}assets/js/dive-static.js?v=4" defer></script>
 </body>
 </html>
 `;
