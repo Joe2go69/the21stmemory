@@ -605,19 +605,19 @@ function renderComicCard(comic) {
   const href = `${ASSET_BASE}${comic.reader_href}`;
   const cover = comic.cover_image ? withAsset(comic.cover_image) : '';
   const pages = comic.pages ? ` — ${comic.pages} pages` : '';
-  const blurb = comic.blurb ? `<p class="mt-3">${escapeHtml(comic.blurb)}</p>` : '';
+  const blurb = comic.blurb ? `<p class="comic-card__blurb mt-3">${escapeHtml(comic.blurb)}</p>` : '';
   return `<a href="${escapeAttr(href)}" class="comic-card block mt-8" aria-label="Read the comic: ${escapeAttr(comic.title || 'Behind the Curtain of Stars')}">
-        <div class="content-card p-6 md:p-8 flex flex-row gap-6 items-start" style="border:1px solid var(--accent-gold)">
+        <div class="content-card comic-card__inner p-6 md:p-8 flex flex-row gap-6 items-start" style="border:1px solid var(--accent-gold)">
           ${
             cover
-              ? `<img src="${escapeAttr(cover)}" alt="Cover of ${escapeHtml(comic.title || 'the comic')}" class="shrink-0 w-36 md:w-44 rounded-md" loading="lazy" decoding="async">`
+              ? `<img src="${escapeAttr(cover)}" alt="Cover of ${escapeHtml(comic.title || 'the comic')}" class="comic-card__cover shrink-0 w-36 md:w-44 rounded-md" loading="lazy" decoding="async">`
               : ''
           }
-          <div class="min-w-0">
-            <h3 class="text-2xl md:text-3xl font-semibold" style="color:var(--accent-gold)">${escapeHtml(comic.title || 'Behind the Curtain of Stars')}</h3>
-            <p class="text-lg mt-1" style="color:var(--accent-violet-text)">A 21st Memory Comic${pages}</p>
+          <div class="comic-card__body min-w-0">
+            <h3 class="comic-card__title text-2xl md:text-3xl font-semibold" style="color:var(--accent-gold)">${escapeHtml(comic.title || 'Behind the Curtain of Stars')}</h3>
+            <p class="comic-card__meta text-lg mt-1" style="color:var(--accent-violet-text)">A 21st Memory Comic${pages}</p>
             ${blurb}
-            <span class="btn-primary inline-block mt-5">Read the comic →</span>
+            <span class="btn-primary comic-card__cta inline-block mt-5">Read the comic →</span>
           </div>
         </div>
       </a>`;
@@ -1168,10 +1168,10 @@ ${jsonLd}
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}.deep-dive-hero,.deep-dive-hero-bg{background-color:#0F0A1F}.deep-dive-hero{min-height:22rem}@media (min-width:768px){.deep-dive-hero{min-height:30rem}}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=21" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=22" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=21">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=22">
 </head>
 <body class="cosmic-bg page-interior" data-dive-static="true" data-source="${escapeAttr(sourceId)}" data-topic="${escapeAttr(topic.id)}">
     <div id="reading-progress" class="reading-progress" aria-hidden="true" hidden>

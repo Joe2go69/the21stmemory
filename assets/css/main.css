@@ -575,6 +575,52 @@ a.source-card:not(.static-card):hover,
     var(--depth-inset-top);
 }
 
+/* Comic card on dive pages — stacked and centred on phones */
+.comic-card__inner > * {
+  position: relative;
+  z-index: 2;
+}
+.comic-card__cover {
+  height: auto;
+}
+@media (max-width: 640px) {
+  .comic-card__inner {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.1rem;
+    padding: 1.35rem 1.25rem 1.5rem;
+    text-align: center;
+  }
+  .comic-card__cover {
+    width: min(62vw, 220px);
+    max-width: 100%;
+  }
+  .comic-card__body {
+    width: 100%;
+  }
+  .comic-card__title {
+    font-size: 1.45rem;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+  .comic-card__meta {
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+  .comic-card__blurb {
+    max-width: 34ch;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.55;
+  }
+  .comic-card__cta {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+  }
+}
+
 /* Video transmission cards on deep-dive page — calm, no lift or enhanced hover (embeds should stay static) */
 .video-card:hover {
   transform: none !important;
