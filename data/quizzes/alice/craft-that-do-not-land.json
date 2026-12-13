@@ -466,34 +466,34 @@
     },
     {
       "number": 15,
-      "question": "Complete the statement: That detail sits in the ____ context of shielded overlays and things that are not there anymore: the craft are real, larger inside, and gone from where the overlay says they should be.",
+      "question": "Complete the statement: What looks like an enemy fleet is a ____, and the real craft above it are family.",
       "options": [
         {
           "label": "A",
-          "text": "dimensional",
+          "text": "frequency",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. That detail sits in the finance-string context of shielded overlays and things that are not there anymore: the craft are real, larger inside, and gone from where the overlay says they should be."
+          "rationale": "That does not complete the statement. What looks like an enemy fleet is a production, and the real craft above it are family."
         },
         {
           "label": "B",
-          "text": "holographic",
+          "text": "through",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. That detail sits in the finance-string context of shielded overlays and things that are not there anymore: the craft are real, larger inside, and gone from where the overlay says they should be."
+          "rationale": "That does not complete the statement. What looks like an enemy fleet is a production, and the real craft above it are family."
         },
         {
           "label": "C",
-          "text": "contradiction",
+          "text": "because",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. That detail sits in the finance-string context of shielded overlays and things that are not there anymore: the craft are real, larger inside, and gone from where the overlay says they should be."
+          "rationale": "That does not complete the statement. What looks like an enemy fleet is a production, and the real craft above it are family."
         },
         {
           "label": "D",
-          "text": "finance-string",
+          "text": "production",
           "isCorrect": true,
-          "rationale": "That detail sits in the finance-string context of shielded overlays and things that are not there anymore: the craft are real, larger inside, and gone from where the overlay says they should be."
+          "rationale": "What looks like an enemy fleet is a production, and the real craft above it are family."
         }
       ],
-      "hint": "Think about watching their own in Craft That Do Not Land.",
+      "hint": "Think about Craft That Do Not Land.",
       "correctAnswer": "D"
     },
     {

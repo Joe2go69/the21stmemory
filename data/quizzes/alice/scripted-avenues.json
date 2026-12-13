@@ -434,34 +434,34 @@
     },
     {
       "number": 14,
-      "question": "Complete the statement: Ninety-seven percent of the ____ do whatever they are told is best, wanting to feel safe: masks, school measures, nurse slogans.",
+      "question": "Complete the statement: Conversation on the avenue runs three ways: the standard herd-accepted ____, their chosen topic or work, usually, or sport.",
       "options": [
         {
           "label": "A",
-          "text": "common-sense",
+          "text": "through",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. Ninety-seven percent of the 97 percent do whatever they are told is best, wanting to feel safe: masks, school measures, nurse slogans."
+          "rationale": "That does not complete the statement. Conversation on the avenue runs three ways: the standard herd-accepted narrative, their chosen topic or work, usually, or sport."
         },
         {
           "label": "B",
-          "text": "financial fear",
+          "text": "because",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. Ninety-seven percent of the 97 percent do whatever they are told is best, wanting to feel safe: masks, school measures, nurse slogans."
+          "rationale": "That does not complete the statement. Conversation on the avenue runs three ways: the standard herd-accepted narrative, their chosen topic or work, usually, or sport."
         },
         {
           "label": "C",
-          "text": "97 percent",
+          "text": "narrative",
           "isCorrect": true,
-          "rationale": "Ninety-seven percent of the 97 percent do whatever they are told is best, wanting to feel safe: masks, school measures, nurse slogans."
+          "rationale": "Conversation on the avenue runs three ways: the standard herd-accepted narrative, their chosen topic or work, usually, or sport."
         },
         {
           "label": "D",
-          "text": "replica consciousness",
+          "text": "thought",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. Ninety-seven percent of the 97 percent do whatever they are told is best, wanting to feel safe: masks, school measures, nurse slogans."
+          "rationale": "That does not complete the statement. Conversation on the avenue runs three ways: the standard herd-accepted narrative, their chosen topic or work, usually, or sport."
         }
       ],
-      "hint": "Think about enforcement in Scripted Avenues.",
+      "hint": "Think about Scripted Avenues.",
       "correctAnswer": "C"
     },
     {

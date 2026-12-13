@@ -114,34 +114,34 @@
     },
     {
       "number": 4,
-      "question": "Complete the statement: This chapter is the definition, and the ____ are the point.",
+      "question": "Complete the statement: It is the end of the road for NPCs, and that limit is built in from the start rather than imposed later as a ____.",
       "options": [
         {
           "label": "A",
-          "text": "single-use",
+          "text": "children",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. This chapter is the definition, and the distinctions are the point."
+          "rationale": "That does not complete the statement. It is the end of the road for NPCs, and that limit is built in from the start rather than imposed later as a punishment."
         },
         {
           "label": "B",
-          "text": "hive-aligned",
+          "text": "because",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. This chapter is the definition, and the distinctions are the point."
+          "rationale": "That does not complete the statement. It is the end of the road for NPCs, and that limit is built in from the start rather than imposed later as a punishment."
         },
         {
           "label": "C",
-          "text": "herd-betrayal",
+          "text": "majority",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. This chapter is the definition, and the distinctions are the point."
+          "rationale": "That does not complete the statement. It is the end of the road for NPCs, and that limit is built in from the start rather than imposed later as a punishment."
         },
         {
           "label": "D",
-          "text": "distinctions",
+          "text": "punishment",
           "isCorrect": true,
-          "rationale": "This chapter is the definition, and the distinctions are the point."
+          "rationale": "It is the end of the road for NPCs, and that limit is built in from the start rather than imposed later as a punishment."
         }
       ],
-      "hint": "Think about overview in Non-Player Characters.",
+      "hint": "Think about Non-Player Characters.",
       "correctAnswer": "D"
     },
     {

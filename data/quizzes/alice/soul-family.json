@@ -530,34 +530,34 @@
     },
     {
       "number": 17,
-      "question": "Complete the statement: That is why ____ matters more than information.",
+      "question": "Complete the statement: The family ____ is not idle, and it is not free to act as it wishes.",
       "options": [
         {
           "label": "A",
-          "text": "recognition",
+          "text": "outside",
           "isCorrect": true,
-          "rationale": "That is why recognition matters more than information."
+          "rationale": "The family outside is not idle, and it is not free to act as it wishes."
         },
         {
           "label": "B",
-          "text": "children",
+          "text": "vessel",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. That is why recognition matters more than information."
+          "rationale": "That does not complete the statement. The family outside is not idle, and it is not free to act as it wishes."
         },
         {
           "label": "C",
-          "text": "colleague",
+          "text": "children",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. That is why recognition matters more than information."
+          "rationale": "That does not complete the statement. The family outside is not idle, and it is not free to act as it wishes."
         },
         {
           "label": "D",
-          "text": "introduced",
+          "text": "through",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. That is why recognition matters more than information."
+          "rationale": "That does not complete the statement. The family outside is not idle, and it is not free to act as it wishes."
         }
       ],
-      "hint": "Think about dreamtime and the oversoul in Soul Family.",
+      "hint": "Think about Soul Family.",
       "correctAnswer": "A"
     },
     {
