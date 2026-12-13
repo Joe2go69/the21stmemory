@@ -491,13 +491,6 @@
   </url>
 
   <url>
-    <loc>https://21stmemory.com/quiz/alice/npc-population.html</loc>
-    <lastmod>2026-10-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
-  </url>
-
-  <url>
     <loc>https://21stmemory.com/quiz/alice/oil-as-grease.html</loc>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -3341,7 +3334,7 @@
 
   <url>
     <loc>https://21stmemory.com/dive/alice/npc-population.html</loc>
-    <lastmod>2026-08-24</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5646,6 +5639,18 @@
   </url>
   <url>
     <loc>https://21stmemory.com/quiz/alice/emf-white-flash.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://21stmemory.com/comics/lights-of-the-mind-camp.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://21stmemory.com/quiz/alice/npc-population.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
