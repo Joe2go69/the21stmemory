@@ -329,11 +329,6 @@
     "width": 1536,
     "height": 2752
   },
-  "images/alice/return-to-eternal-reality-guide.webp": {
-    "sha1": "4bcac9102c143c9adab899c8d76c67404917a029",
-    "width": 1536,
-    "height": 2752
-  },
   "images/alice/sequence-of-the-solar-shift.webp": {
     "sha1": "e0bd0bae79270539de8885a989bf8ad8be9af099",
     "width": 1536,
@@ -1866,6 +1861,11 @@
   },
   "images/special-requests/reclaiming-the-crystalline-vessel.webp": {
     "sha1": "7445bef3aa90ea8fb8bf28bc37f5a1fe3197a4f8",
+    "width": 1536,
+    "height": 2752
+  },
+  "images/alice/recognizing-the-pod.webp": {
+    "sha1": "5f9db9219b0a5196f0f4cfcbce2e60367758c876",
     "width": 1536,
     "height": 2752
   }
