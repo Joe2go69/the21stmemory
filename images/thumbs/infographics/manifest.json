@@ -69,6 +69,11 @@
     "width": 1536,
     "height": 2752
   },
+  "images/alice/beyond-the-lunar-shield-trap.webp": {
+    "sha1": "ea9ab42f2d430cbd6b54eeda56c999af97255fc1",
+    "width": 1536,
+    "height": 2752
+  },
   "images/alice/blueprint-of-the-parasitic-takeover.webp": {
     "sha1": "a866cc01e1b8b81775b2efa2042c0c8c4c7c90ec",
     "width": 1536,
@@ -111,11 +116,6 @@
   },
   "images/alice/dismantling-the-artificial-progress-myth.webp": {
     "sha1": "8da899b65a738d4bbc2804389213a0e9d4fc5906",
-    "width": 1536,
-    "height": 2752
-  },
-  "images/alice/dissolving-the-lunar-illusion.webp": {
-    "sha1": "4aeec39fa84235796466995b0acdab099513ebc5",
     "width": 1536,
     "height": 2752
   },
@@ -289,6 +289,11 @@
     "width": 1536,
     "height": 2752
   },
+  "images/alice/reclaiming-the-lunar-resting-hall.webp": {
+    "sha1": "bb823f5b15e3cf14b5aed843c9424ee0acc08490",
+    "width": 1536,
+    "height": 2752
+  },
   "images/alice/reclaiming-the-simulation-operating-sequence.webp": {
     "sha1": "e330c2ab45404846e0b9a6e747974d8498a581cd",
     "width": 1536,
@@ -346,6 +351,11 @@
   },
   "images/alice/silent-sentinels-beyond-the-boundary.webp": {
     "sha1": "409d4fd847b044c46b84787e8b27924f9a61fb97",
+    "width": 1536,
+    "height": 2752
+  },
+  "images/alice/solar-portals-and-plasma-mechanics.webp": {
+    "sha1": "3e3a73439dacb9a4a5ed1ceec9b5e5c0b476d018",
     "width": 1536,
     "height": 2752
   },
@@ -459,11 +469,6 @@
     "width": 1536,
     "height": 2752
   },
-  "images/alice/the-moon-space-station-theory.webp": {
-    "sha1": "cbee9a03d4c618f8a01edb29d66fce2811216118",
-    "width": 1536,
-    "height": 2752
-  },
   "images/alice/the-parasitic-engine-of-control.webp": {
     "sha1": "1fba40ca2271993452fe21beb4ad18c080aeec93",
     "width": 1536,
@@ -516,11 +521,6 @@
   },
   "images/alice/uncapping-hidden-energy-conduits.webp": {
     "sha1": "3a67a8d91ed505e54f01476046a78c8d47dc4c3d",
-    "width": 1536,
-    "height": 2752
-  },
-  "images/alice/venus-holographic-light-bearer-infographic.webp": {
-    "sha1": "93d16beb0c7c2146fba03c6c17a826dc1f88aa46",
     "width": 1536,
     "height": 2752
   },
@@ -621,6 +621,11 @@
   },
   "images/ascension/natural-mechanics-driving-realm-transformation.webp": {
     "sha1": "95fe8ecde02244060a030f29fc78c73f694fcbe4",
+    "width": 1536,
+    "height": 2752
+  },
+  "images/ascension/outer-realm-solar-chain-activation.webp": {
+    "sha1": "e98b7f33e0767f7fbf18a6856f8f3689a22047a3",
     "width": 1536,
     "height": 2752
   },
@@ -1861,11 +1866,6 @@
   },
   "images/special-requests/reclaiming-the-crystalline-vessel.webp": {
     "sha1": "7445bef3aa90ea8fb8bf28bc37f5a1fe3197a4f8",
-    "width": 1536,
-    "height": 2752
-  },
-  "images/ascension/outer-realm-solar-chain-activation.webp": {
-    "sha1": "e98b7f33e0767f7fbf18a6856f8f3689a22047a3",
     "width": 1536,
     "height": 2752
   }

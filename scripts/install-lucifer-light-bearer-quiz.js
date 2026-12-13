@@ -14,7 +14,7 @@ const ROOT = path.join(__dirname, '..');
 const TOPIC_ID = 'lucifer-light-bearer';
 const TOPIC_TITLE = 'Lucifer as Light Bearer';
 const SOURCE = 'alice';
-const TOPIC_IMAGE = 'images/alice/lucifer.webp';
+const TOPIC_IMAGE = 'images/alice/lucifer-as-light-bearer.webp';
 
 const topicPath = path.join(ROOT, 'data', 'alice-topics', `${TOPIC_ID}.json`);
 const topic = JSON.parse(fs.readFileSync(topicPath, 'utf8'));

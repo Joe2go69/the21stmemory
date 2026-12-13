@@ -14,7 +14,7 @@ const ROOT = path.join(__dirname, '..');
 const TOPIC_ID = 'sun-and-moon';
 const TOPIC_TITLE = 'The Sun and Moon';
 const SOURCE = 'alice';
-const TOPIC_IMAGE = 'images/alice/sunmoon.webp';
+const TOPIC_IMAGE = 'images/alice/plasma-sun-and-moon-portals.webp';
 
 const topicPath = path.join(ROOT, 'data', 'alice-topics', `${TOPIC_ID}.json`);
 const topic = JSON.parse(fs.readFileSync(topicPath, 'utf8'));
