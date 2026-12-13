@@ -5552,8 +5552,12 @@ a.topic-root-card:hover .explore-badge {
   transform: none;
 }
 
-.pill-label-short {
+.pill-label-full {
   display: none;
+}
+
+.pill-label-short {
+  display: inline;
 }
 
 .btn-jump-pill:focus-visible {

@@ -225,7 +225,7 @@ function initDeepDiveSectionNavSticky() {
   if (!heroPills) return;
   heroPills.querySelectorAll('[data-jump-section="infographics-section"]').forEach((btn) => {
     if (!btn.querySelector('.pill-label-short')) {
-      btn.innerHTML = '<span class="pill-label-full">Infographics</span><span class="pill-label-short">Graphics</span>';
+      btn.innerHTML = 'Graphics';
     }
   });
 
@@ -363,7 +363,7 @@ function renderJumpPills(flags) {
   const pills = [];
   if (flags.hasMediaPanel) {
     pills.push(`
-      <button type="button" data-jump-section="infographics-section" class="btn-jump-pill" aria-label="Scroll to infographics and slide decks section"><span class="pill-label-full">Infographics</span><span class="pill-label-short">Graphics</span></button>`);
+      <button type="button" data-jump-section="infographics-section" class="btn-jump-pill" aria-label="Scroll to infographics and slide decks section">Graphics</button>`);
   }
   if (flags.hasVideos) {
     pills.push(`

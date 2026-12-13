@@ -874,7 +874,7 @@ function initSectionNavSticky() {
   if (!heroPills) return;
   heroPills.querySelectorAll('[data-jump-section="infographics-section"]').forEach((btn) => {
     if (!btn.querySelector('.pill-label-short')) {
-      btn.innerHTML = '<span class="pill-label-full">Infographics</span><span class="pill-label-short">Graphics</span>';
+      btn.innerHTML = 'Graphics';
     }
   });
 

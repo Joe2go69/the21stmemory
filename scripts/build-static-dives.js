@@ -627,7 +627,7 @@ function renderJumpPills(flags) {
   const pills = [];
   if (flags.hasMediaPanel) {
     pills.push(
-      `<button type="button" data-jump-section="infographics-section" class="btn-jump-pill"><span class="pill-label-full">Infographics</span><span class="pill-label-short">Graphics</span></button>`
+      `<button type="button" data-jump-section="infographics-section" class="btn-jump-pill">Graphics</button>`
     );
   }
   if (flags.hasComic) {
