@@ -1,772 +1,820 @@
 {
- "id": "scare-events",
- "topicId": "scare-events",
- "sourceId": "alice",
- "topicTitle": "Scare Events",
- "title": "Scare Events",
- "subtitle": "Test your understanding of Scare Events — engineered shocks, the soul inscription, and the pedagogical seal after the parasites are gone.",
- "totalQuestions": 25,
- "extractedAt": "2026-11-14T02:18:36.294Z",
- "reflection": {
-  "title": "Reflection",
-  "body": "The scare events are a lesson, not a war. The parasites are already gone, and the shock is inscribed so that no soul runs a world alone or sells a soul again."
- },
- "relatedTopic": {
-  "href": "/dive/alice/scare-events.html",
-  "label": "Return to Scare Events deep-dive"
- },
- "questions": [
-  {
-   "number": 1,
-   "question": "What is the primary operational objective of the scare events orchestrated by the Galactic Ancestral Alliance?",
-   "options": [
-    {
-     "label": "A",
-     "text": "To set up a political hierarchy that watches the unawakened through continuous surveillance.",
-     "isCorrect": false,
-     "rationale": "The aim is a permanent safeguard inside consciousness, not a new political hierarchy."
-    },
-    {
-     "label": "B",
-     "text": "To measure how human defenses respond to unexpected disruptions of the realm.",
-     "isCorrect": false,
-     "rationale": "The events function strictly as a pedagogical and protective intervention, not a test of military defenses."
-    },
-    {
-     "label": "C",
-     "text": "To hard-wire a permanent traumatic memory into every being so that no soul runs a world alone or sells a soul again.",
-     "isCorrect": true,
-     "rationale": "The shock is an indelible lesson engineered to terminate spiritual degradation, and it creates an eternal safeguard ensuring that outcome."
-    },
-    {
-     "label": "D",
-     "text": "To clear hostile parasites that are still occupying the physical realm.",
-     "isCorrect": false,
-     "rationale": "Parasites have already been completely removed from all simulations, so the shocks are not a battle against an active enemy."
-    }
-   ],
-   "hint": "Think about whether these shocks are a battle or a lasting lesson inside the soul.",
-   "correctAnswer": "C"
+  "id": "scare-events",
+  "topicId": "scare-events",
+  "sourceId": "alice",
+  "topicTitle": "Scare Events",
+  "title": "Scare Events",
+  "subtitle": "Test your understanding of Scare Events — There are four scare events, planned outside for over 2,000 years. Christian at first said no to them, and it was explained: we need to scare them, so it never happens again.",
+  "totalQuestions": 25,
+  "extractedAt": "2026-11-14T02:18:36.294Z",
+  "reflection": {
+    "title": "Reflection",
+    "body": "There are four scare events, planned outside for over 2,000 years. Christian at first said no to them, and it was explained: we need to scare them, so it never happens again. Sit with what it changes about the strings you still hold, and what cutting them would look like in practice."
   },
-  {
-   "number": 2,
-   "question": "True or False: Parasites have already been completely removed from all simulations.",
-   "options": [
-    {
-     "label": "A",
-     "text": "True",
-     "isCorrect": true,
-     "rationale": "Parasites have already been completely removed from all simulations, so the terror is not a battle against an active enemy."
-    },
-    {
-     "label": "B",
-     "text": "False",
-     "isCorrect": false,
-     "rationale": "The removal is already complete. The scare events are the lesson that follows that removal."
-    }
-   ],
-   "hint": "Think about whether an active enemy is still inside the simulations.",
-   "correctAnswer": "A"
+  "relatedTopic": {
+    "href": "/dive/alice/scare-events.html",
+    "label": "Return to Scare Events deep-dive"
   },
-  {
-   "number": 3,
-   "question": "Which group is shielded from the catatonic trauma of the scare events?",
-   "options": [
+  "questions": [
     {
-     "label": "A",
-     "text": "Those who actively absorbed and accepted these disclosures in advance.",
-     "isCorrect": true,
-     "rationale": "The report states the only individuals shielded from this catatonic shock are those who actively absorbed and accepted these disclosures in advance, rendering forced trauma unnecessary for them."
+      "number": 1,
+      "question": "Complete the statement: There are four scare events, planned outside for over ____.",
+      "options": [
+        {
+          "label": "A",
+          "text": "emergency broadcast",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. There are four scare events, planned outside for over 2,000 years."
+        },
+        {
+          "label": "B",
+          "text": "replica consciousness",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. There are four scare events, planned outside for over 2,000 years."
+        },
+        {
+          "label": "C",
+          "text": "2,000 years",
+          "isCorrect": true,
+          "rationale": "There are four scare events, planned outside for over 2,000 years."
+        },
+        {
+          "label": "D",
+          "text": "telling",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. There are four scare events, planned outside for over 2,000 years."
+        }
+      ],
+      "hint": "Think about overview in Scare Events.",
+      "correctAnswer": "C"
     },
     {
-     "label": "B",
-     "text": "The devoutly religious, whose faith is said to insulate them from psychological shock.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. The religious are among the most vulnerable, not the shielded."
+      "number": 2,
+      "question": "Complete the statement: ____ at first said no to them, and it was explained: we need to scare them, so it never happens again.",
+      "options": [
+        {
+          "label": "A",
+          "text": "communications",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Christian at first said no to them, and it was explained: we need to scare them, so it never happens again."
+        },
+        {
+          "label": "B",
+          "text": "staging",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Christian at first said no to them, and it was explained: we need to scare them, so it never happens again."
+        },
+        {
+          "label": "C",
+          "text": "Christian",
+          "isCorrect": true,
+          "rationale": "Christian at first said no to them, and it was explained: we need to scare them, so it never happens again."
+        },
+        {
+          "label": "D",
+          "text": "White Hats",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Christian at first said no to them, and it was explained: we need to scare them, so it never happens again."
+        }
+      ],
+      "hint": "Think about overview in Scare Events.",
+      "correctAnswer": "C"
     },
     {
-     "label": "C",
-     "text": "Members of the Galactic Ancestral Alliance stationed inside the simulation as observers.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. The shielded group is the prepared individuals who absorbed the disclosures."
+      "number": 3,
+      "question": "Complete the statement: The purpose is double — trauma that seals the lesson, and ____: millions of human sols wake up on the scare events, and each event activates human sols.",
+      "options": [
+        {
+          "label": "A",
+          "text": "World War",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. The purpose is double — trauma that seals the lesson, and activation: millions of human sols wake up on the scare events, and each event activates human sols."
+        },
+        {
+          "label": "B",
+          "text": "activation",
+          "isCorrect": true,
+          "rationale": "The purpose is double — trauma that seals the lesson, and activation: millions of human sols wake up on the scare events, and each event activates human sols."
+        },
+        {
+          "label": "C",
+          "text": "projection dome",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. The purpose is double — trauma that seals the lesson, and activation: millions of human sols wake up on the scare events, and each event activates human sols."
+        },
+        {
+          "label": "D",
+          "text": "upgraded aether",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. The purpose is double — trauma that seals the lesson, and activation: millions of human sols wake up on the scare events, and each event activates human sols."
+        }
+      ],
+      "hint": "Think about overview in Scare Events.",
+      "correctAnswer": "B"
     },
     {
-     "label": "D",
-     "text": "Children and animals, who are evacuated from the realm before the events begin.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. The shielding described is through prior acceptance of the disclosures."
+      "number": 4,
+      "question": "Complete the statement: Even the ____ will be scared.",
+      "options": [
+        {
+          "label": "A",
+          "text": "golden ticket",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Even the Resonating Army will be scared."
+        },
+        {
+          "label": "B",
+          "text": "Resonating Army",
+          "isCorrect": true,
+          "rationale": "Even the Resonating Army will be scared."
+        },
+        {
+          "label": "C",
+          "text": "financial fear",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Even the Resonating Army will be scared."
+        },
+        {
+          "label": "D",
+          "text": "charging light",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Even the Resonating Army will be scared."
+        }
+      ],
+      "hint": "Think about overview in Scare Events.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 5,
+      "question": "Complete the statement: Nobody is ____ from the fear; the prepared simply know it is staged.",
+      "options": [
+        {
+          "label": "A",
+          "text": "breathlessness",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Nobody is shielded from the fear; the prepared simply know it is staged."
+        },
+        {
+          "label": "B",
+          "text": "North Korea",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Nobody is shielded from the fear; the prepared simply know it is staged."
+        },
+        {
+          "label": "C",
+          "text": "misreading",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Nobody is shielded from the fear; the prepared simply know it is staged."
+        },
+        {
+          "label": "D",
+          "text": "shielded",
+          "isCorrect": true,
+          "rationale": "Nobody is shielded from the fear; the prepared simply know it is staged."
+        }
+      ],
+      "hint": "Think about overview in Scare Events.",
+      "correctAnswer": "D"
+    },
+    {
+      "number": 6,
+      "question": "Complete the statement: Scare events is The four staged shocks before disclosure: a ship going down with communications cut, the ____ III scare, the fake alien invasion, and the satanic buildings hit with energy weapons.",
+      "options": [
+        {
+          "label": "A",
+          "text": "soul family",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Scare events is The four staged shocks before disclosure: a ship going down with communications cut, the World War III scare, the fake alien invasion, and the satanic buildings hit with energy weapons."
+        },
+        {
+          "label": "B",
+          "text": "television",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Scare events is The four staged shocks before disclosure: a ship going down with communications cut, the World War III scare, the fake alien invasion, and the satanic buildings hit with energy weapons."
+        },
+        {
+          "label": "C",
+          "text": "scare events",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Scare events is The four staged shocks before disclosure: a ship going down with communications cut, the World War III scare, the fake alien invasion, and the satanic buildings hit with energy weapons."
+        },
+        {
+          "label": "D",
+          "text": "World War",
+          "isCorrect": true,
+          "rationale": "Scare events is The four staged shocks before disclosure: a ship going down with communications cut, the World War III scare, the fake alien invasion, and the satanic buildings hit with energy weapons."
+        }
+      ],
+      "hint": "Think about key terminology in Scare Events.",
+      "correctAnswer": "D"
+    },
+    {
+      "number": 7,
+      "question": "Complete the statement: ____ the blow is Staging the terror in sequence so the final disclosure and flash can be absorbed.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cushioning",
+          "isCorrect": true,
+          "rationale": "Cushioning the blow is Staging the terror in sequence so the final disclosure and flash can be absorbed."
+        },
+        {
+          "label": "B",
+          "text": "memory returning",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Cushioning the blow is Staging the terror in sequence so the final disclosure and flash can be absorbed."
+        },
+        {
+          "label": "C",
+          "text": "activation",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Cushioning the blow is Staging the terror in sequence so the final disclosure and flash can be absorbed."
+        },
+        {
+          "label": "D",
+          "text": "perceived knowledge",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Cushioning the blow is Staging the terror in sequence so the final disclosure and flash can be absorbed."
+        }
+      ],
+      "hint": "Think about key terminology in Scare Events.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 8,
+      "question": "Complete the statement: Peak fear is The guided emotional peaks, peak to peak, with the masses' emotion steered from the ____.",
+      "options": [
+        {
+          "label": "A",
+          "text": "ineffective",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Peak fear is The guided emotional peaks, peak to peak, with the masses' emotion steered from the television."
+        },
+        {
+          "label": "B",
+          "text": "2,000 years",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Peak fear is The guided emotional peaks, peak to peak, with the masses' emotion steered from the television."
+        },
+        {
+          "label": "C",
+          "text": "manufactured majority",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Peak fear is The guided emotional peaks, peak to peak, with the masses' emotion steered from the television."
+        },
+        {
+          "label": "D",
+          "text": "television",
+          "isCorrect": true,
+          "rationale": "Peak fear is The guided emotional peaks, peak to peak, with the masses' emotion steered from the television."
+        }
+      ],
+      "hint": "Think about key terminology in Scare Events.",
+      "correctAnswer": "D"
+    },
+    {
+      "number": 9,
+      "question": "Complete the statement: EBS lockdown is The emergency broadcast ____ that follows the four events, before the main event.",
+      "options": [
+        {
+          "label": "A",
+          "text": "healing sanctuaries",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. EBS lockdown is The emergency broadcast disclosure that follows the four events, before the main event."
+        },
+        {
+          "label": "B",
+          "text": "18 days",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. EBS lockdown is The emergency broadcast disclosure that follows the four events, before the main event."
+        },
+        {
+          "label": "C",
+          "text": "religion string",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. EBS lockdown is The emergency broadcast disclosure that follows the four events, before the main event."
+        },
+        {
+          "label": "D",
+          "text": "disclosure",
+          "isCorrect": true,
+          "rationale": "EBS lockdown is The emergency broadcast disclosure that follows the four events, before the main event."
+        }
+      ],
+      "hint": "Think about key terminology in Scare Events.",
+      "correctAnswer": "D"
+    },
+    {
+      "number": 10,
+      "question": "Complete the statement: First, a ship goes down and ____ are cut, blamed on Iran, Russia, and China.",
+      "options": [
+        {
+          "label": "A",
+          "text": "communications",
+          "isCorrect": true,
+          "rationale": "First, a ship goes down and communications are cut, blamed on Iran, Russia, and China."
+        },
+        {
+          "label": "B",
+          "text": "broadcast",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. First, a ship goes down and communications are cut, blamed on Iran, Russia, and China."
+        },
+        {
+          "label": "C",
+          "text": "Cushioning",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. First, a ship goes down and communications are cut, blamed on Iran, Russia, and China."
+        },
+        {
+          "label": "D",
+          "text": "original vessel",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. First, a ship goes down and communications are cut, blamed on Iran, Russia, and China."
+        }
+      ],
+      "hint": "Think about the four events in Scare Events.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 11,
+      "question": "Complete the statement: Actually the ____ are behind that part of the production.",
+      "options": [
+        {
+          "label": "A",
+          "text": "belts-and-braces",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Actually the White Hats are behind that part of the production."
+        },
+        {
+          "label": "B",
+          "text": "Christian",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Actually the White Hats are behind that part of the production."
+        },
+        {
+          "label": "C",
+          "text": "Twin Towers",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Actually the White Hats are behind that part of the production."
+        },
+        {
+          "label": "D",
+          "text": "White Hats",
+          "isCorrect": true,
+          "rationale": "Actually the White Hats are behind that part of the production."
+        }
+      ],
+      "hint": "Think about the four events in Scare Events.",
+      "correctAnswer": "D"
+    },
+    {
+      "number": 12,
+      "question": "Complete the statement: Communications shut down for 72 hours, in darkness told at 72 to 74 hours, and the staged blame runs Iran, China, Russia, and ____ against NATO while the awake know it is staged.",
+      "options": [
+        {
+          "label": "A",
+          "text": "North Korea",
+          "isCorrect": true,
+          "rationale": "Communications shut down for 72 hours, in darkness told at 72 to 74 hours, and the staged blame runs Iran, China, Russia, and North Korea against NATO while the awake know it is staged."
+        },
+        {
+          "label": "B",
+          "text": "plasma crystalline",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Communications shut down for 72 hours, in darkness told at 72 to 74 hours, and the staged blame runs Iran, China, Russia, and North Korea against NATO while the awake know it is staged."
+        },
+        {
+          "label": "C",
+          "text": "shielded",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Communications shut down for 72 hours, in darkness told at 72 to 74 hours, and the staged blame runs Iran, China, Russia, and North Korea against NATO while the awake know it is staged."
+        },
+        {
+          "label": "D",
+          "text": "architecture",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Communications shut down for 72 hours, in darkness told at 72 to 74 hours, and the staged blame runs Iran, China, Russia, and North Korea against NATO while the awake know it is staged."
+        }
+      ],
+      "hint": "Think about the four events in Scare Events.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 13,
+      "question": "Complete the statement: Second, the ____ III scare: air raid sirens, the threat of being nuked, convincing and far out.",
+      "options": [
+        {
+          "label": "A",
+          "text": "disclosure",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Second, the World War III scare: air raid sirens, the threat of being nuked, convincing and far out."
+        },
+        {
+          "label": "B",
+          "text": "World War",
+          "isCorrect": true,
+          "rationale": "Second, the World War III scare: air raid sirens, the threat of being nuked, convincing and far out."
+        },
+        {
+          "label": "C",
+          "text": "Resonating Army",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Second, the World War III scare: air raid sirens, the threat of being nuked, convincing and far out."
+        },
+        {
+          "label": "D",
+          "text": "North Korea",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Second, the World War III scare: air raid sirens, the threat of being nuked, convincing and far out."
+        }
+      ],
+      "hint": "Think about the four events in Scare Events.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 14,
+      "question": "Complete the statement: Third, the fake alien invasion, fifty percent fake and fifty percent real — holographic fleets and repurposed craft, parasites apparently joining the ____ III fighting, then the good ones taking out the bad.",
+      "options": [
+        {
+          "label": "A",
+          "text": "replica consciousness",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Third, the fake alien invasion, fifty percent fake and fifty percent real — holographic fleets and repurposed craft, parasites apparently joining the World War III fighting, then the good ones taking out the bad."
+        },
+        {
+          "label": "B",
+          "text": "World War",
+          "isCorrect": true,
+          "rationale": "Third, the fake alien invasion, fifty percent fake and fifty percent real — holographic fleets and repurposed craft, parasites apparently joining the World War III fighting, then the good ones taking out the bad."
+        },
+        {
+          "label": "C",
+          "text": "religion string",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Third, the fake alien invasion, fifty percent fake and fifty percent real — holographic fleets and repurposed craft, parasites apparently joining the World War III fighting, then the good ones taking out the bad."
+        },
+        {
+          "label": "D",
+          "text": "18 days",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Third, the fake alien invasion, fifty percent fake and fifty percent real — holographic fleets and repurposed craft, parasites apparently joining the World War III fighting, then the good ones taking out the bad."
+        }
+      ],
+      "hint": "Think about the four events in Scare Events.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 15,
+      "question": "Complete the statement: Ships seen before the portal are taken for an invasion, and that ____ is part of the event.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Christian",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Ships seen before the portal are taken for an invasion, and that misreading is part of the event."
+        },
+        {
+          "label": "B",
+          "text": "misreading",
+          "isCorrect": true,
+          "rationale": "Ships seen before the portal are taken for an invasion, and that misreading is part of the event."
+        },
+        {
+          "label": "C",
+          "text": "18 days",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Ships seen before the portal are taken for an invasion, and that misreading is part of the event."
+        },
+        {
+          "label": "D",
+          "text": "emergency broadcast",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Ships seen before the portal are taken for an invasion, and that misreading is part of the event."
+        }
+      ],
+      "hint": "Think about the four events in Scare Events.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 16,
+      "question": "Complete the statement: Fourth, the last main satanic buildings are hit with energy weapons, just like the ____: Buckingham Palace, the Three Gorges Dam, the White House, Disney World among them.",
+      "options": [
+        {
+          "label": "A",
+          "text": "scare events",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Fourth, the last main satanic buildings are hit with energy weapons, just like the Twin Towers: Buckingham Palace, the Three Gorges Dam, the White House, Disney World among them."
+        },
+        {
+          "label": "B",
+          "text": "charging light",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Fourth, the last main satanic buildings are hit with energy weapons, just like the Twin Towers: Buckingham Palace, the Three Gorges Dam, the White House, Disney World among them."
+        },
+        {
+          "label": "C",
+          "text": "perceived knowledge",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Fourth, the last main satanic buildings are hit with energy weapons, just like the Twin Towers: Buckingham Palace, the Three Gorges Dam, the White House, Disney World among them."
+        },
+        {
+          "label": "D",
+          "text": "Twin Towers",
+          "isCorrect": true,
+          "rationale": "Fourth, the last main satanic buildings are hit with energy weapons, just like the Twin Towers: Buckingham Palace, the Three Gorges Dam, the White House, Disney World among them."
+        }
+      ],
+      "hint": "Think about the four events in Scare Events.",
+      "correctAnswer": "D"
+    },
+    {
+      "number": 17,
+      "question": "Complete the statement: The count is told at 44 and at 34 in the same ____, and both numbers stand as stated.",
+      "options": [
+        {
+          "label": "A",
+          "text": "upgraded aether",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. The count is told at 44 and at 34 in the same telling, and both numbers stand as stated."
+        },
+        {
+          "label": "B",
+          "text": "telling",
+          "isCorrect": true,
+          "rationale": "The count is told at 44 and at 34 in the same telling, and both numbers stand as stated."
+        },
+        {
+          "label": "C",
+          "text": "staging",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. The count is told at 44 and at 34 in the same telling, and both numbers stand as stated."
+        },
+        {
+          "label": "D",
+          "text": "communications",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. The count is told at 44 and at 34 in the same telling, and both numbers stand as stated."
+        }
+      ],
+      "hint": "Think about the four events in Scare Events.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 18,
+      "question": "Complete the statement: Scare events come before disclosure, or disclosure first makes them ____.",
+      "options": [
+        {
+          "label": "A",
+          "text": "ineffective",
+          "isCorrect": true,
+          "rationale": "Scare events come before disclosure, or disclosure first makes them ineffective."
+        },
+        {
+          "label": "B",
+          "text": "North Korea",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Scare events come before disclosure, or disclosure first makes them ineffective."
+        },
+        {
+          "label": "C",
+          "text": "2,000 years",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Scare events come before disclosure, or disclosure first makes them ineffective."
+        },
+        {
+          "label": "D",
+          "text": "shielded",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Scare events come before disclosure, or disclosure first makes them ineffective."
+        }
+      ],
+      "hint": "Think about order and cost in Scare Events.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 19,
+      "question": "Complete the statement: Then a little ____, then the aliens go boom with the flash.",
+      "options": [
+        {
+          "label": "A",
+          "text": "golden ticket",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Then a little disclosure, then the aliens go boom with the flash."
+        },
+        {
+          "label": "B",
+          "text": "North Korea",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Then a little disclosure, then the aliens go boom with the flash."
+        },
+        {
+          "label": "C",
+          "text": "disclosure",
+          "isCorrect": true,
+          "rationale": "Then a little disclosure, then the aliens go boom with the flash."
+        },
+        {
+          "label": "D",
+          "text": "upgraded aether",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Then a little disclosure, then the aliens go boom with the flash."
+        }
+      ],
+      "hint": "Think about order and cost in Scare Events.",
+      "correctAnswer": "C"
+    },
+    {
+      "number": 20,
+      "question": "Complete the statement: After the four comes the EBS lockdown — about ____ of disclosure putting the world into trauma and breakdown — and then the main event: the projection dome drops, the realm flips back, and the flashes run.",
+      "options": [
+        {
+          "label": "A",
+          "text": "White Hats",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. After the four comes the EBS lockdown — about 18 days of disclosure putting the world into trauma and breakdown — and then the main event: the projection dome drops, the realm flips back, and the flashes run."
+        },
+        {
+          "label": "B",
+          "text": "memory returning",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. After the four comes the EBS lockdown — about 18 days of disclosure putting the world into trauma and breakdown — and then the main event: the projection dome drops, the realm flips back, and the flashes run."
+        },
+        {
+          "label": "C",
+          "text": "shielded",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. After the four comes the EBS lockdown — about 18 days of disclosure putting the world into trauma and breakdown — and then the main event: the projection dome drops, the realm flips back, and the flashes run."
+        },
+        {
+          "label": "D",
+          "text": "18 days",
+          "isCorrect": true,
+          "rationale": "After the four comes the EBS lockdown — about 18 days of disclosure putting the world into trauma and breakdown — and then the main event: the projection dome drops, the realm flips back, and the flashes run."
+        }
+      ],
+      "hint": "Think about order and cost in Scare Events.",
+      "correctAnswer": "D"
+    },
+    {
+      "number": 21,
+      "question": "Complete the statement: The stages get more traumatic past the first events, peak-fear to peak-fear, emotion guided from the ____.",
+      "options": [
+        {
+          "label": "A",
+          "text": "television",
+          "isCorrect": true,
+          "rationale": "The stages get more traumatic past the first events, peak-fear to peak-fear, emotion guided from the television."
+        },
+        {
+          "label": "B",
+          "text": "perceived knowledge",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. The stages get more traumatic past the first events, peak-fear to peak-fear, emotion guided from the television."
+        },
+        {
+          "label": "C",
+          "text": "golden ticket",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. The stages get more traumatic past the first events, peak-fear to peak-fear, emotion guided from the television."
+        },
+        {
+          "label": "D",
+          "text": "upgraded aether",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. The stages get more traumatic past the first events, peak-fear to peak-fear, emotion guided from the television."
+        }
+      ],
+      "hint": "Think about order and cost in Scare Events.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 22,
+      "question": "Complete the statement: Panic brings suicides and heart attacks; myocarditis ____ hits in the panic, and the devout, the elderly, and people with breathing trouble are hit at the beginning.",
+      "options": [
+        {
+          "label": "A",
+          "text": "misreading",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Panic brings suicides and heart attacks; myocarditis breathlessness hits in the panic, and the devout, the elderly, and people with breathing trouble are hit at the beginning."
+        },
+        {
+          "label": "B",
+          "text": "breathlessness",
+          "isCorrect": true,
+          "rationale": "Panic brings suicides and heart attacks; myocarditis breathlessness hits in the panic, and the devout, the elderly, and people with breathing trouble are hit at the beginning."
+        },
+        {
+          "label": "C",
+          "text": "charging light",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Panic brings suicides and heart attacks; myocarditis breathlessness hits in the panic, and the devout, the elderly, and people with breathing trouble are hit at the beginning."
+        },
+        {
+          "label": "D",
+          "text": "activation",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Panic brings suicides and heart attacks; myocarditis breathlessness hits in the panic, and the devout, the elderly, and people with breathing trouble are hit at the beginning."
+        }
+      ],
+      "hint": "Think about order and cost in Scare Events.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 23,
+      "question": "Complete the statement: The lesson is hardwired into the sol's ____ — never again — and the parasites who built the system being exposed have already been removed.",
+      "options": [
+        {
+          "label": "A",
+          "text": "breathlessness",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. The lesson is hardwired into the sol's architecture — never again — and the parasites who built the system being exposed have already been removed."
+        },
+        {
+          "label": "B",
+          "text": "architecture",
+          "isCorrect": true,
+          "rationale": "The lesson is hardwired into the sol's architecture — never again — and the parasites who built the system being exposed have already been removed."
+        },
+        {
+          "label": "C",
+          "text": "memory returning",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. The lesson is hardwired into the sol's architecture — never again — and the parasites who built the system being exposed have already been removed."
+        },
+        {
+          "label": "D",
+          "text": "scare events",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. The lesson is hardwired into the sol's architecture — never again — and the parasites who built the system being exposed have already been removed."
+        }
+      ],
+      "hint": "Think about order and cost in Scare Events.",
+      "correctAnswer": "B"
+    },
+    {
+      "number": 24,
+      "question": "Complete the statement: Soul-selling and running a world alone end here; the ____ of the production exist because a population that is not scared will rebuild the trap.",
+      "options": [
+        {
+          "label": "A",
+          "text": "upgraded aether",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Soul-selling and running a world alone end here; the belts-and-braces of the production exist because a population that is not scared will rebuild the trap."
+        },
+        {
+          "label": "B",
+          "text": "memory returning",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Soul-selling and running a world alone end here; the belts-and-braces of the production exist because a population that is not scared will rebuild the trap."
+        },
+        {
+          "label": "C",
+          "text": "belts-and-braces",
+          "isCorrect": true,
+          "rationale": "Soul-selling and running a world alone end here; the belts-and-braces of the production exist because a population that is not scared will rebuild the trap."
+        },
+        {
+          "label": "D",
+          "text": "Twin Towers",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Soul-selling and running a world alone end here; the belts-and-braces of the production exist because a population that is not scared will rebuild the trap."
+        }
+      ],
+      "hint": "Think about order and cost in Scare Events.",
+      "correctAnswer": "C"
+    },
+    {
+      "number": 25,
+      "question": "Complete the statement: Know the four events by name before they start, and the ____ cannot do its worst.",
+      "options": [
+        {
+          "label": "A",
+          "text": "original vessel",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Know the four events by name before they start, and the staging cannot do its worst."
+        },
+        {
+          "label": "B",
+          "text": "staging",
+          "isCorrect": true,
+          "rationale": "Know the four events by name before they start, and the staging cannot do its worst."
+        },
+        {
+          "label": "C",
+          "text": "Christian",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Know the four events by name before they start, and the staging cannot do its worst."
+        },
+        {
+          "label": "D",
+          "text": "misreading",
+          "isCorrect": false,
+          "rationale": "That does not complete the statement. Know the four events by name before they start, and the staging cannot do its worst."
+        }
+      ],
+      "hint": "Think about strategic implications in Scare Events.",
+      "correctAnswer": "B"
     }
-   ],
-   "hint": "Think about who Broader Context says is shielded, and why.",
-   "correctAnswer": "A"
-  },
-  {
-   "number": 4,
-   "question": "Why is the shock hard-wired into the soul-architecture even though the parasites are already gone?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Because the G.A.A. could not remove the parasites completely and expects them to return.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. The parasites are already removed from all simulations; the protocol is a deterrent, not an expectation of return."
-    },
-    {
-     "label": "B",
-     "text": "Because the shock is a punishment imposed for humanity's complicity with the parasites.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. The induction of terror is explicitly neither arbitrary nor retaliatory."
-    },
-    {
-     "label": "C",
-     "text": "Because unawakened souls demanded a demonstration before they would accept liberation.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. No such demand is described; the inscription is the G.A.A.'s design."
-    },
-    {
-     "label": "D",
-     "text": "As a belts-and-braces permanent deterrent, so the memory of the terror prevents any recurrence of the aberration.",
-     "isCorrect": true,
-     "rationale": "The report states hard-wiring the memory of this shock directly into the soul-architecture establishes a permanent deterrent under a strict belts-and-braces protocol: even though the parasites are already gone, the inscribed memory ensures the aberration can never recur."
-    }
-   ],
-   "hint": "Think about the Shock Inscription subsection's protocol name.",
-   "correctAnswer": "D"
-  },
-  {
-   "number": 5,
-   "question": "Through which primary mechanism is the sequential escalation of peak fear delivered to the unawakened masses?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Subconscious dream infiltration carried through ordinary sleep cycles across the population.",
-     "isCorrect": false,
-     "rationale": "Emotional states are guided through broadcast media, not through dreams."
-    },
-    {
-     "label": "B",
-     "text": "Visual distortions that appear directly in the sky above major cities before any broadcast begins.",
-     "isCorrect": false,
-     "rationale": "Physical and visual disruptions come later, after media-guided scares have broken down rigid mental filters."
-    },
-    {
-     "label": "C",
-     "text": "Direct acoustic wave emissions sent from subterranean installations under the cities.",
-     "isCorrect": false,
-     "rationale": "The named delivery path is television, not acoustic emissions from underground sites."
-    },
-    {
-     "label": "D",
-     "text": "Television broadcasts.",
-     "isCorrect": true,
-     "rationale": "The operational delivery of the scare events is steered directly through the television."
-    }
-   ],
-   "hint": "Think about the screen that steers the public from one fear to the next.",
-   "correctAnswer": "D"
-  },
-  {
-   "number": 6,
-   "question": "What is the long-term structural function of hard-wiring extreme shock into an entity soul-architecture?",
-   "options": [
-    {
-     "label": "A",
-     "text": "To lock souls into permanent reincarnation inside controlled simulations.",
-     "isCorrect": false,
-     "rationale": "The inscription is a safeguard for liberated existence, not a lock into further reincarnation."
-    },
-    {
-     "label": "B",
-     "text": "To let the Galactic Ancestral Alliance steer the thoughts of every living entity.",
-     "isCorrect": false,
-     "rationale": "The inscription is a deterrent against soul compromise, not a means of steering every thought."
-    },
-    {
-     "label": "C",
-     "text": "To shut down emotion so entities can work from pure logic alone.",
-     "isCorrect": false,
-     "rationale": "The shock is a permanent deterrent against compromise, not a removal of emotion."
-    },
-    {
-     "label": "D",
-     "text": "To set an absolute safeguard so no soul tries to run a world alone or sell a soul again, even in a future epoch.",
-     "isCorrect": true,
-     "rationale": "The trauma guarantees that the slippery slope of ego, autonomy, and soul compromise will never be initiated again."
-    }
-   ],
-   "hint": "Think about what the inscribed shock is meant to stop in a future epoch.",
-   "correctAnswer": "D"
-  },
-  {
-   "number": 7,
-   "question": "How is the emotional state of the masses steered during the scare events?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Through subliminal frequencies embedded in the realm's background UHF carrier field.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. The steering mechanism named is the television."
-    },
-    {
-     "label": "B",
-     "text": "By the NPC population, whose programmed reactions the true souls unconsciously mirror.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. Delivery is steered directly through the television broadcasts."
-    },
-    {
-     "label": "C",
-     "text": "Through dreams implanted the night before each escalation phase begins.",
-     "isCorrect": false,
-     "rationale": "Not what the report says. No dream implantation is described as the steering mechanism."
-    },
-    {
-     "label": "D",
-     "text": "Directly through the television, guided systematically from one state of peak fear to the next.",
-     "isCorrect": true,
-     "rationale": "The report states the operational delivery of the scare events is steered directly through the television, and the emotional state of the masses is guided systematically from one state of peak fear to the next, maintaining continuous psychological tension."
-    }
-   ],
-   "hint": "Think about the Broadcast Guidance subsection.",
-   "correctAnswer": "D"
-  },
-  {
-   "number": 8,
-   "question": "Which of these is NOT a strategic outcome of the scare events?",
-   "options": [
-    {
-     "label": "A",
-     "text": "An irreversible pedagogical seal so the historical aberrations of the simulations cannot return.",
-     "isCorrect": false,
-     "rationale": "Treating the terror as an educational intervention ensures that the historical aberrations of the simulations can never recur."
-    },
-    {
-     "label": "B",
-     "text": "Reintroduction of parasitic entities to test whether human resilience has improved.",
-     "isCorrect": true,
-     "rationale": "The parasites are already gone, and the seal exists so those aberrations can never recur. They are not brought back as a test."
-    },
-    {
-     "label": "C",
-     "text": "Permanent removal of any inclination toward soul selling or complicity with hierarchical deceit.",
-     "isCorrect": false,
-     "rationale": "The hard-wired memory of extreme terror permanently eliminates any inclination toward soul selling."
-    },
-    {
-     "label": "D",
-     "text": "Extinction of the ambition to manage, govern, or control a realm independently outside of cosmic harmony, in any future epoch.",
-     "isCorrect": false,
-     "rationale": "The trauma guarantees that no entity will harbor the ambition to control a realm independently outside of cosmic harmony."
-    }
-   ],
-   "hint": "Weigh each outcome against the permanent terms of the liberated existence.",
-   "correctAnswer": "B"
-  },
-  {
-   "number": 9,
-   "question": "Why does the Galactic Ancestral Alliance still inscribe trauma under a belts-and-braces protocol when the parasites are already gone?",
-   "options": [
-    {
-     "label": "A",
-     "text": "So future parasitic invasions can be spotted in the outer realms before they reach physical space or re-enter the simulations.",
-     "isCorrect": false,
-     "rationale": "The parasites are already gone and cannot re-enter the simulations. The protocol is not an invasion alarm."
-    },
-    {
-     "label": "B",
-     "text": "So the physical infrastructure of the simulation can be rebuilt after a structural collapse.",
-     "isCorrect": false,
-     "rationale": "The protocol is a structural inscription in consciousness, not a rebuild of physical infrastructure."
-    },
-    {
-     "label": "C",
-     "text": "So the slippery slope of ego, autonomy, and soul compromise is not started again in any future epoch, even with the parasites already gone.",
-     "isCorrect": true,
-     "rationale": "Even though the parasites are already gone, soul compromise will never be initiated again in any future epoch."
-    },
-    {
-     "label": "D",
-     "text": "So unawakened entities can be punished for past complicity with parasitic control.",
-     "isCorrect": false,
-     "rationale": "The shock is a pedagogical and protective intervention, not a punishment for past complicity."
-    }
-   ],
-   "hint": "Think about the inner slope the shock is meant to block in a later epoch.",
-   "correctAnswer": "C"
-  },
-  {
-   "number": 10,
-   "question": "How does the trauma from media-guided scares prepare the unawakened populace for later macro-events?",
-   "options": [
-    {
-     "label": "A",
-     "text": "By replacing sensory perception with artificial memory implants.",
-     "isCorrect": false,
-     "rationale": "The scares break down rigid mental filters. They do not replace perception with implants."
-    },
-    {
-     "label": "B",
-     "text": "By breaking down rigid mental filters so later physical and visual disruptions can land.",
-     "isCorrect": true,
-     "rationale": "Media-guided scares break down rigid mental filters and set the stage for subsequent physical and visual disruptions of the realm."
-    },
-    {
-     "label": "C",
-     "text": "By granting instant access to cosmic telepathic communications.",
-     "isCorrect": false,
-     "rationale": "The preparation is the breakdown of rigid mental filters, not a grant of telepathy."
-    },
-    {
-     "label": "D",
-     "text": "By inducing a full loss of memory about earlier events inside the simulation.",
-     "isCorrect": false,
-     "rationale": "The shock engraves a permanent memory. It does not wipe earlier history."
-    }
-   ],
-   "hint": "Think about what happens to rigid mental defenses before the realm itself is disrupted.",
-   "correctAnswer": "B"
-  },
-  {
-   "number": 11,
-   "question": "How is the Galactic Ancestral Alliance defined within these awakening operations?",
-   "options": [
-    {
-     "label": "A",
-     "text": "A hostile faction still competing with former parasites for control of soul energy across the simulations.",
-     "isCorrect": false,
-     "rationale": "The alliance is the benevolent collective directing liberation. The parasites have already been removed."
-    },
-    {
-     "label": "B",
-     "text": "A neutral observer group that records simulation data and does not intervene in the population.",
-     "isCorrect": false,
-     "rationale": "The alliance directs the scare events and the awakening operations. It does not stand aside as a recorder."
-    },
-    {
-     "label": "C",
-     "text": "A technological council that enforces artificial law across physical dimensions and city administrations.",
-     "isCorrect": false,
-     "rationale": "The alliance is a cosmic collective implementing psychological shocks, not a technological legal council."
-    },
-    {
-     "label": "D",
-     "text": "A benevolent cosmic collective directing the awakening and these shocks.",
-     "isCorrect": true,
-     "rationale": "The G.A.A. is the overarching benevolent cosmic collective directing the awakening operations and the essential psychological shocks."
-    }
-   ],
-   "hint": "Think about the collective that directs both the awakening and these shocks.",
-   "correctAnswer": "D"
-  },
-  {
-   "number": 12,
-   "question": "Which statement matches the operational nature of the scare events?",
-   "options": [
-    {
-     "label": "A",
-     "text": "They ease off after the first shock so the public can settle back into consensus denial.",
-     "isCorrect": false,
-     "rationale": "Trauma intensifies after the initial events so the unawakened mind cannot fall back into complacency or consensus denial."
-    },
-    {
-     "label": "B",
-     "text": "They are an ongoing military campaign against occupants who remain inside the simulations.",
-     "isCorrect": false,
-     "rationale": "They do not constitute a battle against an active enemy. The parasites have already been removed."
-    },
-    {
-     "label": "C",
-     "text": "They replace the exit from the reality matrix with a permanent stay inside the old normalcy.",
-     "isCorrect": false,
-     "rationale": "They serve as the required psychological gateway for collective liberation, not a reason to remain in artificial normalcy."
-    },
-    {
-     "label": "D",
-     "text": "They function strictly as a pedagogical and protective intervention.",
-     "isCorrect": true,
-     "rationale": "The scare events function strictly as a pedagogical and protective intervention, an indelible lesson rather than a war."
-    }
-   ],
-   "hint": "Think about the role these shocks play once the parasites are already gone.",
-   "correctAnswer": "D"
-  },
-  {
-   "number": 13,
-   "question": "What is the soul-architecture in the context of these existential safeguards?",
-   "options": [
-    {
-     "label": "A",
-     "text": "An artificial software matrix built by parasites to limit the expansion of consciousness inside the simulations.",
-     "isCorrect": false,
-     "rationale": "Soul-architecture is the foundational energetic construct of an entity, not a parasite-built software limit."
-    },
-    {
-     "label": "B",
-     "text": "The collective broadcast frequency sent through global television networks to steer peak fear from one event to the next.",
-     "isCorrect": false,
-     "rationale": "Television steers the delivery of peak fear. It is not the soul-architecture itself."
-    },
-    {
-     "label": "C",
-     "text": "The physical neurological network that processes ordinary sensory input from the surrounding realm during each shock.",
-     "isCorrect": false,
-     "rationale": "The construct is energetic, and survival memories and existential safeguards are inscribed there, not in brain tissue."
-    },
-    {
-     "label": "D",
-     "text": "The foundational energetic construct of an entity, where survival memories and existential safeguards are permanently inscribed as a lasting deterrent.",
-     "isCorrect": true,
-     "rationale": "Soul-architecture is the foundational energetic construct of an entity into which survival memories and existential safeguards are permanently inscribed."
-    }
-   ],
-   "hint": "Think about the construct where survival memories and safeguards are inscribed.",
-   "correctAnswer": "D"
-  },
-  {
-   "number": 14,
-   "question": "True or False: As the timeline moves past the initial scare events, the degree of trauma intensifies significantly.",
-   "options": [
-    {
-     "label": "A",
-     "text": "True",
-     "isCorrect": true,
-     "rationale": "Past the initial scare events, the degree of trauma intensifies significantly, so the unawakened mind cannot fall back into complacency or consensus denial."
-    },
-    {
-     "label": "B",
-     "text": "False",
-     "isCorrect": false,
-     "rationale": "The degree of trauma does not ease. It intensifies so complacency and consensus denial cannot return."
-    }
-   ],
-   "hint": "Think about whether the shock eases or deepens after the opening events.",
-   "correctAnswer": "A"
-  },
-  {
-   "number": 15,
-   "question": "Why is severe traumatic shock still required for the general unawakened populace after the parasites are gone?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Because the Galactic Ancestral Alliance must clear space in the simulation for new physical entities.",
-     "isCorrect": false,
-     "rationale": "The shock engraves a safeguard in consciousness. It is not a way to clear physical space."
-    },
-    {
-     "label": "B",
-     "text": "Because television networks need high viewer engagement during the transition.",
-     "isCorrect": false,
-     "rationale": "Television is the steering mechanism for peak fear, not a bid for viewer engagement."
-    },
-    {
-     "label": "C",
-     "text": "Because that populace must still receive debilitating trauma and catatonic shock so the safeguard is inscribed.",
-     "isCorrect": true,
-     "rationale": "The general population must experience debilitating trauma and catatonic shock so the shock wave is embedded permanently into consciousness."
-    },
-    {
-     "label": "D",
-     "text": "Because parasites left physical traps that a fear response is needed to disarm.",
-     "isCorrect": false,
-     "rationale": "Parasites have already been completely removed. There is no remaining trap to disarm."
-    }
-   ],
-   "hint": "Think about what the unprepared mind still needs inscribed.",
-   "correctAnswer": "C"
-  },
-  {
-   "number": 16,
-   "question": "What does the term Peak Fear describe within the delivery of the scare events?",
-   "options": [
-    {
-     "label": "A",
-     "text": "The staged threshold of maximum panic.",
-     "isCorrect": true,
-     "rationale": "Peak fear is the staged threshold of maximum panic and emotional extremity, guided from one event to the next via broadcast media."
-    },
-    {
-     "label": "B",
-     "text": "The total loss of physical memory among elderly populations during the opening wave.",
-     "isCorrect": false,
-     "rationale": "Peak fear is a staged emotional threshold delivered by broadcast media, not memory loss in the elderly."
-    },
-    {
-     "label": "C",
-     "text": "The moment parasitic forces launch a final counter-offensive through the media.",
-     "isCorrect": false,
-     "rationale": "The parasites are already gone. Peak fear is a guided emotional threshold, not their counter-offensive."
-    },
-    {
-     "label": "D",
-     "text": "The calm of entities who integrated the disclosure material before the broadcasts began.",
-     "isCorrect": false,
-     "rationale": "Prepared individuals are shielded from the shock. Peak fear is the panic guided across the unawakened."
-    }
-   ],
-   "hint": "Think about the emotional extremity the broadcasts move from one event to the next.",
-   "correctAnswer": "A"
-  },
-  {
-   "number": 17,
-   "question": "What entity ambition is permanently extinguished by the hard-wired trauma?",
-   "options": [
-    {
-     "label": "A",
-     "text": "The desire to study historical records of the simulations.",
-     "isCorrect": false,
-     "rationale": "The safeguard targets soul selling and isolated hubris, not the study of history."
-    },
-    {
-     "label": "B",
-     "text": "The capacity to form emotional bonds with other conscious entities.",
-     "isCorrect": false,
-     "rationale": "The inscription is a deterrent against soul compromise and isolated rule, not against emotional bonds."
-    },
-    {
-     "label": "C",
-     "text": "The ambition to manage, govern, or control a realm independently outside of cosmic harmony.",
-     "isCorrect": true,
-     "rationale": "The trauma guarantees that no entity will harbor the ambition to control a realm independently outside of cosmic harmony."
-    },
-    {
-     "label": "D",
-     "text": "The inclination to use technology for ordinary communication inside the matrix during and after the broadcasts.",
-     "isCorrect": false,
-     "rationale": "The extinguished ambition is independent rule of a realm, not the use of communication technology."
-    }
-   ],
-   "hint": "Think about governing a realm apart from cosmic harmony.",
-   "correctAnswer": "C"
-  },
-  {
-   "number": 18,
-   "question": "True or False: Prepared individuals are exempt because they were physically evacuated from the simulation before the scare events begin.",
-   "options": [
-    {
-     "label": "A",
-     "text": "True",
-     "isCorrect": false,
-     "rationale": "The shield is not a physical evacuation from the simulation."
-    },
-    {
-     "label": "B",
-     "text": "False",
-     "isCorrect": true,
-     "rationale": "They actively absorbed and accepted these disclosures in advance, rendering forced traumatic intervention unnecessary for their consciousness."
-    }
-   ],
-   "hint": "Think about what actually shields a person from the forced shock.",
-   "correctAnswer": "B"
-  },
-  {
-   "number": 19,
-   "question": "How is psychological denial kept from returning during the scare events?",
-   "options": [
-    {
-     "label": "A",
-     "text": "By sending direct verbal warnings through planetary telepathic links to every unawakened person at once.",
-     "isCorrect": false,
-     "rationale": "Delivery is steered directly through the television, not through telepathic warnings."
-    },
-    {
-     "label": "B",
-     "text": "By guiding emotional states from one state of peak fear to the next and keeping the tension continuous.",
-     "isCorrect": true,
-     "rationale": "The masses are guided systematically from one state of peak fear to the next, maintaining continuous psychological tension."
-    },
-    {
-     "label": "C",
-     "text": "By moving the delivery off television and onto subterranean acoustic waves.",
-     "isCorrect": false,
-     "rationale": "The operational delivery stays steered directly through the television."
-    },
-    {
-     "label": "D",
-     "text": "By phasing the trauma out in favor of gentle verbal instruction after the first broadcast.",
-     "isCorrect": false,
-     "rationale": "Trauma intensifies past the initial events so the mind cannot fall back into complacency or consensus denial."
-    }
-   ],
-   "hint": "Think about how tension is held from one broadcast to the next.",
-   "correctAnswer": "B"
-  },
-  {
-   "number": 20,
-   "question": "Within these disclosures, how are simulations defined?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Temporary training grounds reserved for Galactic Ancestral Alliance operatives.",
-     "isCorrect": false,
-     "rationale": "They are the realms from which parasites were extracted, not a private training ground for the alliance."
-    },
-    {
-     "label": "B",
-     "text": "The artificial reality construct and realms from which parasitic entities have already been entirely extracted.",
-     "isCorrect": true,
-     "rationale": "Simulations are the artificial reality construct and realms from which parasitic entities have already been entirely extracted."
-    },
-    {
-     "label": "C",
-     "text": "Computer models human scientists use to predict global climate events and other physical changes in the realm.",
-     "isCorrect": false,
-     "rationale": "Simulations here are the artificial reality construct and realms, not scientific climate models."
-    },
-    {
-     "label": "D",
-     "text": "Physical brain structures that generate brief hallucinations.",
-     "isCorrect": false,
-     "rationale": "They are artificial realms, not brain structures that produce hallucinations."
-    }
-   ],
-   "hint": "Think about the artificial realms and what has already been taken out of them.",
-   "correctAnswer": "B"
-  },
-  {
-   "number": 21,
-   "question": "How does the Galactic Ancestral Alliance guarantee that historical aberrations inside the simulations cannot return in a future epoch?",
-   "options": [
-    {
-     "label": "A",
-     "text": "By resetting simulation timelines whenever ego begins to rise, over and over, across later epochs.",
-     "isCorrect": false,
-     "rationale": "The safeguard is a permanent inscription, not a series of timeline resets."
-    },
-    {
-     "label": "B",
-     "text": "By placing every human soul into an eternal stasis environment where no further choice or epoch can begin.",
-     "isCorrect": false,
-     "rationale": "The guarantee is an educational seal in consciousness, not placement into stasis."
-    },
-    {
-     "label": "C",
-     "text": "By disabling every electronic broadcast device so no later transmission can reach the population.",
-     "isCorrect": false,
-     "rationale": "The seal is inscribed in the soul-architecture. It is not a shutdown of broadcast hardware."
-    },
-    {
-     "label": "D",
-     "text": "By treating the terror as an educational intervention after the parasites are gone, so the awakening is definitive and those aberrations cannot return.",
-     "isCorrect": true,
-     "rationale": "That educational intervention following the removal of the parasites ensures the historical aberrations of the simulations can never recur."
-    }
-   ],
-   "hint": "Think about the educational seal left inside the soul after the parasites are gone.",
-   "correctAnswer": "D"
-  },
-  {
-   "number": 22,
-   "question": "Why are the scare events called a pedagogical and protective intervention?",
-   "options": [
-    {
-     "label": "A",
-     "text": "Because they protect former parasitic entities from retaliation by awakened souls.",
-     "isCorrect": false,
-     "rationale": "Parasites have already been completely removed. They are not the ones being protected."
-    },
-    {
-     "label": "B",
-     "text": "Because they are ordinary coursework inside matrix schools.",
-     "isCorrect": false,
-     "rationale": "The lesson is a cosmic shock inscription, not standard coursework in matrix schools."
-    },
-    {
-     "label": "C",
-     "text": "Because they teach entities how to build independent virtual realms of their own.",
-     "isCorrect": false,
-     "rationale": "The intervention blocks the ambition to control a realm independently. It does not teach that project."
-    },
-    {
-     "label": "D",
-     "text": "Because they are an indelible lesson that also shields future integrity.",
-     "isCorrect": true,
-     "rationale": "They function strictly as a pedagogical and protective intervention, an indelible lesson engineered to terminate the cycle of spiritual degradation."
-    }
-   ],
-   "hint": "Think about the lesson and the future integrity it protects.",
-   "correctAnswer": "D"
-  },
-  {
-   "number": 23,
-   "question": "What memory, once hard-wired, removes any future inclination toward soul selling?",
-   "options": [
-    {
-     "label": "A",
-     "text": "The visual image of alliance craft entering the atmospheric layer.",
-     "isCorrect": false,
-     "rationale": "The inscribed memory is the extreme terror of the scare events, not a picture of craft in the atmosphere."
-    },
-    {
-     "label": "B",
-     "text": "The recollection of physical failure among elderly populations during the first wave.",
-     "isCorrect": false,
-     "rationale": "The deterrent is the hard-wired memory of extreme terror, not the sight of others failing."
-    },
-    {
-     "label": "C",
-     "text": "The memory of living under parasitic administration before broadcast media existed.",
-     "isCorrect": false,
-     "rationale": "What is inscribed is the shock of the scare events, not a memory of pre-broadcast administration."
-    },
-    {
-     "label": "D",
-     "text": "The memory of extreme terror from the scare events.",
-     "isCorrect": true,
-     "rationale": "The hard-wired memory of extreme terror permanently eliminates any inclination toward soul selling or complicity with hierarchical deceit."
-    }
-   ],
-   "hint": "Think about the emotional wave that is engraved as the deterrent.",
-   "correctAnswer": "D"
-  },
-  {
-   "number": 24,
-   "question": "What role do the scare events play in the exit from the reality matrix?",
-   "options": [
-    {
-     "label": "A",
-     "text": "They supply raw energy that keeps the old simulations structurally stable.",
-     "isCorrect": false,
-     "rationale": "They are the required psychological gateway for collective liberation, not a power source for the old simulations."
-    },
-    {
-     "label": "B",
-     "text": "They delay the exit until every physical structure has been destroyed.",
-     "isCorrect": false,
-     "rationale": "They are the psychological gateway for liberation, not a delay until physical destruction is complete."
-    },
-    {
-     "label": "C",
-     "text": "They are the required psychological gateway for collective liberation.",
-     "isCorrect": true,
-     "rationale": "The scare events serve as the required psychological gateway for collective liberation inside the broader exit from the reality matrix."
-    },
-    {
-     "label": "D",
-     "text": "They are an optional recreational challenge for beings who are already fully awake.",
-     "isCorrect": false,
-     "rationale": "They are an essential intervention for the unawakened, not an optional challenge for the prepared."
-    }
-   ],
-   "hint": "Think about the psychological step the exit requires.",
-   "correctAnswer": "C"
-  },
-  {
-   "number": 25,
-   "question": "True or False: The unfolding terror is an engineered educational process rather than an unmanaged existential emergency.",
-   "options": [
-    {
-     "label": "A",
-     "text": "True",
-     "isCorrect": true,
-     "rationale": "The unfolding terror is an engineered educational process rather than an unmanaged existential emergency."
-    },
-    {
-     "label": "B",
-     "text": "False",
-     "isCorrect": false,
-     "rationale": "The terror is the lesson itself, engineered after the parasites have already been removed."
-    }
-   ],
-   "hint": "Think about whether the terror is a lesson or an unplanned crisis.",
-   "correctAnswer": "A"
-  }
- ]
+  ]
 }
