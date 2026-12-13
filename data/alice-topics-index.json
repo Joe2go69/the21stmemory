@@ -928,10 +928,10 @@
         {
           "id": "npc-population",
           "title": "NPC Population",
-          "description": "The profound reality that 97% of Earth's population consists of NPCs — synthetic beings created to maintain matrix control until their removal during the EMF flash.",
+          "description": "Most of the people around you are not what they appear to be: the NPC majority is 97% of the population, and they dissolve with the overlay.",
           "topic_image": "images/alice/npc-population.webp",
           "is_placeholder": false,
-          "added": "2026-07-19",
+          "added": "2026-12-12T19:05:31-07:00",
           "subtopics": [
             {
               "id": "non-player-characters",

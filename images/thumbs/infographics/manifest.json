@@ -1,9 +1,4 @@
 {
-  "images/alice/97-percent-synthetic-population-reality.webp": {
-    "sha1": "cc502ec85539767de8721153e05224f4b3bfcb58",
-    "width": 1536,
-    "height": 2752
-  },
   "images/alice/acoustic-physics-of-primordial-creation.webp": {
     "sha1": "b214c6053aa39c905c1d3e1cce074babf8f21388",
     "width": 1536,
@@ -256,6 +251,11 @@
   },
   "images/alice/mechanisms-of-the-subterranean-nexus.webp": {
     "sha1": "5b16e00e449842b11ac0d2c952e0c9ba644a94da",
+    "width": 1536,
+    "height": 2752
+  },
+  "images/alice/navigating-the-illusion-of-consensus.webp": {
+    "sha1": "eea38c3317245dd2a0c04b3a9740e4f31b0da2d8",
     "width": 1536,
     "height": 2752
   },

@@ -2,6 +2,16 @@
   "recent": [
     {
       "sourceId": "alice",
+      "topicId": "npc-population",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "NPC Population",
+      "description": "Most of the people around you are not what they appear to be: the NPC majority is 97% of the population, and they dissolve with the overlay.",
+      "topic_image": "images/alice/npc-population.webp",
+      "path": "dive/alice/npc-population.html",
+      "added": "2026-12-12T19:05:31-07:00"
+    },
+    {
+      "sourceId": "alice",
       "topicId": "emf-white-flash",
       "series": "Following Alice in the Rabbit Hole",
       "title": "EMF White Flash",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/black-crystal-locks.webp",
       "path": "dive/breakdown/black-crystal-locks.html",
       "added": "2026-12-08T01:16:51-07:00"
-    },
-    {
-      "sourceId": "revelations",
-      "topicId": "intelligence-first",
-      "series": "A Brief Synopsis of Revelations",
-      "title": "Intelligence First",
-      "description": "Intelligence First is the law that intelligence came before matter.",
-      "topic_image": "images/revelations/intelligence-first.webp",
-      "path": "dive/revelations/intelligence-first.html",
-      "added": "2026-12-07T23:55:38-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "alice",
+      "topicId": "npc-population",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "NPC Population",
+      "description": "Most of the people around you are not what they appear to be: the NPC majority is 97% of the population, and they dissolve with the overlay.",
+      "topic_image": "images/alice/npc-population.webp",
+      "path": "dive/alice/npc-population.html",
+      "added": "2026-12-12T19:05:31-07:00"
+    },
     {
       "sourceId": "alice",
       "topicId": "emf-white-flash",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/thuban-and-polaris.webp",
       "path": "dive/breakdown/thuban-and-polaris.html",
       "added": "2026-12-09T22:07:32-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "cosmology",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Cosmology",
-      "description": "The realm is one supermassive flat plain under a vast firmament, with our world at the very center of Gateway-10 and 178 worlds spread out together on that plain.",
-      "topic_image": "images/alice/cosmology.webp",
-      "path": "dive/alice/cosmology.html",
-      "added": "2026-12-09T19:08:31-07:00"
     }
   ],
   "featured": [
