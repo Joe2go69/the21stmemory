@@ -129,11 +129,6 @@
     "width": 1536,
     "height": 2752
   },
-  "images/alice/engineered-shocks-direct-eternal-awakening.webp": {
-    "sha1": "4f509b12836c58f5825b4f7b810fa43cd5fbe0e8",
-    "width": 1536,
-    "height": 2752
-  },
   "images/alice/erasing-old-world-truth-infographic.webp": {
     "sha1": "b3e18d806bb7e09ee47379c78a8c51c6156c93ca",
     "width": 1536,
@@ -1866,6 +1861,11 @@
   },
   "images/alice/behind-the-staged-sky-show.webp": {
     "sha1": "5b87914cc745180e7c8575db33e15bfa31b7e941",
+    "width": 1536,
+    "height": 2752
+  },
+  "images/alice/sequence-of-the-staged-revelation.webp": {
+    "sha1": "eee7dea9cc599900ba23f6862b7c681523c80964",
     "width": 1536,
     "height": 2752
   }
