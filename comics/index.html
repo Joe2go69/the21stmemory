@@ -67,82 +67,94 @@
     <div class="max-w-6xl mx-auto px-6 page-shell">
       <div class="mt-6 mb-8">
         <h1 class="page-hero-title--dive">Comics</h1>
-        <p class="text-mem-dim mt-3">Every 21st Memory comic in one place. Tap a card to open its reader.</p>
+        <p class="text-mem-dim mt-3">Every 21st Memory comic in one place, grouped by series in story order. Tap a card to open its reader — read ones get a ✓.</p>
+        <p id="comics-progress" class="mt-2" style="color:var(--accent-gold);font-weight:600"></p>
       </div>
-      <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3 mb-12">
-        <a href="../comics/behind-the-curtain-of-stars.html" class="block" aria-label="Read the comic: Behind the Curtain of Stars">
+      <section class="mb-10">
+        <h2 class="text-xl md:text-2xl font-semibold mb-4">Alice <span class="text-sm text-mem-dim font-normal">· 6 comics, in story order</span></h2>
+        <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <a href="../comics/behind-the-curtain-of-stars.html" class="block" data-comic-slug="behind-the-curtain-of-stars" aria-label="Read the comic: Behind the Curtain of Stars">
         <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
           <img src="../images/comics/behind-the-curtain-of-stars-cover.webp" alt="Cover of Behind the Curtain of Stars" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">
           <div class="min-w-0">
-            <h2 class="text-base md:text-lg font-semibold">Behind the Curtain of Stars</h2>
-            <p class="text-sm text-mem-dim mt-0.5">Alice · 12 pages</p>
+            <h3 class="text-base md:text-lg font-semibold"><span style="color:var(--accent-gold)">Alice #1</span> — Behind the Curtain of Stars <span style="background:var(--accent-gold);color:#0F0A1F;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:700;vertical-align:2px">START HERE</span></h3>
+            <p class="text-sm text-mem-dim mt-0.5">12 pages<span class="comic-read-mark" style="display:none;align-items:center;gap:4px;margin-left:10px;color:#7ee2a8;font-weight:600">✓ Read</span></p>
           </div>
         </div>
       </a>
-<a href="../comics/lights-of-the-mind-camp.html" class="block" aria-label="Read the comic: Lights of the Mind Camp">
-        <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
-          <img src="../images/comics/lights-of-the-mind-camp-cover.webp" alt="Cover of Lights of the Mind Camp" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">
-          <div class="min-w-0">
-            <h2 class="text-base md:text-lg font-semibold">Lights of the Mind Camp</h2>
-            <p class="text-sm text-mem-dim mt-0.5">Alice · 12 pages</p>
-          </div>
-        </div>
-      </a>
-<a href="../comics/thirty-seconds-beyond-the-dome.html" class="block" aria-label="Read the comic: Thirty Seconds Beyond the Dome">
-        <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
-          <img src="../images/comics/thirty-seconds-beyond-the-dome-cover.webp" alt="Cover of Thirty Seconds Beyond the Dome" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">
-          <div class="min-w-0">
-            <h2 class="text-base md:text-lg font-semibold">Thirty Seconds Beyond the Dome</h2>
-            <p class="text-sm text-mem-dim mt-0.5">Alice · 11 pages</p>
-          </div>
-        </div>
-      </a>
-<a href="../comics/thirty-seconds-of-white-light.html" class="block" aria-label="Read the comic: Thirty Seconds of White Light">
-        <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
-          <img src="../images/comics/thirty-seconds-of-white-light-cover.webp" alt="Cover of Thirty Seconds of White Light" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">
-          <div class="min-w-0">
-            <h2 class="text-base md:text-lg font-semibold">Thirty Seconds of White Light</h2>
-            <p class="text-sm text-mem-dim mt-0.5">Alice · 12 pages</p>
-          </div>
-        </div>
-      </a>
-<a href="../comics/when-the-dome-comes-off.html" class="block" aria-label="Read the comic: When the Dome Comes Off">
-        <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
-          <img src="../images/comics/when-the-dome-comes-off-cover.webp" alt="Cover of When the Dome Comes Off" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">
-          <div class="min-w-0">
-            <h2 class="text-base md:text-lg font-semibold">When the Dome Comes Off</h2>
-            <p class="text-sm text-mem-dim mt-0.5">Alice · 12 pages</p>
-          </div>
-        </div>
-      </a>
-<a href="../comics/when-the-spirit-tree-fell.html" class="block" aria-label="Read the comic: When the Spirit Tree Fell">
+<a href="../comics/when-the-spirit-tree-fell.html" class="block" data-comic-slug="when-the-spirit-tree-fell" aria-label="Read the comic: When the Spirit Tree Fell">
         <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
           <img src="../images/comics/when-the-spirit-tree-fell-cover.webp" alt="Cover of When the Spirit Tree Fell" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">
           <div class="min-w-0">
-            <h2 class="text-base md:text-lg font-semibold">When the Spirit Tree Fell</h2>
-            <p class="text-sm text-mem-dim mt-0.5">Alice · 12 pages</p>
+            <h3 class="text-base md:text-lg font-semibold"><span style="color:var(--accent-gold)">Alice #2</span> — When the Spirit Tree Fell</h3>
+            <p class="text-sm text-mem-dim mt-0.5">12 pages<span class="comic-read-mark" style="display:none;align-items:center;gap:4px;margin-left:10px;color:#7ee2a8;font-weight:600">✓ Read</span></p>
           </div>
         </div>
       </a>
-<a href="../comics/behind-the-rotated-sky.html" class="block" aria-label="Read the comic: Behind the Rotated Sky">
+<a href="../comics/lights-of-the-mind-camp.html" class="block" data-comic-slug="lights-of-the-mind-camp" aria-label="Read the comic: Lights of the Mind Camp">
         <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
-          <img src="../images/comics/behind-the-rotated-sky-cover.webp" alt="Cover of Behind the Rotated Sky" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">
+          <img src="../images/comics/lights-of-the-mind-camp-cover.webp" alt="Cover of Lights of the Mind Camp" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">
           <div class="min-w-0">
-            <h2 class="text-base md:text-lg font-semibold">Behind the Rotated Sky</h2>
-            <p class="text-sm text-mem-dim mt-0.5">Mega Breakdown · 12 pages</p>
+            <h3 class="text-base md:text-lg font-semibold"><span style="color:var(--accent-gold)">Alice #3</span> — Lights of the Mind Camp</h3>
+            <p class="text-sm text-mem-dim mt-0.5">12 pages<span class="comic-read-mark" style="display:none;align-items:center;gap:4px;margin-left:10px;color:#7ee2a8;font-weight:600">✓ Read</span></p>
           </div>
         </div>
       </a>
-<a href="../comics/why-the-north-star-moved.html" class="block" aria-label="Read the comic: Why the North Star Moved">
+<a href="../comics/thirty-seconds-of-white-light.html" class="block" data-comic-slug="thirty-seconds-of-white-light" aria-label="Read the comic: Thirty Seconds of White Light">
+        <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
+          <img src="../images/comics/thirty-seconds-of-white-light-cover.webp" alt="Cover of Thirty Seconds of White Light" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">
+          <div class="min-w-0">
+            <h3 class="text-base md:text-lg font-semibold"><span style="color:var(--accent-gold)">Alice #4</span> — Thirty Seconds of White Light</h3>
+            <p class="text-sm text-mem-dim mt-0.5">12 pages<span class="comic-read-mark" style="display:none;align-items:center;gap:4px;margin-left:10px;color:#7ee2a8;font-weight:600">✓ Read</span></p>
+          </div>
+        </div>
+      </a>
+<a href="../comics/thirty-seconds-beyond-the-dome.html" class="block" data-comic-slug="thirty-seconds-beyond-the-dome" aria-label="Read the comic: Thirty Seconds Beyond the Dome">
+        <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
+          <img src="../images/comics/thirty-seconds-beyond-the-dome-cover.webp" alt="Cover of Thirty Seconds Beyond the Dome" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">
+          <div class="min-w-0">
+            <h3 class="text-base md:text-lg font-semibold"><span style="color:var(--accent-gold)">Alice #5</span> — Thirty Seconds Beyond the Dome</h3>
+            <p class="text-sm text-mem-dim mt-0.5">11 pages<span class="comic-read-mark" style="display:none;align-items:center;gap:4px;margin-left:10px;color:#7ee2a8;font-weight:600">✓ Read</span></p>
+          </div>
+        </div>
+      </a>
+<a href="../comics/when-the-dome-comes-off.html" class="block" data-comic-slug="when-the-dome-comes-off" aria-label="Read the comic: When the Dome Comes Off">
+        <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
+          <img src="../images/comics/when-the-dome-comes-off-cover.webp" alt="Cover of When the Dome Comes Off" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">
+          <div class="min-w-0">
+            <h3 class="text-base md:text-lg font-semibold"><span style="color:var(--accent-gold)">Alice #6</span> — When the Dome Comes Off</h3>
+            <p class="text-sm text-mem-dim mt-0.5">12 pages<span class="comic-read-mark" style="display:none;align-items:center;gap:4px;margin-left:10px;color:#7ee2a8;font-weight:600">✓ Read</span></p>
+          </div>
+        </div>
+      </a>
+        </div>
+      </section>
+<section class="mb-10">
+        <h2 class="text-xl md:text-2xl font-semibold mb-4">Mega Breakdown <span class="text-sm text-mem-dim font-normal">· 2 comics, in story order</span></h2>
+        <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <a href="../comics/why-the-north-star-moved.html" class="block" data-comic-slug="why-the-north-star-moved" aria-label="Read the comic: Why the North Star Moved">
         <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
           <img src="../images/comics/why-the-north-star-moved-cover.webp" alt="Cover of Why the North Star Moved" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">
           <div class="min-w-0">
-            <h2 class="text-base md:text-lg font-semibold">Why the North Star Moved</h2>
-            <p class="text-sm text-mem-dim mt-0.5">Mega Breakdown · 12 pages</p>
+            <h3 class="text-base md:text-lg font-semibold"><span style="color:var(--accent-gold)">Mega Breakdown #1</span> — Why the North Star Moved</h3>
+            <p class="text-sm text-mem-dim mt-0.5">12 pages<span class="comic-read-mark" style="display:none;align-items:center;gap:4px;margin-left:10px;color:#7ee2a8;font-weight:600">✓ Read</span></p>
           </div>
         </div>
       </a>
-      </div>
+<a href="../comics/behind-the-rotated-sky.html" class="block" data-comic-slug="behind-the-rotated-sky" aria-label="Read the comic: Behind the Rotated Sky">
+        <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
+          <img src="../images/comics/behind-the-rotated-sky-cover.webp" alt="Cover of Behind the Rotated Sky" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">
+          <div class="min-w-0">
+            <h3 class="text-base md:text-lg font-semibold"><span style="color:var(--accent-gold)">Mega Breakdown #2</span> — Behind the Rotated Sky</h3>
+            <p class="text-sm text-mem-dim mt-0.5">12 pages<span class="comic-read-mark" style="display:none;align-items:center;gap:4px;margin-left:10px;color:#7ee2a8;font-weight:600">✓ Read</span></p>
+          </div>
+        </div>
+      </a>
+        </div>
+      </section>
+
+
+
     </div>
     </main>
 
@@ -208,5 +220,6 @@
     </footer>
     <script src="../assets/js/icons.js" defer></script>
     <script src="../assets/js/shared.js" defer></script>
+    <script src="../assets/js/comics-read.js" defer></script>
 </body>
 </html>

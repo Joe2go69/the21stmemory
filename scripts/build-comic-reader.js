@@ -101,6 +101,7 @@ const html = `<!DOCTYPE html>
     ${footerHTML}
     <script src="${ASSET_BASE}assets/js/icons.js" defer></script>
     <script src="${ASSET_BASE}assets/js/shared.js" defer></script>
+    <script src="${ASSET_BASE}assets/js/comics-read.js" defer></script>
 </body>
 </html>
 `;

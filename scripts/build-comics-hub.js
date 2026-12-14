@@ -40,10 +40,17 @@ for (const dir of fs.readdirSync(path.join(ROOT, 'data'))) {
       readerHref: topic.comic.reader_href,
       cover: topic.comic.cover_image || '',
       pages: topic.comic.pages || null,
+      order: topic.comic.order || 999,
     });
   }
 }
-comics.sort((a, b) => a.series.localeCompare(b.series) || a.title.localeCompare(b.title));
+const SERIES_ORDER = ['alice', 'breakdown', 'ascension', 'revelations', 'special-requests'];
+comics.sort((a, b) =>
+  SERIES_ORDER.indexOf(a.sourceId) - SERIES_ORDER.indexOf(b.sourceId) ||
+  a.order - b.order || a.title.localeCompare(b.title));
+// Number within series (story order via comic.order in the topic JSON).
+const perSeries = {};
+for (const c of comics) { perSeries[c.sourceId] = (perSeries[c.sourceId] || 0) + 1; c.number = perSeries[c.sourceId]; }
 
 const ASSET_BASE = '../';
 const navbarData = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/navbar.json'), 'utf8'));
@@ -51,21 +58,35 @@ const footerData = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/foote
 const navbarHTML = renderNavbar(navbarData, { basePath: ASSET_BASE });
 const footerHTML = renderFooter(footerData, { basePath: ASSET_BASE });
 
-const cards = comics
-  .map((c) => {
-    const pages = c.pages ? ` · ${c.pages} pages` : '';
-    const cover = c.cover
-      ? `<img src="${ASSET_BASE}${c.cover}" alt="Cover of ${c.title}" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">`
-      : '';
-    return `<a href="${ASSET_BASE}${c.readerHref}" class="block" aria-label="Read the comic: ${c.title}">
+function cardHTML(c) {
+  const pages = c.pages ? ` · ${c.pages} pages` : '';
+  const slug = c.readerHref.split('/').pop().replace(/\.html$/, '');
+  const cover = c.cover
+    ? `<img src="${ASSET_BASE}${c.cover}" alt="Cover of ${c.title}" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">`
+    : '';
+  const startHere = c.sourceId === 'alice' && c.number === 1
+    ? ' <span style="background:var(--accent-gold);color:#0F0A1F;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:700;vertical-align:2px">START HERE</span>'
+    : '';
+  return `<a href="${ASSET_BASE}${c.readerHref}" class="block" data-comic-slug="${slug}" aria-label="Read the comic: ${c.title}">
         <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
           ${cover}
           <div class="min-w-0">
-            <h2 class="text-base md:text-lg font-semibold">${c.title}</h2>
-            <p class="text-sm text-mem-dim mt-0.5">${c.series}${pages}</p>
+            <h3 class="text-base md:text-lg font-semibold"><span style="color:var(--accent-gold)">${c.series} #${c.number}</span> — ${c.title}${startHere}</h3>
+            <p class="text-sm text-mem-dim mt-0.5">${pages.replace(' · ', '')}<span class="comic-read-mark" style="display:none;align-items:center;gap:4px;margin-left:10px;color:#7ee2a8;font-weight:600">✓ Read</span></p>
           </div>
         </div>
       </a>`;
+}
+const sections = SERIES_ORDER
+  .map((sourceId) => {
+    const list = comics.filter((c) => c.sourceId === sourceId);
+    if (!list.length) return '';
+    return `<section class="mb-10">
+        <h2 class="text-xl md:text-2xl font-semibold mb-4">${list[0].series} <span class="text-sm text-mem-dim font-normal">· ${list.length} comic${list.length === 1 ? '' : 's'}, in story order</span></h2>
+        <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        ${list.map(cardHTML).join('\n')}
+        </div>
+      </section>`;
   })
   .join('\n');
 
@@ -112,21 +133,17 @@ const html = `<!DOCTYPE html>
     <div class="max-w-6xl mx-auto px-6 page-shell">
       <div class="mt-6 mb-8">
         <h1 class="page-hero-title--dive">Comics</h1>
-        <p class="text-mem-dim mt-3">Every 21st Memory comic in one place. Tap a card to open its reader.</p>
+        <p class="text-mem-dim mt-3">Every 21st Memory comic in one place, grouped by series in story order. Tap a card to open its reader — read ones get a ✓.</p>
+        <p id="comics-progress" class="mt-2" style="color:var(--accent-gold);font-weight:600"></p>
       </div>
-      ${
-        cards
-          ? `<div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3 mb-12">
-        ${cards}
-      </div>`
-          : `<p class="text-mem-dim mb-12">No comics yet — the first one is on its way.</p>`
-      }
+      ${sections || `<p class="text-mem-dim mb-12">No comics yet — the first one is on its way.</p>`}
     </div>
     </main>
 
     ${footerHTML}
     <script src="${ASSET_BASE}assets/js/icons.js" defer></script>
     <script src="${ASSET_BASE}assets/js/shared.js" defer></script>
+    <script src="${ASSET_BASE}assets/js/comics-read.js" defer></script>
 </body>
 </html>
 `;
