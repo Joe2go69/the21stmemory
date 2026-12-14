@@ -288,10 +288,10 @@
         {
           "id": "negative-entities",
           "title": "Negative Entities",
-          "description": "The Parasitic Takeover of the physical plain of existence was fundamentally executed by a highly engineered hierarchy of Negative Entities, originally spawned by the treasonous Custodians.",
-          "topic_image": "images/alice/negative.webp",
+          "description": "The Negative Entities were the parasitic order that took the Known Lands and ran them as a farm, and their operators are gone while the machinery they left still runs.",
+          "topic_image": "images/alice/negative-entities.webp",
           "is_placeholder": false,
-          "added": "2026-07-19",
+          "added": "2026-12-14T01:39:51-07:00",
           "subtopics": [
             {
               "id": "custodians",
