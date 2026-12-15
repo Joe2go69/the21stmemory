@@ -5572,7 +5572,7 @@
   </url>
   <url>
     <loc>https://21stmemory.com/comics/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -5657,6 +5657,24 @@
   <url>
     <loc>https://21stmemory.com/quiz/alice/negative-entities.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://21stmemory.com/dive/breakdown/colour-as-frequency.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://21stmemory.com/comics/when-sound-becomes-colour.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://21stmemory.com/quiz/breakdown/colour-as-frequency.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>

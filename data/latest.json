@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "breakdown",
+      "topicId": "colour-as-frequency",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Colour as Frequency",
+      "description": "Colour is a conscious frequency that begins as a tone in Light Sound and is translated into sight by the sol.",
+      "topic_image": "images/breakdown/colour-as-frequency.webp",
+      "path": "dive/breakdown/colour-as-frequency.html",
+      "added": "2026-12-14T23:03:21-07:00"
+    },
+    {
       "sourceId": "alice",
       "topicId": "negative-entities",
       "series": "Following Alice in the Rabbit Hole",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/star-forts-and-obelisks.webp",
       "path": "dive/breakdown/star-forts-and-obelisks.html",
       "added": "2026-12-08T21:43:35-07:00"
-    },
-    {
-      "sourceId": "revelations",
-      "topicId": "going-home",
-      "series": "A Brief Synopsis of Revelations",
-      "title": "Going Home",
-      "description": "For the people going home, water appears above their heads: a crystalline electromagnetic membrane that draws those on the right frequency up through a Plasma Portal.",
-      "topic_image": "images/revelations/going-home.webp",
-      "path": "dive/revelations/going-home.html",
-      "added": "2026-12-08T20:10:00-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "colour-as-frequency",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Colour as Frequency",
+      "description": "Colour is a conscious frequency that begins as a tone in Light Sound and is translated into sight by the sol.",
+      "topic_image": "images/breakdown/colour-as-frequency.webp",
+      "path": "dive/breakdown/colour-as-frequency.html",
+      "added": "2026-12-14T23:03:21-07:00"
+    },
     {
       "sourceId": "alice",
       "topicId": "negative-entities",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/axis-laburnum.webp",
       "path": "dive/breakdown/axis-laburnum.html",
       "added": "2026-12-10T21:02:05-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "spiritual-awakening",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Spiritual Awakening",
-      "description": "The Great Spiritual Awakening is the revelations being spoon-fed at great speed into a lethargic and apathetic awareness.",
-      "topic_image": "images/alice/spiritual-awakening.webp",
-      "path": "dive/alice/spiritual-awakening.html",
-      "added": "2026-12-10T19:18:00-07:00"
     }
   ],
   "featured": [

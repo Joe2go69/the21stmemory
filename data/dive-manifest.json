@@ -1508,9 +1508,9 @@
       "sourceId": "breakdown",
       "topicId": "colour-as-frequency",
       "path": "/dive/breakdown/colour-as-frequency.html",
-      "live": false,
+      "live": true,
       "title": "Colour as Frequency",
-      "added": "2026-10-14"
+      "added": "2026-12-14T23:03:21-07:00"
     },
     {
       "sourceId": "breakdown",
