@@ -660,10 +660,10 @@
         {
           "id": "council-of-12-suns",
           "title": "Council of 12 Suns",
-          "description": "Council of 12 Suns",
-          "topic_image": "images/breakdown/placeholder.webp",
-          "is_placeholder": true,
-          "added": "2026-10-14"
+          "description": "The Council of 12 Suns is a solar stewardship of Lyran Lineage that oversees the entire CUBE system from the Dome of Forgotten Gods, functioning not as a government but as keepers of balance who guide creation without force.",
+          "topic_image": "images/breakdown/council-of-12-suns.webp",
+          "is_placeholder": false,
+          "added": "2026-12-16T05:19:25-07:00"
         },
         {
           "id": "sun-and-moon",

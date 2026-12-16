@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T09:03:47.196Z",
-  "total": 400,
+  "generatedAt": "2026-12-16T12:27:16.350Z",
+  "total": 401,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 128
+      "count": 129
     },
     {
       "id": "ascension",
@@ -2561,6 +2561,21 @@
       "key": "breakdown/control-tech",
       "topicImage": "images/breakdown/control-tech.webp",
       "order": 121
+    },
+    {
+      "id": "council-of-12-suns",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Council of 12 Suns",
+      "subtitle": "Test your understanding of Council of 12 Suns — twelve living suns, the zero-point tone, the Ground Healers, and the return through frequency.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/council-of-12-suns.html",
+      "diveHref": "dive/breakdown/council-of-12-suns.html",
+      "key": "breakdown/council-of-12-suns",
+      "topicImage": "images/breakdown/council-of-12-suns.webp",
+      "order": 76
     },
     {
       "id": "crystal-halls",
