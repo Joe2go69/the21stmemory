@@ -1,5 +1,6 @@
-// Immersive Audio: lazy-load the vertical Rumble player on tap.
-// The card carries data-embed; nothing from Rumble loads until Play.
+// Immersive Audio: play IN the card's cover window, in place.
+// Nothing from Rumble loads until Play is tapped; then the cover
+// button is replaced by the vertical player at the same size.
 (function () {
   function markListened(title) {
     try {
@@ -13,21 +14,26 @@
   }
   document.querySelectorAll('[data-immersive-play]').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      var section = btn.closest('#immersive-section') || document;
-      var player = section.querySelector('.immersive-player');
-      var card = section.querySelector('.immersive-card');
-      if (!player) return;
+      var card = btn.closest('.immersive-card, .immersive-hub-card');
+      if (!card || card.querySelector('.immersive-inline-player')) return;
       var embed = btn.getAttribute('data-embed');
       var title = btn.getAttribute('data-title') || 'Immersive Audio';
       var sep = embed.indexOf('?') === -1 ? '?' : '&';
-      player.innerHTML =
-        '<div class="immersive-player__frame">' +
-        '<iframe src="' + embed + sep + 'autoplay=2" title="' + title.replace(/"/g, '&quot;') +
-        '" frameborder="0" allowfullscreen allow="autoplay; fullscreen"></iframe></div>';
-      player.hidden = false;
-      if (card) card.hidden = true;
+      var wrap = card.querySelector('.immersive-card__cover-wrap');
+      var frame = document.createElement('div');
+      frame.className = 'immersive-inline-player';
+      frame.innerHTML =
+        '<iframe src="' + embed + sep + 'autoplay=1" title="' + title.replace(/"/g, '&quot;') +
+        '" frameborder="0" allowfullscreen allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe>';
+      if (wrap) {
+        frame.style.width = wrap.offsetWidth + 'px';
+        wrap.replaceWith(frame);
+      } else {
+        card.appendChild(frame);
+      }
+      var cta = card.querySelector('.immersive-card__cta');
+      if (cta) cta.hidden = true;
       markListened(title);
-      player.scrollIntoView({ behavior: 'smooth', block: 'center' });
     });
   });
 })();

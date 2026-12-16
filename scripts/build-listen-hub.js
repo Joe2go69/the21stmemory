@@ -37,6 +37,7 @@ for (const dir of fs.readdirSync(path.join(ROOT, 'data'))) {
       blurb: audio.blurb || '',
       cover: audio.cover_image || '',
       order: audio.order || 999,
+      embed: audio.embed_url,
     });
   }
 }
@@ -57,21 +58,27 @@ function esc(s) {
 }
 function cardHTML(c) {
   const cover = c.cover
-    ? `<img src="${ASSET_BASE}${c.cover}" alt="Cover of ${esc(c.title)}" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">`
+    ? `<img src="${ASSET_BASE}${c.cover}" alt="Cover of ${esc(c.title)}" class="immersive-card__cover rounded-md" loading="lazy" decoding="async">`
     : '';
   const startHere = items.length > 1 && c === items[0]
     ? ' <span style="background:var(--accent-violet-bright);color:#fff;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:700;vertical-align:2px">START HERE</span>'
     : '';
-  return `<a href="${ASSET_BASE}dive/${c.sourceId}/${c.topicId}.html#immersive-section" class="block" data-immersive-title="${esc(c.title)}" aria-label="Listen: ${esc(c.title)}">
-        <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-violet)">
-          ${cover}
+  return `<div class="immersive-hub-card flex flex-row gap-4 items-start p-4 rounded-md" data-immersive-title="${esc(c.title)}" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-violet)">
+          <button type="button" class="immersive-card__cover-wrap shrink-0" data-immersive-play data-embed="${esc(c.embed)}" data-title="${esc(c.title)}" aria-label="Play immersive audio: ${esc(c.title)}">
+            ${cover}
+            <span class="immersive-card__play" aria-hidden="true">▶</span>
+            ${c.duration ? `<span class="immersive-card__duration">${esc(c.duration)}</span>` : ''}
+          </button>
           <div class="min-w-0">
             <h3 class="text-base md:text-lg font-semibold"><span style="color:var(--accent-violet-text)">${c.series} #${c.number}</span> — ${esc(c.title)}${startHere}</h3>
             <p class="text-sm text-mem-dim mt-0.5">${c.duration ? esc(c.duration) + ' · ' : ''}captioned<span class="immersive-listened-mark" style="display:none;align-items:center;gap:4px;margin-left:10px;color:#7ee2a8;font-weight:600">✓ Listened</span></p>
             ${c.blurb ? `<p class="text-sm mt-1" style="color:var(--text-secondary)">${esc(c.blurb)}</p>` : ''}
+            <p class="mt-2 flex flex-wrap gap-3 items-center">
+              <button type="button" class="btn-primary immersive-card__cta" data-immersive-play data-embed="${esc(c.embed)}" data-title="${esc(c.title)}">Play</button>
+              <a href="${ASSET_BASE}dive/${c.sourceId}/${c.topicId}.html" style="color:var(--accent-violet-text);font-weight:600">Open topic →</a>
+            </p>
           </div>
-        </div>
-      </a>`;
+        </div>`;
 }
 const sections = SERIES_ORDER
   .map((sourceId) => {
@@ -116,10 +123,10 @@ const html = `<!DOCTYPE html>
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=24" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=25" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=24">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=25">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -128,7 +135,7 @@ const html = `<!DOCTYPE html>
     <div class="max-w-6xl mx-auto px-6 page-shell">
       <div class="mt-6 mb-8">
         <h1 class="page-hero-title--dive">Listen</h1>
-        <p class="text-mem-dim mt-3">Immersive Audio — every topic heard from inside: voices, music and tone carrying what the report explains. Headphones recommended. Tap a card to open its topic and press play — listened ones get a ✓.</p>
+        <p class="text-mem-dim mt-3">Immersive Audio — every topic heard from inside: voices, music and tone carrying what the report explains. Headphones recommended. Press play right on the card — listened ones get a ✓.</p>
         <p id="listen-progress" class="mt-2" style="color:var(--accent-violet-text);font-weight:600"></p>
       </div>
       ${sections || `<p class="text-mem-dim mb-12">No immersive audio yet — the first one is on its way.</p>`}
@@ -139,6 +146,7 @@ const html = `<!DOCTYPE html>
     <script src="${ASSET_BASE}assets/js/icons.js" defer></script>
     <script src="${ASSET_BASE}assets/js/shared.js" defer></script>
     <script src="${ASSET_BASE}assets/js/listen-marks.js" defer></script>
+    <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=2" defer></script>
 </body>
 </html>
 `;
