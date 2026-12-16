@@ -6,13 +6,39 @@
     "mark": "images/21st-mark.webp"
   },
   "links": [
-    { "text": "Codex", "href": "codex.html", "primary": true },
-    { "text": "Books", "href": "books.html" },
-    { "text": "Quizzes", "href": "quizzes.html" },
-    { "text": "Comics", "href": "comics/" },
-    { "text": "Source", "href": "source.html" },
-    { "text": "Network", "href": "network.html" },
-    { "text": "Support", "href": "support.html" }
+    {
+      "text": "Codex",
+      "href": "codex.html",
+      "primary": true
+    },
+    {
+      "text": "Books",
+      "href": "books.html"
+    },
+    {
+      "text": "Quizzes",
+      "href": "quizzes.html"
+    },
+    {
+      "text": "Comics",
+      "href": "comics/"
+    },
+    {
+      "text": "Listen",
+      "href": "listen/"
+    },
+    {
+      "text": "Source",
+      "href": "source.html"
+    },
+    {
+      "text": "Network",
+      "href": "network.html"
+    },
+    {
+      "text": "Support",
+      "href": "support.html"
+    }
   ],
   "cta": {
     "text": "Telegram",

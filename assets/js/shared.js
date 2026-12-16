@@ -36,6 +36,11 @@ function isQuizFamilyPage(pageBasename) {
   return path.includes('/quiz/');
 }
 
+function isListenFamilyPage() {
+  const path = (window.location.pathname || '').replace(/\\/g, '/');
+  return path.includes('/listen/');
+}
+
 function isComicsFamilyPage() {
   // Comics pages live under /comics/ (hub + reader pages).
   const path = (window.location.pathname || '').replace(/\\/g, '/');
@@ -1029,6 +1034,10 @@ function isNavLinkActive(href, currentPath, currentHash) {
   }
 
   if (linkPath === 'comics' && isComicsFamilyPage()) {
+    return true;
+  }
+
+  if (linkPath === 'listen' && isListenFamilyPage()) {
     return true;
   }
 

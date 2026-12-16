@@ -24961,3 +24961,31 @@ a.support-way.has-media .support-way__desc,
 .yt-dub-note a:hover {
   color: var(--accent-gold-hover, #b45309);
 }
+
+/* Immersive Audio card + player on dive pages (Joe, 2026-12-15) */
+.immersive-section__intro { color: var(--text-secondary); margin: 0 0 1rem; }
+.immersive-section__intro a { color: var(--accent-violet-text); font-weight: 600; }
+.immersive-card__cover-wrap { position: relative; display: block; padding: 0; background: none; border: none; cursor: pointer; }
+.immersive-card__cover { width: 180px; max-width: 38vw; height: auto; display: block; }
+.immersive-card__play {
+  position: absolute; inset: 0; margin: auto; width: 56px; height: 56px;
+  border-radius: 50%; background: var(--accent-violet-bright); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; padding-left: 4px; box-shadow: 0 8px 24px rgba(0,0,0,.5);
+}
+.immersive-card__duration {
+  position: absolute; right: 8px; bottom: 8px; background: rgba(0,0,0,.7);
+  color: #fff; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 6px;
+}
+.immersive-player__frame {
+  max-width: 420px; margin: 0 auto; aspect-ratio: 9 / 16;
+  border: 1px solid var(--border-subtle); border-radius: 16px; overflow: hidden; background: #000;
+}
+.immersive-player__frame iframe { width: 100%; height: 100%; display: block; }
+@media (max-width: 640px) {
+  .immersive-card { flex-direction: column; align-items: center; text-align: center; }
+  .immersive-card__cover { width: min(62vw, 240px); max-width: 100%; }
+  .immersive-card__body { width: 100%; }
+  .immersive-card__cta { display: block; width: 100%; box-sizing: border-box; text-align: center; }
+  .immersive-player__frame { max-width: 100%; }
+}

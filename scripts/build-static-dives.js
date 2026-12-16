@@ -573,16 +573,22 @@ function mediaFlags(topic) {
     topic.comic.reader_href &&
     String(topic.comic.reader_href).trim()
   );
+  const hasImmersive = !!(
+    topic.immersive_audio &&
+    topic.immersive_audio.embed_url &&
+    String(topic.immersive_audio.embed_url).trim()
+  );
   const hasVideos = getDefaultVideos(topic).length > 0;
   const hasReport = !!(topic.report && String(topic.report).trim() && !topic.report.includes('TODO'));
   return {
     hasInfographic,
     hasSlide,
     hasComic,
+    hasImmersive,
     hasMediaPanel: hasInfographic || hasSlide,
     hasVideos,
     hasReport,
-    hasAny: hasInfographic || hasSlide || hasVideos || hasReport || hasComic,
+    hasAny: hasInfographic || hasSlide || hasVideos || hasReport || hasComic || hasImmersive,
   };
 }
 
@@ -623,6 +629,36 @@ function renderComicCard(comic) {
       </a>`;
 }
 
+// Immersive Audio card (Joe, 2026-12-15): compact panel matching the approved
+// mockup — vertical cover left with play button + duration badge, title /
+// blurb / meta / Play button right. Nothing loads until tapped: the button
+// carries the Rumble embed URL and assets/js/immersive-audio.js swaps the
+// card body for the vertical player (centred, max ~420px desktop).
+// Data: topic.immersive_audio {title, embed_url, watch_url, duration, blurb,
+// cover_image, order}. Pages without the field render no pill, no section.
+function renderImmersiveCard(audio) {
+  if (!audio || !audio.embed_url) return '';
+  const cover = audio.cover_image ? withAsset(audio.cover_image) : '';
+  const duration = audio.duration ? escapeHtml(audio.duration) : '';
+  const blurb = audio.blurb ? `<p class="immersive-card__blurb mt-3">${escapeHtml(audio.blurb)}</p>` : '';
+  const meta = [duration ? `${duration}` : '', 'captioned', 'headphones recommended'].filter(Boolean).join(' · ');
+  return `<div class="immersive-card content-card p-6 md:p-8 flex flex-row gap-6 items-start" style="border:1px solid var(--accent-violet-bright)">
+          <button type="button" class="immersive-card__cover-wrap shrink-0" data-immersive-play data-embed="${escapeAttr(audio.embed_url)}" data-title="${escapeAttr(audio.title || 'Immersive Audio')}" aria-label="Play immersive audio: ${escapeAttr(audio.title || '')}">
+            ${cover ? `<img src="${escapeAttr(cover)}" alt="Cover of ${escapeHtml(audio.title || 'the immersive audio')}" class="immersive-card__cover rounded-md" loading="lazy" decoding="async">` : ''}
+            <span class="immersive-card__play" aria-hidden="true">▶</span>
+            ${duration ? `<span class="immersive-card__duration">${duration}</span>` : ''}
+          </button>
+          <div class="immersive-card__body min-w-0">
+            <h3 class="immersive-card__title text-2xl md:text-3xl font-semibold" style="color:var(--accent-violet-text)">${escapeHtml(audio.title || 'Immersive Audio')}</h3>
+            <p class="immersive-card__meta text-lg mt-1" style="color:var(--text-muted)">Immersive Audio</p>
+            ${blurb}
+            <p class="immersive-card__facts mt-3" style="color:var(--text-muted)">${escapeHtml(meta)}</p>
+            <button type="button" class="btn-primary immersive-card__cta inline-block mt-5" data-immersive-play data-embed="${escapeAttr(audio.embed_url)}" data-title="${escapeAttr(audio.title || 'Immersive Audio')}">Play immersive audio</button>
+          </div>
+        </div>
+        <div class="immersive-player" hidden></div>`;
+}
+
 function renderJumpPills(flags) {
   const pills = [];
   if (flags.hasMediaPanel) {
@@ -633,6 +669,11 @@ function renderJumpPills(flags) {
   if (flags.hasComic) {
     pills.push(
       `<button type="button" data-jump-section="comic-section" class="btn-jump-pill">Comic</button>`
+    );
+  }
+  if (flags.hasImmersive) {
+    pills.push(
+      `<button type="button" data-jump-section="immersive-section" class="btn-jump-pill">Listen</button>`
     );
   }
   if (flags.hasVideos) {
@@ -1068,6 +1109,19 @@ ${heroBanner}
     }
 
     ${
+      flags.hasImmersive
+        ? `
+    <div id="immersive-section" class="dive-zone">
+      ${renderSectionHeading('Immersive Audio')}
+      <div class="max-w-6xl mx-auto px-6">
+        <p class="immersive-section__intro">Listen inside this topic — voices, music and tone, not a summary. <a href="${ASSET_BASE}listen/">All immersive audio →</a></p>
+        ${renderImmersiveCard(topic.immersive_audio)}
+      </div>
+    </div>`
+        : ''
+    }
+
+    ${
       flags.hasVideos
         ? (() => {
             const defaultVideos = getDefaultVideos(topic);
@@ -1167,10 +1221,10 @@ ${jsonLd}
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}.deep-dive-hero,.deep-dive-hero-bg{background-color:#0F0A1F}.deep-dive-hero{min-height:22rem}@media (min-width:768px){.deep-dive-hero{min-height:30rem}}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=23" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=24" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=23">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=24">
 </head>
 <body class="cosmic-bg page-interior" data-dive-static="true" data-source="${escapeAttr(sourceId)}" data-topic="${escapeAttr(topic.id)}">
     <div id="reading-progress" class="reading-progress" aria-hidden="true" hidden>
@@ -1200,7 +1254,7 @@ ${bodyMain}
     <script src="${ASSET_BASE}assets/js/icons.js" defer></script>
     <script src="${ASSET_BASE}assets/js/topics-utils.js?v=1" defer></script>
     <script src="${ASSET_BASE}assets/js/shared.js" defer></script>
-    <script src="${ASSET_BASE}assets/js/dive-static.js?v=4" defer></script>
+    <script src="${ASSET_BASE}assets/js/dive-static.js?v=4" defer></script>${flags.hasImmersive ? `\n    <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=1" defer></script>` : ''}
 </body>
 </html>
 `;

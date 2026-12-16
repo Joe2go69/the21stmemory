@@ -1,0 +1,149 @@
+// Build the Listen hub (Immersive Audio) from every topic's
+// `immersive_audio` field. Usage: node scripts/build-listen-hub.js
+// Scans data/{source}-topics/*.json, writes listen/index.html.
+// Re-run after adding an immersive audio to a topic. Cards link to the
+// topic dive page's #immersive-section, where the player lives.
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.join(__dirname, '..');
+const BASE_URL = 'https://21stmemory.com';
+const { renderNavbar, renderFooter } = require('./chrome-renderer');
+
+const SERIES_SHORT = {
+  alice: 'Alice',
+  breakdown: 'Mega Breakdown',
+  ascension: 'Ascension',
+  revelations: 'Revelations',
+  'special-requests': 'Special Requests',
+};
+const SERIES_ORDER = ['alice', 'breakdown', 'ascension', 'revelations', 'special-requests'];
+
+const items = [];
+for (const dir of fs.readdirSync(path.join(ROOT, 'data'))) {
+  if (!dir.endsWith('-topics')) continue;
+  const sourceId = dir.replace(/-topics$/, '');
+  for (const file of fs.readdirSync(path.join(ROOT, 'data', dir))) {
+    if (!file.endsWith('.json')) continue;
+    const topic = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', dir, file), 'utf8'));
+    const audio = topic.immersive_audio;
+    if (!audio || !audio.embed_url) continue;
+    items.push({
+      sourceId,
+      topicId: topic.id || file.replace(/\.json$/, ''),
+      series: SERIES_SHORT[sourceId] || sourceId,
+      title: audio.title || topic.title || 'Immersive Audio',
+      duration: audio.duration || '',
+      blurb: audio.blurb || '',
+      cover: audio.cover_image || '',
+      order: audio.order || 999,
+    });
+  }
+}
+items.sort((a, b) =>
+  SERIES_ORDER.indexOf(a.sourceId) - SERIES_ORDER.indexOf(b.sourceId) ||
+  a.order - b.order || a.title.localeCompare(b.title));
+const perSeries = {};
+for (const c of items) { perSeries[c.sourceId] = (perSeries[c.sourceId] || 0) + 1; c.number = perSeries[c.sourceId]; }
+
+const ASSET_BASE = '../';
+const navbarData = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/navbar.json'), 'utf8'));
+const footerData = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/footer.json'), 'utf8'));
+const navbarHTML = renderNavbar(navbarData, { basePath: ASSET_BASE });
+const footerHTML = renderFooter(footerData, { basePath: ASSET_BASE });
+
+function esc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function cardHTML(c) {
+  const cover = c.cover
+    ? `<img src="${ASSET_BASE}${c.cover}" alt="Cover of ${esc(c.title)}" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">`
+    : '';
+  const startHere = items.length > 1 && c === items[0]
+    ? ' <span style="background:var(--accent-violet-bright);color:#fff;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:700;vertical-align:2px">START HERE</span>'
+    : '';
+  return `<a href="${ASSET_BASE}dive/${c.sourceId}/${c.topicId}.html#immersive-section" class="block" data-immersive-title="${esc(c.title)}" aria-label="Listen: ${esc(c.title)}">
+        <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-violet)">
+          ${cover}
+          <div class="min-w-0">
+            <h3 class="text-base md:text-lg font-semibold"><span style="color:var(--accent-violet-text)">${c.series} #${c.number}</span> — ${esc(c.title)}${startHere}</h3>
+            <p class="text-sm text-mem-dim mt-0.5">${c.duration ? esc(c.duration) + ' · ' : ''}captioned<span class="immersive-listened-mark" style="display:none;align-items:center;gap:4px;margin-left:10px;color:#7ee2a8;font-weight:600">✓ Listened</span></p>
+            ${c.blurb ? `<p class="text-sm mt-1" style="color:var(--text-secondary)">${esc(c.blurb)}</p>` : ''}
+          </div>
+        </div>
+      </a>`;
+}
+const sections = SERIES_ORDER
+  .map((sourceId) => {
+    const list = items.filter((c) => c.sourceId === sourceId);
+    if (!list.length) return '';
+    return `<section class="mb-10">
+        <h2 class="text-xl md:text-2xl font-semibold mb-4">${list[0].series} <span class="text-sm text-mem-dim font-normal">· ${list.length} immersive audio${list.length === 1 ? '' : 's'}, in order</span></h2>
+        <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        ${list.map(cardHTML).join('\n')}
+        </div>
+      </section>`;
+  })
+  .join('\n');
+
+const html = `<!DOCTYPE html>
+<html lang="en" style="color-scheme:dark;background-color:#0F0A1F">
+<head>
+    <meta charset="UTF-8">
+    <meta name="color-scheme" content="dark">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listen — Immersive Audio | 21st Memory</title>
+    <meta name="description" content="Immersive Audio from The 21st Memory — voices, music and tone inside each topic. Headphones on, listen inside.">
+    <meta name="application-name" content="21st Memory">
+    <meta name="theme-color" content="#0F0A1F">
+    <link rel="canonical" href="${BASE_URL}/listen/">
+    <link rel="home" href="${BASE_URL}/">
+    <link rel="icon" href="${BASE_URL}/images/favicon.webp?v=20260811b" type="image/webp">
+    <link rel="icon" href="${BASE_URL}/images/favicon-48.png?v=20260811b" type="image/png" sizes="48x48">
+    <link rel="apple-touch-icon" href="${BASE_URL}/images/apple-touch-icon.png?v=20260811b">
+    <meta property="og:type" content="website">
+    <meta property="og:url" href="${BASE_URL}/listen/">
+    <meta property="og:site_name" content="21st Memory">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Listen — Immersive Audio | 21st Memory">
+    <meta property="og:description" content="Voices, music and tone inside each topic. Headphones on, listen inside.">
+    <meta property="og:image" content="${BASE_URL}/images/og-default.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@The21stMemory">
+    <meta name="twitter:title" content="Listen — Immersive Audio | 21st Memory">
+    <meta name="twitter:description" content="Voices, music and tone inside each topic. Headphones on, listen inside.">
+    <meta name="twitter:image" content="${BASE_URL}/images/og-default.webp">
+    <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
+    <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=24" as="style">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=24">
+</head>
+<body class="cosmic-bg page-interior">
+    <a href="#main" class="skip-link">Skip to content</a>
+    ${navbarHTML}
+    <main id="main">
+    <div class="max-w-6xl mx-auto px-6 page-shell">
+      <div class="mt-6 mb-8">
+        <h1 class="page-hero-title--dive">Listen</h1>
+        <p class="text-mem-dim mt-3">Immersive Audio — every topic heard from inside: voices, music and tone carrying what the report explains. Headphones recommended. Tap a card to open its topic and press play — listened ones get a ✓.</p>
+        <p id="listen-progress" class="mt-2" style="color:var(--accent-violet-text);font-weight:600"></p>
+      </div>
+      ${sections || `<p class="text-mem-dim mb-12">No immersive audio yet — the first one is on its way.</p>`}
+    </div>
+    </main>
+
+    ${footerHTML}
+    <script src="${ASSET_BASE}assets/js/icons.js" defer></script>
+    <script src="${ASSET_BASE}assets/js/shared.js" defer></script>
+    <script src="${ASSET_BASE}assets/js/listen-marks.js" defer></script>
+</body>
+</html>
+`;
+
+const outPath = path.join(ROOT, 'listen', 'index.html');
+fs.mkdirSync(path.dirname(outPath), { recursive: true });
+fs.writeFileSync(outPath, html, 'utf8');
+console.log(`Listen hub written → listen/index.html (${items.length} immersive audio${items.length === 1 ? '' : 's'})`);
