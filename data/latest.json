@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "alice",
+      "topicId": "amnesia-vortex",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Amnesia Vortex",
+      "description": "The Amnesia Vortex was the memory wipe laid over the sun, a living gate the parasites turned into a soul-trap until it was removed in 2019.",
+      "topic_image": "images/alice/amnesia-vortex.webp",
+      "path": "dive/alice/amnesia-vortex.html",
+      "added": "2026-12-16T01:51:15-07:00"
+    },
+    {
       "sourceId": "breakdown",
       "topicId": "colour-as-frequency",
       "series": "Mega Breakdown Board Notes & Highlights",
@@ -109,19 +119,19 @@
       "topic_image": "images/alice/simulation-reality.webp",
       "path": "dive/alice/simulation-reality.html",
       "added": "2026-12-08T23:12:00-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "star-forts-and-obelisks",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Star Forts and Obelisks",
-      "description": "Star forts, obelisks, and churches on nodes are surviving crystal instruments of true sol architecture, and the hum remains intact beneath the modern overlay.",
-      "topic_image": "images/breakdown/star-forts-and-obelisks.webp",
-      "path": "dive/breakdown/star-forts-and-obelisks.html",
-      "added": "2026-12-08T21:43:35-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "alice",
+      "topicId": "amnesia-vortex",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Amnesia Vortex",
+      "description": "The Amnesia Vortex was the memory wipe laid over the sun, a living gate the parasites turned into a soul-trap until it was removed in 2019.",
+      "topic_image": "images/alice/amnesia-vortex.webp",
+      "path": "dive/alice/amnesia-vortex.html",
+      "added": "2026-12-16T01:51:15-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "colour-as-frequency",
@@ -171,16 +181,6 @@
       "topic_image": "images/alice/ascension-event.webp",
       "path": "dive/alice/ascension-event.html",
       "added": "2026-12-11T00:51:12-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "axis-laburnum",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Axis Laburnum",
-      "description": "The Axis Laburnum is the vertical current of order that runs through the worlds and keeps the heavens aligned with the earth.",
-      "topic_image": "images/breakdown/axis-laburnum.webp",
-      "path": "dive/breakdown/axis-laburnum.html",
-      "added": "2026-12-10T21:02:05-07:00"
     }
   ],
   "featured": [
