@@ -111,6 +111,23 @@ function verifyInstall({ source, id, kind = 'all' }) {
     }
     add('comic on hub', read('comics/index.html').includes(readerRel));
   }
+  if (wantTopic && topic.immersive_audio && topic.immersive_audio.embed_url) {
+    const audio = topic.immersive_audio;
+    add(
+      'immersive section in dive',
+      dive.includes('id="immersive-section"') && dive.includes(audio.embed_url)
+    );
+    add('listen pill in dive', dive.includes('data-jump-section="immersive-section"'));
+    const listenHub = read('listen/index.html');
+    add(
+      'immersive on listen hub',
+      listenHub.includes(audio.embed_url) && listenHub.includes(audio.title || '')
+    );
+    if (audio.blurb) add('immersive blurb on listen hub', listenHub.includes(audio.blurb));
+    if (audio.cover_image) {
+      add('immersive cover file', exists(audio.cover_image), audio.cover_image);
+    }
+  }
 
   const quizRel = `data/quizzes/${source}/${id}.json`;
   const quizHtmlRel = `quiz/${source}/${id}.html`;

@@ -67,6 +67,40 @@ async function fetchRumblePosterUrl(embedUrl, { timeoutMs = 12000 } = {}) {
   return fetchEmbedPagePoster(canonical, timeoutMs);
 }
 
+/**
+ * Duration (seconds), watch-page URL, and thumbnail for an embed.
+ * oEmbed is enough for a public video. Immersive uploads often 404 there
+ * while the embed page still has the duration, the watch URL, and a poster.
+ */
+async function fetchRumbleMediaMeta(embedUrl, { timeoutMs = 12000 } = {}) {
+  const canonical = canonicalRumbleEmbedUrl(embedUrl);
+  const empty = { poster_url: '', duration: '', watch_url: '' };
+  if (!canonical) return empty;
+  const endpoint = `https://rumble.com/api/Media/oembed.json?url=${encodeURIComponent(canonical)}`;
+  const raw = await fetchText(endpoint, { timeoutMs, accept: 'application/json' });
+  let poster = '';
+  let duration = '';
+  if (raw) {
+    try {
+      const data = JSON.parse(raw);
+      const thumb = String(data.thumbnail_url || '').trim();
+      if (/^https:\/\//i.test(thumb)) poster = thumb;
+      if (data.duration) duration = String(data.duration);
+    } catch {
+      /* oEmbed body was not JSON */
+    }
+  }
+  const html = await fetchText(canonical, { timeoutMs, accept: 'text/html' });
+  if (!poster) poster = posterFromEmbedHtml(html);
+  if (!duration) {
+    const match = String(html || '').match(/"duration"\s*:\s*(\d+)/);
+    if (match) duration = match[1];
+  }
+  const watch = String(html || '').match(/https:\/\/rumble\.com\/v[0-9a-z]+-[a-z0-9-]+\.html/i);
+  if (/empty-thumb/i.test(poster)) poster = '';
+  return { poster_url: poster, duration, watch_url: watch ? watch[0] : '' };
+}
+
 async function attachRumblePosters(videos, { force = false, delayMs = 0 } = {}) {
   const list = Array.isArray(videos) ? videos : [];
   let attached = 0;
@@ -112,6 +146,7 @@ function collectVideoLists(node) {
 module.exports = {
   canonicalRumbleEmbedUrl,
   fetchRumblePosterUrl,
+  fetchRumbleMediaMeta,
   attachRumblePosters,
   collectVideoLists
 };

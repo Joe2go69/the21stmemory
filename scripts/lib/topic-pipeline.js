@@ -6,7 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const sharp = require('sharp');
 const { ensureTopicVariants } = require('./image-variants');
-const { attachRumblePosters } = require('./rumble-poster');
+const { attachRumblePosters, fetchRumbleMediaMeta } = require('./rumble-poster');
 const { localIsoTimestamp } = require('./topic-added');
 
 const ROOT = path.join(__dirname, '..', '..');
@@ -210,7 +210,28 @@ function driveFileId(value) {
 }
 
 function comicSlug(title) {
-  return toKebab(`${title}.webp`).replace(/\.webp$/, '');
+  return toKebab(`${title}.webp`).replace(/['’]/g, '').replace(/\.webp$/, '');
+}
+
+function formatClock(seconds) {
+  const n = Number(seconds);
+  if (!Number.isFinite(n) || n <= 0) return '';
+  const total = Math.round(n);
+  const h = Math.floor(total / 3600);
+  const m = Math.floor((total % 3600) / 60);
+  const s = total % 60;
+  const pad = (v) => String(v).padStart(2, '0');
+  if (h) return `${h}:${pad(m)}:${pad(s)}`;
+  return `${m}:${pad(s)}`;
+}
+
+async function saveRemoteWebp(url, coverRel) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`Cover download failed (${res.status}): ${url}`);
+  const buf = Buffer.from(await res.arrayBuffer());
+  const dest = path.join(ROOT, coverRel);
+  fs.mkdirSync(path.dirname(dest), { recursive: true });
+  await sharp(buf, { failOn: 'none' }).webp({ quality: TOPIC_QUALITY }).toFile(dest);
 }
 
 function slugFromReader(href) {
@@ -294,7 +315,75 @@ async function resolveComic(payload, existingHeavy) {
   }
   const blurb = incoming.blurb != null ? String(incoming.blurb).trim() : (prev && prev.blurb) || '';
   if (blurb) comic.blurb = blurb;
+  if (incoming.order != null && incoming.order !== '') {
+    const order = Number(incoming.order);
+    if (!Number.isFinite(order) || order <= 0) throw new Error('Comic order must be a positive number');
+    comic.order = order;
+  } else if (prev && prev.order) {
+    comic.order = prev.order;
+  }
   return comic;
+}
+
+/**
+ * Paste `immersive_audio` becomes the topic field the dive Listen card and
+ * the Listen hub read. Omit it to keep an existing one. Duration, the watch
+ * URL, and the cover are filled from Rumble when the paste does not include
+ * them. The blurb is the paste description. Do not transcribe the audio.
+ */
+async function resolveImmersive(payload, existingHeavy) {
+  const prev = existingHeavy && existingHeavy.immersive_audio ? existingHeavy.immersive_audio : null;
+  const incoming = payload.immersive_audio;
+  if (!incoming) return prev;
+
+  const embed_url = String(incoming.embed_url || (prev && prev.embed_url) || '').trim();
+  if (!embed_url) throw new Error('Immersive audio needs an embed_url');
+  const title = String(incoming.title || (prev && prev.title) || '').trim();
+  if (!title) throw new Error('Immersive audio needs a title');
+  const blurb = String(
+    incoming.blurb != null
+      ? incoming.blurb
+      : incoming.description != null
+        ? incoming.description
+        : (prev && prev.blurb) || ''
+  ).trim();
+  if (!blurb) throw new Error('Immersive audio needs a description');
+
+  const meta = await fetchRumbleMediaMeta(embed_url);
+  let duration = String(incoming.duration || '').trim();
+  if (!duration) duration = formatClock(meta.duration) || (prev && prev.duration) || '';
+  let watch_url = String(incoming.watch_url || '').trim();
+  if (!watch_url) watch_url = meta.watch_url || (prev && prev.watch_url) || '';
+
+  const slug = comicSlug(title);
+  const cover_image =
+    incoming.cover_image || (prev && prev.cover_image) || `images/immersive/${slug}-cover.webp`;
+  const sourceName = String(incoming.source || incoming.cover_source || '').trim();
+  const coverAbs = path.join(ROOT, cover_image);
+  if (sourceName) {
+    await placeComicCover(payload.source, sourceName, cover_image);
+  } else if (!fs.existsSync(coverAbs)) {
+    if (!meta.poster_url) {
+      throw new Error(
+        `Immersive cover missing for ${title}. Wait for Rumble's thumbnail and rerun install.`
+      );
+    }
+    await saveRemoteWebp(meta.poster_url, cover_image);
+    await compressImage(cover_image, { maxEdge: TOPIC_MAX_EDGE, quality: TOPIC_QUALITY });
+    console.log(`Immersive cover: Rumble thumbnail → ${cover_image}`);
+  }
+
+  const audio = { title, embed_url, blurb, cover_image };
+  if (watch_url) audio.watch_url = watch_url;
+  if (duration) audio.duration = duration;
+  const orderValue =
+    incoming.order != null && incoming.order !== '' ? incoming.order : prev && prev.order;
+  if (orderValue != null && orderValue !== '') {
+    const order = Number(orderValue);
+    if (!Number.isFinite(order) || order <= 0) throw new Error('Immersive audio order must be a positive number');
+    audio.order = order;
+  }
+  return audio;
 }
 
 async function applyTopic(payload) {
@@ -424,6 +513,7 @@ async function applyTopic(payload) {
     ? JSON.parse(fs.readFileSync(topicFile, 'utf8'))
     : {};
   const comic = await resolveComic(payload, existingHeavy);
+  const immersive = await resolveImmersive(payload, existingHeavy);
   const heavy = {
     id: topicId,
     report: next.report,
@@ -432,6 +522,7 @@ async function applyTopic(payload) {
     slide_deck_pdf_url: next.slide_deck_pdf_url
   };
   if (comic) heavy.comic = comic;
+  if (immersive) heavy.immersive_audio = immersive;
   heavy.rumble_videos = next.rumble_videos;
   const sourceNode = findNode(tree.topics, topicId);
   if (sourceNode?.quiz) heavy.quiz = sourceNode.quiz;
@@ -443,6 +534,7 @@ async function applyTopic(payload) {
 
   for (const rel of [topicImage, infographic, pdfPreview]) assertKebabWebp(rel);
   if (comic && comic.cover_image) assertKebabWebp(comic.cover_image);
+  if (immersive && immersive.cover_image) assertKebabWebp(immersive.cover_image);
 
   const updated = findNode(
     JSON.parse(fs.readFileSync(sourceFile, 'utf8')).topics,
@@ -470,8 +562,11 @@ async function applyTopic(payload) {
   if (comic) {
     console.log('  comic:', `${comic.title} → ${comic.reader_href}`);
   }
+  if (immersive) {
+    console.log('  immersive:', `${immersive.title}${immersive.duration ? ` (${immersive.duration})` : ''}`);
+  }
   console.log('  other topics image paths unchanged:', beforeOthers.length);
-  return { topicImage, pdfPreview, infographic, videos: videos.length, comic };
+  return { topicImage, pdfPreview, infographic, videos: videos.length, comic, immersive };
 }
 
 function patchIndexNode(topics, topicId, patch) {

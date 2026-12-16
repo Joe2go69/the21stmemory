@@ -6,8 +6,9 @@
  *   node scripts/install.js all   <source> <id>
  *
  * Rebuilds only this dive page (plus prev/next). A topic comic also rebuilds
- * that comic's reader page and the comics hub. Does not restamp dates
- * on the rest of the archive. Sitemap lastmod is patched for new/changed URLs only.
+ * that comic's reader page and the comics hub. Immersive audio also rebuilds
+ * the Listen hub. Does not restamp dates on the rest of the archive.
+ * Sitemap lastmod is patched for new/changed URLs only.
  */
 const fs = require('fs');
 const path = require('path');
@@ -81,14 +82,20 @@ async function run(kind, source, id) {
   }
 
   let comic = null;
+  let immersive = null;
   if (doTopic) {
     const topicFile = path.join(__dirname, '..', 'data', `${source}-topics`, `${id}.json`);
     if (fs.existsSync(topicFile)) {
-      comic = JSON.parse(fs.readFileSync(topicFile, 'utf8')).comic || null;
+      const topic = JSON.parse(fs.readFileSync(topicFile, 'utf8'));
+      comic = topic.comic || null;
+      immersive = topic.immersive_audio || null;
     }
     if (comic && comic.reader_href && comic.drive_file_id) {
       runScript('build-comic-reader.js', [`${source}/${id}`]);
       runScript('build-comics-hub.js', []);
+    }
+    if (immersive && immersive.embed_url) {
+      runScript('build-listen-hub.js', []);
     }
   }
 
@@ -101,6 +108,7 @@ async function run(kind, source, id) {
     const href = comic.reader_href.startsWith('/') ? comic.reader_href : `/${comic.reader_href}`;
     sitemapPaths.push(href, '/comics/');
   }
+  if (immersive && immersive.embed_url) sitemapPaths.push('/listen/');
   patchSitemap(sitemapPaths);
 
   const result = verifyInstall({ source, id, kind });
