@@ -1532,9 +1532,9 @@
       "sourceId": "breakdown",
       "topicId": "solar-pulses",
       "path": "/dive/breakdown/solar-pulses.html",
-      "live": false,
+      "live": true,
       "title": "Solar Pulses",
-      "added": "2026-10-14"
+      "added": "2026-12-20T07:07:08-07:00"
     },
     {
       "sourceId": "breakdown",

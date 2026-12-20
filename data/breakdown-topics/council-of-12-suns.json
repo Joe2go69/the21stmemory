@@ -10,7 +10,8 @@
     "cover_image": "images/comics/the-note-that-resets-reality-cover.webp",
     "drive_file_id": "13ibrQNP0coqIk-6b3Q7g5VrF7urv0Ved",
     "pages": 12,
-    "blurb": "Lira, Tavi and Pip follow the unjammable opening note through jammed grids — Thalon's carrier wave closing the cycle on the exact tone that opened it."
+    "blurb": "Lira, Tavi and Pip follow the unjammable opening note through jammed grids — Thalon's carrier wave closing the cycle on the exact tone that opened it.",
+    "order": 4
   },
   "immersive_audio": {
     "title": "The Song of the Twelve Suns",
@@ -18,7 +19,8 @@
     "blurb": "Twelve currents, twelve tones, one song — sit inside the council's resonance and hear why distortion cannot survive the first note.",
     "cover_image": "images/immersive/the-song-of-the-twelve-suns-cover.webp",
     "watch_url": "https://rumble.com/v7k0kb8-the-song-of-the-twelve-suns.html",
-    "duration": "18:22"
+    "duration": "18:22",
+    "order": 2
   },
   "rumble_videos": [
     {

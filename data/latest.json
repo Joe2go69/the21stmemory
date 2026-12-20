@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "breakdown",
+      "topicId": "solar-pulses",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Solar Pulses",
+      "description": "Solar Pulses are conscious realignment flashes from the Sun and positive fleets, the song of return that restores the Sun as a living gate.",
+      "topic_image": "images/breakdown/solar-pulses.webp",
+      "path": "dive/breakdown/solar-pulses.html",
+      "added": "2026-12-20T07:07:08-07:00"
+    },
+    {
       "sourceId": "alice",
       "topicId": "loosh-harvesting",
       "series": "Following Alice in the Rabbit Hole",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/thuban-and-polaris.webp",
       "path": "dive/breakdown/thuban-and-polaris.html",
       "added": "2026-12-09T22:07:32-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "cosmology",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Cosmology",
-      "description": "The realm is one supermassive flat plain under a vast firmament, with our world at the very center of Gateway-10 and 178 worlds spread out together on that plain.",
-      "topic_image": "images/alice/cosmology.webp",
-      "path": "dive/alice/cosmology.html",
-      "added": "2026-12-09T19:08:31-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "solar-pulses",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Solar Pulses",
+      "description": "Solar Pulses are conscious realignment flashes from the Sun and positive fleets, the song of return that restores the Sun as a living gate.",
+      "topic_image": "images/breakdown/solar-pulses.webp",
+      "path": "dive/breakdown/solar-pulses.html",
+      "added": "2026-12-20T07:07:08-07:00"
+    },
     {
       "sourceId": "alice",
       "topicId": "loosh-harvesting",
@@ -171,16 +181,6 @@
       "topic_image": "images/alice/negative-entities.webp",
       "path": "dive/alice/negative-entities.html",
       "added": "2026-12-14T01:39:51-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "npc-population",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "NPC Population",
-      "description": "Most of the people around you are not what they appear to be. The NPC majority — 97% of the population — is made up of NPCs, inserts, clones and synthetics, mostly NPCs.",
-      "topic_image": "images/alice/npc-population.webp",
-      "path": "dive/alice/npc-population.html",
-      "added": "2026-12-12T19:05:31-07:00"
     }
   ],
   "featured": [

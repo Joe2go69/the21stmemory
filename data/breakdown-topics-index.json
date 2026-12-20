@@ -676,10 +676,10 @@
             {
               "id": "solar-pulses",
               "title": "Solar Pulses",
-              "description": "Solar Pulses",
-              "topic_image": "images/breakdown/placeholder.webp",
-              "is_placeholder": true,
-              "added": "2026-10-14"
+              "description": "Solar Pulses are conscious realignment flashes from the Sun and positive fleets, the song of return that restores the Sun as a living gate.",
+              "topic_image": "images/breakdown/solar-pulses.webp",
+              "is_placeholder": false,
+              "added": "2026-12-20T07:07:08-07:00"
             }
           ]
         }

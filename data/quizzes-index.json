@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T12:15:57.770Z",
-  "total": 401,
+  "generatedAt": "2026-12-20T14:14:07.147Z",
+  "total": 402,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 129
+      "count": 130
     },
     {
       "id": "ascension",
@@ -3760,6 +3760,21 @@
       "key": "breakdown/solar-parents",
       "topicImage": "images/breakdown/solar-parents.webp",
       "order": 144
+    },
+    {
+      "id": "solar-pulses",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Solar Pulses",
+      "subtitle": "Test your understanding of Solar Pulses — conscious realignment flashes, the four-flash sequence, and the song of return that restores the Sun as a living gate.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/solar-pulses.html",
+      "diveHref": "dive/breakdown/solar-pulses.html",
+      "key": "breakdown/solar-pulses",
+      "topicImage": "images/breakdown/solar-pulses.webp",
+      "order": 78
     },
     {
       "id": "soul-reweaving",
