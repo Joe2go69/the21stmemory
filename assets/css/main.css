@@ -580,7 +580,10 @@ a.source-card:not(.static-card):hover,
   position: relative;
   z-index: 2;
 }
+/* Full comic page, sized so the card is about as tall as the square audio cover. */
 .comic-card__cover {
+  width: 102px;
+  max-width: 100%;
   height: auto;
 }
 @media (max-width: 640px) {
@@ -592,7 +595,7 @@ a.source-card:not(.static-card):hover,
     text-align: center;
   }
   .comic-card__cover {
-    width: min(62vw, 220px);
+    width: 120px;
     max-width: 100%;
   }
   .comic-card__body {
@@ -24966,7 +24969,15 @@ a.support-way.has-media .support-way__desc,
 .immersive-section__intro { color: var(--text-secondary); margin: 0 0 1rem; }
 .immersive-section__intro a { color: var(--accent-violet-text); font-weight: 600; }
 .immersive-card__cover-wrap { position: relative; display: block; padding: 0; background: none; border: none; cursor: pointer; }
-.immersive-card__cover { width: 180px; max-width: 38vw; height: auto; display: block; }
+/* Square like the 360px covers. Taller Rumble thumbs crop from the top so burned-in captions drop off. */
+.immersive-card__cover {
+  width: 180px;
+  height: 180px;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
 .immersive-card__play {
   position: absolute; inset: 0; margin: auto; width: 56px; height: 56px;
   border-radius: 50%; background: var(--accent-violet-bright); color: #fff;
@@ -24984,11 +24995,11 @@ a.support-way.has-media .support-way__desc,
 .immersive-player__frame iframe { width: 100%; height: 100%; display: block; }
 @media (max-width: 640px) {
   .immersive-card { flex-direction: column; align-items: center; text-align: center; }
-  .immersive-card__cover { width: min(62vw, 240px); max-width: 100%; }
+  .immersive-card__cover { width: min(62vw, 180px); height: min(62vw, 180px); max-width: 100%; }
   .immersive-card__body { width: 100%; }
   .immersive-card__cta { display: block; width: 100%; box-sizing: border-box; text-align: center; }
   .immersive-player__frame { max-width: 100%; }
 }
 .immersive-inline-player { aspect-ratio: 9 / 16; border-radius: 10px; overflow: hidden; background: #000; flex-shrink: 0; }
 .immersive-inline-player iframe { width: 100%; height: 100%; display: block; border: 0; }
-.immersive-hub-card .immersive-card__cover { width: 110px; }
+.immersive-hub-card .immersive-card__cover { width: 110px; height: 110px; }
