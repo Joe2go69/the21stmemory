@@ -668,10 +668,10 @@
         {
           "id": "sun-and-moon",
           "title": "Sun and Moon",
-          "description": "Sun and Moon",
-          "topic_image": "images/breakdown/placeholder.webp",
-          "is_placeholder": true,
-          "added": "2026-10-14",
+          "description": "The sun is a living crystalline stargate and the moon was a dream sanctuary, and both were inverted into a closed memory trap.",
+          "topic_image": "images/breakdown/sun-and-moon.webp",
+          "is_placeholder": false,
+          "added": "2026-12-20T09:26:06-07:00",
           "subtopics": [
             {
               "id": "solar-pulses",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T14:14:07.147Z",
-  "total": 402,
+  "generatedAt": "2026-12-20T16:31:42.263Z",
+  "total": 403,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 130
+      "count": 131
     },
     {
       "id": "ascension",
@@ -3940,6 +3940,21 @@
       "key": "breakdown/starseed-keys",
       "topicImage": "images/breakdown/starseed-keys.webp",
       "order": 64
+    },
+    {
+      "id": "sun-and-moon",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Sun and Moon",
+      "subtitle": "Test your understanding of Sun and Moon — the crystalline stargate, the lunar sanctuary, and the memory trap those two gates became.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/sun-and-moon.html",
+      "diveHref": "dive/breakdown/sun-and-moon.html",
+      "key": "breakdown/sun-and-moon",
+      "topicImage": "images/breakdown/sun-and-moon.webp",
+      "order": 77
     },
     {
       "id": "targeting-parasites",

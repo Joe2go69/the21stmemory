@@ -2,6 +2,16 @@
   "recent": [
     {
       "sourceId": "breakdown",
+      "topicId": "sun-and-moon",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Sun and Moon",
+      "description": "The sun is a living crystalline stargate and the moon was a dream sanctuary, and both were inverted into a closed memory trap.",
+      "topic_image": "images/breakdown/sun-and-moon.webp",
+      "path": "dive/breakdown/sun-and-moon.html",
+      "added": "2026-12-20T09:26:06-07:00"
+    },
+    {
+      "sourceId": "breakdown",
       "topicId": "solar-pulses",
       "series": "Mega Breakdown Board Notes & Highlights",
       "title": "Solar Pulses",
@@ -109,19 +119,19 @@
       "topic_image": "images/alice/spiritual-awakening.webp",
       "path": "dive/alice/spiritual-awakening.html",
       "added": "2026-12-10T19:18:00-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "thuban-and-polaris",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Thuban and Polaris",
-      "description": "Thuban and Polaris are the 3D markers for Aru-el-nai, the crystalline North Star axis, and the overlay inversion rotated the dome so Polaris masks the original Thuban alignment.",
-      "topic_image": "images/breakdown/thuban-and-polaris.webp",
-      "path": "dive/breakdown/thuban-and-polaris.html",
-      "added": "2026-12-09T22:07:32-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "sun-and-moon",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Sun and Moon",
+      "description": "The sun is a living crystalline stargate and the moon was a dream sanctuary, and both were inverted into a closed memory trap.",
+      "topic_image": "images/breakdown/sun-and-moon.webp",
+      "path": "dive/breakdown/sun-and-moon.html",
+      "added": "2026-12-20T09:26:06-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "solar-pulses",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/colour-as-frequency.webp",
       "path": "dive/breakdown/colour-as-frequency.html",
       "added": "2026-12-14T23:03:21-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "negative-entities",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Negative Entities",
-      "description": "The Negative Entities were the parasitic order that took the Known Lands and ran them as a farm, and their operators are gone while the machinery they left still runs.",
-      "topic_image": "images/alice/negative-entities.webp",
-      "path": "dive/alice/negative-entities.html",
-      "added": "2026-12-14T01:39:51-07:00"
     }
   ],
   "featured": [
