@@ -5,7 +5,7 @@
   "description": "The record does not arrive in order. It comes scattered across hundreds of transmissions: a being named once in one place, a mechanism explained in another, a history split across a dozen tellings. The full picture only appears when those pieces are gathered back into one shape.\n\nThis map is that shape. One root branches into the eleven main limbs below, and from those limbs grow hundreds of nodes, with new ones added as each transmission is released, so every subject the record touches has its own place on the tree.\n\nEvery node is a doorway. Behind each one is a full report on what it is, how it works, how it connects to everything else, and what it means for those waking up now.\n\nThe map is alive and still growing. New reports open branch by branch as the record fills in, and topics on the way are shown so you can see where it's heading. Start at the root, or step in anywhere and follow the connections. Every path leads back to the same remembering, so you know what happened and are ready when the events begin.",
   "meta_description": "The whole record as one tree: one root, eleven main limbs and hundreds of nodes, each opening into a full report.",
   "image": "images/mind-map-codex-card.webp",
-  "total_topics": 458,
+  "total_topics": 471,
   "topics": [
     {
       "id": "essence-of-the-transmission",
@@ -19,7 +19,7 @@
     {
       "id": "beings-and-factions",
       "title": "Beings & Factions",
-      "description": "44 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "49 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -149,6 +149,14 @@
                   "topic_image": "",
                   "is_placeholder": true,
                   "added": "2026-11-28"
+                },
+                {
+                  "id": "early-custodians",
+                  "title": "Early Custodians",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-20"
                 }
               ]
             },
@@ -413,6 +421,14 @@
           "added": "2026-11-28"
         },
         {
+          "id": "arcturians",
+          "title": "Arcturians",
+          "description": "",
+          "topic_image": "",
+          "is_placeholder": true,
+          "added": "2026-12-20"
+        },
+        {
           "id": "men-in-black-tall-whites",
           "title": "Men in Black (Tall Whites)",
           "description": "",
@@ -425,7 +441,7 @@
     {
       "id": "energy-the-grid-and-technology",
       "title": "Energy, the Grid & Technology",
-      "description": "44 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "46 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -934,7 +950,17 @@
               "description": "",
               "topic_image": "",
               "is_placeholder": true,
-              "added": "2026-11-28"
+              "added": "2026-11-28",
+              "subtopics": [
+                {
+                  "id": "rehearsal-world",
+                  "title": "Rehearsal World",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-20"
+                }
+              ]
             }
           ]
         },
@@ -1038,7 +1064,7 @@
     {
       "id": "hidden-history-and-the-resets",
       "title": "Hidden History & the Resets",
-      "description": "61 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "65 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -1305,7 +1331,17 @@
                   "description": "",
                   "topic_image": "",
                   "is_placeholder": true,
-                  "added": "2026-11-28"
+                  "added": "2026-11-28",
+                  "subtopics": [
+                    {
+                      "id": "terraforming",
+                      "title": "Terraforming",
+                      "description": "",
+                      "topic_image": "",
+                      "is_placeholder": true,
+                      "added": "2026-12-20"
+                    }
+                  ]
                 },
                 {
                   "id": "oopa-artifacts",
@@ -1551,7 +1587,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "hopi",
+              "title": "Hopi",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-20"
+            }
+          ]
         },
         {
           "id": "the-red-sea-event",
@@ -1708,7 +1754,7 @@
     {
       "id": "the-flashes-and-the-homecoming",
       "title": "The Flashes & the Homecoming",
-      "description": "26 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "27 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -1950,7 +1996,7 @@
     {
       "id": "the-parasitic-system-control-and-harvest",
       "title": "The Parasitic System — Control & Harvest",
-      "description": "62 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "68 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -2138,6 +2184,14 @@
               "added": "2026-11-28"
             },
             {
+              "id": "leaders-as-one-team",
+              "title": "Leaders as One Team",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-20"
+            },
+            {
               "id": "the-secret-covenant",
               "title": "The Secret Covenant",
               "description": "",
@@ -2257,7 +2311,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "seven-sins",
+              "title": "Seven Sins",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-20"
+            }
+          ]
         },
         {
           "id": "the-three-strings",
@@ -2273,7 +2337,17 @@
               "description": "",
               "topic_image": "",
               "is_placeholder": true,
-              "added": "2026-11-28"
+              "added": "2026-11-28",
+              "subtopics": [
+                {
+                  "id": "tax",
+                  "title": "Tax",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-20"
+                }
+              ]
             },
             {
               "id": "perceived-knowledge-lies",
@@ -2341,7 +2415,17 @@
                   "description": "",
                   "topic_image": "",
                   "is_placeholder": true,
-                  "added": "2026-11-28"
+                  "added": "2026-11-28",
+                  "subtopics": [
+                    {
+                      "id": "fear-of-death",
+                      "title": "Fear of Death",
+                      "description": "",
+                      "topic_image": "",
+                      "is_placeholder": true,
+                      "added": "2026-12-20"
+                    }
+                  ]
                 },
                 {
                   "id": "vaping",
@@ -2514,7 +2598,7 @@
     {
       "id": "the-purge-the-blackout-and-the-scare-sequence",
       "title": "The Purge, the Blackout & the Scare Sequence",
-      "description": "40 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "41 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -2876,7 +2960,7 @@
     {
       "id": "the-realm-structure-and-cosmology",
       "title": "The Realm — Structure & Cosmology",
-      "description": "50 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "54 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -3271,7 +3355,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "backup-beacons",
+              "title": "Backup Beacons",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-20"
+            }
+          ]
         },
         {
           "id": "wormholes",
@@ -3287,7 +3381,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "little-continents-inner-continents",
+              "title": "Little Continents / Inner Continents",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-20"
+            }
+          ]
         },
         {
           "id": "dark-matter",
@@ -3326,7 +3430,7 @@
     {
       "id": "the-simulation-and-the-overlay",
       "title": "The Simulation & the Overlay",
-      "description": "21 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "27 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -3498,6 +3602,14 @@
               "topic_image": "",
               "is_placeholder": true,
               "added": "2026-11-28"
+            },
+            {
+              "id": "simulation-domes",
+              "title": "Simulation Domes",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-20"
             }
           ]
         },
@@ -3558,7 +3670,7 @@
     {
       "id": "the-sol-the-vessel-and-humanity",
       "title": "The Sol, the Vessel & Humanity",
-      "description": "39 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "44 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -3858,6 +3970,14 @@
               "topic_image": "",
               "is_placeholder": true,
               "added": "2026-12-08"
+            },
+            {
+              "id": "telepathy",
+              "title": "Telepathy",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-20"
             }
           ]
         },
