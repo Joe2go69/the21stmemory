@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "alice",
+      "topicId": "loosh-harvesting",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Loosh Harvesting",
+      "description": "Loosh was the negative energy of pain and suffering, collected as food and fuel, and that harvest has now ended.",
+      "topic_image": "images/alice/loosh-harvesting.webp",
+      "path": "dive/alice/loosh-harvesting.html",
+      "added": "2026-12-20T05:06:00-07:00"
+    },
+    {
       "sourceId": "breakdown",
       "topicId": "council-of-12-suns",
       "series": "Mega Breakdown Board Notes & Highlights",
@@ -109,19 +119,19 @@
       "topic_image": "images/alice/cosmology.webp",
       "path": "dive/alice/cosmology.html",
       "added": "2026-12-09T19:08:31-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "star-nodes",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Star Nodes",
-      "description": "Star Nodes are living crystalline anchors and data crystals in the sky projection, storing codes and frequency templates while astrology grid locks seal or open their star gates.",
-      "topic_image": "images/breakdown/star-nodes.webp",
-      "path": "dive/breakdown/star-nodes.html",
-      "added": "2026-12-09T16:45:03-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "alice",
+      "topicId": "loosh-harvesting",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Loosh Harvesting",
+      "description": "Loosh was the negative energy of pain and suffering, collected as food and fuel, and that harvest has now ended.",
+      "topic_image": "images/alice/loosh-harvesting.webp",
+      "path": "dive/alice/loosh-harvesting.html",
+      "added": "2026-12-20T05:06:00-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "council-of-12-suns",
@@ -171,16 +181,6 @@
       "topic_image": "images/alice/npc-population.webp",
       "path": "dive/alice/npc-population.html",
       "added": "2026-12-12T19:05:31-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "emf-white-flash",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "EMF White Flash",
-      "description": "The EMF is the bright white electromagnetic event that covers the whole realm, a frequency-burst system re-boot.",
-      "topic_image": "images/alice/emf-white-flash.webp",
-      "path": "dive/alice/emf-white-flash.html",
-      "added": "2026-12-12T17:47:17-07:00"
     }
   ],
   "featured": [
