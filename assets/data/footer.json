@@ -105,7 +105,10 @@
       "Every video, report, summary, quiz, infographic, and slide deck on 21st Memory is open to watch and share. Download the files from <a href=\"https://t.me/The_21st_Memory\" class=\"text-link\" target=\"_blank\" rel=\"noopener noreferrer\">Telegram</a>. Nothing is locked, and support never unlocks anything.",
       "The source material comes from the original Thalon Thor / Christian21 transmissions. The work here is organizing and presenting that material in clearer formats using AI tools, then pointing back to the originals.",
       "Those tools, along with internet and power, have ongoing costs. A gift is optional. It helps cover them so new material can keep being made.",
-      "<strong>Where support goes:</strong> power, internet, and the AI subscriptions used to make the videos and pages. That’s it. If those aren’t covered, new material slows."
+      "<strong>Where support goes:</strong> power, internet, and the AI subscriptions used to make the videos and pages. That’s it. If those aren’t covered, new material slows.",
+      "I’m Joe. I build and maintain this archive from a 14-foot trailer on Vancouver Island — no running water, and it leaks when it rains. Everything here is made on a 17-year-old secondhand laptop with AI tools I pay for out of pocket: subscriptions, cloud storage, hosting, internet and power all come due every month whether the archive earns anything or not.",
+      "I’m not getting rich from this. Most months I’m choosing which bill the work can carry. If you give, it goes to those costs first — and it genuinely helps, because there is no cushion behind this. Even my cat Spooky, who supervises the whole operation, is on special food I have to budget for.",
+      "Everything here is free either way. If you can’t give, sharing a page helps just as much."
     ],
     "resolver": "",
     "fundsLabel": "Ways to support",
@@ -114,8 +117,15 @@
         "title": "Show up",
         "desc": "Every video, deck and infographic is in the Telegram channel — free to download. Remembering is easier together.",
         "links": [
-          { "text": "Join the Telegram", "href": "https://t.me/The_21st_Memory", "external": true },
-          { "text": "Network", "href": "network.html" }
+          {
+            "text": "Join the Telegram",
+            "href": "https://t.me/The_21st_Memory",
+            "external": true
+          },
+          {
+            "text": "Network",
+            "href": "network.html"
+          }
         ],
         "image": "images/oracle-banner.webp"
       },
@@ -123,8 +133,17 @@
         "title": "The best help is free",
         "desc": "Share a page with someone who’s ready for it. That matters as much as any gift.",
         "links": [
-          { "text": "Share a link", "action": "share", "shareUrl": "https://21stmemory.com/codex.html", "shareTitle": "21st Memory Codex", "shareText": "Search the 21st Memory Codex and find a topic to share." },
-          { "text": "Open Codex", "href": "codex.html" }
+          {
+            "text": "Share a link",
+            "action": "share",
+            "shareUrl": "https://21stmemory.com/codex.html",
+            "shareTitle": "21st Memory Codex",
+            "shareText": "Search the 21st Memory Codex and find a topic to share."
+          },
+          {
+            "text": "Open Codex",
+            "href": "codex.html"
+          }
         ],
         "image": "images/codex-banner.webp"
       },
@@ -132,7 +151,10 @@
         "title": "Support the work",
         "desc": "A gift covers power, internet and the AI tools behind the videos.",
         "links": [
-          { "text": "Ways to give", "href": "#give" }
+          {
+            "text": "Ways to give",
+            "href": "#give"
+          }
         ],
         "image": "images/about.webp"
       }
