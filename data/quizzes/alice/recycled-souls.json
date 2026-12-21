@@ -210,35 +210,35 @@
     },
     {
       "number": 7,
-      "question": "Complete the statement: Middle class is The largest percentage, because NPCs are ____ and more, given the nice life by design.",
+      "question": "Why is the middle class the largest percentage, given the nice life by design?",
       "options": [
         {
           "label": "A",
-          "text": "previous",
+          "text": "Because real sols are 97 percent and more of the population, and the middle class is where most of them were placed by design.",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. Middle class is The largest percentage, because NPCs are 97 percent and more, given the nice life by design."
+          "rationale": "The 97 percent is the non-real share, not the real sols, who number no more than 520 million."
         },
         {
           "label": "B",
-          "text": "dissolving",
-          "isCorrect": false,
-          "rationale": "That does not complete the statement. Middle class is The largest percentage, because NPCs are 97 percent and more, given the nice life by design."
+          "text": "Because the non-real are 97 percent and more of the population, with NPCs proper at 50 to 60 percent, given the nice life by design.",
+          "isCorrect": true,
+          "rationale": "The non-real are 97 percent and more; NPCs proper are 50 to 60 percent of the population, given the nice life by design."
         },
         {
           "label": "C",
-          "text": "manufactured majority",
+          "text": "Because inserts and sleeves alone are 97 percent and more of the population, filling the middle class in every country by design.",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. Middle class is The largest percentage, because NPCs are 97 percent and more, given the nice life by design."
+          "rationale": "Inserts and sleeves are 30 to 40 percent; 97 percent is the whole non-real share together."
         },
         {
           "label": "D",
-          "text": "97 percent",
-          "isCorrect": true,
-          "rationale": "Middle class is The largest percentage, because NPCs are 97 percent and more, given the nice life by design."
+          "text": "Because clones and synthetics are 97 percent and more of the population, and the middle class was built around them by design.",
+          "isCorrect": false,
+          "rationale": "Clones and synthetics stand among the non-real; they are not the whole 97 percent share."
         }
       ],
-      "hint": "Think about key terminology in Recycled Souls.",
-      "correctAnswer": "D"
+      "hint": "97 percent is the whole non-real share; NPCs proper are 50 to 60 percent.",
+      "correctAnswer": "B"
     },
     {
       "number": 8,
@@ -370,34 +370,34 @@
     },
     {
       "number": 12,
-      "question": "Complete the statement: The middle class is the largest percentage because NPCs are ____ and more.",
+      "question": "The middle class is the largest percentage because which share of the population is 97 percent and more?",
       "options": [
         {
           "label": "A",
-          "text": "97 percent",
+          "text": "The non-real share is 97 percent and more, and NPCs proper make up 50 to 60 percent of the whole population within it.",
           "isCorrect": true,
-          "rationale": "The middle class is the largest percentage because NPCs are 97 percent and more."
+          "rationale": "The middle class is the largest percentage because the non-real are 97 percent and more, NPCs proper 50 to 60 percent."
         },
         {
           "label": "B",
-          "text": "situation",
+          "text": "The real-sol share is 97 percent and more, and NPCs proper make up only a small remainder of the whole population.",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. The middle class is the largest percentage because NPCs are 97 percent and more."
+          "rationale": "Real sols number no more than 520 million; 97 percent is the non-real share, not the real one."
         },
         {
           "label": "C",
-          "text": "documentaries",
+          "text": "The insert and sleeve share is 97 percent and more, and NPCs proper stand outside that count in the whole population.",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. The middle class is the largest percentage because NPCs are 97 percent and more."
+          "rationale": "Inserts and sleeves are 30 to 40 percent, inside the 97 percent non-real share with NPCs proper."
         },
         {
           "label": "D",
-          "text": "financial fear",
+          "text": "The clone and synthetic share is 97 percent and more, and NPCs proper are counted separately from the whole population.",
           "isCorrect": false,
-          "rationale": "That does not complete the statement. The middle class is the largest percentage because NPCs are 97 percent and more."
+          "rationale": "Clones and synthetics stand among the non-real; 97 percent is the whole non-real share together."
         }
       ],
-      "hint": "Think about the replica basis in Recycled Souls.",
+      "hint": "Think about the replica basis in Recycled Souls: 97 percent non-real, NPCs proper 50 to 60 percent.",
       "correctAnswer": "A"
     },
     {

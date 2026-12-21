@@ -518,22 +518,22 @@
     },
     {
       "number": 17,
-      "question": "True or False: NPCs number 97% of the world's population and run on single-use replica souls.",
+      "question": "True or False: NPCs proper are 50 to 60% of the world's population, the 97% figure is the whole non-real share, and NPCs run on single-use replica souls.",
       "options": [
         {
           "label": "A",
           "text": "True",
           "isCorrect": true,
-          "rationale": "They number 97% of the world's population, made to puff the numbers out and sway public opinion."
+          "rationale": "NPCs proper are 50 to 60% of the population; 97% is the whole non-real share, and the replica sols that power NPCs are single-use."
         },
         {
           "label": "B",
           "text": "False",
           "isCorrect": false,
-          "rationale": "The 97% figure is the share of these background figures, and the sols that power them are single-use."
+          "rationale": "It is true: NPCs proper are 50 to 60%, inserts and sleeves 30 to 40%, and together the non-real are 97% of the population."
         }
       ],
-      "hint": "Check the population NPC population figure.",
+      "hint": "Check which share is 97% and which share is NPCs proper.",
       "correctAnswer": "A"
     },
     {

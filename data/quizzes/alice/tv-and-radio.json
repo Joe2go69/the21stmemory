@@ -50,34 +50,34 @@
     },
     {
       "number": 2,
-      "question": "What percentage of the population is identified as Non-Player Characters (NPCs)?",
+      "question": "What percentage of the population is identified as Non-Player Characters (NPCs) proper?",
       "options": [
         {
           "label": "A",
-          "text": "Ninety-seven percent",
+          "text": "Fifty to sixty percent of the population, inside the ninety-seven percent non-real share that also holds inserts and sleeves.",
           "isCorrect": true,
-          "rationale": "NPCs are individuals comprising ninety-seven percent of the population who lack autonomous cognitive initiative and take identity from broadcast outlets."
+          "rationale": "NPCs proper are fifty to sixty percent; ninety-seven percent is the whole non-real share, inserts and sleeves included."
         },
         {
           "label": "B",
-          "text": "Fifty percent",
+          "text": "Ninety-seven percent of the population, with every non-real being counted as an NPC proper and no other category beside them.",
           "isCorrect": false,
-          "rationale": "The NPC share given in Key Terminology is ninety-seven percent of the population, not half."
+          "rationale": "Ninety-seven percent is the whole non-real share; NPCs proper are fifty to sixty percent of the population."
         },
         {
           "label": "C",
-          "text": "Eighty-five percent",
+          "text": "Eighty-five percent of the population, with the remaining fifteen percent divided between real sols and every other category.",
           "isCorrect": false,
-          "rationale": "Key Terminology puts non-player characters at ninety-seven percent of the population."
+          "rationale": "NPCs proper are fifty to sixty percent, inside the ninety-seven percent non-real share of the population."
         },
         {
           "label": "D",
-          "text": "Seventy-three percent",
+          "text": "Seventy-three percent of the population, with inserts and sleeves counted inside that same figure rather than beside it.",
           "isCorrect": false,
-          "rationale": "The stated share is ninety-seven percent of the population who lack autonomous cognitive initiative."
+          "rationale": "NPCs proper are fifty to sixty percent; inserts and sleeves are thirty to forty percent beside them."
         }
       ],
-      "hint": "Check the Key Terminology entry that defines the non-player character.",
+      "hint": "Check the Key Terminology entry: NPCs proper versus the whole non-real share.",
       "correctAnswer": "A"
     },
     {

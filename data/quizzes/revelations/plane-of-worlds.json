@@ -9,7 +9,7 @@
   "extractedAt": "2026-10-27T05:27:10.374Z",
   "reflection": {
     "title": "Reflection",
-    "body": "The habitat under the Great Dome is a plan-et among 178 worlds, linked by the Super-Ocean and held on a mineral motherboard. Claudio Nocelli’s diagrams place Realm-3 at the focal core, with further domes and Terra Incognita beyond the ice. Seeing the plane as living hardware shows what mining, academic geology, and the globe story have been doing to that enclosure."
+    "body": "The habitat under the Great Dome is a plan-et among 178 worlds, linked by the Super-Ocean and held on a mineral motherboard. Realm-3 sits at the focal core, with further domes and Terra Incognita beyond the ice. Seeing the plane as living hardware shows what mining, academic geology, and the globe story have been doing to that enclosure."
   },
   "relatedTopic": {
     "href": "/dive/revelations/plane-of-worlds.html",
@@ -146,34 +146,34 @@
     },
     {
       "number": 5,
-      "question": "Which schematics map the worlds, the ice boundaries, and the neighboring firmaments?",
+      "question": "How are the worlds, the ice boundaries, and the neighboring firmaments laid out?",
       "options": [
         {
           "label": "A",
           "text": "Realm-3 charts that locate the focal amplification zone at the dome core.",
           "isCorrect": false,
-          "rationale": "Realm-3 is our focal habitat, while the authoritative cartographic schematics are Claudio Nocelli diagrams."
+          "rationale": "Realm-3 is our focal habitat, one world among the 178 habitats under the Great Dome."
         },
         {
           "label": "B",
-          "text": "Claudio Nocelli diagrams mapping the ice walls and neighboring firmaments.",
+          "text": "178 world habitats on the flat plane under the Great Dome, divided by ice boundaries, with neighboring firmaments beyond.",
           "isCorrect": true,
-          "rationale": "Claudio Nocelli diagrams are the authoritative cartographic schematics of the worlds, ice walls, and external domes."
+          "rationale": "The 178 habitats share the plane under the Great Dome, ice boundaries divide them, and neighboring firmaments stand beyond."
         },
         {
           "label": "C",
           "text": "Cube blueprints that trace the density strata stacked above the membrane.",
           "isCorrect": false,
-          "rationale": "The Cube is the dimensional stack, while the authoritative cartographic schematics are Claudio Nocelli diagrams."
+          "rationale": "The Cube is the dimensional stack, not the layout of the worlds and their ice boundaries."
         },
         {
           "label": "D",
           "text": "Terra Incognita charts that depict the celestial domains beside the plane.",
           "isCorrect": false,
-          "rationale": "Terra Incognita names those celestial domains, while Claudio Nocelli diagrams are the authoritative cartographic schematics."
+          "rationale": "Terra Incognita names those celestial domains beside the plane, not the whole layout of the worlds."
         }
       ],
-      "hint": "Find the diagrams that lay out ice boundaries together with neighboring firmaments.",
+      "hint": "Count the habitats, then place the ice boundaries and what stands beyond them.",
       "correctAnswer": "B"
     },
     {
