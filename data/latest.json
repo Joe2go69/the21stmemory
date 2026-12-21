@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "alice",
+      "topicId": "resets-hidden-history",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Resets and Hidden History",
+      "description": "A reset is a planned harvest that ends a civilization, wipes its memory, and repopulates its emptied cities, and the eighth and final reset was stopped.",
+      "topic_image": "images/alice/resets-hidden-history.webp",
+      "path": "dive/alice/resets-hidden-history.html",
+      "added": "2026-12-21T14:47:38-07:00"
+    },
+    {
       "sourceId": "breakdown",
       "topicId": "ground-healers",
       "series": "Mega Breakdown Board Notes & Highlights",
@@ -109,19 +119,19 @@
       "topic_image": "images/alice/npc-population.webp",
       "path": "dive/alice/npc-population.html",
       "added": "2026-12-12T19:05:31-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "emf-white-flash",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "EMF White Flash",
-      "description": "The EMF is the bright white electromagnetic event that covers the whole realm, a frequency-burst system re-boot.",
-      "topic_image": "images/alice/emf-white-flash.webp",
-      "path": "dive/alice/emf-white-flash.html",
-      "added": "2026-12-12T17:47:17-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "alice",
+      "topicId": "resets-hidden-history",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Resets and Hidden History",
+      "description": "A reset is a planned harvest that ends a civilization, wipes its memory, and repopulates its emptied cities, and the eighth and final reset was stopped.",
+      "topic_image": "images/alice/resets-hidden-history.webp",
+      "path": "dive/alice/resets-hidden-history.html",
+      "added": "2026-12-21T14:47:38-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "ground-healers",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/solar-pulses.webp",
       "path": "dive/breakdown/solar-pulses.html",
       "added": "2026-12-20T07:07:08-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "loosh-harvesting",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Loosh Harvesting",
-      "description": "Loosh was the negative energy of pain and suffering, collected as food and fuel, and that harvest has now ended.",
-      "topic_image": "images/alice/loosh-harvesting.webp",
-      "path": "dive/alice/loosh-harvesting.html",
-      "added": "2026-12-20T05:06:00-07:00"
     }
   ],
   "featured": [

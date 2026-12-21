@@ -494,10 +494,10 @@
     {
       "id": "resets-hidden-history",
       "title": "Resets and Hidden History",
-      "description": "The hidden cycles of resets and buried civilizations.",
-      "topic_image": "images/alice/reset.webp",
+      "description": "A reset is a planned harvest that ends a civilization, wipes its memory, and repopulates its emptied cities, and the eighth and final reset was stopped.",
+      "topic_image": "images/alice/resets-hidden-history.webp",
       "is_placeholder": false,
-      "added": "2026-07-19",
+      "added": "2026-12-21T14:47:38-07:00",
       "subtopics": [
         {
           "id": "tartaria",

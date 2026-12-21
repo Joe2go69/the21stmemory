@@ -575,13 +575,6 @@
   </url>
 
   <url>
-    <loc>https://21stmemory.com/quiz/alice/resets-hidden-history.html</loc>
-    <lastmod>2026-10-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
-  </url>
-
-  <url>
     <loc>https://21stmemory.com/quiz/alice/scare-events.html</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -2956,7 +2949,7 @@
 
   <url>
     <loc>https://21stmemory.com/dive/alice/resets-hidden-history.html</loc>
-    <lastmod>2026-08-24</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5785,6 +5778,18 @@
   </url>
   <url>
     <loc>https://21stmemory.com/quiz/breakdown/ground-healers.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://21stmemory.com/comics/cities-without-their-builders.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://21stmemory.com/quiz/alice/resets-hidden-history.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
