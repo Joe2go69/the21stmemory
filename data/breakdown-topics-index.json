@@ -806,10 +806,10 @@
         {
           "id": "atmospheric-repair",
           "title": "Atmospheric Repair",
-          "description": "Atmospheric Repair",
-          "topic_image": "images/breakdown/placeholder.webp",
-          "is_placeholder": true,
-          "added": "2026-10-14",
+          "description": "Atmospheric Repair is the post-2016 White Hat takeover of the aerial spray programs, turning heavy metals and frequency dampeners into repair frequencies, monatomic gold, and buffers that shield DNA and the pineal gland.",
+          "topic_image": "images/breakdown/atmospheric-repair.webp",
+          "is_placeholder": false,
+          "added": "2026-12-21T09:27:39-07:00",
           "subtopics": [
             {
               "id": "monatomic-gold",

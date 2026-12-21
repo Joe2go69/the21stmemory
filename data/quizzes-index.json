@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T14:50:00.321Z",
-  "total": 403,
+  "generatedAt": "2026-12-21T16:33:46.259Z",
+  "total": 404,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 131
+      "count": 132
     },
     {
       "id": "ascension",
@@ -2398,6 +2398,21 @@
       "key": "breakdown/atmospheric-pop",
       "topicImage": "images/breakdown/atmospheric-pop.webp",
       "order": 21
+    },
+    {
+      "id": "atmospheric-repair",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Atmospheric Repair",
+      "subtitle": "Test your understanding of Atmospheric Repair — the post-2016 White Hat takeover of the aerial spray programs, monatomic gold, frequency buffers, and the craft that lay them.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/atmospheric-repair.html",
+      "diveHref": "dive/breakdown/atmospheric-repair.html",
+      "key": "breakdown/atmospheric-repair",
+      "topicImage": "images/breakdown/atmospheric-repair.webp",
+      "order": 93
     },
     {
       "id": "axis-laburnum",
