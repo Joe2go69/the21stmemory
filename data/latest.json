@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "alice",
+      "topicId": "inversion-tactics",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Inversion Tactics",
+      "description": "Inversion was the parasites' master tactic: everything good and positive was turned into its opposite while keeping enough of the original shape to pass as progress, benefit, care, or truth.",
+      "topic_image": "images/alice/inversion-tactics.webp",
+      "path": "dive/alice/inversion-tactics.html",
+      "added": "2026-12-21T07:39:26-07:00"
+    },
+    {
       "sourceId": "breakdown",
       "topicId": "sun-and-moon",
       "series": "Mega Breakdown Board Notes & Highlights",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/axis-laburnum.webp",
       "path": "dive/breakdown/axis-laburnum.html",
       "added": "2026-12-10T21:02:05-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "spiritual-awakening",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Spiritual Awakening",
-      "description": "The Great Spiritual Awakening is the revelations being spoon-fed at great speed into a lethargic and apathetic awareness.",
-      "topic_image": "images/alice/spiritual-awakening.webp",
-      "path": "dive/alice/spiritual-awakening.html",
-      "added": "2026-12-10T19:18:00-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "alice",
+      "topicId": "inversion-tactics",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Inversion Tactics",
+      "description": "Inversion was the parasites' master tactic: everything good and positive was turned into its opposite while keeping enough of the original shape to pass as progress, benefit, care, or truth.",
+      "topic_image": "images/alice/inversion-tactics.webp",
+      "path": "dive/alice/inversion-tactics.html",
+      "added": "2026-12-21T07:39:26-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "sun-and-moon",
@@ -171,16 +181,6 @@
       "topic_image": "images/alice/amnesia-vortex.webp",
       "path": "dive/alice/amnesia-vortex.html",
       "added": "2026-12-16T01:51:15-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "colour-as-frequency",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Colour as Frequency",
-      "description": "Colour is a conscious frequency that begins as a tone in Light Sound and is translated into sight by the sol.",
-      "topic_image": "images/breakdown/colour-as-frequency.webp",
-      "path": "dive/breakdown/colour-as-frequency.html",
-      "added": "2026-12-14T23:03:21-07:00"
     }
   ],
   "featured": [
