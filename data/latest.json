@@ -2,6 +2,16 @@
   "recent": [
     {
       "sourceId": "breakdown",
+      "topicId": "ground-healers",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Ground Healers",
+      "description": "Ground Healers, also called Saferons, are gentle holographical light beings from the Council of 12 Suns who hold a field of no fear around the healing sanctuaries while the chambers mend heart, mind, and soul.",
+      "topic_image": "images/breakdown/ground-healers.webp",
+      "path": "dive/breakdown/ground-healers.html",
+      "added": "2026-12-21T11:37:39-07:00"
+    },
+    {
+      "sourceId": "breakdown",
       "topicId": "atmospheric-repair",
       "series": "Mega Breakdown Board Notes & Highlights",
       "title": "Atmospheric Repair",
@@ -109,19 +119,19 @@
       "topic_image": "images/alice/emf-white-flash.webp",
       "path": "dive/alice/emf-white-flash.html",
       "added": "2026-12-12T17:47:17-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "ascension-event",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Ascension Event",
-      "description": "The Ascension Event is the main event at the end of the sequence, the flash that ends the present 3D world.",
-      "topic_image": "images/alice/ascension-event.webp",
-      "path": "dive/alice/ascension-event.html",
-      "added": "2026-12-11T00:51:12-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "ground-healers",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Ground Healers",
+      "description": "Ground Healers, also called Saferons, are gentle holographical light beings from the Council of 12 Suns who hold a field of no fear around the healing sanctuaries while the chambers mend heart, mind, and soul.",
+      "topic_image": "images/breakdown/ground-healers.webp",
+      "path": "dive/breakdown/ground-healers.html",
+      "added": "2026-12-21T11:37:39-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "atmospheric-repair",
@@ -171,16 +181,6 @@
       "topic_image": "images/alice/loosh-harvesting.webp",
       "path": "dive/alice/loosh-harvesting.html",
       "added": "2026-12-20T05:06:00-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "council-of-12-suns",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Council of 12 Suns",
-      "description": "The Council of 12 Suns is a solar stewardship of Lyran Lineage that oversees the entire CUBE system from the Dome of Forgotten Gods, functioning not as a government but as keepers of balance who guide creation without force.",
-      "topic_image": "images/breakdown/council-of-12-suns.webp",
-      "path": "dive/breakdown/council-of-12-suns.html",
-      "added": "2026-12-16T05:19:25-07:00"
     }
   ],
   "featured": [

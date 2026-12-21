@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T16:33:46.259Z",
-  "total": 404,
+  "generatedAt": "2026-12-21T18:43:30.971Z",
+  "total": 405,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 132
+      "count": 133
     },
     {
       "id": "ascension",
@@ -2832,6 +2832,21 @@
       "key": "breakdown/grid-systems",
       "topicImage": "images/breakdown/grid-systems.webp",
       "order": 55
+    },
+    {
+      "id": "ground-healers",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Ground Healers",
+      "subtitle": "Test your understanding of Ground Healers — Saferons from the Council of 12 Suns, the field of no fear, and the chambers that mend heart, mind, and soul.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/ground-healers.html",
+      "diveHref": "dive/breakdown/ground-healers.html",
+      "key": "breakdown/ground-healers",
+      "topicImage": "images/breakdown/ground-healers.webp",
+      "order": 92
     },
     {
       "id": "hard-drive-framework",
