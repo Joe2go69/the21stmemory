@@ -14,6 +14,8 @@ Do not use Playwright, browser tools, or a local HTTP server.
 Allowed reads: this skill, `data/{source}-topics/{id}.json` (this topic only), the NotebookLM file.
 Do not read `install.js`, pipeline, or option-utils files. If install lint fails, fix the questions it lists and rerun install.
 
+Joe also publishes this site with Muse, to the same `origin/main`. This checkout is often behind the live site. Before writing the payload, `git fetch origin main`. If local main is behind and the incoming files do not overlap dirty files, `git pull --ff-only origin main`. If they overlap, stop and name the files. Do not reset the checkout, stash site files, or restore a page to drop Muse's version.
+
 Title must match the topic title in that JSON exactly.
 
 The installer does a stable A–D shuffle (seeded by quiz id + question number; True/False stays True then False), and the quiz page shuffles again on Begin, so do not worry about letter order.
@@ -37,7 +39,7 @@ The installer lints the quiz before writing anything. If lint fails, it exits no
    - Do NOT run `scripts/rebalance-quiz-length.js` (or `rebalance-quiz-options.js`, `polish-severe-*.js`) on new quizzes. It is a legacy maintenance tool for old Alice data and rewrites answer text.
 10. Quiz install must not restamp `added`. The homepage "Recently added" date stays the topic publish time already in the data.
 
-When asked to review, commit, and push after this install: do not launch the review skill. Confirm Verify and lint passed, then stage only this quiz's payload, data, dive/quiz HTML, hub, and sitemap files (neighbor dive rebuilds are expected). Commit `Add {Title} Living Truth quiz.` and push only if asked. Do not write long memory notes.
+When asked to review, commit, and push after this install: do not launch the review skill. Confirm Verify and lint passed, then stage only this quiz's payload, data, dive/quiz HTML, hub, and sitemap files (neighbor dive rebuilds are expected). Commit `Add {Title} Living Truth quiz.` and push only if asked. Fetch again before the push. If origin moved, rebase only this commit onto origin/main. Never force-push. If the rebase conflicts, stop. Stage a shared hub or sitemap only when the diff adds or updates this topic. If it removes another topic's card, link, or copy, stop. Do not write long memory notes.
 
 ## Payload schema
 
