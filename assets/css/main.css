@@ -24058,7 +24058,7 @@ a.quiz-hub-card.has-resume {
   background-color: #0F0A1F;
 }
 @media (min-width: 768px) {
-  .deep-dive-hero-banner { aspect-ratio: 21 / 9; max-height: 26rem; }
+  .deep-dive-hero-banner { aspect-ratio: 21 / 9; max-height: 19rem; }
 }
 .deep-dive-hero-banner__img {
   display: block;

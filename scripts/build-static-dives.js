@@ -395,7 +395,7 @@ function renderShareMenu({ canonical, title }) {
 function renderPlateCaption(kind, action) {
   const isPlate = kind === 'plate';
   return `<div class="dive-plate-caption ${isPlate ? 'infographic-artifact-caption' : 'slide-deck-artifact-caption'}">
-                    <span>${isPlate ? 'Plate' : 'Deck'}</span>
+                    <span>${isPlate ? 'Infographic' : 'Slide deck'}</span>
                     <span class="${isPlate ? 'infographic-artifact-zoom' : 'slide-deck-artifact-action'} dive-plate-action">${escapeHtml(action)}</span>
                   </div>`;
 }
@@ -662,7 +662,7 @@ function renderJumpPills(flags) {
   const pills = [];
   if (flags.hasMediaPanel) {
     pills.push(
-      `<button type="button" data-jump-section="infographics-section" class="btn-jump-pill">Graphics</button>`
+      `<button type="button" data-jump-section="infographics-section" class="btn-jump-pill">Infographic</button>`
     );
   }
   if (flags.hasComic) {
@@ -686,7 +686,7 @@ function renderJumpPills(flags) {
     );
   }
   if (!pills.length) return '';
-  return `<div class="dive-jump-label">In this topic</div>
+  return `<div class="dive-jump-label">Ways into this topic — start anywhere, report is the deep read</div>
     <div class="jump-to-pills dive-section-seg" id="jump-to-pills" role="navigation" aria-label="Topic sections">${pills.join('')}</div>`;
 }
 
