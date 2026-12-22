@@ -255,7 +255,7 @@
     <link rel="stylesheet" href="assets/css/fonts.css">
     <link rel="stylesheet" href="assets/css/main.min.css?v=22">
         <style>
-    .home-doors{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .home-doors{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
     .home-door{position:relative;display:flex;flex-direction:column;gap:4px;background:#17102E;border:1px solid #2C2150;border-radius:16px;padding:20px;text-decoration:none;transition:border-color .2s,transform .2s;overflow:hidden}
     .home-door:hover{border-color:rgba(167,139,250,.65);transform:translateY(-2px)}
     .home-door__icon{width:40px;height:40px;border-radius:11px;background:#241A47;color:#CDBFFF;display:flex;align-items:center;justify-content:center;font-size:17px;margin-bottom:8px}
@@ -354,21 +354,25 @@
       </div>
     </header>
 
-    <!-- START — three doors, then the three readings -->
+    <!-- START — four doors, then the three readings -->
     <section id="start" class="home-section-anchor" aria-labelledby="start-title">
         <div class="max-w-6xl mx-auto px-6">
             <h2 id="start-title" class="section-eyebrow mb-5">Start here</h2>
             <div class="home-doors">
-                <a class="home-door" href="codex.html">
-                    <span class="home-door__icon" aria-hidden="true">▤</span>
-                    <strong>Codex</strong>
-                    <small>Every topic, decoded &amp; illustrated</small>
+                <a class="home-door home-door--media" href="codex.html">
+                    <img src="images/codex-door-banner-800.webp" alt="" width="800" height="450" loading="lazy" decoding="async">
+                    <span class="home-door__body">
+                        <strong>Codex</strong>
+                        <small>Every topic, decoded &amp; illustrated</small>
+                    </span>
                     <span class="home-door__go" aria-hidden="true">→</span>
                 </a>
-                <a class="home-door" href="source.html">
-                    <span class="home-door__icon" aria-hidden="true">◎</span>
-                    <strong>Source</strong>
-                    <small>The original transmissions</small>
+                <a class="home-door home-door--media" href="source.html">
+                    <img src="images/source-door-banner-800.webp" alt="" width="800" height="450" loading="lazy" decoding="async">
+                    <span class="home-door__body">
+                        <strong>Source</strong>
+                        <small>The original transmissions</small>
+                    </span>
                     <span class="home-door__go" aria-hidden="true">→</span>
                 </a>
                 <a class="home-door home-door--media" href="https://www.youtube.com/playlist?list=PLa9Ptp346u_w" target="_blank" rel="noopener noreferrer">
@@ -376,6 +380,14 @@
                     <span class="home-door__body">
                         <strong>21st Memory Soundtrack</strong>
                         <small>Songs of the Great Remembering</small>
+                    </span>
+                    <span class="home-door__go" aria-hidden="true">▶</span>
+                </a>
+                <a class="home-door home-door--media" href="radio/">
+                    <img src="images/radio-banner-800.webp" alt="" width="800" height="450" loading="lazy" decoding="async">
+                    <span class="home-door__body">
+                        <strong>21st Memory Radio</strong>
+                        <small>Old-time radio dramas — voices in the dark</small>
                     </span>
                     <span class="home-door__go" aria-hidden="true">▶</span>
                 </a>
@@ -631,7 +643,7 @@
           <div class="footer-col footer-col--links">
             <div class="footer-heading">Explore</div>
             <div class="footer-link-list">
-              <a href="codex.html" class="footer-link">Codex</a><a href="listen/" class="footer-link">Listen</a><a href="books.html" class="footer-link">Books</a><a href="comics/" class="footer-link">Comics</a><a href="quizzes.html" class="footer-link">Quizzes</a><a href="source.html" class="footer-link">Source</a><a href="network.html" class="footer-link">Network</a><a href="support.html" class="footer-link">Support</a><a href="index.html#about" class="footer-link">About</a>
+              <a href="codex.html" class="footer-link">Codex</a><a href="listen/" class="footer-link">Listen</a><a href="books.html" class="footer-link">Books</a><a href="comics/" class="footer-link">Comics</a><a href="radio/" class="footer-link">Radio</a><a href="quizzes.html" class="footer-link">Quizzes</a><a href="source.html" class="footer-link">Source</a><a href="network.html" class="footer-link">Network</a><a href="support.html" class="footer-link">Support</a><a href="index.html#about" class="footer-link">About</a>
             </div>
           </div>
           <div class="footer-col footer-col--connect">
