@@ -15,6 +15,6 @@
   });
   var progress = document.getElementById('listen-progress');
   if (progress && cards.length) {
-    progress.textContent = "You've listened to " + done + ' of ' + cards.length;
+    progress.textContent = "You've listened to " + done + ' of ' + cards.length + ' — saved on this device, no account.';
   }
 })();
