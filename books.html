@@ -115,6 +115,13 @@
     <link rel="stylesheet" href="assets/css/tailwind.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
     <link rel="stylesheet" href="assets/css/main.min.css?v=22">
+    <style>
+    .book-card{padding:20px !important;gap:22px !important;align-items:flex-start !important}
+    .book-card__cover img{width:150px !important;height:auto !important;border-radius:8px}
+    .book-card__paperback-note{display:block;width:100%;color:#A99BCB;font-size:13px;margin-top:2px}
+    .books-list{display:grid;gap:16px}
+    @media (max-width:640px){.book-card__cover img{width:110px !important}}
+    </style>
 </head>
 <body class="cosmic-bg page-interior page-books">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -149,28 +156,64 @@
     <header class="page-hero page-hero--interior max-w-3xl mx-auto px-6 text-center">
         <p class="page-hero-eyebrow">Free books · PDF + EPUB</p>
         <h1 class="page-hero-title page-hero-title--page font-semibold tracking-tighter leading-none mb-5">Books</h1>
-        <p class="page-hero-lead">The archive in book form. Each book gathers one Codex series — every written report with its infographic — as a free PDF and EPUB you can read anywhere, offline, and share with anyone.</p>
+        <p class="page-hero-lead">The archive in book form — seven books across three series, every written report with its infographic. Free PDF and EPUB to read anywhere, offline, and share with anyone. New here? Start with Alice, Volume One.</p>
         <p class="page-hero-lead">The reports were created with AI from the original Thalon Thor / Christian21 transmissions, organized and illustrated to make them easier to follow. They are not the transmissions themselves — the originals live at <a href="https://christian21.com/" class="text-link" target="_blank" rel="noopener noreferrer">christian21.com</a>, and whenever anything here feels incomplete, the original transmission is the final word.</p>
         <p class="page-hero-lead">Free to download and free to share. No religion, no finance, no gatekeeping.</p>
     </header>
     <div class="max-w-6xl mx-auto px-6 page-shell page-shell--after-hero pb-16">
-      <section id="ascension" style="scroll-margin-top: 7rem;" class="home-section-anchor mb-12" aria-labelledby="books-ascension-heading">
-        <p class="section-eyebrow mb-5" id="books-ascension-heading">The Long-Awaited Ascension Process</p>
+      <section id="alice" style="scroll-margin-top: 7rem;" class="home-section-anchor mb-12" aria-labelledby="books-alice-heading">
+        <p class="section-eyebrow mb-5" id="books-alice-heading">Following Alice in the Rabbit Hole</p>
         <div class="books-list">
         <article class="book-card memory-card static-card">
           <div class="book-card__cover">
-            <img src="books/covers/ascension.webp" alt="Cover of The Long-Awaited Ascension Process" width="600" height="900" loading="lazy" decoding="async">
+            <img src="books/covers/alice-volume-1.webp" alt="Cover of Following Alice in the Rabbit Hole, Volume One" width="600" height="900" loading="lazy" decoding="async">
           </div>
           <div class="book-card__body">
-            <p class="card-label">39 topics · 279 pages · Version 3 — Revised December 2026</p>
-            <h3 class="source-card-title">The Long-Awaited Ascension Process</h3>
-            <p class="source-card-deck">Crystal grid, three flashes, and the homecoming</p>
-            <p class="source-card-meta">The mechanics of the long-awaited ascension process: quartz crystals implanted by time-travel preparation, the ETs activating the sun from outside the realm, a bright charging light, and three flashes — back, forward and back into the now, then the portal.</p>
+            <p class="card-label">Volume One · Chapters 1–30 · 224 pages · Version 3 — Revised December 2026</p>
+            <h3 class="source-card-title">Following Alice in the Rabbit Hole — Volume One</h3>
+            <p class="source-card-deck">Essence · Nature of Reality</p>
+            <p class="source-card-meta">The Essence of the series, and the true nature of the realm we live in.</p>
             <div class="book-card__actions">
-              <a href="books/the-long-awaited-ascension-process.pdf" class="btn-primary" download>Download PDF</a>
-              <a href="books/the-long-awaited-ascension-process.epub" class="btn-secondary" download>Download EPUB</a>
-              <a href="https://www.amazon.com/dp/B0HVZD7ZRG" class="btn-secondary" target="_blank" rel="noopener">Paperback on Amazon</a>
-              <a href="series-ascension.html" class="text-link">Read the series →</a>
+              <a href="books/following-alice-in-the-rabbit-hole-volume-1.pdf" class="btn-primary" download>Free PDF</a>
+              <a href="books/following-alice-in-the-rabbit-hole-volume-1.epub" class="btn-secondary" download>Free EPUB</a>
+              <a href="https://www.amazon.com/dp/B0HWDWCKF3" class="btn-secondary" target="_blank" rel="noopener">Paperback on Amazon</a>
+              <span class="book-card__paperback-note">Print copy — a very small portion helps pay for the AI. The free version is always here.</span>
+              <a href="series-alice.html" class="text-link">Read the series →</a>
+            </div>
+          </div>
+        </article>
+        <article class="book-card memory-card static-card">
+          <div class="book-card__cover">
+            <img src="books/covers/alice-volume-2.webp" alt="Cover of Following Alice in the Rabbit Hole, Volume Two" width="600" height="900" loading="lazy" decoding="async">
+          </div>
+          <div class="book-card__body">
+            <p class="card-label">Volume Two · Chapters 31–79 · 354 pages</p>
+            <h3 class="source-card-title">Following Alice in the Rabbit Hole — Volume Two</h3>
+            <p class="source-card-deck">The Parasitic Takeover · Resets and Hidden History</p>
+            <p class="source-card-meta">Who took the realm, and how the resets erased what came before.</p>
+            <div class="book-card__actions">
+              <a href="books/following-alice-in-the-rabbit-hole-volume-2.pdf" class="btn-primary" download>Free PDF</a>
+              <a href="books/following-alice-in-the-rabbit-hole-volume-2.epub" class="btn-secondary" download>Free EPUB</a>
+              <span class="book-card__paperback-note">Paperback coming — free version here now.</span>
+              <a href="series-alice.html" class="text-link">Read the series →</a>
+            </div>
+          </div>
+        </article>
+        <article class="book-card memory-card static-card">
+          <div class="book-card__cover">
+            <img src="books/covers/alice-volume-3.webp" alt="Cover of Following Alice in the Rabbit Hole, Volume Three" width="600" height="900" loading="lazy" decoding="async">
+          </div>
+          <div class="book-card__body">
+            <p class="card-label">Volume Three · Chapters 80–113 · 264 pages · Version 3</p>
+            <h3 class="source-card-title">Following Alice in the Rabbit Hole — Volume Three</h3>
+            <p class="source-card-deck">The 3 Strings of Attachment · Spiritual Awakening</p>
+            <p class="source-card-meta">The three strings that hold souls here — and the awakening that cuts them.</p>
+            <div class="book-card__actions">
+              <a href="books/following-alice-in-the-rabbit-hole-volume-3.pdf" class="btn-primary" download>Free PDF</a>
+              <a href="books/following-alice-in-the-rabbit-hole-volume-3.epub" class="btn-secondary" download>Free EPUB</a>
+              <a href="https://www.amazon.com/dp/B0HWJKBX4V" class="btn-secondary" target="_blank" rel="noopener">Paperback on Amazon</a>
+              <span class="book-card__paperback-note">Print copy — a very small portion helps pay for the AI. The free version is always here.</span>
+              <a href="series-alice.html" class="text-link">Read the series →</a>
             </div>
           </div>
         </article>
@@ -189,8 +232,9 @@
             <p class="source-card-deck">Essence · Soul Architecture · Simulation Field · Sovereign Accord</p>
             <p class="source-card-meta">How the realm works, how the soul is built, and the accord that governs it all.</p>
             <div class="book-card__actions">
-              <a href="books/a-brief-synopsis-of-revelations-volume-1.pdf" class="btn-primary" download>Download PDF</a>
-              <a href="books/a-brief-synopsis-of-revelations-volume-1.epub" class="btn-secondary" download>Download EPUB</a>
+              <a href="books/a-brief-synopsis-of-revelations-volume-1.pdf" class="btn-primary" download>Free PDF</a>
+              <a href="books/a-brief-synopsis-of-revelations-volume-1.epub" class="btn-secondary" download>Free EPUB</a>
+              <span class="book-card__paperback-note">Paperback coming — free version here now.</span>
               <a href="series-revelations.html" class="text-link">Read the series →</a>
             </div>
           </div>
@@ -205,8 +249,9 @@
             <p class="source-card-deck">Custodian Control · Reset Harvest</p>
             <p class="source-card-meta">Who runs the farm, and how the harvest works.</p>
             <div class="book-card__actions">
-              <a href="books/a-brief-synopsis-of-revelations-volume-2.pdf" class="btn-primary" download>Download PDF</a>
-              <a href="books/a-brief-synopsis-of-revelations-volume-2.epub" class="btn-secondary" download>Download EPUB</a>
+              <a href="books/a-brief-synopsis-of-revelations-volume-2.pdf" class="btn-primary" download>Free PDF</a>
+              <a href="books/a-brief-synopsis-of-revelations-volume-2.epub" class="btn-secondary" download>Free EPUB</a>
+              <span class="book-card__paperback-note">Paperback coming — free version here now.</span>
               <a href="series-revelations.html" class="text-link">Read the series →</a>
             </div>
           </div>
@@ -221,64 +266,33 @@
             <p class="source-card-deck">Tartarian Memory · Organic Circuitboard</p>
             <p class="source-card-meta">The erased history, and the living circuitry beneath it all.</p>
             <div class="book-card__actions">
-              <a href="books/a-brief-synopsis-of-revelations-volume-3.pdf" class="btn-primary" download>Download PDF</a>
-              <a href="books/a-brief-synopsis-of-revelations-volume-3.epub" class="btn-secondary" download>Download EPUB</a>
+              <a href="books/a-brief-synopsis-of-revelations-volume-3.pdf" class="btn-primary" download>Free PDF</a>
+              <a href="books/a-brief-synopsis-of-revelations-volume-3.epub" class="btn-secondary" download>Free EPUB</a>
+              <span class="book-card__paperback-note">Paperback coming — free version here now.</span>
               <a href="series-revelations.html" class="text-link">Read the series →</a>
             </div>
           </div>
         </article>
         </div>
       </section>
-      <section id="alice" style="scroll-margin-top: 7rem;" class="home-section-anchor mb-12" aria-labelledby="books-alice-heading">
-        <p class="section-eyebrow mb-5" id="books-alice-heading">Following Alice in the Rabbit Hole</p>
+      <section id="ascension" style="scroll-margin-top: 7rem;" class="home-section-anchor mb-12" aria-labelledby="books-ascension-heading">
+        <p class="section-eyebrow mb-5" id="books-ascension-heading">The Long-Awaited Ascension Process</p>
         <div class="books-list">
         <article class="book-card memory-card static-card">
           <div class="book-card__cover">
-            <img src="books/covers/alice-volume-1.webp" alt="Cover of Following Alice in the Rabbit Hole, Volume One" width="600" height="900" loading="lazy" decoding="async">
+            <img src="books/covers/ascension.webp" alt="Cover of The Long-Awaited Ascension Process" width="600" height="900" loading="lazy" decoding="async">
           </div>
           <div class="book-card__body">
-            <p class="card-label">Volume One · Chapters 1–30 · 224 pages · Version 3 — Revised December 2026</p>
-            <h3 class="source-card-title">Following Alice in the Rabbit Hole — Volume One</h3>
-            <p class="source-card-deck">Essence · Nature of Reality</p>
-            <p class="source-card-meta">The Essence of the series, and the true nature of the realm we live in.</p>
+            <p class="card-label">39 topics · 279 pages · Version 3 — Revised December 2026</p>
+            <h3 class="source-card-title">The Long-Awaited Ascension Process</h3>
+            <p class="source-card-deck">Crystal grid, three flashes, and the homecoming</p>
+            <p class="source-card-meta">The mechanics of the long-awaited ascension process: quartz crystals implanted by time-travel preparation, the ETs activating the sun from outside the realm, a bright charging light, and three flashes — back, forward and back into the now, then the portal.</p>
             <div class="book-card__actions">
-              <a href="books/following-alice-in-the-rabbit-hole-volume-1.pdf" class="btn-primary" download>Download PDF</a>
-              <a href="books/following-alice-in-the-rabbit-hole-volume-1.epub" class="btn-secondary" download>Download EPUB</a>
-              <a href="https://www.amazon.com/dp/B0HWDWCKF3" class="btn-secondary" target="_blank" rel="noopener">Paperback on Amazon</a>
-              <a href="series-alice.html" class="text-link">Read the series →</a>
-            </div>
-          </div>
-        </article>
-        <article class="book-card memory-card static-card">
-          <div class="book-card__cover">
-            <img src="books/covers/alice-volume-2.webp" alt="Cover of Following Alice in the Rabbit Hole, Volume Two" width="600" height="900" loading="lazy" decoding="async">
-          </div>
-          <div class="book-card__body">
-            <p class="card-label">Volume Two · Chapters 31–79 · 354 pages</p>
-            <h3 class="source-card-title">Following Alice in the Rabbit Hole — Volume Two</h3>
-            <p class="source-card-deck">The Parasitic Takeover · Resets and Hidden History</p>
-            <p class="source-card-meta">Who took the realm, and how the resets erased what came before.</p>
-            <div class="book-card__actions">
-              <a href="books/following-alice-in-the-rabbit-hole-volume-2.pdf" class="btn-primary" download>Download PDF</a>
-              <a href="books/following-alice-in-the-rabbit-hole-volume-2.epub" class="btn-secondary" download>Download EPUB</a>
-              <a href="series-alice.html" class="text-link">Read the series →</a>
-            </div>
-          </div>
-        </article>
-        <article class="book-card memory-card static-card">
-          <div class="book-card__cover">
-            <img src="books/covers/alice-volume-3.webp" alt="Cover of Following Alice in the Rabbit Hole, Volume Three" width="600" height="900" loading="lazy" decoding="async">
-          </div>
-          <div class="book-card__body">
-            <p class="card-label">Volume Three · Chapters 80–113 · 264 pages · Version 3</p>
-            <h3 class="source-card-title">Following Alice in the Rabbit Hole — Volume Three</h3>
-            <p class="source-card-deck">The 3 Strings of Attachment · Spiritual Awakening</p>
-            <p class="source-card-meta">The three strings that hold souls here — and the awakening that cuts them.</p>
-            <div class="book-card__actions">
-              <a href="books/following-alice-in-the-rabbit-hole-volume-3.pdf" class="btn-primary" download>Download PDF</a>
-              <a href="books/following-alice-in-the-rabbit-hole-volume-3.epub" class="btn-secondary" download>Download EPUB</a>
-              <a href="https://www.amazon.com/dp/B0HWJKBX4V" class="btn-secondary" target="_blank" rel="noopener">Paperback on Amazon</a>
-              <a href="series-alice.html" class="text-link">Read the series →</a>
+              <a href="books/the-long-awaited-ascension-process.pdf" class="btn-primary" download>Free PDF</a>
+              <a href="books/the-long-awaited-ascension-process.epub" class="btn-secondary" download>Free EPUB</a>
+              <a href="https://www.amazon.com/dp/B0HVZD7ZRG" class="btn-secondary" target="_blank" rel="noopener">Paperback on Amazon</a>
+              <span class="book-card__paperback-note">Print copy — a very small portion helps pay for the AI. The free version is always here.</span>
+              <a href="series-ascension.html" class="text-link">Read the series →</a>
             </div>
           </div>
         </article>
