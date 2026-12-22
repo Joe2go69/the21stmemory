@@ -295,13 +295,6 @@
   </url>
 
   <url>
-    <loc>https://21stmemory.com/quiz/alice/free-energy-architecture.html</loc>
-    <lastmod>2026-10-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
-  </url>
-
-  <url>
     <loc>https://21stmemory.com/quiz/alice/freemasonry.html</loc>
     <lastmod>2026-10-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -2963,7 +2956,7 @@
 
   <url>
     <loc>https://21stmemory.com/dive/alice/free-energy-architecture.html</loc>
-    <lastmod>2026-08-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5544,13 +5537,13 @@
   </url>
   <url>
     <loc>https://21stmemory.com/listen/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://21stmemory.com/comics/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -5791,6 +5784,18 @@
   <url>
     <loc>https://21stmemory.com/quiz/alice/resets-hidden-history.html</loc>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://21stmemory.com/comics/stone-circuits-beneath-the-city.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://21stmemory.com/quiz/alice/free-energy-architecture.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>

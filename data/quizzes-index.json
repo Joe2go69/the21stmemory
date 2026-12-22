@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:03:55.901Z",
+  "generatedAt": "2026-12-22T16:05:11.459Z",
   "total": 405,
   "sources": [
     {
@@ -611,11 +611,12 @@
       "sourceTitle": "Following Alice in the Rabbit Hole",
       "sourceShort": "Foundational rabbit-hole series",
       "title": "Free Energy Architecture",
-      "subtitle": "Test your grasp of Free Energy Architecture — Tartaria, Nodes and Ley Lines, Crystalline Temples, Tuning Forks, Atmospheric Condensers, Radium, Mud-floods, and the hijacked power grid.",
+      "subtitle": "Test your understanding of Free Energy Architecture — nodes and ley lines, temples sung into form, daily resonance, and the capped grid.",
       "questionCount": 25,
       "href": "quiz/alice/free-energy-architecture.html",
       "diveHref": "dive/alice/free-energy-architecture.html",
       "key": "alice/free-energy-architecture",
+      "topicImage": "images/alice/free-energy-architecture.webp",
       "order": 57
     },
     {
