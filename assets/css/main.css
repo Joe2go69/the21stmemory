@@ -25025,3 +25025,8 @@ a.nav-cta:hover {
   border-radius: 12px !important;
   font-weight: 600 !important;
 }
+
+/* Series cleanup 2026-12-21: sub-topics in two columns, full width */
+.topic-section-subs{display:grid !important;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+.topic-section-subs>*{min-width:0}
+@media (max-width:720px){.topic-section-subs{grid-template-columns:1fr}}
