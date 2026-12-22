@@ -134,7 +134,7 @@ const html = `<!DOCTYPE html>
       <div class="mt-6 mb-8">
         <h1 class="page-hero-title--dive">Comics</h1>
         <p class="text-mem-dim mt-3">Every 21st Memory comic in one place, grouped by series in story order. Tap a card to open its reader — read ones get a ✓.</p>
-        <p id="comics-progress" class="mt-2" style="color:var(--accent-gold);font-weight:600"></p>
+        <p id="comics-progress" class="mt-2" style="color:var(--accent-violet-text);font-weight:600"></p>
       </div>
       ${sections || `<p class="text-mem-dim mb-12">No comics yet — the first one is on its way.</p>`}
     </div>
