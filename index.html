@@ -288,8 +288,8 @@
     .home-tg-strip__go{flex:none;color:#CDBFFF;font-weight:700;font-size:15px}
     @media (max-width:640px){.home-tg-strip{flex-direction:column;align-items:flex-start}}
 
-    .home-shelf__grid{align-items:start}
-    .home-shelf-card{height:auto}
+    .home-shelf__grid{align-items:start !important;grid-auto-rows:auto !important}
+    .home-shelf-card{height:auto !important;align-self:start !important;min-height:0 !important}
     @media (min-width:801px){
       .home-feature-pair__grid{align-items:stretch !important}
       .home-feature-pair__col{display:flex;flex-direction:column}
