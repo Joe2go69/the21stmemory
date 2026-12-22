@@ -15,7 +15,7 @@ let codexState = {
 const CODEX_RESULTS_PAGE = 24;
 
 // Visual rank. Title A–Z is a different order: "Special Requests" sorts before "The Long-Awaited Ascension Process".
-const CODEX_SERIES_RANK = ['mind-map', 'revelations', 'alice', 'breakdown', 'ascension', 'special-requests'];
+const CODEX_SERIES_RANK = ['alice', 'revelations', 'ascension', 'breakdown', 'special-requests', 'mind-map'];
 
 function seriesRank(source) {
   const index = CODEX_SERIES_RANK.indexOf(source.id);
@@ -195,19 +195,6 @@ function renderArchiveStats() {
           <div class="codex-stat-value">${live}</div>
           <div class="codex-stat-label">Ready now</div>
         </div>
-        <div class="codex-stat">
-          <div class="codex-stat-value">${soon}</div>
-          <div class="codex-stat-label">On the way</div>
-        </div>
-      </div>
-      <div class="codex-stats-progress">
-        <div class="flex items-center justify-between text-xs text-mem-muted mb-2">
-          <span>${live} of ${total} topics ready</span>
-          <span>${pct}% complete</span>
-        </div>
-        <div class="archive-progress-bar" role="progressbar" aria-valuenow="${live}" aria-valuemin="0" aria-valuemax="${total}" aria-label="Archive progress">
-          <div class="archive-progress-fill" data-progress="${pct}" style="width: ${pct}%"></div>
-        </div>
       </div>
     </div>
   `;
@@ -267,7 +254,7 @@ function renderToolbar() {
             id="codex-search-input"
             type="search"
             class="codex-search-input"
-            placeholder="Search topics…"
+            placeholder="Search all topics…"
             value="${TopicUtils.escapeAttr(query)}"
             autocomplete="off"
             spellcheck="false"

@@ -204,12 +204,12 @@ const RenderUtils = {
 
   sourcePlainLabel(sourceId) {
     const map = {
-      alice: 'Foundational rabbit-hole series',
-      breakdown: 'Final-stage Great Awakening notes',
-      ascension: 'EMF ascension process',
-      revelations: 'Six-part revelations synopsis',
-      'special-requests': 'Requested studies',
-      'mind-map': 'The whole record, mapped'
+      alice: 'The foundational series. Reality, the farm, and how the overlay works.',
+      breakdown: 'Board notes and highlights, decoded topic by topic.',
+      ascension: 'Crystal grid, three flashes, and the homecoming.',
+      revelations: 'The whole story in six parts — creation to homecoming.',
+      'special-requests': 'Studies prepared by request.',
+      'mind-map': 'The whole archive as one tree of light — being built now.'
     };
     return map[sourceId] || 'Transmission archive';
   },
@@ -217,12 +217,12 @@ const RenderUtils = {
   /** Text-free card art for Codex grid + source hero. Topic images keep source.image. */
   sourceCardImage(source) {
     const map = {
-      alice: 'images/alice-codex-card.webp',
-      breakdown: 'images/breakdown-codex-card.webp',
-      ascension: 'images/ascension-codex-card.webp',
-      revelations: 'images/revelations-codex-card.webp',
-      'special-requests': 'images/special-requests-codex-card.webp',
-      'mind-map': 'images/mind-map-codex-card.webp'
+      alice: 'The foundational series. Reality, the farm, and how the overlay works.',
+      breakdown: 'Board notes and highlights, decoded topic by topic.',
+      ascension: 'Crystal grid, three flashes, and the homecoming.',
+      revelations: 'The whole story in six parts — creation to homecoming.',
+      'special-requests': 'Studies prepared by request.',
+      'mind-map': 'The whole archive as one tree of light — being built now.'
     };
     return map[source?.id] || (source?.id ? `images/${source.id}-codex-card.webp` : '') || source?.image || '';
   },
@@ -278,7 +278,6 @@ const RenderUtils = {
         <div class="source-card-body">
           <span class="card-label">${TopicUtils.escapeHtml(plain)}</span>
           <h3 class="source-card-title">${safeTitle}</h3>
-          ${safeDeck ? `<p class="source-card-deck">${safeDeck}</p>` : ''}
           <p class="source-card-meta">${TopicUtils.escapeHtml(statusMeta)}</p>
           <div class="source-card-progress" aria-hidden="true">
             <div class="source-card-progress__fill" style="width:${readyPct}%"></div>

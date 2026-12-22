@@ -96,7 +96,21 @@
     <link rel="stylesheet" href="assets/css/tailwind.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
     <link rel="stylesheet" href="assets/css/main.min.css?v=22">
-    </head>
+        <style>
+    .codex-start{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:#17102E;border:1px solid #3B2A6E;border-radius:14px;padding:16px 20px;margin-bottom:18px;text-decoration:none}
+    .codex-start strong{color:#F3EFFF;font-size:17px}
+    .codex-start small{display:block;color:#A99BCB;font-size:13.5px;margin-top:3px}
+    .codex-start__go{background:linear-gradient(165deg,#6D28D9,#3B0764);color:#fff;border-radius:999px;padding:10px 18px;font-weight:700;font-size:14px;white-space:nowrap}
+    #sources-grid{grid-template-columns:repeat(3,1fr) !important}
+    @media (max-width:900px){#sources-grid{grid-template-columns:repeat(2,1fr) !important}}
+    @media (max-width:600px){#sources-grid{grid-template-columns:1fr !important}}
+    .codex-recent{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+    .codex-recent a{background:#17102E;border:1px solid #2C2150;border-radius:12px;padding:14px 16px;text-decoration:none}
+    .codex-recent strong{display:block;color:#F3EFFF;font-size:14.5px;line-height:1.35}
+    .codex-recent small{color:#A99BCB;font-size:12.5px}
+    @media (max-width:700px){.codex-recent{grid-template-columns:1fr}}
+    </style>
+</head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
     <nav class="navbar">
@@ -138,7 +152,7 @@
         <p class="page-hero-eyebrow">The main library</p>
         <h1 class="page-hero-title page-hero-title--page font-semibold tracking-tighter leading-none mb-5">Codex</h1>
         <p class="page-hero-lead max-w-xl mx-auto text-base md:text-lg text-mem-muted font-normal mb-3">
-            Search topics or open a series. AI helps organize the material; <a href="source.html" class="text-link">original transmissions remain the source</a>.
+            Every topic from the Thalon Thor / Christian21 transmissions, decoded and illustrated — video, infographic, report and quiz for each. Pick a series, or search all topics. AI helps organize the material; <a href="source.html" class="text-link">original transmissions remain the source</a>.
         </p>
         <p class="page-hero-pillars max-w-md mx-auto text-mem-dim text-sm font-medium mb-8">
             <span>No religion</span>
@@ -150,6 +164,10 @@
     </header>
 
     <div class="max-w-6xl mx-auto px-6 page-shell page-shell--after-hero pb-20">
+        <a class="codex-start" href="series-alice.html">
+            <span><strong>New here?</strong><small>Start with Alice — the foundational series, in reading order.</small></span>
+            <span class="codex-start__go">Start with Alice →</span>
+        </a>
         <div id="codex-archive-stats" class="mb-4" aria-live="polite" aria-busy="true">
             <div class="skeleton-panel codex-hub-panel" aria-hidden="true">
                 <div class="skeleton-grid skeleton-grid--4">
@@ -172,23 +190,22 @@
             <div id="codex-topic-results-more" class="codex-show-more" hidden></div>
         </section>
 
-        <h2 id="codex-series-heading" class="codex-subhead text-xl font-semibold mb-2">Series</h2>
+        <h2 id="codex-series-heading" class="codex-subhead text-xl font-semibold mb-2">Series — ready to read</h2>
         <div id="sources-grid" class="home-series-grid series-card-row items-stretch">
 <!-- codex-series-cards:start -->
-<a href="series-mind-map.html"
-         class="memory-card content-card channel-card group source-card series-card source-card--soon"
-         data-source-id="mind-map">
+<a href="series-alice.html"
+         class="memory-card content-card channel-card group source-card series-card source-card--ready"
+         data-source-id="alice">
         <div class="source-card-media" style="background-color:#0F0A1F">
-           <img src="images/mind-map-codex-card-960.webp" srcset="images/mind-map-codex-card-640.webp 640w, images/mind-map-codex-card-960.webp 960w" sizes="(max-width: 700px) 80vw, (max-width: 1100px) 46vw, 360px" alt="The Master Mind Map" class="source-card-img" width="960" height="523" loading="eager" fetchpriority="high" decoding="async" data-img-fallback>
+           <img src="The foundational series. Reality, the farm, and how the overlay works." alt="Following Alice in the Rabbit Hole" class="source-card-img" width="960" height="523" loading="eager" fetchpriority="high" decoding="async" data-img-fallback>
            <span class="source-card-media-fade" aria-hidden="true"></span>
          </div>
         <div class="source-card-body">
-          <span class="card-label">The whole record, mapped</span>
-          <h3 class="source-card-title">The Master Mind Map</h3>
-          <p class="source-card-deck">The whole record as one tree of light, still growing.</p>
-          <p class="source-card-meta">471 topics · On the way</p>
+          <span class="card-label">The foundational series. Reality, the farm, and how the overlay works.</span>
+          <h3 class="source-card-title">Following Alice in the Rabbit Hole</h3>
+          <p class="source-card-meta">113 topics · Complete</p>
           <div class="source-card-progress" aria-hidden="true">
-            <div class="source-card-progress__fill" style="width:0%"></div>
+            <div class="source-card-progress__fill" style="width:100%"></div>
           </div>
           <div class="source-card-action card-action">
             Open this series
@@ -200,13 +217,12 @@
          class="memory-card content-card channel-card group source-card series-card source-card--ready"
          data-source-id="revelations">
         <div class="source-card-media" style="background-color:#0F0A1F">
-           <img src="images/revelations-codex-card-960.webp" srcset="images/revelations-codex-card-640.webp 640w, images/revelations-codex-card-960.webp 960w" sizes="(max-width: 700px) 80vw, (max-width: 1100px) 46vw, 360px" alt="A Brief Synopsis of Revelations" class="source-card-img" width="960" height="523" loading="lazy" decoding="async" data-img-fallback>
+           <img src="The whole story in six parts — creation to homecoming." alt="A Brief Synopsis of Revelations" class="source-card-img" width="960" height="523" loading="lazy" decoding="async" data-img-fallback>
            <span class="source-card-media-fade" aria-hidden="true"></span>
          </div>
         <div class="source-card-body">
-          <span class="card-label">Six-part revelations synopsis</span>
+          <span class="card-label">The whole story in six parts — creation to homecoming.</span>
           <h3 class="source-card-title">A Brief Synopsis of Revelations</h3>
-          <p class="source-card-deck">Parts 1–6</p>
           <p class="source-card-meta">118 topics · Complete</p>
           <div class="source-card-progress" aria-hidden="true">
             <div class="source-card-progress__fill" style="width:100%"></div>
@@ -217,18 +233,17 @@
           </div>
         </div>
       </a>
-<a href="series-alice.html"
+<a href="series-ascension.html"
          class="memory-card content-card channel-card group source-card series-card source-card--ready"
-         data-source-id="alice">
+         data-source-id="ascension">
         <div class="source-card-media" style="background-color:#0F0A1F">
-           <img src="images/alice-codex-card-960.webp" srcset="images/alice-codex-card-640.webp 640w, images/alice-codex-card-960.webp 960w" sizes="(max-width: 700px) 80vw, (max-width: 1100px) 46vw, 360px" alt="Following Alice in the Rabbit Hole" class="source-card-img" width="960" height="523" loading="lazy" decoding="async" data-img-fallback>
+           <img src="Crystal grid, three flashes, and the homecoming." alt="The Long-Awaited Ascension Process" class="source-card-img" width="960" height="523" loading="lazy" decoding="async" data-img-fallback>
            <span class="source-card-media-fade" aria-hidden="true"></span>
          </div>
         <div class="source-card-body">
-          <span class="card-label">Foundational rabbit-hole series</span>
-          <h3 class="source-card-title">Following Alice in the Rabbit Hole</h3>
-          <p class="source-card-deck">A Brief Synopsis • Parts 1, 2 &amp; 3</p>
-          <p class="source-card-meta">113 topics · Complete</p>
+          <span class="card-label">Crystal grid, three flashes, and the homecoming.</span>
+          <h3 class="source-card-title">The Long-Awaited Ascension Process</h3>
+          <p class="source-card-meta">39 topics · Complete</p>
           <div class="source-card-progress" aria-hidden="true">
             <div class="source-card-progress__fill" style="width:100%"></div>
           </div>
@@ -242,37 +257,15 @@
          class="memory-card content-card channel-card group source-card series-card source-card--mixed"
          data-source-id="breakdown">
         <div class="source-card-media" style="background-color:#0F0A1F">
-           <img src="images/breakdown-codex-card-960.webp" srcset="images/breakdown-codex-card-640.webp 640w, images/breakdown-codex-card-960.webp 960w" sizes="(max-width: 700px) 80vw, (max-width: 1100px) 46vw, 360px" alt="Mega Breakdown Board Notes &amp; Highlights" class="source-card-img" width="960" height="523" loading="lazy" decoding="async" data-img-fallback>
+           <img src="Board notes and highlights, decoded topic by topic." alt="Mega Breakdown Board Notes &amp; Highlights" class="source-card-img" width="960" height="523" loading="lazy" decoding="async" data-img-fallback>
            <span class="source-card-media-fade" aria-hidden="true"></span>
          </div>
         <div class="source-card-body">
-          <span class="card-label">Final-stage Great Awakening notes</span>
+          <span class="card-label">Board notes and highlights, decoded topic by topic.</span>
           <h3 class="source-card-title">Mega Breakdown Board Notes &amp; Highlights</h3>
-          <p class="source-card-deck">Great Awakening Final Stages</p>
-          <p class="source-card-meta">131 of 151 ready</p>
+          <p class="source-card-meta">133 of 151 ready</p>
           <div class="source-card-progress" aria-hidden="true">
-            <div class="source-card-progress__fill" style="width:87%"></div>
-          </div>
-          <div class="source-card-action card-action">
-            Open this series
-            <span class="source-card-action-arrow" aria-hidden="true">→</span>
-          </div>
-        </div>
-      </a>
-<a href="series-ascension.html"
-         class="memory-card content-card channel-card group source-card series-card source-card--ready"
-         data-source-id="ascension">
-        <div class="source-card-media" style="background-color:#0F0A1F">
-           <img src="images/ascension-codex-card-960.webp" srcset="images/ascension-codex-card-640.webp 640w, images/ascension-codex-card-960.webp 960w" sizes="(max-width: 700px) 80vw, (max-width: 1100px) 46vw, 360px" alt="The Long-Awaited Ascension Process" class="source-card-img" width="960" height="523" loading="lazy" decoding="async" data-img-fallback>
-           <span class="source-card-media-fade" aria-hidden="true"></span>
-         </div>
-        <div class="source-card-body">
-          <span class="card-label">EMF ascension process</span>
-          <h3 class="source-card-title">The Long-Awaited Ascension Process</h3>
-          <p class="source-card-deck">Crystal grid, three flashes, and the homecoming</p>
-          <p class="source-card-meta">39 topics · Complete</p>
-          <div class="source-card-progress" aria-hidden="true">
-            <div class="source-card-progress__fill" style="width:100%"></div>
+            <div class="source-card-progress__fill" style="width:88%"></div>
           </div>
           <div class="source-card-action card-action">
             Open this series
@@ -284,13 +277,12 @@
          class="memory-card content-card channel-card group source-card series-card source-card--ready"
          data-source-id="special-requests">
         <div class="source-card-media" style="background-color:#0F0A1F">
-           <img src="images/special-requests-codex-card-960.webp" srcset="images/special-requests-codex-card-640.webp 640w, images/special-requests-codex-card-960.webp 960w" sizes="(max-width: 700px) 80vw, (max-width: 1100px) 46vw, 360px" alt="Special Requests" class="source-card-img" width="960" height="523" loading="lazy" decoding="async" data-img-fallback>
+           <img src="Studies prepared by request." alt="Special Requests" class="source-card-img" width="960" height="523" loading="lazy" decoding="async" data-img-fallback>
            <span class="source-card-media-fade" aria-hidden="true"></span>
          </div>
         <div class="source-card-body">
-          <span class="card-label">Requested studies</span>
+          <span class="card-label">Studies prepared by request.</span>
           <h3 class="source-card-title">Special Requests</h3>
-          <p class="source-card-deck">Studies prepared by request</p>
           <p class="source-card-meta">2 topics · Complete</p>
           <div class="source-card-progress" aria-hidden="true">
             <div class="source-card-progress__fill" style="width:100%"></div>
@@ -301,9 +293,38 @@
           </div>
         </div>
       </a>
+<a href="series-mind-map.html"
+         class="memory-card content-card channel-card group source-card series-card source-card--soon"
+         data-source-id="mind-map">
+        <div class="source-card-media" style="background-color:#0F0A1F">
+           <img src="The whole archive as one tree of light — being built now." alt="The Master Mind Map" class="source-card-img" width="960" height="523" loading="lazy" decoding="async" data-img-fallback>
+           <span class="source-card-media-fade" aria-hidden="true"></span>
+         </div>
+        <div class="source-card-body">
+          <span class="card-label">The whole archive as one tree of light — being built now.</span>
+          <h3 class="source-card-title">The Master Mind Map</h3>
+          <p class="source-card-meta">471 topics · On the way</p>
+          <div class="source-card-progress" aria-hidden="true">
+            <div class="source-card-progress__fill" style="width:0%"></div>
+          </div>
+          <div class="source-card-action card-action">
+            Open this series
+            <span class="source-card-action-arrow" aria-hidden="true">→</span>
+          </div>
+        </div>
+      </a>
 <!-- codex-series-cards:end -->
         </div>
 
+            <h2 class="codex-subhead text-xl font-semibold mt-12 mb-2">Recently added</h2>
+        <div id="codex-recent" class="codex-recent"></div>
+        <script>
+        fetch('data/latest.json').then(r=>r.json()).then(d=>{
+          const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+          document.getElementById('codex-recent').innerHTML=(d.shelf||d.recent||[]).slice(0,3).map(c=>
+            `<a href="${esc(c.path)}"><strong>${esc(c.title)}</strong><small>${esc(c.series)}</small></a>`).join('');
+        }).catch(()=>{});
+        </script>
     </div>
 
     </main>
@@ -371,6 +392,6 @@
     <script src="assets/js/topics-utils.js?v=2" defer></script>
     <script src="assets/js/render-utils.js" defer></script>
     <script src="assets/js/shared.js" defer></script>
-    <script src="assets/js/codex.js?v=2" defer></script>
+    <script src="assets/js/codex.js?v=3" defer></script>
 </body>
 </html>
