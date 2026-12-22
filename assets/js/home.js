@@ -70,19 +70,6 @@ function renderLiveArchiveBadge(live, total, sources) {
         <div class="codex-home-metric-value" data-count-to="${live}">${live}</div>
         <div class="codex-home-metric-label">Ready now</div>
       </div>
-      <div class="codex-home-metric">
-        <div class="codex-home-metric-value" data-count-to="${soon}">${soon}</div>
-        <div class="codex-home-metric-label">On the way</div>
-      </div>
-    </div>
-    <div class="codex-home-progress">
-      <div class="codex-home-progress-meta">
-        <span>${live} of ${total} topics published</span>
-        <span>${pct}% complete</span>
-      </div>
-      <div class="archive-progress-bar" role="progressbar" aria-valuenow="${live}" aria-valuemin="0" aria-valuemax="${total}" aria-label="Archive progress">
-        <div class="archive-progress-fill" data-progress="${pct}" style="width: ${pct}%"></div>
-      </div>
     </div>
   `;
   animateProgressBars(badge);
@@ -369,7 +356,8 @@ function renderShelfCard(c, { showDate }) {
       <div class="home-shelf-card__body">
         <p class="home-shelf-card__meta"><span class="home-shelf-card__series">${escapeHtml(seriesShortName(c.series))}</span>${date ? `<span aria-hidden="true"> · </span><time datetime="${escapeHtml(c.added)}">${escapeHtml(date)}</time>` : ''}</p>
         <h3 class="home-shelf-card__title">${escapeHtml(c.title)}</h3>
-        ${showDate ? '' : `<p class="home-shelf-card__desc">${escapeHtml(c.description)}</p>`}
+        <p class="home-shelf-card__desc">${escapeHtml(c.description || '')}</p>
+        <p class="home-shelf-card__formats">Video · Infographic · Report · Quiz</p>
       </div>
     </a>`;
 }

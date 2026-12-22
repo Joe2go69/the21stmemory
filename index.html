@@ -279,6 +279,14 @@
       .home-doors,.home-readings{grid-template-columns:1fr}
       .home-door--media{min-height:170px}
     }
+
+    .home-shelf-card__formats{margin:.55rem 0 0;color:#8F7FC4;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+    .home-tg-strip{display:flex;align-items:center;justify-content:space-between;gap:18px;background:#17102E;border:1px solid #2C2150;border-radius:16px;padding:20px 24px;text-decoration:none;transition:border-color .2s}
+    .home-tg-strip:hover{border-color:rgba(167,139,250,.65)}
+    .home-tg-strip strong{display:block;color:#F3EFFF;font-size:19px}
+    .home-tg-strip small{display:block;color:#A99BCB;font-size:14px;margin-top:3px}
+    .home-tg-strip__go{flex:none;color:#CDBFFF;font-weight:700;font-size:15px}
+    @media (max-width:640px){.home-tg-strip{flex-direction:column;align-items:flex-start}}
     </style>
 </head>
 <body class="cosmic-bg page-home">
@@ -541,28 +549,17 @@
         </div>
     </div>
 
-    <!-- TELEGRAM — everything in the channel, free to download -->
+    <!-- TELEGRAM — slim strip -->
     <div class="home-section-anchor">
         <div class="max-w-6xl mx-auto px-6">
-            <p class="section-eyebrow mb-4">Telegram</p>
-            <article class="oracle-banner static-card home-banner home-banner--focus" aria-labelledby="telegram-strip-title">
-                <div class="oracle-banner-body">
-                    <p class="oracle-banner-label">Free downloads</p>
-                    <h2 id="telegram-strip-title" class="oracle-banner-title">Everything lives on Telegram</h2>
-                    <p class="oracle-banner-copy">
-                        Every video, slide deck and infographic from this archive is posted in the 21st Memory channel — free to download, nothing locked.
-                    </p>
-                    <div class="oracle-banner-actions">
-                        <a href="https://t.me/The_21st_Memory" target="_blank" rel="noopener noreferrer" class="btn-primary">
-                            Join the Telegram
-                        </a>
-                    </div>
-                </div>
-            </article>
+            <a class="home-tg-strip" href="https://t.me/The_21st_Memory" target="_blank" rel="noopener noreferrer">
+                <span><strong>Everything lives on Telegram</strong><small>Every video, slide deck and infographic — free to download, nothing locked.</small></span>
+                <span class="home-tg-strip__go">Join the Telegram →</span>
+            </a>
         </div>
     </div>
 
-    <!-- ABOUT — lower on the page: product first, then the essay -->
+    <!-- ABOUT -->
     <div id="about" class="home-section-anchor">
         <div class="max-w-6xl mx-auto px-6">
             <p class="section-eyebrow mb-5">About</p>
@@ -570,8 +567,9 @@
                 <div class="home-about-editorial__intro">
                     <h2 id="about-title" class="home-about-editorial__title">About the archive</h2>
                     <div class="home-about-editorial__body">
-                        <p>It exists for one reason: so people can find their way through dense material, remember what was inverted, and return to the <a href="source.html" class="text-link">source</a> with clearer eyes.</p>
-                        <p>This archive is preparation for the scare and ascension events that are coming, and for the 5D+ life that follows this one.</p>
+                        <p>A free companion to the <a href="source.html" class="text-link">original transmissions</a> of Thalon Thor / Christian21 — so people can find their way through dense material, remember what was inverted, and return to the source with clearer eyes. Preparation for the scare and ascension events that are coming, and for the 5D+ life that follows.</p>
+                        <p>Method: decode → organize → illustrate → quiz → always defer to the <a href="source.html" class="text-link">original transmission</a>. A finished topic holds a written report, an infographic, a slide deck, two or three videos, and a 25-question quiz.</p>
+                        <p class="home-about-editorial__note" role="note"><strong>AI is a bridge, not the source.</strong> A 3D model can miss higher-dimensional nuance or flatten tone. When something feels incomplete or off, return to the <a href="source.html" class="text-link">raw transmissions</a>. That is the rule here.</p>
                     </div>
                 </div>
                 <figure class="home-about-editorial__plate">
@@ -586,31 +584,19 @@
                 <div class="home-about-editorial__columns">
                     <div class="home-about-editorial__body">
                         <h3 class="home-about-editorial__heading">What the Great Remembering is</h3>
-                        <p>The Great Remembering is the process of waking from this constructed overlay. This is the realm you are living in: a contained system — a cube / dome / energy farm — in which memory was inverted, frequency was harvested, and most of what you were told about history, identity, death, and “normal life” was a cover story.</p>
-                        <p>The enclosure is physical. The sky you were taught is a projection inside the firmament, not an open void. Rescue offers — a financial reset, a healing bed, a disclosure, a fleet — are part of the containment, not the way out.</p>
-                        <p>Remembering is not collecting more theories. It is the inner work of recognizing:</p>
-                        <ul class="home-about-editorial__list">
-                            <li>the parasitic architecture that feeds on fear, confusion, and looping reincarnation</li>
-                            <li>the stolen or buried inheritance of solar, pineal, and ancestral intelligence</li>
-                            <li>the fact that many who are here now came in with soul family, not as isolated “humans” in a random world</li>
-                            <li>that collapse events, scare sequences, and frequency shifts are not the end of the story — they are the pressure that forces the overlay to fail</li>
-                            <li>that ascension / homecoming is a resonance process, not a belief system and not something a church, bank, or guru can sell you</li>
-                        </ul>
-                        <p>The point of this archive is practical: help people see the terrain, stabilize, and prepare — then go sit with the original frequency.</p>
+                        <p>Waking from this constructed overlay: a contained system — a cube / dome / energy farm — in which memory was inverted, frequency was harvested, and most of what you were told about history, identity, death, and “normal life” was a cover story. The sky is a projection inside the firmament, not an open void. Rescue offers — a financial reset, a healing bed, a disclosure, a fleet — are part of the containment, not the way out.</p>
+                        <p>Remembering is not collecting more theories. It is recognizing the parasitic architecture that feeds on fear and looping reincarnation, the stolen inheritance of solar, pineal, and ancestral intelligence, and that ascension / homecoming is a resonance process — not a belief system, and not something a church, bank, or guru can sell you.</p>
+                        <p>See the terrain, stabilize, and prepare — then go sit with the original frequency.</p>
                     </div>
                     <div class="home-about-editorial__body">
-                        <h3 class="home-about-editorial__heading">How the archive works</h3>
-                        <p>This archive is a free companion to the <a href="source.html" class="text-link">original transmissions</a>.</p>
-                        <p>A finished topic holds a written report, an infographic, a slide deck, two or three videos, and a 25-question quiz. The Essence topics carry those videos in about a dozen languages.</p>
-                        <p>Method: decode → organize → illustrate → quiz → always defer to the <a href="source.html" class="text-link">original transmission</a>.</p>
-                        <p class="home-about-editorial__note" role="note"><strong>AI is a bridge, not the source.</strong> A 3D model can miss higher-dimensional nuance, flatten tone, or carry an earlier interpretation. When something feels incomplete or off, return to the <a href="source.html" class="text-link">raw transmissions</a>. That is the rule here.</p>
-                        <p>You answer for yourself. The transmissions are the record.</p>
-                        <p>New here, start with the <a href="#start" class="text-link">three readings</a>.</p>
+                        <h3 class="home-about-editorial__heading">Where to go next</h3>
                         <ul class="home-about-editorial__list home-about-editorial__start">
+                            <li><a href="#start" class="text-link">Three readings</a> — new here, start with these</li>
                             <li><a href="codex.html" class="text-link">Codex</a> — structured topics</li>
                             <li><a href="#oracle" class="text-link">Oracle</a> — ask the archive, then confirm with the originals</li>
                             <li><a href="source.html" class="text-link">Source</a> — Thalon Thor / Christian21, official channels</li>
                         </ul>
+                        <p>You answer for yourself. The transmissions are the record.</p>
                         <p>The Great Remembering is unfolding now.</p>
                     </div>
                 </div>
@@ -681,6 +667,6 @@
     </footer>
     <script src="assets/js/icons.js" defer></script>
     <script src="assets/js/shared.js?v=13" defer></script>
-    <script src="assets/js/home.js?v=19" defer></script>
+    <script src="assets/js/home.js?v=20" defer></script>
 </body>
 </html>
