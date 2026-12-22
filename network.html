@@ -109,7 +109,33 @@
     <link rel="stylesheet" href="assets/css/tailwind.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
     <link rel="stylesheet" href="assets/css/main.min.css?v=21">
-    </head>
+        <style>
+    .net-feature{display:block;border-radius:18px;overflow:hidden;border:1px solid rgba(167,139,250,.35);background:#17102E;text-decoration:none;transition:border-color .2s,transform .2s}
+    .net-feature:hover{border-color:rgba(196,181,253,.7);transform:translateY(-2px)}
+    .net-feature__media{position:relative;display:block}
+    .net-feature__media img{display:block;width:100%;height:auto}
+    .net-feature__scrim{position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,#17102E)}
+    .net-feature__body{display:block;padding:4px 22px 22px;margin-top:-34px;position:relative}
+    .net-feature__eyebrow{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#B7A6E8;margin-bottom:6px}
+    .net-feature__title{display:block;font-size:clamp(24px,4vw,32px);font-weight:700;letter-spacing:-.02em;color:#F3EFFF;line-height:1.1}
+    .net-feature__desc{display:block;color:#C9BEEA;font-size:15px;margin:8px 0 16px;max-width:34rem}
+    .net-feature__cta{display:inline-block;background:#7C5CFF;color:#fff;font-weight:600;font-size:14px;border-radius:999px;padding:10px 20px}
+    .net-rows{display:grid;gap:10px}
+    .net-row{display:flex;align-items:center;gap:14px;background:#17102E;border:1px solid #2C2150;border-radius:14px;padding:14px 18px;text-decoration:none;transition:border-color .2s,background .2s}
+    .net-row:hover{border-color:rgba(167,139,250,.6);background:#1C1438}
+    .net-row__icon{width:38px;height:38px;border-radius:10px;background:#241A47;color:#CDBFFF;display:flex;align-items:center;justify-content:center;font-size:16px;flex:none}
+    .net-row__copy strong{display:block;color:#F3EFFF;font-size:16px}
+    .net-row__copy small{display:block;color:#A99BCB;font-size:13px;margin-top:1px}
+    .net-row__go{margin-left:auto;color:#B7A6E8;font-size:18px}
+    .net-badge{font-size:10px;font-weight:600;background:#2E2160;color:#CDBFFF;border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:2px;letter-spacing:.04em}
+    .net-details summary{cursor:pointer;list-style:none}
+    .net-details summary::-webkit-details-marker{display:none}
+    .net-chips{display:flex;flex-wrap:wrap;gap:8px}
+    .net-chips--inset{padding:12px 4px 2px}
+    .net-chip{background:#17102E;border:1px solid #2C2150;border-radius:999px;padding:8px 16px;font-size:14px;color:#D8CFF5;text-decoration:none;transition:border-color .2s,background .2s}
+    .net-chip:hover{border-color:rgba(167,139,250,.6);background:#1C1438;color:#fff}
+    </style>
+</head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
     <nav class="navbar">
@@ -142,7 +168,7 @@
     <main id="main">
     <noscript>
       <div class="noscript-notice max-w-6xl mx-auto px-6 pt-6">
-        <p><strong>JavaScript is recommended</strong> to filter and search the network directory. You can still use the full channel list below, or visit our <a href="https://t.me/The_21st_Memory" rel="noopener noreferrer">Telegram channel</a>.</p>
+        <p>The full channel list is below, or visit our <a href="https://t.me/The_21st_Memory" rel="noopener noreferrer">Telegram channel</a>.</p>
       </div>
     </noscript>
 
@@ -151,10 +177,10 @@
         <p class="page-hero-eyebrow">Official sites and channels</p>
         <h1 class="page-hero-title page-hero-title--page font-semibold tracking-tighter leading-none mb-5">Network</h1>
         <p class="page-hero-lead max-w-xl mx-auto text-base md:text-lg text-mem-muted font-normal mb-4">
-            Official sites, community channels, and video archives connected to Thalon Thor’s work.
+            Where the remembering lives — start here.
         </p>
         <div class="home-hero-actions">
-            <a href="#network-filters" class="btn-primary home-hero-actions__primary">Start with official channels</a>
+            <a href="#start-here" class="btn-primary home-hero-actions__primary">Start here</a>
             <a href="https://t.me/The_21st_Memory" target="_blank" rel="noopener noreferrer" class="btn-secondary home-hero-actions__secondary">Join Telegram</a>
         </div>
         <p class="page-hero-note">
@@ -162,46 +188,103 @@
         </p>
     </header>
 
-    <section class="source-listen-callout max-w-3xl mx-auto px-6 mb-10 md:mb-12" aria-labelledby="source-listen-heading">
-        <p class="section-eyebrow mb-4" id="source-listen-heading">Original transmissions</p>
-        <a class="support-way memory-card static-card has-media source-listen-card" href="source.html">
-            <span class="support-card-media" aria-hidden="true">
-                <img src="images/featured-transmissions-banner-960.webp" srcset="images/featured-transmissions-banner-640.webp 640w, images/featured-transmissions-banner-960.webp 960w" sizes="(max-width: 720px) 100vw, 380px" alt="" class="support-card-media__img" width="960" height="540" loading="eager" fetchpriority="high" decoding="async" />
-                <span class="support-card-media__scrim"></span>
+    <section class="max-w-3xl mx-auto px-6 mb-10 md:mb-12" aria-labelledby="soundtrack-heading">
+        <a class="net-feature" href="https://www.youtube.com/playlist?list=PLa9Ptp346u_w" target="_blank" rel="noopener noreferrer">
+            <span class="net-feature__media" aria-hidden="true">
+                <img src="images/soundtrack-banner-1280.webp" srcset="images/soundtrack-banner-800.webp 800w, images/soundtrack-banner-1280.webp 1280w" sizes="(max-width: 720px) 100vw, 768px" alt="" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async" />
+                <span class="net-feature__scrim"></span>
             </span>
-            <span class="support-way__title">Sit with the Source</span>
-            <span class="support-way__desc">A few original Thalon Thor videos. Their frequencies carry something no summary can replace.</span>
+            <span class="net-feature__body">
+                <span class="net-feature__eyebrow">Featured · Soundtrack</span>
+                <span class="net-feature__title" id="soundtrack-heading">21st Memory Soundtrack</span>
+                <span class="net-feature__desc">Every song of the Great Remembering in one playlist — trance anthems, sea shanties, and songs for the road home.</span>
+                <span class="net-feature__cta">▶ Listen on YouTube</span>
+            </span>
         </a>
     </section>
 
-    <!-- NETWORK DIRECTORY -->
-    <div class="max-w-6xl mx-auto px-6 mb-16">
-        <div class="home-section-anchor mb-5">
-            <h2 class="section-eyebrow">Network directory</h2>
-            <p class="text-sm text-mem-dim mt-2 max-w-2xl">
-                <strong class="text-mem-soft font-medium">Official</strong> = source writings ·
-                <strong class="text-mem-soft font-medium">Telegram</strong> = live community ·
-                <strong class="text-mem-soft font-medium">Rumble</strong> = video archives ·
-                <strong class="text-mem-soft font-medium">Podcast</strong> = the full episodes as audio ·
-                <strong class="text-mem-soft font-medium">Social</strong> = posts, videos &amp; pins.
-            </p>
+    <div class="max-w-3xl mx-auto px-6 mb-16">
+        <h2 class="section-eyebrow mb-4" id="start-here">Start here</h2>
+        <div class="net-rows">
+            <a class="net-row" href="https://t.me/The_21st_Memory" target="_blank" rel="noopener noreferrer">
+                <span class="net-row__icon" aria-hidden="true">✦</span>
+                <span class="net-row__copy"><strong>21st Memory <span class="net-badge">This archive</span></strong><small>Telegram — videos, decks &amp; daily drops</small></span>
+                <span class="net-row__go" aria-hidden="true">→</span>
+            </a>
+            <a class="net-row" href="https://t.me/loveandlight16" target="_blank" rel="noopener noreferrer">
+                <span class="net-row__icon" aria-hidden="true">◎</span>
+                <span class="net-row__copy"><strong>Christian21 Channel</strong><small>Telegram — the official live community</small></span>
+                <span class="net-row__go" aria-hidden="true">→</span>
+            </a>
+            <a class="net-row" href="https://christian21.com/" target="_blank" rel="noopener noreferrer">
+                <span class="net-row__icon" aria-hidden="true">▤</span>
+                <span class="net-row__copy"><strong>Christian21.com</strong><small>The original transmissions — hundreds of videos, over 1.1 million words</small></span>
+                <span class="net-row__go" aria-hidden="true">→</span>
+            </a>
+            <a class="net-row" href="source.html">
+                <span class="net-row__icon" aria-hidden="true">◉</span>
+                <span class="net-row__copy"><strong>Sit with the Source</strong><small>A few original Thalon Thor videos, in their own frequencies</small></span>
+                <span class="net-row__go" aria-hidden="true">→</span>
+            </a>
         </div>
 
-        <div class="network-controls archive-toolbar codex-hub-panel">
-            <div class="network-search-wrap">
-                <label class="codex-search-field" for="network-search">
-                    <span class="sr-only">Search channels</span>
-                    <span class="codex-search-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
-                    <input id="network-search" type="search" class="codex-search-input" placeholder="Search channels…" autocomplete="off" enterkeyhint="search" />
-                </label>
-            </div>
-            <div class="network-filters-scroll">
-                <div id="network-filters" class="network-filter-bar" role="tablist" aria-label="Filter network channels"></div>
-            </div>
+        <h2 class="section-eyebrow mt-10 mb-4">Watch &amp; listen</h2>
+        <div class="net-rows">
+            <a class="net-row" href="https://www.youtube.com/@the21stmemory" target="_blank" rel="noopener noreferrer">
+                <span class="net-row__icon" aria-hidden="true">▶</span>
+                <span class="net-row__copy"><strong>YouTube</strong><small>The full video archive, dubbed into 20 languages</small></span>
+                <span class="net-row__go" aria-hidden="true">→</span>
+            </a>
+            <a class="net-row" href="https://rumble.com/c/21stMemory" target="_blank" rel="noopener noreferrer">
+                <span class="net-row__icon" aria-hidden="true">▶</span>
+                <span class="net-row__copy"><strong>Rumble</strong><small>Video archive — decodings and visual transmissions</small></span>
+                <span class="net-row__go" aria-hidden="true">→</span>
+            </a>
+            <details class="net-details">
+                <summary class="net-row net-row--summary">
+                    <span class="net-row__icon" aria-hidden="true">♫</span>
+                    <span class="net-row__copy"><strong>Podcast</strong><small>Every full episode as audio — pick your app</small></span>
+                    <span class="net-row__go" aria-hidden="true">▾</span>
+                </summary>
+                <div class="net-chips net-chips--inset">
+                    <a class="net-chip" href="https://open.spotify.com/show/02Z4eZIUCpXQ2bxVT1mLcQ" target="_blank" rel="noopener noreferrer">Spotify</a>
+                    <a class="net-chip" href="https://www.youtube.com/playlist?list=PLNb0llYoECLE" target="_blank" rel="noopener noreferrer">YouTube</a>
+                    <a class="net-chip" href="https://music.amazon.com/podcasts/8f3eaba8-5219-41a0-ba8e-c83926632c9e" target="_blank" rel="noopener noreferrer">Amazon Music</a>
+                    <a class="net-chip" href="https://pca.st/rttsmaun" target="_blank" rel="noopener noreferrer">Pocket Casts</a>
+                    <a class="net-chip" href="https://www.podchaser.com/podcasts/21st-memory-6681681" target="_blank" rel="noopener noreferrer">Podchaser</a>
+                    <a class="net-chip" href="https://player.fm/series/21st-memory" target="_blank" rel="noopener noreferrer">Player FM</a>
+                    <a class="net-chip" href="https://tunein.com/radio/p4870217" target="_blank" rel="noopener noreferrer">TuneIn</a>
+                    <a class="net-chip" href="https://castbox.fm/channel/id7499562" target="_blank" rel="noopener noreferrer">Castbox</a>
+                    <a class="net-chip" href="https://deezer.com/show/1003797481" target="_blank" rel="noopener noreferrer">Deezer</a>
+                    <a class="net-chip" href="https://podcastindex.org/podcast/8121858" target="_blank" rel="noopener noreferrer">Podcast Index</a>
+                </div>
+            </details>
         </div>
 
-        <div id="network-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
-        <div id="network-grid" class="network-directory-grid" role="tabpanel" aria-labelledby="network-filter-all" aria-busy="true"></div>
+        <h2 class="section-eyebrow mt-10 mb-4">Follow along</h2>
+        <div class="net-chips">
+            <a class="net-chip" href="https://www.instagram.com/the21stmemory/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a class="net-chip" href="https://www.tiktok.com/@the.21st.memory" target="_blank" rel="noopener noreferrer">TikTok</a>
+            <a class="net-chip" href="https://www.threads.com/@the21stmemory" target="_blank" rel="noopener noreferrer">Threads</a>
+            <a class="net-chip" href="https://x.com/The21stMemory" target="_blank" rel="noopener noreferrer">X</a>
+            <a class="net-chip" href="https://www.facebook.com/share/g/1DN6JVuFoF/" target="_blank" rel="noopener noreferrer">Facebook Group</a>
+            <a class="net-chip" href="https://www.pinterest.com/the21stmemory/" target="_blank" rel="noopener noreferrer">Pinterest</a>
+            <a class="net-chip" href="https://the21stmemory.substack.com" target="_blank" rel="noopener noreferrer">Substack</a>
+            <a class="net-chip" href="https://archive.org/details/@21stmemory" target="_blank" rel="noopener noreferrer">Internet Archive</a>
+        </div>
+
+        <h2 class="section-eyebrow mt-10 mb-4">More from the source</h2>
+        <div class="net-chips">
+            <a class="net-chip" href="https://t.me/leonsynopsis" target="_blank" rel="noopener noreferrer">Leon's Synopsis</a>
+            <a class="net-chip" href="https://t.me/velmashorts" target="_blank" rel="noopener noreferrer">Velma Shorts</a>
+            <a class="net-chip" href="https://t.me/sibleyshorts" target="_blank" rel="noopener noreferrer">Sibley Shorts</a>
+            <a class="net-chip" href="https://t.me/C21_POSTS" target="_blank" rel="noopener noreferrer">21 Posts</a>
+            <a class="net-chip" href="https://t.me/newch21intelonly" target="_blank" rel="noopener noreferrer">New CH21 Intel Only</a>
+            <a class="net-chip" href="https://rumble.com/user/sibley22" target="_blank" rel="noopener noreferrer">Thalon Thor Main</a>
+            <a class="net-chip" href="https://rumble.com/c/21POSTS" target="_blank" rel="noopener noreferrer">21 Posts on Rumble</a>
+            <a class="net-chip" href="https://rumble.com/c/21SHORTS" target="_blank" rel="noopener noreferrer">21 Shorts</a>
+            <a class="net-chip" href="https://rumble.com/user/Leonsinclair1973" target="_blank" rel="noopener noreferrer">Leon Sinclair on Rumble</a>
+        </div>
 
         <noscript>
             <div class="network-noscript-directory mt-8">
@@ -255,7 +338,6 @@
         </div>
     </div>
 
-    <script type="application/json" id="network-data">{"channels":[{"section":"official","label":"OFFICIAL SITE","title":"Christian21","description":"The official home of Christian21 & Leon — hundreds of videos and over 1.1 million words of pure, unfiltered transmission.","action":"Visit Official Site","icon":"document","href":"https://christian21.com/","featured":true,"priority":1},{"section":"telegram","label":"AI ARCHIVE","title":"21st Memory","description":"AI-enhanced interpretations, decodings, and community connection.","action":"Join Channel","icon":"sparkles","href":"https://t.me/The_21st_Memory","badge":"This archive","featured":true,"priority":2},{"section":"telegram","label":"LEON SINCLAIR","title":"Leon's Synopsis","description":"Official summaries, deep-dive breakdowns, and videos by Leon Sinclair.","action":"Join Channel","icon":"book","href":"https://t.me/leonsynopsis","featured":true,"priority":3},{"section":"telegram","label":"VELMA","title":"Velma Shorts","description":"Short videos featuring Velma's insights and transmissions.","action":"Join Channel","icon":"mobile","href":"https://t.me/velmashorts","featured":true,"priority":4},{"section":"telegram","label":"INTEL UPDATES","title":"New CH21 Intel Only","description":"Direct intel updates and transmissions.","action":"Join Channel","icon":"satellite","href":"https://t.me/newch21intelonly"},{"section":"telegram","label":"SIBLEY SHORTS","title":"Sibley Shorts","description":"Short clips featuring Sibley and Thalon Thor.","action":"Join Channel","icon":"bolt","href":"https://t.me/sibleyshorts"},{"section":"telegram","label":"CURATED POSTS","title":"21 Posts","description":"Curated key posts and excerpts from the transmissions.","action":"Join Channel","icon":"pin","href":"https://t.me/C21_POSTS"},{"section":"telegram","label":"LIVE COMMUNITY","title":"Christian21 Channel","description":"Main interactive chat and live transmissions from the source.","action":"Join Channel","icon":"chat","href":"https://t.me/loveandlight16"},{"section":"rumble","label":"RAW TRANSMISSIONS","title":"Thalon Thor Main","description":"Original raw transmissions by Thalon Thor / Sibley22 — the source.","action":"Watch on Rumble","icon":"mic","href":"https://rumble.com/user/sibley22","featured":true,"priority":5},{"section":"rumble","label":"VIDEO POSTS","title":"21 Posts","description":"Video versions of the most important posts and transmissions.","action":"Watch on Rumble","icon":"camera","href":"https://rumble.com/c/21POSTS"},{"section":"rumble","label":"SHORT CLIPS","title":"21 Shorts","description":"Short, powerful video clips from the teachings.","action":"Watch on Rumble","icon":"bolt","href":"https://rumble.com/c/21SHORTS"},{"section":"rumble","label":"INTEL CHATS","title":"Leon Sinclair","description":"Casual intel chats and personal insights from Leon Sinclair.","action":"Watch on Rumble","icon":"mic","href":"https://rumble.com/user/Leonsinclair1973"},{"section":"rumble","label":"AI DECODINGS","title":"21st Memory","description":"AI interpretations and visual decodings of the transmissions.","action":"Watch on Rumble","icon":"star","href":"https://rumble.com/c/21stMemory","badge":"This archive"},{"section":"social","label":"SHORT POSTS","title":"21st Memory on Threads","description":"Short posts and threads from the archive — the quickest way to follow the Great Remembering day to day.","action":"Follow on Threads","icon":"threads","href":"https://www.threads.com/@the21stmemory","badge":"This archive"},{"section":"social","label":"WEEKLY READINGS","title":"21st Memory on Substack","description":"A weekly reading from the archive, free in your inbox — starting with Harvest Toll.","action":"Read on Substack","icon":"substack","href":"https://the21stmemory.substack.com","badge":"This archive"},{"section":"social","label":"INFOGRAPHICS","title":"21st Memory on Pinterest","description":"Infographics from the Codex — the Essence topics, the starter readings, and more, pinned for easy sharing.","action":"Follow on Pinterest","icon":"pinterest","href":"https://www.pinterest.com/the21stmemory/","badge":"This archive"},{"section":"podcast","label":"PODCAST","title":"21st Memory Podcast on Spotify","description":"The transmissions as audio — the full episodes, free on Spotify.","action":"Listen on Spotify","icon":"spotify","href":"https://open.spotify.com/show/02Z4eZIUCpXQ2bxVT1mLcQ","badge":"This archive"},{"section":"podcast","label":"PODCAST","title":"21st Memory Podcast on YouTube","description":"Every long video on the channel in one podcast playlist — listen in order.","action":"Watch on YouTube","icon":"video","href":"https://www.youtube.com/playlist?list=PLNb0llYoECLE","badge":"This archive"},{"section":"podcast","label":"PODCAST","title":"21st Memory Podcast on Amazon Music","description":"The full episodes on Amazon Music — also playable through Alexa and in the Audible app.","action":"Listen on Amazon Music","icon":"mic","href":"https://music.amazon.com/podcasts/8f3eaba8-5219-41a0-ba8e-c83926632c9e","badge":"This archive"},{"section":"podcast","label":"PODCAST","title":"21st Memory Podcast on Pocket Casts","description":"The full episodes on Pocket Casts.","action":"Listen on Pocket Casts","icon":"mic","href":"https://pca.st/rttsmaun","badge":"This archive"},{"section":"podcast","label":"PODCAST","title":"21st Memory Podcast on Podchaser","description":"The full episodes on Podchaser — rate and review the show there.","action":"Listen on Podchaser","icon":"mic","href":"https://www.podchaser.com/podcasts/21st-memory-6681681","badge":"This archive"},{"section":"podcast","label":"PODCAST","title":"21st Memory Podcast on Player FM","description":"The full episodes on Player FM.","action":"Listen on Player FM","icon":"mic","href":"https://player.fm/series/21st-memory","badge":"This archive"},{"section":"podcast","label":"PODCAST","title":"21st Memory Podcast on TuneIn","description":"The full episodes on TuneIn.","action":"Listen on TuneIn","icon":"mic","href":"https://tunein.com/radio/p4870217","badge":"This archive"},{"section":"podcast","label":"PODCAST","title":"21st Memory Podcast on Castbox","description":"The full episodes on Castbox.","action":"Listen on Castbox","icon":"mic","href":"https://castbox.fm/channel/id7499562","badge":"This archive"},{"section":"podcast","label":"PODCAST","title":"21st Memory Podcast on Deezer","description":"The full episodes on Deezer.","action":"Listen on Deezer","icon":"mic","href":"https://deezer.com/show/1003797481","badge":"This archive"},{"section":"podcast","label":"PODCAST","title":"21st Memory Podcast on Podcast Index","description":"The full episodes in the Podcast Index — the open directory behind the Podcasting 2.0 apps.","action":"Listen on Podcast Index","icon":"mic","href":"https://podcastindex.org/podcast/8121858","badge":"This archive"},{"section":"social","label":"SOUNDTRACK","title":"21st Memory Soundtrack","description":"Every song of the Great Remembering in one playlist — trance anthems, sea shanties, and songs for the road home.","action":"Listen on YouTube","icon":"youtube","href":"https://www.youtube.com/playlist?list=PLa9Ptp346u_w","badge":"This archive"},{"section":"social","label":"VIDEOS","title":"21st Memory on YouTube","description":"The full video archive — every transmission, decoded and illustrated, and dubbed into 20 languages. On any video, tap the settings gear, then Audio track, to hear it in yours.","action":"Watch on YouTube","icon":"youtube","href":"https://www.youtube.com/@the21stmemory","badge":"This archive"},{"section":"social","label":"SHORTS","title":"21st Memory on Instagram","description":"Shorts and infographics from the archive.","action":"Follow on Instagram","icon":"instagram","href":"https://www.instagram.com/the21stmemory/","badge":"This archive"},{"section":"social","label":"SHORTS","title":"21st Memory on TikTok","description":"Shorts and infographics — the quickest hits from the archive.","action":"Follow on TikTok","icon":"tiktok","href":"https://www.tiktok.com/@the.21st.memory","badge":"This archive"},{"section":"social","label":"SHORT POSTS","title":"21st Memory on X","description":"Short posts and video drops from the archive.","action":"Follow on X","icon":"x","href":"https://x.com/The21stMemory","badge":"This archive"},{"section":"social","label":"COMMUNITY","title":"21st Memory Facebook Group","description":"The broadcast group — video posts and archive updates.","action":"Join the Group","icon":"facebook","href":"https://www.facebook.com/share/g/1DN6JVuFoF/","badge":"This archive"},{"section":"social","label":"ARCHIVE","title":"21st Memory on Internet Archive","description":"Books, videos and audio from the archive, free to read, watch and download — preserved for the long term.","action":"Browse the Archive","icon":"document","href":"https://archive.org/details/@21stmemory","badge":"This archive"}]}</script>
 
     </main>
     <footer class="site-footer">
