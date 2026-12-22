@@ -38,6 +38,6 @@
       ? cards.length + ' comics — start with Alice #1.'
       : done === cards.length
         ? 'You have read all ' + cards.length + ' comics. 💜'
-        : 'You have read ' + done + ' of ' + cards.length + ' comics.';
+        : 'You have read ' + done + ' of ' + cards.length + ' comics — saved on this device.';
   }
 })();

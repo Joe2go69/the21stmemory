@@ -182,7 +182,7 @@ function renderPathCards(quizzes) {
       return `<button type="button" class="memory-card content-card source-card series-card quiz-hub-path-card" data-quiz-path="${escapeAttr(meta.id)}" aria-controls="quiz-browse">
   ${img}
   <span class="source-card-body">
-    <span class="card-label">${escapeHtml(meta.short)}</span>
+    <span class="card-label">${meta.id === 'alice' ? 'Start here' : escapeHtml(meta.short)}</span>
     <h2 class="source-card-title">${escapeHtml(meta.title)}</h2>
     <p class="source-card-meta quiz-hub-path-card__count">${countLabel}</p>
     <span class="source-card-action card-action">Browse quizzes <span class="source-card-action-arrow" aria-hidden="true">→</span></span>
