@@ -578,6 +578,11 @@ function mediaFlags(topic) {
     topic.immersive_audio.embed_url &&
     String(topic.immersive_audio.embed_url).trim()
   );
+  const hasRadio = !!(
+    topic.old_time_radio &&
+    topic.old_time_radio.embed_url &&
+    String(topic.old_time_radio.embed_url).trim()
+  );
   const hasVideos = getDefaultVideos(topic).length > 0;
   const hasReport = !!(topic.report && String(topic.report).trim() && !topic.report.includes('TODO'));
   return {
@@ -585,10 +590,11 @@ function mediaFlags(topic) {
     hasSlide,
     hasComic,
     hasImmersive,
+    hasRadio,
     hasMediaPanel: hasInfographic || hasSlide,
     hasVideos,
     hasReport,
-    hasAny: hasInfographic || hasSlide || hasVideos || hasReport || hasComic || hasImmersive,
+    hasAny: hasInfographic || hasSlide || hasVideos || hasReport || hasComic || hasImmersive || hasRadio,
   };
 }
 
@@ -658,6 +664,30 @@ function renderImmersiveCard(audio) {
         </div>`;
 }
 
+// Old-Time Radio card. Same player as Immersive Audio. Data: topic.old_time_radio
+// {title, embed_url, watch_url, duration, blurb, cover_image, order}.
+function renderRadioCard(radio) {
+  if (!radio || !radio.embed_url) return '';
+  const cover = radio.cover_image ? withAsset(radio.cover_image) : '';
+  const duration = radio.duration ? escapeHtml(radio.duration) : '';
+  const blurb = radio.blurb ? `<p class="immersive-card__blurb mt-3">${escapeHtml(radio.blurb)}</p>` : '';
+  const meta = [duration ? `${duration}` : '', 'captioned', 'headphones recommended'].filter(Boolean).join(' · ');
+  return `<div class="immersive-card content-card p-6 md:p-8 flex flex-row gap-6 items-start" style="border:1px solid var(--accent-violet-bright)">
+          <button type="button" class="immersive-card__cover-wrap shrink-0" data-immersive-play data-embed="${escapeAttr(radio.embed_url)}" data-title="${escapeAttr(radio.title || 'Old-Time Radio')}" aria-label="Play radio episode: ${escapeAttr(radio.title || '')}">
+            ${cover ? `<img src="${escapeAttr(cover)}" alt="Cover of ${escapeHtml(radio.title || 'the radio episode')}" class="immersive-card__cover rounded-md" loading="lazy" decoding="async">` : ''}
+            <span class="immersive-card__play" aria-hidden="true">▶</span>
+            ${duration ? `<span class="immersive-card__duration">${duration}</span>` : ''}
+          </button>
+          <div class="immersive-card__body min-w-0">
+            <h3 class="immersive-card__title text-2xl md:text-3xl font-semibold" style="color:var(--accent-violet-text)">${escapeHtml(radio.title || 'Old-Time Radio')}</h3>
+            <p class="immersive-card__meta text-lg mt-1" style="color:var(--text-muted)">Old-Time Radio</p>
+            ${blurb}
+            <p class="immersive-card__facts mt-3" style="color:var(--text-muted)">${escapeHtml(meta)}</p>
+            <button type="button" class="btn-primary immersive-card__cta inline-block mt-5" data-immersive-play data-embed="${escapeAttr(radio.embed_url)}" data-title="${escapeAttr(radio.title || 'Old-Time Radio')}">Play radio episode</button>
+          </div>
+        </div>`;
+}
+
 function renderJumpPills(flags) {
   const pills = [];
   if (flags.hasMediaPanel) {
@@ -673,6 +703,11 @@ function renderJumpPills(flags) {
   if (flags.hasImmersive) {
     pills.push(
       `<button type="button" data-jump-section="immersive-section" class="btn-jump-pill">Listen</button>`
+    );
+  }
+  if (flags.hasRadio) {
+    pills.push(
+      `<button type="button" data-jump-section="radio-section" class="btn-jump-pill">Radio</button>`
     );
   }
   if (flags.hasVideos) {
@@ -1121,6 +1156,19 @@ ${heroBanner}
     }
 
     ${
+      flags.hasRadio
+        ? `
+    <div id="radio-section" class="dive-zone">
+      ${renderSectionHeading('Old-Time Radio')}
+      <div class="max-w-6xl mx-auto px-6">
+        <p class="immersive-section__intro">An old-time radio drama from inside this topic — voices in the dark, headphones recommended. <a href="${ASSET_BASE}radio/">All radio episodes →</a></p>
+        ${renderRadioCard(topic.old_time_radio)}
+      </div>
+    </div>`
+        : ''
+    }
+
+    ${
       flags.hasVideos
         ? (() => {
             const defaultVideos = getDefaultVideos(topic);
@@ -1253,7 +1301,7 @@ ${bodyMain}
     <script src="${ASSET_BASE}assets/js/icons.js" defer></script>
     <script src="${ASSET_BASE}assets/js/topics-utils.js?v=1" defer></script>
     <script src="${ASSET_BASE}assets/js/shared.js" defer></script>
-    <script src="${ASSET_BASE}assets/js/dive-static.js?v=4" defer></script>${flags.hasImmersive ? `\n    <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=2" defer></script>` : ''}
+    <script src="${ASSET_BASE}assets/js/dive-static.js?v=4" defer></script>${flags.hasImmersive || flags.hasRadio ? `\n    <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=2" defer></script>` : ''}
 </body>
 </html>
 `;

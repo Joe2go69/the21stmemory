@@ -128,6 +128,24 @@ function verifyInstall({ source, id, kind = 'all' }) {
       add('immersive cover file', exists(audio.cover_image), audio.cover_image);
     }
   }
+  if (wantTopic && topic.old_time_radio && topic.old_time_radio.embed_url) {
+    const radio = topic.old_time_radio;
+    add(
+      'radio section in dive',
+      dive.includes('id="radio-section"') && dive.includes(radio.embed_url)
+    );
+    add('radio pill in dive', dive.includes('data-jump-section="radio-section"'));
+    const radioHub = read('radio/index.html');
+    add(
+      'radio on hub',
+      radioHub.includes(radio.embed_url) && radioHub.includes(radio.title || '')
+    );
+    if (radio.blurb) add('radio blurb on hub', radioHub.includes(radio.blurb));
+    if (radio.cover_image) {
+      add('radio cover file', exists(radio.cover_image), radio.cover_image);
+    }
+    add('radio hub links topic', radioHub.includes(`dive/${source}/${id}.html`));
+  }
 
   const quizRel = `data/quizzes/${source}/${id}.json`;
   const quizHtmlRel = `quiz/${source}/${id}.html`;

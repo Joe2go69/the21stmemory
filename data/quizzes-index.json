@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T16:05:11.459Z",
-  "total": 405,
+  "generatedAt": "2026-12-22T19:36:25.561Z",
+  "total": 406,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 133
+      "count": 134
     },
     {
       "id": "ascension",
@@ -3254,6 +3254,21 @@
       "key": "breakdown/mind-weapons",
       "topicImage": "images/breakdown/mind-weapons.webp",
       "order": 117
+    },
+    {
+      "id": "monatomic-gold",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Monatomic Gold",
+      "subtitle": "Test your understanding of Monatomic Gold — high-spin ORME, the pineal bridge, DNA unfolding, and the post-2016 repair of the air.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/monatomic-gold.html",
+      "diveHref": "dive/breakdown/monatomic-gold.html",
+      "key": "breakdown/monatomic-gold",
+      "topicImage": "images/breakdown/monatomic-gold.webp",
+      "order": 94
     },
     {
       "id": "muted-environment",

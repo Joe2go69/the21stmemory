@@ -46,6 +46,7 @@ function cardHTML(ep, i) {
             ${ep.blurb ? `<p class="text-sm mt-1" style="color:var(--text-secondary)">${esc(ep.blurb)}</p>` : ''}
             <p class="mt-2 flex flex-wrap gap-3 items-center">
               <button type="button" class="btn-primary immersive-card__cta" data-immersive-play data-embed="${esc(ep.embed_url)}" data-title="${esc(ep.title)}">Play</button>
+              ${ep.source && ep.topic_id ? `<a href="${ASSET_BASE}dive/${esc(ep.source)}/${esc(ep.topic_id)}.html" style="color:var(--accent-violet-text);font-weight:600">Open topic →</a>` : ''}
               ${ep.watch_url ? `<a href="${esc(ep.watch_url)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent-violet-text);font-weight:600">Watch on Rumble →</a>` : ''}
             </p>
           </div>

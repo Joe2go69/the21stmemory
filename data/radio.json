@@ -1,14 +1,16 @@
 {
   "episodes": [
     {
-      "blurb": "A night run to the gold relay, told as an old-time radio drama \u2014 voices in the dark, headphones recommended.",
+      "blurb": "A night run to the gold relay, told as an old-time radio drama — voices in the dark, headphones recommended.",
       "cover_image": "images/radio/night-run-at-the-gold-relay-cover.webp",
       "duration": "18:08",
       "embed_url": "https://rumble.com/embed/v7i6jo8/?pub=4p0ieu",
       "order": 1,
       "series": "Mega Breakdown",
       "title": "Night Run at the Gold Relay",
-      "watch_url": "https://rumble.com/v7kcwlq-night-run-at-the-gold-relay.html"
+      "watch_url": "https://rumble.com/v7kcwlq-night-run-at-the-gold-relay.html",
+      "source": "breakdown",
+      "topic_id": "monatomic-gold"
     }
   ],
   "playlists": {
