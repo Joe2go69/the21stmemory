@@ -135,9 +135,21 @@ const html = `<!DOCTYPE html>
     <div class="max-w-6xl mx-auto px-6 page-shell">
       <div class="mt-6 mb-8">
         <h1 class="page-hero-title--dive">Listen</h1>
-        <p class="text-mem-dim mt-3">Immersive Audio — every topic heard from inside: voices, music and tone carrying what the report explains. Headphones recommended. Press play right on the card — listened ones get a ✓.</p>
+        <p class="text-mem-dim mt-3">Three ways to listen. <strong>Immersive Audio</strong> below — each topic heard from inside, voices, music and tone carrying what the report explains; press play right on the card, headphones recommended. <strong>Soundtrack</strong> — songs of the Great Remembering on YouTube. <strong>Podcast</strong> — every long video as audio, on Spotify and podcast apps.</p>
         <p id="listen-progress" class="mt-2" style="color:var(--accent-violet-text);font-weight:600"></p>
+        <p class="mt-3" style="display:flex;gap:10px;flex-wrap:wrap">
+          <a href="https://open.spotify.com/show/02Z4eZIUCpXQ2bxVT1mLcQ" target="_blank" rel="noopener noreferrer" style="border:1px solid #2C2150;border-radius:999px;padding:7px 16px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:14px">Podcast on Spotify →</a>
+          <a href="../network.html" style="border:1px solid #2C2150;border-radius:999px;padding:7px 16px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:14px">All podcast apps →</a>
+        </p>
       </div>
+      <a href="https://www.youtube.com/playlist?list=PLa9Ptp346u_w" target="_blank" rel="noopener noreferrer" style="display:block;position:relative;border:1px solid #2C2150;border-radius:16px;overflow:hidden;text-decoration:none;margin-bottom:2.5rem">
+        <img src="../images/soundtrack-banner-1280.webp" srcset="../images/soundtrack-banner-800.webp 800w, ../images/soundtrack-banner-1280.webp 1280w" sizes="(max-width: 800px) 100vw, 1152px" alt="" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-height:190px;object-fit:cover">
+        <span style="position:absolute;left:0;right:0;bottom:0;display:block;padding:3rem 1.5rem 1.25rem;background:linear-gradient(transparent,rgba(15,10,31,.94) 60%)">
+          <span style="display:block;color:#B7A6E8;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">Music</span>
+          <strong style="display:block;color:#F3EFFF;font-size:clamp(22px,3.5vw,32px);letter-spacing:-.01em">21st Memory Soundtrack</strong>
+          <span style="display:block;color:#CFC3F2;font-size:15px;margin-top:2px">Songs of the Great Remembering — listen on YouTube ▶</span>
+        </span>
+      </a>
       ${sections || `<p class="text-mem-dim mb-12">No immersive audio yet — the first one is on its way.</p>`}
     </div>
     </main>
@@ -145,7 +157,7 @@ const html = `<!DOCTYPE html>
     ${footerHTML}
     <script src="${ASSET_BASE}assets/js/icons.js" defer></script>
     <script src="${ASSET_BASE}assets/js/shared.js" defer></script>
-    <script src="${ASSET_BASE}assets/js/listen-marks.js" defer></script>
+    <script src="${ASSET_BASE}assets/js/listen-marks.js?v=2" defer></script>
     <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=2" defer></script>
 </body>
 </html>
