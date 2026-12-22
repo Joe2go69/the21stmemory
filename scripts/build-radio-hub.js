@@ -102,13 +102,14 @@ const html = `<!DOCTYPE html>
           ${pill(playlists.youtube, 'Radio on YouTube →')}
           ${pill(playlists.podcast, 'Podcast on Spotify →')}
           <a href="../network.html" style="border:1px solid #2C2150;border-radius:999px;padding:7px 16px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:14px">All podcast apps →</a>
+          <a href="../listen/" style="border:1px solid #2C2150;border-radius:999px;padding:7px 16px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:14px">21st Memory Immersion →</a>
         </p>
       </div>
-      <div style="position:relative;border:1px solid #2C2150;border-radius:16px;overflow:hidden;margin-bottom:2.5rem">
-        <img src="../images/radio-banner-1280.webp" srcset="../images/radio-banner-800.webp 800w, ../images/radio-banner-1280.webp 1280w" sizes="(max-width: 800px) 100vw, 1152px" alt="" width="1280" height="720" loading="eager" decoding="async" style="display:block;width:100%;height:auto;max-height:190px;object-fit:cover">
-        <span style="position:absolute;left:0;right:0;bottom:0;display:block;padding:3rem 1.5rem 1.25rem;background:linear-gradient(transparent,rgba(15,10,31,.94) 60%)">
+      <div style="position:relative;border:1px solid #2C2150;border-radius:16px;overflow:hidden;margin-bottom:1.5rem">
+        <img src="../images/radio-banner-1280.webp" srcset="../images/radio-banner-800.webp 800w, ../images/radio-banner-1280.webp 1280w" sizes="(max-width: 800px) 100vw, 1152px" alt="" width="1280" height="720" loading="eager" decoding="async" style="display:block;width:100%;height:auto;max-height:135px;object-fit:cover">
+        <span style="position:absolute;left:0;right:0;bottom:0;display:block;padding:2rem 1.5rem 1rem;background:linear-gradient(transparent,rgba(15,10,31,.94) 60%)">
           <span style="display:block;color:#B7A6E8;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">Old-time radio</span>
-          <strong style="display:block;color:#F3EFFF;font-size:clamp(22px,3.5vw,32px);letter-spacing:-.01em">Turn the lights down and listen</strong>
+          <strong style="display:block;color:#F3EFFF;font-size:clamp(20px,3vw,26px);letter-spacing:-.01em">Turn the lights down and listen</strong>
           <span style="display:block;color:#CFC3F2;font-size:15px;margin-top:2px">${episodes.length} episode${episodes.length === 1 ? '' : 's'} so far — new ones land here first</span>
         </span>
       </div>
