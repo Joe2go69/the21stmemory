@@ -1155,3 +1155,34 @@ function initSectionScrollSpy() {
     }
   });
 }
+// Random topic — dice in navbar, homepage strip, dive "Another fragment?"
+(function () {
+  var script = document.currentScript;
+  var base = '';
+  if (script && script.src) {
+    var m = script.src.match(/^(.*)assets\/js\/shared\.js/);
+    if (m) base = m[1];
+  }
+  var cache = null;
+  function goRandom(ev) {
+    ev.preventDefault();
+    var pick = function (paths) {
+      var here = window.location.pathname;
+      var pool = paths.filter(function (p) { return p !== here; });
+      if (!pool.length) pool = paths;
+      window.location.href = pool[Math.floor(Math.random() * pool.length)];
+    };
+    if (cache) { pick(cache); return; }
+    fetch(base + 'data/dive-manifest.json')
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        cache = (data.pages || []).filter(function (p) { return p.live && p.path; }).map(function (p) { return p.path; });
+        if (cache.length) pick(cache);
+      })
+      .catch(function () { window.location.href = base + 'codex.html'; });
+  }
+  document.addEventListener('click', function (ev) {
+    var el = ev.target.closest && ev.target.closest('.js-random-topic');
+    if (el) goRandom(ev);
+  });
+})();

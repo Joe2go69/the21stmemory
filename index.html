@@ -318,7 +318,7 @@
             </span>
           </a>
           <div class="nav-links">
-            <a href="codex.html" class="nav-link nav-link--primary" data-nav="codex">Codex</a><a href="listen/" class="nav-link" data-nav="listen-">Listen</a><a href="books.html" class="nav-link" data-nav="books">Books</a><a href="network.html" class="nav-link" data-nav="network">Network</a><a href="support.html" class="nav-link" data-nav="support">Support</a>
+            <a href="codex.html" class="nav-link nav-link--primary" data-nav="codex">Codex</a><a href="listen/" class="nav-link" data-nav="listen-">Listen</a><a href="books.html" class="nav-link" data-nav="books">Books</a><a href="network.html" class="nav-link" data-nav="network">Network</a><a href="support.html" class="nav-link" data-nav="support">Support</a><a href="#random" class="nav-link js-random-topic" data-nav="-random" title="Random topic" aria-label="Random topic">🎲</a>
             <a href="index.html#start" class="nav-cta" data-nav="start">Start here</a>
           </div>
           <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
@@ -329,7 +329,7 @@
         </div>
       </div>
       <div id="mobile-menu" class="mobile-menu">
-        <a href="codex.html" class="nav-link nav-link--primary" data-nav="codex">Codex</a><a href="listen/" class="nav-link" data-nav="listen-">Listen</a><a href="books.html" class="nav-link" data-nav="books">Books</a><a href="network.html" class="nav-link" data-nav="network">Network</a><a href="support.html" class="nav-link" data-nav="support">Support</a><a href="index.html#start" class="nav-link nav-cta-mobile" data-nav="start">Start here</a>
+        <a href="codex.html" class="nav-link nav-link--primary" data-nav="codex">Codex</a><a href="listen/" class="nav-link" data-nav="listen-">Listen</a><a href="books.html" class="nav-link" data-nav="books">Books</a><a href="network.html" class="nav-link" data-nav="network">Network</a><a href="support.html" class="nav-link" data-nav="support">Support</a><a href="#random" class="nav-link js-random-topic" data-nav="-random" title="Random topic" aria-label="Random topic">🎲</a><a href="index.html#start" class="nav-link nav-cta-mobile" data-nav="start">Start here</a>
       </div>
     </nav>
     <main id="main">
@@ -397,6 +397,14 @@
                     </span>
                     <span class="home-door__go" aria-hidden="true">▶</span>
                 </a>
+            </div>
+
+            <div style="position:relative;border:1px solid #2C2150;border-radius:16px;overflow:hidden;margin-top:12px">
+                <img src="images/quizzes-banner-1280.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-height:120px;object-fit:cover">
+                <span style="position:absolute;inset:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem;padding:1rem 1.5rem;background:linear-gradient(90deg,rgba(15,10,31,.88),rgba(15,10,31,.45))">
+                    <span style="color:#F3EFFF;font-size:clamp(17px,2.5vw,22px);font-weight:700">Not sure where to start? Let the grid choose.</span>
+                    <a href="#random" class="js-random-topic" style="display:inline-block;border:1px solid #6B4FA8;border-radius:999px;padding:10px 26px;color:#fff;text-decoration:none;font-weight:800;font-size:17px;background:rgba(74,53,119,.75)">🎲 Random Topic</a>
+                </span>
             </div>
 
             <h2 id="terrain-title" class="section-eyebrow mt-12 mb-5">The farm — three readings</h2>
@@ -692,7 +700,7 @@
       </div>
     </footer>
     <script src="assets/js/icons.js" defer></script>
-    <script src="assets/js/shared.js?v=13" defer></script>
+    <script src="assets/js/shared.js?v=14" defer></script>
     <script src="assets/js/home.js?v=20" defer></script>
 </body>
 </html>

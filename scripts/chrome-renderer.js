@@ -90,6 +90,7 @@ function renderSiteIcon(name, extraClass = '') {
 function navLinkClasses(link, baseClass) {
   const classes = [baseClass];
   if (link.primary) classes.push('nav-link--primary');
+  if (link.class) classes.push(link.class);
   return classes.join(' ');
 }
 
@@ -119,7 +120,8 @@ function renderNavItem(link, className, basePath = '') {
   const attrs = isExternal ? ' target="_blank" rel="noopener noreferrer"' : '';
   const navKey = !isExternal ? dataNavValue(rawHref) : '';
   const dataNav = navKey ? ` data-nav="${navKey}"` : '';
-  return `<a href="${href}" class="${navLinkClasses(link, className)}"${dataNav}${attrs}>${link.text}</a>`;
+  const title = link.title ? ` title="${link.title}" aria-label="${link.title}"` : '';
+  return `<a href="${href}" class="${navLinkClasses(link, className)}"${dataNav}${attrs}${title}>${link.text}</a>`;
 }
 
 function renderBrandMark(basePath, options = {}) {

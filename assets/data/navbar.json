@@ -26,6 +26,12 @@
     {
       "text": "Support",
       "href": "support.html"
+    },
+    {
+      "text": "🎲",
+      "href": "#random",
+      "title": "Random topic",
+      "class": "js-random-topic"
     }
   ],
   "cta": {
