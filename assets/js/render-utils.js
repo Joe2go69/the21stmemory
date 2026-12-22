@@ -217,12 +217,12 @@ const RenderUtils = {
   /** Text-free card art for Codex grid + source hero. Topic images keep source.image. */
   sourceCardImage(source) {
     const map = {
-      alice: 'The foundational series. Reality, the farm, and how the overlay works.',
-      breakdown: 'Board notes and highlights, decoded topic by topic.',
-      ascension: 'Crystal grid, three flashes, and the homecoming.',
-      revelations: 'The whole story in six parts — creation to homecoming.',
-      'special-requests': 'Studies prepared by request.',
-      'mind-map': 'The whole archive as one tree of light — being built now.'
+      alice: 'images/alice-codex-card.webp',
+      breakdown: 'images/breakdown-codex-card.webp',
+      ascension: 'images/ascension-codex-card.webp',
+      revelations: 'images/revelations-codex-card.webp',
+      'special-requests': 'images/special-requests-codex-card.webp',
+      'mind-map': 'images/mind-map-codex-card.webp'
     };
     return map[source?.id] || (source?.id ? `images/${source.id}-codex-card.webp` : '') || source?.image || '';
   },
