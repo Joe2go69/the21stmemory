@@ -12,39 +12,20 @@
       "primary": true
     },
     {
-      "text": "Books",
-      "href": "books.html"
-    },
-    {
-      "text": "Quizzes",
-      "href": "quizzes.html"
-    },
-    {
-      "text": "Comics",
-      "href": "comics/"
-    },
-    {
       "text": "Listen",
       "href": "listen/"
     },
     {
-      "text": "Source",
-      "href": "source.html"
+      "text": "Books",
+      "href": "books.html"
     },
     {
       "text": "Network",
       "href": "network.html"
-    },
-    {
-      "text": "Support",
-      "href": "support.html"
     }
   ],
   "cta": {
-    "text": "Telegram",
-    "href": "https://t.me/The_21st_Memory",
-    "external": true,
-    "newTab": true,
-    "target": "_blank"
+    "text": "Start here",
+    "href": "index.html#start"
   }
 }
