@@ -7,7 +7,7 @@
   "description": "The record does not arrive in order. It comes scattered across hundreds of transmissions: a being named once in one place, a mechanism explained in another, a history split across a dozen tellings. The full picture only appears when those pieces are gathered back into one shape.\n\nThis map is that shape. One root branches into the eleven main limbs below, and from those limbs grow hundreds of nodes, with new ones added as each transmission is released, so every subject the record touches has its own place on the tree.\n\nEvery node is a doorway. Behind each one is a full report on what it is, how it works, how it connects to everything else, and what it means for those waking up now.\n\nThe map is alive and still growing. New reports open branch by branch as the record fills in, and topics on the way are shown so you can see where it's heading. Start at the root, or step in anywhere and follow the connections. Every path leads back to the same remembering, so you know what happened and are ready when the events begin.",
   "card_subtitle": "The whole record as one tree of light, still growing.",
   "meta_description": "The whole record as one tree: one root, eleven main limbs and hundreds of nodes, each opening into a full report.",
-  "total_topics": 471,
+  "total_topics": 537,
   "topics": [
     {
       "id": "essence-of-the-transmission",
@@ -21,7 +21,7 @@
     {
       "id": "beings-and-factions",
       "title": "Beings & Factions",
-      "description": "49 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "67 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -32,7 +32,41 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "alpha-draco",
+              "title": "Alpha Draco",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            },
+            {
+              "id": "omicron-draco",
+              "title": "Omicron Draco",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            },
+            {
+              "id": "orion",
+              "title": "Orion",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            },
+            {
+              "id": "yahweh",
+              "title": "Yahweh",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            }
+          ]
         },
         {
           "id": "council-of-12-suns",
@@ -40,7 +74,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "raphael",
+              "title": "Raphael",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            }
+          ]
         },
         {
           "id": "the-sell-outs",
@@ -48,7 +92,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "rothschild",
+              "title": "Rothschild",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            }
+          ]
         },
         {
           "id": "five-masters",
@@ -100,7 +154,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "kai",
+              "title": "Kai",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            }
+          ]
         },
         {
           "id": "lyran-lineage",
@@ -186,7 +250,17 @@
               "description": "",
               "topic_image": "",
               "is_placeholder": true,
-              "added": "2026-11-28"
+              "added": "2026-11-28",
+              "subtopics": [
+                {
+                  "id": "maitrax-maitra",
+                  "title": "Maitrax / Maitra",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
+                }
+              ]
             },
             {
               "id": "nibirans",
@@ -262,7 +336,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "celecia",
+              "title": "Celecia",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            }
+          ]
         },
         {
           "id": "supervision-of-the-new-known-lands",
@@ -286,7 +370,25 @@
               "description": "",
               "topic_image": "",
               "is_placeholder": true,
-              "added": "2026-11-28"
+              "added": "2026-11-28",
+              "subtopics": [
+                {
+                  "id": "the-g-a-a-galactic-alliance",
+                  "title": "The G.A.A. / Galactic Alliance",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
+                },
+                {
+                  "id": "space-force",
+                  "title": "Space Force",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
+                }
+              ]
             },
             {
               "id": "councils-and-ambassadors",
@@ -321,6 +423,14 @@
               "topic_image": "",
               "is_placeholder": true,
               "added": "2026-11-28"
+            },
+            {
+              "id": "anakim",
+              "title": "Anakim",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
             }
           ]
         },
@@ -380,7 +490,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "ancestrals",
+              "title": "Ancestrals",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            }
+          ]
         },
         {
           "id": "the-taurians-of-aldebaran",
@@ -388,7 +508,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "circle-environments",
+              "title": "Circle-Environments",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            }
+          ]
         },
         {
           "id": "the-cassiopeians-and-the-hiurenk-portal",
@@ -404,7 +534,33 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "kalo",
+              "title": "Kalo",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            },
+            {
+              "id": "aldo",
+              "title": "Aldo",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            },
+            {
+              "id": "eldo",
+              "title": "Eldo",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            }
+          ]
         },
         {
           "id": "angels",
@@ -443,7 +599,7 @@
     {
       "id": "energy-the-grid-and-technology",
       "title": "Energy, the Grid & Technology",
-      "description": "46 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "50 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -471,6 +627,14 @@
                   "topic_image": "",
                   "is_placeholder": true,
                   "added": "2026-11-28"
+                },
+                {
+                  "id": "schumann-resonance",
+                  "title": "Schumann Resonance",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
                 }
               ]
             }
@@ -491,6 +655,14 @@
               "topic_image": "",
               "is_placeholder": true,
               "added": "2026-11-28"
+            },
+            {
+              "id": "tesla",
+              "title": "Tesla",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
             }
           ]
         },
@@ -508,7 +680,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "black-sun",
+              "title": "Black Sun",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            }
+          ]
         },
         {
           "id": "free-energy",
@@ -847,7 +1029,7 @@
     {
       "id": "healing-and-the-restored-realm",
       "title": "Healing & the Restored Realm",
-      "description": "24 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "25 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -1065,7 +1247,7 @@
     {
       "id": "hidden-history-and-the-resets",
       "title": "Hidden History & the Resets",
-      "description": "65 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "70 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -1502,7 +1684,17 @@
               "description": "",
               "topic_image": "",
               "is_placeholder": true,
-              "added": "2026-11-28"
+              "added": "2026-11-28",
+              "subtopics": [
+                {
+                  "id": "gobekli-tepe",
+                  "title": "Gobekli Tepe",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
+                }
+              ]
             },
             {
               "id": "atlantis",
@@ -1571,6 +1763,14 @@
               "topic_image": "",
               "is_placeholder": true,
               "added": "2026-11-28"
+            },
+            {
+              "id": "cesare-borgia",
+              "title": "Cesare Borgia",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
             }
           ]
         },
@@ -1596,7 +1796,17 @@
               "description": "",
               "topic_image": "",
               "is_placeholder": true,
-              "added": "2026-12-20"
+              "added": "2026-12-20",
+              "subtopics": [
+                {
+                  "id": "grand-canyon",
+                  "title": "Grand Canyon",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
+                }
+              ]
             }
           ]
         },
@@ -1606,7 +1816,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "moses",
+              "title": "Moses",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            }
+          ]
         },
         {
           "id": "mini-resets",
@@ -1629,7 +1849,7 @@
     {
       "id": "lures-psyops-and-discernment",
       "title": "Lures, Psyops & Discernment",
-      "description": "14 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "17 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -1749,13 +1969,29 @@
           "topic_image": "",
           "is_placeholder": true,
           "added": "2026-11-28"
+        },
+        {
+          "id": "astrology",
+          "title": "Astrology",
+          "description": "",
+          "topic_image": "",
+          "is_placeholder": true,
+          "added": "2026-12-22"
+        },
+        {
+          "id": "tarot",
+          "title": "Tarot",
+          "description": "",
+          "topic_image": "",
+          "is_placeholder": true,
+          "added": "2026-12-22"
         }
       ]
     },
     {
       "id": "the-flashes-and-the-homecoming",
       "title": "The Flashes & the Homecoming",
-      "description": "27 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "31 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -1900,7 +2136,17 @@
                       "description": "",
                       "topic_image": "",
                       "is_placeholder": true,
-                      "added": "2026-11-28"
+                      "added": "2026-11-28",
+                      "subtopics": [
+                        {
+                          "id": "arks",
+                          "title": "Arks",
+                          "description": "",
+                          "topic_image": "",
+                          "is_placeholder": true,
+                          "added": "2026-12-22"
+                        }
+                      ]
                     },
                     {
                       "id": "pilot-bonding",
@@ -1917,6 +2163,14 @@
                       "topic_image": "",
                       "is_placeholder": true,
                       "added": "2026-11-28"
+                    },
+                    {
+                      "id": "mother-ships",
+                      "title": "Mother Ships",
+                      "description": "",
+                      "topic_image": "",
+                      "is_placeholder": true,
+                      "added": "2026-12-22"
                     }
                   ]
                 }
@@ -1990,14 +2244,24 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "fluoride",
+              "title": "Fluoride",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            }
+          ]
         }
       ]
     },
     {
       "id": "the-parasitic-system-control-and-harvest",
       "title": "The Parasitic System — Control & Harvest",
-      "description": "68 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "84 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -2084,7 +2348,17 @@
                   "description": "",
                   "topic_image": "",
                   "is_placeholder": true,
-                  "added": "2026-11-28"
+                  "added": "2026-11-28",
+                  "subtopics": [
+                    {
+                      "id": "cestui-que-vie",
+                      "title": "Cestui Que Vie",
+                      "description": "",
+                      "topic_image": "",
+                      "is_placeholder": true,
+                      "added": "2026-12-22"
+                    }
+                  ]
                 },
                 {
                   "id": "usury-trap",
@@ -2171,8 +2445,24 @@
                       "topic_image": "",
                       "is_placeholder": true,
                       "added": "2026-11-28"
+                    },
+                    {
+                      "id": "red-shoes",
+                      "title": "Red Shoes",
+                      "description": "",
+                      "topic_image": "",
+                      "is_placeholder": true,
+                      "added": "2026-12-22"
                     }
                   ]
+                },
+                {
+                  "id": "the-club",
+                  "title": "The Club",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
                 }
               ]
             },
@@ -2303,6 +2593,14 @@
                   "added": "2026-11-28"
                 }
               ]
+            },
+            {
+              "id": "free-will",
+              "title": "Free Will",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
             }
           ]
         },
@@ -2347,6 +2645,14 @@
                   "topic_image": "",
                   "is_placeholder": true,
                   "added": "2026-12-20"
+                },
+                {
+                  "id": "promissory-note",
+                  "title": "Promissory Note",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
                 }
               ]
             },
@@ -2374,7 +2680,57 @@
               "description": "",
               "topic_image": "",
               "is_placeholder": true,
-              "added": "2026-11-28"
+              "added": "2026-11-28",
+              "subtopics": [
+                {
+                  "id": "jesus",
+                  "title": "Jesus",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
+                },
+                {
+                  "id": "bible",
+                  "title": "Bible",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
+                },
+                {
+                  "id": "satan",
+                  "title": "Satan",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
+                },
+                {
+                  "id": "church",
+                  "title": "Church",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
+                },
+                {
+                  "id": "christmas",
+                  "title": "Christmas",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
+                },
+                {
+                  "id": "enoch",
+                  "title": "Enoch",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
+                }
+              ]
             }
           ]
         },
@@ -2483,6 +2839,14 @@
                           "topic_image": "",
                           "is_placeholder": true,
                           "added": "2026-12-08"
+                        },
+                        {
+                          "id": "haarp",
+                          "title": "HAARP",
+                          "description": "",
+                          "topic_image": "",
+                          "is_placeholder": true,
+                          "added": "2026-12-22"
                         }
                       ]
                     },
@@ -2555,6 +2919,22 @@
                       "topic_image": "",
                       "is_placeholder": true,
                       "added": "2026-11-28"
+                    },
+                    {
+                      "id": "knights-templar",
+                      "title": "Knights Templar",
+                      "description": "",
+                      "topic_image": "",
+                      "is_placeholder": true,
+                      "added": "2026-12-22"
+                    },
+                    {
+                      "id": "druids",
+                      "title": "Druids",
+                      "description": "",
+                      "topic_image": "",
+                      "is_placeholder": true,
+                      "added": "2026-12-22"
                     }
                   ]
                 },
@@ -2572,7 +2952,17 @@
                   "description": "",
                   "topic_image": "",
                   "is_placeholder": true,
-                  "added": "2026-11-28"
+                  "added": "2026-11-28",
+                  "subtopics": [
+                    {
+                      "id": "hollywood",
+                      "title": "Hollywood",
+                      "description": "",
+                      "topic_image": "",
+                      "is_placeholder": true,
+                      "added": "2026-12-22"
+                    }
+                  ]
                 }
               ]
             }
@@ -2599,7 +2989,7 @@
     {
       "id": "the-purge-the-blackout-and-the-scare-sequence",
       "title": "The Purge, the Blackout & the Scare Sequence",
-      "description": "41 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "42 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -2961,7 +3351,7 @@
     {
       "id": "the-realm-structure-and-cosmology",
       "title": "The Realm — Structure & Cosmology",
-      "description": "54 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "70 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -3114,7 +3504,25 @@
                   "description": "",
                   "topic_image": "",
                   "is_placeholder": true,
-                  "added": "2026-11-28"
+                  "added": "2026-11-28",
+                  "subtopics": [
+                    {
+                      "id": "northern-lights-aurora-borealis",
+                      "title": "Northern Lights / Aurora Borealis",
+                      "description": "",
+                      "topic_image": "",
+                      "is_placeholder": true,
+                      "added": "2026-12-22"
+                    },
+                    {
+                      "id": "venus-lands-of-venus",
+                      "title": "Venus / Lands of Venus",
+                      "description": "",
+                      "topic_image": "",
+                      "is_placeholder": true,
+                      "added": "2026-12-22"
+                    }
+                  ]
                 },
                 {
                   "id": "sol-as-a-soul-portal",
@@ -3122,7 +3530,35 @@
                   "description": "",
                   "topic_image": "",
                   "is_placeholder": true,
-                  "added": "2026-11-28"
+                  "added": "2026-11-28",
+                  "subtopics": [
+                    {
+                      "id": "reincarnation",
+                      "title": "Reincarnation",
+                      "description": "",
+                      "topic_image": "",
+                      "is_placeholder": true,
+                      "added": "2026-12-22",
+                      "subtopics": [
+                        {
+                          "id": "karma",
+                          "title": "Karma",
+                          "description": "",
+                          "topic_image": "",
+                          "is_placeholder": true,
+                          "added": "2026-12-22"
+                        },
+                        {
+                          "id": "renacer",
+                          "title": "Renacer",
+                          "description": "",
+                          "topic_image": "",
+                          "is_placeholder": true,
+                          "added": "2026-12-22"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
                   "id": "eclipses",
@@ -3182,7 +3618,17 @@
                       "description": "",
                       "topic_image": "",
                       "is_placeholder": true,
-                      "added": "2026-11-28"
+                      "added": "2026-11-28",
+                      "subtopics": [
+                        {
+                          "id": "lost-souls-of-tara",
+                          "title": "Lost Souls of Tara",
+                          "description": "",
+                          "topic_image": "",
+                          "is_placeholder": true,
+                          "added": "2026-12-22"
+                        }
+                      ]
                     },
                     {
                       "id": "sheol",
@@ -3206,7 +3652,25 @@
                       "description": "",
                       "topic_image": "",
                       "is_placeholder": true,
-                      "added": "2026-11-28"
+                      "added": "2026-11-28",
+                      "subtopics": [
+                        {
+                          "id": "the-three-exit-portals",
+                          "title": "The Three Exit Portals",
+                          "description": "",
+                          "topic_image": "",
+                          "is_placeholder": true,
+                          "added": "2026-12-22"
+                        },
+                        {
+                          "id": "summer-portal",
+                          "title": "Summer Portal",
+                          "description": "",
+                          "topic_image": "",
+                          "is_placeholder": true,
+                          "added": "2026-12-22"
+                        }
+                      ]
                     },
                     {
                       "id": "dome-of-titans",
@@ -3214,7 +3678,17 @@
                       "description": "",
                       "topic_image": "",
                       "is_placeholder": true,
-                      "added": "2026-11-28"
+                      "added": "2026-11-28",
+                      "subtopics": [
+                        {
+                          "id": "titans",
+                          "title": "Titans",
+                          "description": "",
+                          "topic_image": "",
+                          "is_placeholder": true,
+                          "added": "2026-12-22"
+                        }
+                      ]
                     },
                     {
                       "id": "dome-of-silence",
@@ -3257,6 +3731,24 @@
                           "topic_image": "",
                           "is_placeholder": true,
                           "added": "2026-11-28"
+                        },
+                        {
+                          "id": "antarctica",
+                          "title": "Antarctica",
+                          "description": "",
+                          "topic_image": "",
+                          "is_placeholder": true,
+                          "added": "2026-12-22",
+                          "subtopics": [
+                            {
+                              "id": "operation-highjump",
+                              "title": "Operation Highjump",
+                              "description": "",
+                              "topic_image": "",
+                              "is_placeholder": true,
+                              "added": "2026-12-22"
+                            }
+                          ]
                         }
                       ]
                     }
@@ -3345,6 +3837,22 @@
                   "topic_image": "",
                   "is_placeholder": true,
                   "added": "2026-11-28"
+                },
+                {
+                  "id": "meru-mount-meru",
+                  "title": "Meru / Mount Meru",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
+                },
+                {
+                  "id": "axis-mundi-tree-of-life",
+                  "title": "Axis Mundi / Tree of Life",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
                 }
               ]
             }
@@ -3365,6 +3873,14 @@
               "topic_image": "",
               "is_placeholder": true,
               "added": "2026-12-20"
+            },
+            {
+              "id": "el-area",
+              "title": "El Area",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
             }
           ]
         },
@@ -3391,6 +3907,14 @@
               "topic_image": "",
               "is_placeholder": true,
               "added": "2026-12-20"
+            },
+            {
+              "id": "unknown-lands",
+              "title": "Unknown Lands",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
             }
           ]
         },
@@ -3431,7 +3955,7 @@
     {
       "id": "the-simulation-and-the-overlay",
       "title": "The Simulation & the Overlay",
-      "description": "27 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "30 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -3584,7 +4108,17 @@
                   "description": "",
                   "topic_image": "",
                   "is_placeholder": true,
-                  "added": "2026-11-28"
+                  "added": "2026-11-28",
+                  "subtopics": [
+                    {
+                      "id": "nasa",
+                      "title": "NASA",
+                      "description": "",
+                      "topic_image": "",
+                      "is_placeholder": true,
+                      "added": "2026-12-22"
+                    }
+                  ]
                 }
               ]
             },
@@ -3594,7 +4128,17 @@
               "description": "",
               "topic_image": "",
               "is_placeholder": true,
-              "added": "2026-11-28"
+              "added": "2026-11-28",
+              "subtopics": [
+                {
+                  "id": "manifestation",
+                  "title": "Manifestation",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
+                }
+              ]
             },
             {
               "id": "simulation-reality",
@@ -3671,7 +4215,7 @@
     {
       "id": "the-sol-the-vessel-and-humanity",
       "title": "The Sol, the Vessel & Humanity",
-      "description": "44 nodes in all on this branch, nested ones included. Reports land node by node.",
+      "description": "50 nodes in all on this branch, nested ones included. Reports land node by node.",
       "topic_image": "",
       "is_placeholder": true,
       "added": "2026-11-28",
@@ -3682,7 +4226,17 @@
           "description": "",
           "topic_image": "",
           "is_placeholder": true,
-          "added": "2026-11-28"
+          "added": "2026-11-28",
+          "subtopics": [
+            {
+              "id": "georgia-guidestones",
+              "title": "Georgia Guidestones",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            }
+          ]
         },
         {
           "id": "avatar-chambers",
@@ -3979,6 +4533,30 @@
               "topic_image": "",
               "is_placeholder": true,
               "added": "2026-12-20"
+            },
+            {
+              "id": "higher-self",
+              "title": "Higher Self",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            },
+            {
+              "id": "soul-entry-at-birth",
+              "title": "Soul Entry at Birth",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
+            },
+            {
+              "id": "oversoul",
+              "title": "Oversoul",
+              "description": "",
+              "topic_image": "",
+              "is_placeholder": true,
+              "added": "2026-12-22"
             }
           ]
         },
@@ -4012,7 +4590,17 @@
               "description": "",
               "topic_image": "",
               "is_placeholder": true,
-              "added": "2026-11-28"
+              "added": "2026-11-28",
+              "subtopics": [
+                {
+                  "id": "werni",
+                  "title": "Werni",
+                  "description": "",
+                  "topic_image": "",
+                  "is_placeholder": true,
+                  "added": "2026-12-22"
+                }
+              ]
             }
           ]
         },
