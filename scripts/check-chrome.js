@@ -32,7 +32,9 @@ const footerData = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/foote
 
 const NAV_RE = /<nav class="navbar">[\s\S]*?<\/nav>/;
 const FOOTER_RE = /<footer class="site-footer">[\s\S]*?<\/footer>/;
-const PAYWALL_RE = /\b(?:stays|always|forever) free\b|\balways will be\b|\bfree either way\b|\bit stays free\b/i;
+// "always free" only counts as paywall wording in present/future or slogan
+// form — past-tense report prose ("energy that was always free") is not it.
+const PAYWALL_RE = /\b(?:stays|forever) free\b|\b(?:is|will be|remains) always free\b|(?<=^|[.!>]\s*)always free\b|\balways will be\b|\bfree either way\b/i;
 // Root pages served at any depth use root-absolute chrome.
 const ROOT_ABSOLUTE = new Set(['404.html']);
 
