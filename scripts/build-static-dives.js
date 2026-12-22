@@ -649,14 +649,14 @@ function renderImmersiveCard(audio) {
   const blurb = audio.blurb ? `<p class="immersive-card__blurb mt-3">${escapeHtml(audio.blurb)}</p>` : '';
   const meta = [duration ? `${duration}` : '', 'captioned', 'headphones recommended'].filter(Boolean).join(' · ');
   return `<div class="immersive-card content-card p-6 md:p-8 flex flex-row gap-6 items-start" style="border:1px solid var(--accent-violet-bright)">
-          <button type="button" class="immersive-card__cover-wrap shrink-0" data-immersive-play data-embed="${escapeAttr(audio.embed_url)}" data-title="${escapeAttr(audio.title || 'Immersive Audio')}" aria-label="Play immersive audio: ${escapeAttr(audio.title || '')}">
+          <button type="button" class="immersive-card__cover-wrap shrink-0" data-immersive-play data-embed="${escapeAttr(audio.embed_url)}" data-title="${escapeAttr(audio.title || 'Immersive Audio')}" aria-label="Play Immersion episode: ${escapeAttr(audio.title || '')}">
             ${cover ? `<img src="${escapeAttr(cover)}" alt="Cover of ${escapeHtml(audio.title || 'the immersive audio')}" class="immersive-card__cover rounded-md" loading="lazy" decoding="async">` : ''}
             <span class="immersive-card__play" aria-hidden="true">▶</span>
             ${duration ? `<span class="immersive-card__duration">${duration}</span>` : ''}
           </button>
           <div class="immersive-card__body min-w-0">
             <h3 class="immersive-card__title text-2xl md:text-3xl font-semibold" style="color:var(--accent-violet-text)">${escapeHtml(audio.title || 'Immersive Audio')}</h3>
-            <p class="immersive-card__meta text-lg mt-1" style="color:var(--text-muted)">Immersive Audio</p>
+            <p class="immersive-card__meta text-lg mt-1" style="color:var(--text-muted)">21st Memory Immersion</p>
             ${blurb}
             <p class="immersive-card__facts mt-3" style="color:var(--text-muted)">${escapeHtml(meta)}</p>
             <button type="button" class="btn-primary immersive-card__cta inline-block mt-5" data-immersive-play data-embed="${escapeAttr(audio.embed_url)}" data-title="${escapeAttr(audio.title || 'Immersive Audio')}">Play immersive audio</button>
@@ -1146,9 +1146,9 @@ ${heroBanner}
       flags.hasImmersive
         ? `
     <div id="immersive-section" class="dive-zone">
-      ${renderSectionHeading('Immersive Audio')}
+      ${renderSectionHeading('21st Memory Immersion')}
       <div class="max-w-6xl mx-auto px-6">
-        <p class="immersive-section__intro">Listen inside this topic — voices, music and tone, not a summary. <a href="${ASSET_BASE}listen/">All immersive audio →</a></p>
+        <p class="immersive-section__intro">Listen inside this topic — voices, music and tone, not a summary. <a href="${ASSET_BASE}listen/">All Immersion episodes →</a></p>
         ${renderImmersiveCard(topic.immersive_audio)}
       </div>
     </div>`
