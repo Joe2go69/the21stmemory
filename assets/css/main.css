@@ -25155,3 +25155,12 @@ html,body{overflow-x:clip}
   .home-door:active,.immersive-card:active,.comic-card:active,.dive-video-card:active{transform:scale(.985)}
   img{background:linear-gradient(110deg,#1B1436 40%,#2A1F52 50%,#1B1436 60%);background-size:200% 100%}
 }
+
+/* Dive Listen section: sideways snap carousel on mobile (Joe, 2026-12-22) */
+@media (max-width:760px){
+  .listen-cards{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px !important;padding-bottom:6px;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 -1.5rem;padding-left:1.5rem;padding-right:1.5rem;scroll-padding-left:1.5rem}
+  .listen-cards::-webkit-scrollbar{display:none}
+  .listen-cards>.immersive-card{flex:0 0 82vw;scroll-snap-align:start;align-self:stretch}
+  .listen-cards>.immersive-card:only-child{flex-basis:100%}
+  .listen-cards .immersive-card__cta{font-size:0.9rem !important;padding:0.55rem 0.9rem !important;white-space:nowrap;max-width:100%}
+}

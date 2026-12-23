@@ -28,9 +28,9 @@ function ensureCriticalPaint(html) {
   }
 
   const markers = [
-    '    <link rel="preload" href="../../assets/css/main.min.css?v=31" as="style">',
+    '    <link rel="preload" href="../../assets/css/main.min.css?v=32" as="style">',
     '    <link rel="stylesheet" href="../../assets/css/tailwind.css">',
-    '    <link rel="stylesheet" href="../../assets/css/main.min.css?v=31">',
+    '    <link rel="stylesheet" href="../../assets/css/main.min.css?v=32">',
     '    <link rel="stylesheet" href="../../assets/css/quiz.css">',
   ];
 
