@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "breakdown",
+      "topicId": "spray-craft",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Spray Craft",
+      "description": "Spray Craft is a mixed fleet of ordinary airliners and cloaked benevolent craft, repairing the atmosphere while disguised as familiar aviation.",
+      "topic_image": "images/breakdown/spray-craft.webp",
+      "path": "dive/breakdown/spray-craft.html",
+      "added": "2026-12-23T10:51:51-07:00"
+    },
+    {
       "sourceId": "alice",
       "topicId": "evidence-of-resets",
       "series": "Following Alice in the Rabbit Hole",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/council-of-12-suns.webp",
       "path": "dive/breakdown/council-of-12-suns.html",
       "added": "2026-12-16T05:19:25-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "amnesia-vortex",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Amnesia Vortex",
-      "description": "The Amnesia Vortex was the memory wipe laid over the sun, a living gate the parasites turned into a soul-trap until it was removed in 2019.",
-      "topic_image": "images/alice/amnesia-vortex.webp",
-      "path": "dive/alice/amnesia-vortex.html",
-      "added": "2026-12-16T01:51:15-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "spray-craft",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Spray Craft",
+      "description": "Spray Craft is a mixed fleet of ordinary airliners and cloaked benevolent craft, repairing the atmosphere while disguised as familiar aviation.",
+      "topic_image": "images/breakdown/spray-craft.webp",
+      "path": "dive/breakdown/spray-craft.html",
+      "added": "2026-12-23T10:51:51-07:00"
+    },
     {
       "sourceId": "alice",
       "topicId": "evidence-of-resets",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/ground-healers.webp",
       "path": "dive/breakdown/ground-healers.html",
       "added": "2026-12-21T11:37:39-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "atmospheric-repair",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Atmospheric Repair",
-      "description": "Atmospheric Repair is the post-2016 White Hat takeover of the aerial spray programs, turning heavy metals and frequency dampeners into repair frequencies, monatomic gold, and buffers that shield DNA and the pineal gland.",
-      "topic_image": "images/breakdown/atmospheric-repair.webp",
-      "path": "dive/breakdown/atmospheric-repair.html",
-      "added": "2026-12-21T09:27:39-07:00"
     }
   ],
   "featured": [

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T01:31:25.449Z",
-  "total": 406,
+  "generatedAt": "2026-12-23T17:53:29.047Z",
+  "total": 407,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 134
+      "count": 135
     },
     {
       "id": "ascension",
@@ -3899,6 +3899,21 @@
       "key": "breakdown/spirit-inversion",
       "topicImage": "images/breakdown/spirit-inversion.webp",
       "order": 104
+    },
+    {
+      "id": "spray-craft",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Spray Craft",
+      "subtitle": "Test your understanding of Spray Craft — the mixed fleet repairing the sky under airliner camouflage, plasma sheaths, and the post-2016 shift.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/spray-craft.html",
+      "diveHref": "dive/breakdown/spray-craft.html",
+      "key": "breakdown/spray-craft",
+      "topicImage": "images/breakdown/spray-craft.webp",
+      "order": 95
     },
     {
       "id": "stabilization-process",
