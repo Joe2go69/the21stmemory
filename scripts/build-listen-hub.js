@@ -146,10 +146,10 @@ const html = `<!DOCTYPE html>
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=28" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=29" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=28">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=29">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -161,10 +161,10 @@ const html = `<!DOCTYPE html>
         <p class="text-mem-dim mt-3">Five ways to listen. <strong>Immersion</strong> below — each topic heard from inside, voices, music and tone carrying what the report explains; press play right on the card, headphones recommended. <strong>Radio</strong> — old-time radio dramas, voices in the dark. <strong>News</strong> — reports from the remembering, the news they buried. <strong>Soundtrack</strong> — songs of the Great Remembering on YouTube. <strong>Podcast</strong> — every long video as audio, on Spotify and podcast apps.</p>
         <p id="listen-progress" class="mt-2" style="color:var(--accent-violet-text);font-weight:600"></p>
         <p class="mt-3" style="display:flex;gap:10px;flex-wrap:wrap">
-          <a href="https://open.spotify.com/show/02Z4eZIUCpXQ2bxVT1mLcQ" target="_blank" rel="noopener noreferrer" style="border:1px solid #2C2150;border-radius:999px;padding:7px 16px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:14px">Podcast on Spotify →</a>
-          <a href="../network.html" style="border:1px solid #2C2150;border-radius:999px;padding:7px 16px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:14px">All podcast apps →</a>
-          <a href="https://rumble.com/playlists/GKeyWuQMrb8" target="_blank" rel="noopener noreferrer" style="border:1px solid #2C2150;border-radius:999px;padding:7px 16px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:14px">Immersion on Rumble →</a>
-          <a href="https://www.youtube.com/playlist?list=PLZKlUuYRWYmA" target="_blank" rel="noopener noreferrer" style="border:1px solid #2C2150;border-radius:999px;padding:7px 16px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:14px">Immersion on YouTube — dubbed in multiple languages →</a>
+          <a href="https://open.spotify.com/show/02Z4eZIUCpXQ2bxVT1mLcQ" target="_blank" rel="noopener noreferrer" style="border:1px solid #2C2150;border-radius:999px;padding:7px 12px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:13px">Podcast on Spotify →</a>
+          <a href="../network.html" style="border:1px solid #2C2150;border-radius:999px;padding:7px 12px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:13px">All podcast apps →</a>
+          <a href="https://rumble.com/playlists/GKeyWuQMrb8" target="_blank" rel="noopener noreferrer" style="border:1px solid #2C2150;border-radius:999px;padding:7px 12px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:13px">Immersion on Rumble →</a>
+          <a href="https://www.youtube.com/playlist?list=PLZKlUuYRWYmA" target="_blank" rel="noopener noreferrer" style="border:1px solid #2C2150;border-radius:999px;padding:7px 12px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:13px">Immersion on YouTube — dubbed in multiple languages →</a>
         </p>
       </div>
       ${formatRow([

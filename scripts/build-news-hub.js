@@ -25,7 +25,7 @@ function esc(s) {
 }
 function pill(href, label) {
   if (!href) return '';
-  return `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer" style="border:1px solid #2C2150;border-radius:999px;padding:7px 16px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:14px">${label}</a>`;
+  return `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer" style="border:1px solid #2C2150;border-radius:999px;padding:7px 12px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:13px">${label}</a>`;
 }
 function cardHTML(ep, i) {
   const cover = ep.cover_image
@@ -106,10 +106,10 @@ const html = `<!DOCTYPE html>
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=28" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=29" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=28">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=29">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -124,7 +124,7 @@ const html = `<!DOCTYPE html>
           ${pill(playlists.rumble, 'News on Rumble →')}
           ${pill(playlists.youtube, 'News on YouTube →')}
           ${pill(playlists.podcast, 'Podcast on Spotify →')}
-          <a href="../network.html" style="border:1px solid #2C2150;border-radius:999px;padding:7px 16px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:14px">All podcast apps →</a>
+          <a href="../network.html" style="border:1px solid #2C2150;border-radius:999px;padding:7px 12px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:13px">All podcast apps →</a>
         </p>
       </div>
       ${formatRow([

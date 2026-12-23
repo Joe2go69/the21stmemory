@@ -25106,7 +25106,7 @@ html,body{overflow-x:clip}
   .section-nav-sticky{width:calc(100vw - 24px) !important;max-width:calc(100vw - 24px) !important}
   .jump-to-pills,.dive-section-seg{max-width:calc(100vw - 24px) !important;scroll-snap-type:x proximity}
   .jump-to-pills .btn-jump-pill,.dive-section-seg .btn-jump-pill,.section-nav-sticky .btn-jump-pill{
-    padding:0.45rem 0.55rem !important;font-size:0.68rem !important;letter-spacing:0.02em !important;min-height:44px !important;scroll-snap-align:start}
+    padding:0.45rem 0.42rem !important;font-size:0.66rem !important;letter-spacing:0.02em !important;min-height:44px !important;scroll-snap-align:start}
   /* Listen / immersive / radio / news cards: compact row, not tall stack */
   .immersive-card{flex-direction:row !important;align-items:flex-start !important;text-align:left !important;padding:1rem !important;gap:1rem !important}
   .immersive-card__cover{width:96px !important;height:96px !important}
