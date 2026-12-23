@@ -25212,3 +25212,5 @@ main h2.text-xl,main h2.text-2xl{letter-spacing:-.01em}
 .mobile-bottom-nav a.is-active{color:#fff}
 .mobile-bottom-nav a.is-active svg{color:#C4B5FD;filter:drop-shadow(0 0 6px rgba(167,139,250,.8))}
 .mobile-bottom-nav a.is-active::after{content:"";width:18px;height:3px;border-radius:2px;background:#A78BFA;margin-top:1px}
+/* Back-to-top redundant with bottom nav on mobile (Joe screenshot) */
+@media (max-width:760px){#back-to-top{display:none !important}}
