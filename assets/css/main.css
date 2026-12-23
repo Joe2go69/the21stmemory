@@ -25214,3 +25214,15 @@ main h2.text-xl,main h2.text-2xl{letter-spacing:-.01em}
 .mobile-bottom-nav a.is-active::after{content:"";width:18px;height:3px;border-radius:2px;background:#A78BFA;margin-top:1px}
 /* Back-to-top redundant with bottom nav on mobile (Joe screenshot) */
 @media (max-width:760px){#back-to-top{display:none !important}}
+
+/* Shrinking header fix: bar itself collapses on mobile scroll */
+@media (max-width:760px){
+  .nav-content{transition:min-height .25s ease,height .25s ease,padding .25s ease}
+  .mobile-menu-btn,.nav-search-btn{transition:width .25s ease,height .25s ease}
+  body.header-shrunk .navbar{padding-top:0 !important;padding-bottom:0 !important}
+  body.header-shrunk .nav-content{min-height:56px !important;height:56px !important;padding-top:0 !important;padding-bottom:0 !important}
+  body.header-shrunk .nav-logo-mark-img{width:32px !important;height:32px !important}
+  body.header-shrunk .nav-logo-subtitle{display:none !important}
+  body.header-shrunk .nav-logo-text{font-size:15px !important}
+  body.header-shrunk .mobile-menu-btn,body.header-shrunk .nav-search-btn{width:40px !important;height:40px !important;min-height:40px !important}
+}

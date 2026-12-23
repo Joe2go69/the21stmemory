@@ -1273,10 +1273,10 @@ ${jsonLd}
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}.deep-dive-hero,.deep-dive-hero-bg{background-color:#0F0A1F}.deep-dive-hero{min-height:22rem}@media (min-width:768px){.deep-dive-hero{min-height:30rem}}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=34" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=35" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=34">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=35">
 </head>
 <body class="cosmic-bg page-interior" data-dive-static="true" data-source="${escapeAttr(sourceId)}" data-topic="${escapeAttr(topic.id)}">
     <div id="reading-progress" class="reading-progress" aria-hidden="true" hidden>
@@ -1305,7 +1305,7 @@ ${bodyMain}
     ${footerHTML}
     <script src="${ASSET_BASE}assets/js/icons.js" defer></script>
     <script src="${ASSET_BASE}assets/js/topics-utils.js?v=1" defer></script>
-    <script src="${ASSET_BASE}assets/js/shared.js" defer></script>
+    <script src="${ASSET_BASE}assets/js/shared.js?v=15" defer></script>
     <script src="${ASSET_BASE}assets/js/dive-static.js?v=4" defer></script>${flags.hasImmersive || flags.hasRadio || flags.hasNews ? `\n    <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=2" defer></script>` : ''}
 </body>
 </html>
