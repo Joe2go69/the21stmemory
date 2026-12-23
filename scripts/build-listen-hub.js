@@ -75,7 +75,6 @@ function cardHTML(c) {
             <p class="text-sm text-mem-dim mt-0.5">${c.duration ? esc(c.duration) + ' · ' : ''}captioned<span class="immersive-listened-mark" style="display:none;align-items:center;gap:4px;margin-left:10px;color:#7ee2a8;font-weight:600">✓ Listened</span></p>
             ${c.blurb ? `<p class="text-sm mt-1" style="color:var(--text-secondary)">${esc(c.blurb)}</p>` : ''}
             <p class="mt-2 flex flex-wrap gap-3 items-center">
-              <button type="button" class="btn-primary immersive-card__cta" data-immersive-play data-embed="${esc(c.embed)}" data-title="${esc(c.title)}">Play</button>
               <a href="${ASSET_BASE}dive/${c.sourceId}/${c.topicId}.html" style="color:var(--accent-violet-text);font-weight:600">Open topic →</a>
             </p>
           </div>
