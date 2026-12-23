@@ -25030,3 +25030,69 @@ a.nav-cta:hover {
 .topic-section-subs{display:grid !important;grid-template-columns:1fr 1fr;gap:8px;width:100%}
 .topic-section-subs>*{min-width:0}
 @media (max-width:720px){.topic-section-subs{grid-template-columns:1fr}}
+
+/* Dive jump pills — never crowd/overlap (Joe, 2026-12-22).
+   Cause of the overlap: seven pills forced into a fixed 28rem nowrap
+   track with flex:1 1 0 + min-width:0, so nowrap labels spilled over
+   neighbouring pills. Now: one Listen pill, pills size to their text
+   (flex:none), bar fits content and scrolls sideways when narrow. */
+.jump-to-pills,
+.dive-section-seg,
+.dive-hero-actions .jump-to-pills,
+.dive-hero-actions .jump-to-pills.dive-section-seg,
+.dive-hero-actions .dive-section-seg,
+.deep-dive-hero .jump-to-pills,
+.deep-dive-hero .dive-section-seg,
+.section-nav-sticky .dive-section-seg,
+.section-nav-sticky .dive-section-seg--sticky,
+.dive-section-seg--sticky {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 0.15rem !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 0.28rem !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scrollbar-width: none !important;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box !important;
+}
+.jump-to-pills::-webkit-scrollbar,
+.dive-section-seg::-webkit-scrollbar { display: none !important; }
+.dive-hero-actions .jump-to-pills,
+.dive-hero-actions .dive-section-seg { align-self: center !important; }
+.section-nav-sticky {
+  width: min(calc(100vw - 1.5rem), 36rem) !important;
+  max-width: min(calc(100vw - 1.5rem), 36rem) !important;
+}
+.jump-to-pills .btn-jump-pill,
+.dive-section-seg .btn-jump-pill,
+.dive-hero-actions .btn-jump-pill,
+.deep-dive-hero .btn-jump-pill,
+.section-nav-sticky .btn-jump-pill {
+  flex: 0 0 auto !important;
+  min-width: max-content !important;
+  width: auto !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+  padding: 0.45rem 0.85rem !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.05em !important;
+  min-height: 2.35rem !important;
+}
+@media (max-width: 639px) {
+  .jump-to-pills .btn-jump-pill,
+  .dive-section-seg .btn-jump-pill,
+  .dive-hero-actions .btn-jump-pill,
+  .section-nav-sticky .btn-jump-pill {
+    min-height: 44px !important;
+    padding-left: 0.8rem !important;
+    padding-right: 0.8rem !important;
+    font-size: 0.72rem !important;
+  }
+}

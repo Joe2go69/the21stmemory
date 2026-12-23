@@ -119,7 +119,7 @@ function verifyInstall({ source, id, kind = 'all' }) {
     );
     add(
       'listen pill in dive',
-      dive.includes('data-jump-section="immersive-section"') || dive.includes('>🌊 Immersion</button>')
+      dive.includes('data-jump-section="listen-section"') && dive.includes('>Listen</button>')
     );
     const listenHub = read('listen/index.html');
     add(
@@ -139,7 +139,7 @@ function verifyInstall({ source, id, kind = 'all' }) {
     );
     add(
       'radio pill in dive',
-      dive.includes('data-jump-section="radio-section"') || dive.includes('>📻 Radio</button>')
+      dive.includes('data-jump-section="listen-section"') && dive.includes('>Listen</button>')
     );
     const radioHub = read('radio/index.html');
     add(
@@ -160,7 +160,7 @@ function verifyInstall({ source, id, kind = 'all' }) {
     );
     add(
       'news pill in dive',
-      dive.includes('data-jump-section="news-section"') || dive.includes('>📰 News</button>')
+      dive.includes('data-jump-section="listen-section"') && dive.includes('>Listen</button>')
     );
     const newsHub = read('news/index.html');
     add(
