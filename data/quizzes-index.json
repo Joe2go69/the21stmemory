@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:53:29.047Z",
+  "generatedAt": "2026-12-23T22:27:11.288Z",
   "total": 407,
   "sources": [
     {
@@ -935,11 +935,12 @@
       "sourceTitle": "Following Alice in the Rabbit Hole",
       "sourceShort": "Foundational rabbit-hole series",
       "title": "Mud-floods",
-      "subtitle": "Test your grasp of Mud-floods — Tartary erasure, energy-weapon soil liquefaction, giants and Oopa's, Atmospheric Condensers, Orphan Trains, and the intended 8th Re-set.",
+      "subtitle": "Test your understanding of Mud-floods — soil liquefaction as reset technology, the end of Tartaria, and the suppression that followed.",
       "questionCount": 25,
       "href": "quiz/alice/mud-floods.html",
       "diveHref": "dive/alice/mud-floods.html",
       "key": "alice/mud-floods",
+      "topicImage": "images/alice/mud-floods.webp",
       "order": 65
     },
     {

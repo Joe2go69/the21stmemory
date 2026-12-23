@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "alice",
+      "topicId": "mud-floods",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Mud-floods",
+      "description": "A mud-flood is soil liquefaction by extraterrestrial energy-weapon technology, an engineered unmaking of the ground during a reset rather than a natural flood of water.",
+      "topic_image": "images/alice/mud-floods.webp",
+      "path": "dive/alice/mud-floods.html",
+      "added": "2026-12-23T15:20:28-07:00"
+    },
+    {
       "sourceId": "breakdown",
       "topicId": "spray-craft",
       "series": "Mega Breakdown Board Notes & Highlights",
@@ -109,19 +119,19 @@
       "topic_image": "images/alice/loosh-harvesting.webp",
       "path": "dive/alice/loosh-harvesting.html",
       "added": "2026-12-20T05:06:00-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "council-of-12-suns",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Council of 12 Suns",
-      "description": "The Council of 12 Suns is a solar stewardship of Lyran Lineage that oversees the entire CUBE system from the Dome of Forgotten Gods, functioning not as a government but as keepers of balance who guide creation without force.",
-      "topic_image": "images/breakdown/council-of-12-suns.webp",
-      "path": "dive/breakdown/council-of-12-suns.html",
-      "added": "2026-12-16T05:19:25-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "alice",
+      "topicId": "mud-floods",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Mud-floods",
+      "description": "A mud-flood is soil liquefaction by extraterrestrial energy-weapon technology, an engineered unmaking of the ground during a reset rather than a natural flood of water.",
+      "topic_image": "images/alice/mud-floods.webp",
+      "path": "dive/alice/mud-floods.html",
+      "added": "2026-12-23T15:20:28-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "spray-craft",
@@ -171,16 +181,6 @@
       "topic_image": "images/alice/resets-hidden-history.webp",
       "path": "dive/alice/resets-hidden-history.html",
       "added": "2026-12-21T14:47:38-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "ground-healers",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Ground Healers",
-      "description": "Ground Healers, also called Saferons, are gentle holographical light beings from the Council of 12 Suns who hold a field of no fear around the healing sanctuaries while the chambers mend heart, mind, and soul.",
-      "topic_image": "images/breakdown/ground-healers.webp",
-      "path": "dive/breakdown/ground-healers.html",
-      "added": "2026-12-21T11:37:39-07:00"
     }
   ],
   "featured": [
