@@ -9,6 +9,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const BASE_URL = 'https://21stmemory.com';
 const { renderNavbar, renderFooter } = require('./chrome-renderer');
+const { filterHTML, groupHTML } = require('./lib/hub-list');
 
 const SERIES_SHORT = {
   alice: 'Alice',
@@ -80,16 +81,33 @@ function cardHTML(c) {
           </div>
         </div>`;
 }
+
+function rowHTML(c) {
+  const cover = c.cover
+    ? `<img src="${ASSET_BASE}${c.cover}" alt="" loading="lazy" decoding="async">`
+    : '';
+  const search = `${c.series} ${c.title}`.toLowerCase();
+  return `<div class="immersive-hub-card hub-row" data-immersive-title="${esc(c.title)}" data-hub-search="${esc(search)}">
+          <div class="hub-row__main">
+            <button type="button" class="hub-row__thumb immersive-card__cover-wrap" data-immersive-play data-embed="${esc(c.embed)}" data-title="${esc(c.title)}" aria-label="Play Immersion episode: ${esc(c.title)}">${cover}<span class="hub-row__thumb-play" aria-hidden="true">▶</span></button>
+            <div class="hub-row__body">
+              <h3 class="hub-row__title"><span class="hub-row__num">${c.series} #${c.number}</span> — ${esc(c.title)}</h3>
+              <span class="hub-row__meta">${c.duration ? esc(c.duration) + ' · ' : ''}captioned<span class="immersive-listened-mark" style="display:none;align-items:center;gap:4px;margin-left:8px;color:#7ee2a8;font-weight:600">✓ Listened</span></span>
+            </div>
+            <a class="hub-row__topic" href="${ASSET_BASE}dive/${c.sourceId}/${c.topicId}.html">Topic →</a>
+            <button type="button" class="hub-row__play immersive-card__cta" data-immersive-play data-embed="${esc(c.embed)}" data-title="${esc(c.title)}" aria-label="Play ${esc(c.title)}">▶</button>
+          </div>
+        </div>`;
+}
+const featured = items[0] || null;
+let groupIndex = 0;
 const sections = SERIES_ORDER
   .map((sourceId) => {
-    const list = items.filter((c) => c.sourceId === sourceId);
-    if (!list.length) return '';
-    return `<section class="mb-10">
-        <h2 class="text-xl md:text-2xl font-semibold mb-4">${list[0].series} <span class="text-sm text-mem-dim font-normal">· ${list.length} Immersion episode${list.length === 1 ? '' : 's'}, in order</span></h2>
-        <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-        ${list.map(cardHTML).join('\n')}
-        </div>
-      </section>`;
+    const list = items.filter((c) => c.sourceId === sourceId && c !== featured);
+    const total = items.filter((c) => c.sourceId === sourceId).length;
+    if (!total) return '';
+    const open = groupIndex++ === 0;
+    return groupHTML(list[0]?.series || featured.series, `${total} Immersion episode${total === 1 ? '' : 's'}, in order`, open, list.map(rowHTML).join('\n'));
   })
   .join('\n');
 
@@ -150,10 +168,10 @@ const html = `<!DOCTYPE html>
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=35" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=36" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=35">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=36">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -176,15 +194,20 @@ const html = `<!DOCTYPE html>
         { img: 'radio-banner', eyebrow: '📻 Old-time radio', title: '21st Memory Radio', line: 'Radio dramas — turn the lights down →', href: '../radio/' },
         { img: 'news-banner', eyebrow: '📰 News report', title: '21st Memory News', line: 'The news they buried →', href: '../news/' },
       ])}
+      <div data-hub-list>
+      ${featured ? `<div class="hub-featured" data-hub-search="${esc((featured.series + ' ' + featured.title).toLowerCase())}">${cardHTML(featured)}</div>` : ''}
+      ${items.length > 2 ? filterHTML('Filter episodes…') : ''}
       ${sections || `<p class="text-mem-dim mb-12">No Immersion episodes yet — the first one is on its way.</p>`}
+      </div>
     </div>
     </main>
 
     ${footerHTML}
     <script src="${ASSET_BASE}assets/js/icons.js" defer></script>
     <script src="${ASSET_BASE}assets/js/shared.js?v=15" defer></script>
+    <script src="${ASSET_BASE}assets/js/hub-filter.js?v=1" defer></script>
     <script src="${ASSET_BASE}assets/js/listen-marks.js?v=2" defer></script>
-    <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=2" defer></script>
+    <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=3" defer></script>
 </body>
 </html>
 `;

@@ -15,6 +15,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const BASE_URL = 'https://21stmemory.com';
 const { renderNavbar, renderFooter } = require('./chrome-renderer');
+const { esc, filterHTML, groupHTML } = require('./lib/hub-list');
 
 const SERIES_SHORT = {
   alice: 'Alice',
@@ -77,16 +78,33 @@ function cardHTML(c) {
         </div>
       </a>`;
 }
+
+function rowHTML(c) {
+  const slug = c.readerHref.split('/').pop().replace(/\.html$/, '');
+  const cover = c.cover
+    ? `<span class="hub-row__thumb"><img src="${ASSET_BASE}${c.cover}" alt="" loading="lazy" decoding="async"></span>`
+    : '<span class="hub-row__thumb"></span>';
+  const search = `${c.series} ${c.title}`.toLowerCase();
+  return `<a href="${ASSET_BASE}${c.readerHref}" class="hub-row" data-comic-slug="${slug}" data-hub-search="${esc(search)}" aria-label="Read the comic: ${esc(c.title)}" style="display:block">
+          <span class="hub-row__main">
+            ${cover}
+            <span class="hub-row__body">
+              <span class="hub-row__title"><span class="hub-row__num">${c.series} #${c.number}</span> — ${esc(c.title)}</span>
+              <span class="hub-row__meta">${c.pages ? c.pages + ' pages' : 'Comic'}<span class="comic-read-mark" style="display:none;align-items:center;gap:4px;margin-left:8px;color:#7ee2a8;font-weight:600">✓ Read</span></span>
+            </span>
+            <span class="hub-row__chev" aria-hidden="true">›</span>
+          </span>
+        </a>`;
+}
+const featured = comics[0] || null;
+let groupIndex = 0;
 const sections = SERIES_ORDER
   .map((sourceId) => {
-    const list = comics.filter((c) => c.sourceId === sourceId);
-    if (!list.length) return '';
-    return `<section class="mb-10">
-        <h2 class="text-xl md:text-2xl font-semibold mb-4">${list[0].series} <span class="text-sm text-mem-dim font-normal">· ${list.length} comic${list.length === 1 ? '' : 's'}, in story order</span></h2>
-        <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-        ${list.map(cardHTML).join('\n')}
-        </div>
-      </section>`;
+    const list = comics.filter((c) => c.sourceId === sourceId && c !== featured);
+    const total = comics.filter((c) => c.sourceId === sourceId).length;
+    if (!total) return '';
+    const open = groupIndex++ === 0;
+    return groupHTML(list[0]?.series || featured.series, `${total} comic${total === 1 ? '' : 's'}, in story order`, open, list.map(rowHTML).join('\n'));
   })
   .join('\n');
 
@@ -149,10 +167,10 @@ const html = `<!DOCTYPE html>
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=35" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=36" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=35">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=36">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -169,13 +187,18 @@ const html = `<!DOCTYPE html>
         { img: 'books-banner', eyebrow: '📚 Books', title: '21st Memory Books', line: 'Free PDF & EPUB — paperbacks too →', href: '../books.html' },
         { img: 'quizzes-banner', eyebrow: '🧠 Quizzes', title: '21st Memory Quizzes', line: 'Test what you remember →', href: '../quizzes.html' },
       ])}
+      <div data-hub-list>
+      ${featured ? `<div class="hub-featured" data-hub-search="${esc((featured.series + ' ' + featured.title).toLowerCase())}">${cardHTML(featured)}</div>` : ''}
+      ${comics.length > 2 ? filterHTML('Filter comics…') : ''}
       ${sections || `<p class="text-mem-dim mb-12">No comics yet — the first one is on its way.</p>`}
+      </div>
     </div>
     </main>
 
     ${footerHTML}
     <script src="${ASSET_BASE}assets/js/icons.js" defer></script>
     <script src="${ASSET_BASE}assets/js/shared.js?v=15" defer></script>
+    <script src="${ASSET_BASE}assets/js/hub-filter.js?v=1" defer></script>
     <script src="${ASSET_BASE}assets/js/comics-read.js" defer></script>
 </body>
 </html>

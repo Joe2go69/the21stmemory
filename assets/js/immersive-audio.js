@@ -25,14 +25,16 @@
       frame.innerHTML =
         '<iframe src="' + embed + sep + 'autoplay=1" title="' + title.replace(/"/g, '&quot;') +
         '" frameborder="0" allowfullscreen allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe>';
-      if (wrap) {
+      if (card.classList.contains('hub-row')) {
+        // Compact row: player opens full-width under the row, cover stays.
+        card.appendChild(frame);
+      } else if (wrap) {
         frame.style.width = wrap.offsetWidth + 'px';
         wrap.replaceWith(frame);
       } else {
         card.appendChild(frame);
       }
-      var cta = card.querySelector('.immersive-card__cta');
-      if (cta) cta.hidden = true;
+      card.querySelectorAll('.immersive-card__cta, .hub-row__play').forEach(function (el) { el.hidden = true; });
       markListened(title);
     });
   });

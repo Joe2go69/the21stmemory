@@ -9,6 +9,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const BASE_URL = 'https://21stmemory.com';
 const { renderNavbar, renderFooter } = require('./chrome-renderer');
+const { filterHTML, groupHTML } = require('./lib/hub-list');
 
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/radio.json'), 'utf8'));
 const playlists = data.playlists || {};
@@ -49,6 +50,24 @@ function cardHTML(ep, i) {
               ${ep.source && ep.topic_id ? `<a href="${ASSET_BASE}dive/${esc(ep.source)}/${esc(ep.topic_id)}.html" style="color:var(--accent-violet-text);font-weight:600">Open topic →</a>` : ''}
               ${ep.watch_url ? `<a href="${esc(ep.watch_url)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent-violet-text);font-weight:600">Watch on Rumble →</a>` : ''}
             </p>
+          </div>
+        </div>`;
+}
+
+function rowHTML(ep, i) {
+  const cover = ep.cover_image
+    ? `<img src="${ASSET_BASE}${esc(ep.cover_image)}" alt="" loading="lazy" decoding="async">`
+    : '';
+  const search = `Radio ${ep.series || ''} ${ep.title}`.toLowerCase();
+  return `<div class="immersive-hub-card hub-row" data-immersive-title="${esc(ep.title)}" data-hub-search="${esc(search)}">
+          <div class="hub-row__main">
+            <button type="button" class="hub-row__thumb immersive-card__cover-wrap" data-immersive-play data-embed="${esc(ep.embed_url)}" data-title="${esc(ep.title)}" aria-label="Play radio episode: ${esc(ep.title)}">${cover}<span class="hub-row__thumb-play" aria-hidden="true">▶</span></button>
+            <div class="hub-row__body">
+              <h3 class="hub-row__title"><span class="hub-row__num">Radio #${i + 1}</span> — ${esc(ep.title)}</h3>
+              <span class="hub-row__meta">${ep.duration ? esc(ep.duration) + ' · ' : ''}${ep.series ? esc(ep.series) + ' · ' : ''}captioned<span class="immersive-listened-mark" style="display:none;align-items:center;gap:4px;margin-left:8px;color:#7ee2a8;font-weight:600">✓ Listened</span></span>
+            </div>
+            ${ep.source && ep.topic_id ? `<a class="hub-row__topic" href="${ASSET_BASE}dive/${esc(ep.source)}/${esc(ep.topic_id)}.html">Topic →</a>` : ''}
+            <button type="button" class="hub-row__play immersive-card__cta" data-immersive-play data-embed="${esc(ep.embed_url)}" data-title="${esc(ep.title)}" aria-label="Play ${esc(ep.title)}">▶</button>
           </div>
         </div>`;
 }
@@ -110,10 +129,10 @@ const html = `<!DOCTYPE html>
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=35" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=36" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=35">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=36">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -136,20 +155,20 @@ const html = `<!DOCTYPE html>
         { img: 'radio-banner', eyebrow: '📻 Old-time radio', title: 'Turn the lights down and listen', line: `${episodes.length} episode${episodes.length === 1 ? '' : 's'} so far — new ones land here first`, current: true },
         { img: 'immersion-banner', eyebrow: '🌊 Immersive audio', title: '21st Memory Immersion', line: 'Each topic heard from inside →', href: '../listen/' },
       ])}
-      <section class="mb-10">
-        <h2 class="text-xl md:text-2xl font-semibold mb-4">Episodes <span class="text-sm text-mem-dim font-normal">· in order</span></h2>
-        <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-        ${episodes.map(cardHTML).join('\n')}
-        </div>
-      </section>
+      <div data-hub-list>
+      ${episodes[0] ? `<div class="hub-featured" data-hub-search="${esc(('Radio ' + (episodes[0].series || '') + ' ' + episodes[0].title).toLowerCase())}">${cardHTML(episodes[0], 0)}</div>` : ''}
+      ${episodes.length > 2 ? filterHTML('Filter episodes…') : ''}
+      ${episodes.length > 1 ? groupHTML('Episodes', episodes.length + ' episode' + (episodes.length === 1 ? '' : 's') + ', in order', true, episodes.slice(1).map((ep, i) => rowHTML(ep, i + 1)).join('\n')) : ''}
+      </div>
     </div>
     </main>
 
     ${footerHTML}
     <script src="${ASSET_BASE}assets/js/icons.js" defer></script>
     <script src="${ASSET_BASE}assets/js/shared.js?v=15" defer></script>
+    <script src="${ASSET_BASE}assets/js/hub-filter.js?v=1" defer></script>
     <script src="${ASSET_BASE}assets/js/listen-marks.js?v=2" defer></script>
-    <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=2" defer></script>
+    <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=3" defer></script>
 </body>
 </html>
 `;

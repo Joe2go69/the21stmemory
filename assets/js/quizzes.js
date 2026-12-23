@@ -496,6 +496,7 @@ function initQuizzesHub() {
       <h2 class="quiz-hub-section__title">${escapeHtml(meta.title || meta.label || sourceId)}</h2>
       <p class="quiz-hub-section__meta"><span class="quiz-hub-section__count" data-section-count>${list.length}</span> ${list.length === 1 ? 'quiz' : 'quizzes'} in this series${progressLine}</p>
     </div>
+    <span class="quiz-hub-section__chev" aria-hidden="true">▾</span>
     <a href="series-${escapeAttr(sourceId)}.html" class="quiz-hub-section__link">Browse topics →</a>
   </header>
   <div class="quiz-hub-section__grid" role="list">
@@ -507,6 +508,19 @@ ${rows}
       .join('\n');
 
     root.innerHTML = html;
+    root.querySelectorAll('.quiz-hub-section__head').forEach(function (head) {
+      head.setAttribute('role', 'button');
+      head.setAttribute('tabindex', '0');
+      head.setAttribute('aria-expanded', 'true');
+      function toggle(e) {
+        if (e.target.closest('a')) return;
+        var sec = head.closest('.quiz-hub-section');
+        sec.classList.toggle('is-collapsed');
+        head.setAttribute('aria-expanded', String(!sec.classList.contains('is-collapsed')));
+      }
+      head.addEventListener('click', toggle);
+      head.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(e); } });
+    });
     catalogLoaded = true;
     refreshCardLists();
     paintAllProgress();
