@@ -53,6 +53,29 @@ function cardHTML(ep, i) {
         </div>`;
 }
 
+// Compact format cards in one row (Joe, 2026-12-22): News / Radio /
+// Immersion / Soundtrack as small image cards beside each other instead
+// of stacked full-width banners. Current page's card is marked, not a link.
+function formatCard(c) {
+  const border = c.current ? 'border:2px solid var(--accent-violet-bright)' : 'border:1px solid #2C2150';
+  const inner = `<img src="../images/${c.img}-800.webp" srcset="../images/${c.img}-800.webp 800w, ../images/${c.img}-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 380px" alt="" width="800" height="450" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+          <span style="position:absolute;left:0;right:0;bottom:0;display:block;padding:1.6rem 1rem .8rem;background:linear-gradient(transparent,rgba(15,10,31,.94) 60%)">
+            <span style="display:block;color:#B7A6E8;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">${c.eyebrow}${c.current ? ' · You\'re here' : ''}</span>
+            <strong style="display:block;color:#F3EFFF;font-size:18px;letter-spacing:-.01em;line-height:1.25">${c.title}</strong>
+            <span style="display:block;color:#CFC3F2;font-size:13px;margin-top:2px;line-height:1.4">${c.line}</span>
+          </span>`;
+  const style = `display:block;position:relative;${border};border-radius:16px;overflow:hidden;height:132px`;
+  return c.current
+    ? `<div style="${style}" aria-current="page">${inner}</div>`
+    : `<a href="${c.href}"${c.external ? ' target="_blank" rel="noopener noreferrer"' : ''} style="${style};text-decoration:none">${inner}</a>`;
+}
+function formatRow(cards) {
+  return `<style>.fmt-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:1.5rem}@media(max-width:760px){.fmt-row{grid-template-columns:1fr}}</style>
+      <div class="fmt-row">
+        ${cards.map(formatCard).join('\n        ')}
+      </div>`;
+}
+
 const html = `<!DOCTYPE html>
 <html lang="en" style="color-scheme:dark;background-color:#0F0A1F">
 <head>
@@ -104,30 +127,11 @@ const html = `<!DOCTYPE html>
           <a href="../network.html" style="border:1px solid #2C2150;border-radius:999px;padding:7px 16px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:14px">All podcast apps →</a>
         </p>
       </div>
-      <div style="position:relative;border:1px solid #2C2150;border-radius:16px;overflow:hidden;margin-bottom:1.5rem">
-        <img src="../images/news-banner-1280.webp" srcset="../images/news-banner-800.webp 800w, ../images/news-banner-1280.webp 1280w" sizes="(max-width: 800px) 100vw, 1152px" alt="" width="1280" height="720" loading="eager" decoding="async" style="display:block;width:100%;height:auto;max-height:135px;object-fit:cover">
-        <span style="position:absolute;left:0;right:0;bottom:0;display:block;padding:2rem 1.5rem 1rem;background:linear-gradient(transparent,rgba(15,10,31,.94) 60%)">
-          <span style="display:block;color:#B7A6E8;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">News report</span>
-          <strong style="display:block;color:#F3EFFF;font-size:clamp(20px,3vw,26px);letter-spacing:-.01em">Tonight's report</strong>
-          <span style="display:block;color:#CFC3F2;font-size:15px;margin-top:2px">${episodes.length} report${episodes.length === 1 ? '' : 's'} so far — new ones land here first</span>
-        </span>
-      </div>
-      <a href="../radio/" style="display:block;position:relative;border:1px solid #2C2150;border-radius:16px;overflow:hidden;text-decoration:none;margin-bottom:1.5rem">
-        <img src="../images/radio-banner-1280.webp" srcset="../images/radio-banner-800.webp 800w, ../images/radio-banner-1280.webp 1280w" sizes="(max-width: 800px) 100vw, 1152px" alt="" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-height:135px;object-fit:cover">
-        <span style="position:absolute;left:0;right:0;bottom:0;display:block;padding:2rem 1.5rem 1rem;background:linear-gradient(transparent,rgba(15,10,31,.94) 60%)">
-          <span style="display:block;color:#B7A6E8;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">Old-time radio</span>
-          <strong style="display:block;color:#F3EFFF;font-size:clamp(20px,3vw,26px);letter-spacing:-.01em">21st Memory Radio</strong>
-          <span style="display:block;color:#CFC3F2;font-size:15px;margin-top:2px">Radio dramas from inside the remembering — turn the lights down and listen →</span>
-        </span>
-      </a>
-      <a href="../listen/" style="display:block;position:relative;border:1px solid #2C2150;border-radius:16px;overflow:hidden;text-decoration:none;margin-bottom:1.5rem">
-        <img src="../images/immersion-banner-1280.webp" srcset="../images/immersion-banner-800.webp 800w, ../images/immersion-banner-1280.webp 1280w" sizes="(max-width: 800px) 100vw, 1152px" alt="" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-height:135px;object-fit:cover">
-        <span style="position:absolute;left:0;right:0;bottom:0;display:block;padding:2rem 1.5rem 1rem;background:linear-gradient(transparent,rgba(15,10,31,.94) 60%)">
-          <span style="display:block;color:#B7A6E8;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">Immersive audio</span>
-          <strong style="display:block;color:#F3EFFF;font-size:clamp(20px,3vw,26px);letter-spacing:-.01em">21st Memory Immersion</strong>
-          <span style="display:block;color:#CFC3F2;font-size:15px;margin-top:2px">Each topic heard from inside — voices, music and tone →</span>
-        </span>
-      </a>
+      ${formatRow([
+        { img: 'news-banner', eyebrow: '📰 News report', title: "Tonight's report", line: `${episodes.length} report${episodes.length === 1 ? '' : 's'} so far — new ones land here first`, current: true },
+        { img: 'radio-banner', eyebrow: '📻 Old-time radio', title: '21st Memory Radio', line: 'Radio dramas — turn the lights down and listen →', href: '../radio/' },
+        { img: 'immersion-banner', eyebrow: '🌊 Immersive audio', title: '21st Memory Immersion', line: 'Each topic heard from inside →', href: '../listen/' },
+      ])}
       <section class="mb-10">
         <h2 class="text-xl md:text-2xl font-semibold mb-4">Episodes <span class="text-sm text-mem-dim font-normal">· in order</span></h2>
         <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
