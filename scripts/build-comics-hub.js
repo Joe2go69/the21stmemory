@@ -90,6 +90,30 @@ const sections = SERIES_ORDER
   })
   .join('\n');
 
+// Compact format cards in one row (Joe, 2026-12-22): Comics / Books /
+// Quizzes as small image cards beside each other, same pattern as the
+// News/Radio/Listen hubs. Current page's card is marked, not a link.
+// Books links to Comics with a banner card; this links back.
+function formatCard(c) {
+  const border = c.current ? 'border:2px solid var(--accent-violet-bright)' : 'border:1px solid #2C2150';
+  const inner = `<img src="../images/${c.img}-800.webp" srcset="../images/${c.img}-800.webp 800w, ../images/${c.img}-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 380px" alt="" width="800" height="450" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+          <span style="position:absolute;left:0;right:0;bottom:0;display:block;padding:1.6rem 1rem .8rem;background:linear-gradient(transparent,rgba(15,10,31,.94) 60%)">
+            <span style="display:block;color:#B7A6E8;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">${c.eyebrow}${c.current ? ' · You\'re here' : ''}</span>
+            <strong style="display:block;color:#F3EFFF;font-size:18px;letter-spacing:-.01em;line-height:1.25">${c.title}</strong>
+            <span style="display:block;color:#CFC3F2;font-size:13px;margin-top:2px;line-height:1.4">${c.line}</span>
+          </span>`;
+  const style = `display:block;position:relative;${border};border-radius:16px;overflow:hidden;height:132px`;
+  return c.current
+    ? `<div style="${style}" aria-current="page">${inner}</div>`
+    : `<a href="${c.href}" style="${style};text-decoration:none">${inner}</a>`;
+}
+function formatRow(cards) {
+  return `<style>.fmt-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:1.5rem}@media(max-width:760px){.fmt-row{grid-template-columns:1fr}}</style>
+      <div class="fmt-row">
+        ${cards.map(formatCard).join('\n        ')}
+      </div>`;
+}
+
 const html = `<!DOCTYPE html>
 <html lang="en" style="color-scheme:dark;background-color:#0F0A1F">
 <head>
@@ -136,6 +160,11 @@ const html = `<!DOCTYPE html>
         <p class="text-mem-dim mt-3">Every 21st Memory comic in one place, grouped by series in story order. Tap a card to open its reader — read ones get a ✓.</p>
         <p id="comics-progress" class="mt-2" style="color:var(--accent-violet-text);font-weight:600"></p>
       </div>
+      ${formatRow([
+        { img: 'comics-banner', eyebrow: '📖 Comics', title: '21st Memory Comics', line: `${comics.length} comic${comics.length === 1 ? '' : 's'}, in story order`, current: true },
+        { img: 'books-banner', eyebrow: '📚 Books', title: '21st Memory Books', line: 'Free PDF & EPUB — paperbacks too →', href: '../books.html' },
+        { img: 'quizzes-banner', eyebrow: '🧠 Quizzes', title: '21st Memory Quizzes', line: 'Test what you remember →', href: '../quizzes.html' },
+      ])}
       ${sections || `<p class="text-mem-dim mb-12">No comics yet — the first one is on its way.</p>`}
     </div>
     </main>
