@@ -117,7 +117,10 @@ function verifyInstall({ source, id, kind = 'all' }) {
       'immersive section in dive',
       dive.includes('id="immersive-section"') && dive.includes(audio.embed_url)
     );
-    add('listen pill in dive', dive.includes('data-jump-section="immersive-section"'));
+    add(
+      'listen pill in dive',
+      dive.includes('data-jump-section="immersive-section"') || dive.includes('>🌊 Immersion</button>')
+    );
     const listenHub = read('listen/index.html');
     add(
       'immersive on listen hub',
@@ -134,7 +137,10 @@ function verifyInstall({ source, id, kind = 'all' }) {
       'radio section in dive',
       dive.includes('id="radio-section"') && dive.includes(radio.embed_url)
     );
-    add('radio pill in dive', dive.includes('data-jump-section="radio-section"'));
+    add(
+      'radio pill in dive',
+      dive.includes('data-jump-section="radio-section"') || dive.includes('>📻 Radio</button>')
+    );
     const radioHub = read('radio/index.html');
     add(
       'radio on hub',
@@ -145,6 +151,27 @@ function verifyInstall({ source, id, kind = 'all' }) {
       add('radio cover file', exists(radio.cover_image), radio.cover_image);
     }
     add('radio hub links topic', radioHub.includes(`dive/${source}/${id}.html`));
+  }
+  if (wantTopic && topic.news && topic.news.embed_url) {
+    const news = topic.news;
+    add(
+      'news section in dive',
+      dive.includes('id="news-section"') && dive.includes(news.embed_url)
+    );
+    add(
+      'news pill in dive',
+      dive.includes('data-jump-section="news-section"') || dive.includes('>📰 News</button>')
+    );
+    const newsHub = read('news/index.html');
+    add(
+      'news on hub',
+      newsHub.includes(news.embed_url) && newsHub.includes(news.title || '')
+    );
+    if (news.blurb) add('news blurb on hub', newsHub.includes(news.blurb));
+    if (news.cover_image) {
+      add('news cover file', exists(news.cover_image), news.cover_image);
+    }
+    add('news hub links topic', newsHub.includes(`dive/${source}/${id}.html`));
   }
 
   const quizRel = `data/quizzes/${source}/${id}.json`;

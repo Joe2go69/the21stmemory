@@ -84,6 +84,7 @@ async function run(kind, source, id) {
   let comic = null;
   let immersive = null;
   let radio = null;
+  let news = null;
   if (doTopic) {
     const topicFile = path.join(__dirname, '..', 'data', `${source}-topics`, `${id}.json`);
     if (fs.existsSync(topicFile)) {
@@ -91,6 +92,7 @@ async function run(kind, source, id) {
       comic = topic.comic || null;
       immersive = topic.immersive_audio || null;
       radio = topic.old_time_radio || null;
+      news = topic.news || null;
     }
     if (comic && comic.reader_href && comic.drive_file_id) {
       runScript('build-comic-reader.js', [`${source}/${id}`]);
@@ -101,6 +103,9 @@ async function run(kind, source, id) {
     }
     if (radio && radio.embed_url) {
       runScript('build-radio-hub.js', []);
+    }
+    if (news && news.embed_url) {
+      runScript('build-news-hub.js', []);
     }
   }
 
@@ -115,6 +120,7 @@ async function run(kind, source, id) {
   }
   if (immersive && immersive.embed_url) sitemapPaths.push('/listen/');
   if (radio && radio.embed_url) sitemapPaths.push('/radio/');
+  if (news && news.embed_url) sitemapPaths.push('/news/');
   patchSitemap(sitemapPaths);
 
   const result = verifyInstall({ source, id, kind });

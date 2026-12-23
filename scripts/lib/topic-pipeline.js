@@ -507,6 +507,119 @@ async function resolveRadio(payload, existingHeavy) {
   return radio;
 }
 
+function readNewsData() {
+  const file = path.join(ROOT, 'data', 'news.json');
+  if (!fs.existsSync(file)) return { episodes: [], playlists: {} };
+  return JSON.parse(fs.readFileSync(file, 'utf8'));
+}
+
+/**
+ * Paste `news` becomes the topic field the dive News card reads, and an
+ * episode on the 21st Memory News hub. Omit it to keep an existing one. An
+ * episode already on the hub with the same embed is updated and linked to
+ * this topic, not copied. Duration, the watch URL, and the cover are filled
+ * from Rumble when the paste does not include them.
+ */
+async function resolveNews(payload, existingHeavy) {
+  const prev = existingHeavy && existingHeavy.news ? existingHeavy.news : null;
+  const incoming = payload.news;
+  if (!incoming) return prev;
+
+  const embed_url = String(incoming.embed_url || (prev && prev.embed_url) || '').trim();
+  if (!embed_url) throw new Error('21st Memory News needs an embed_url');
+  const title = String(incoming.title || (prev && prev.title) || '').trim();
+  if (!title) throw new Error('21st Memory News needs a title');
+  const blurb = String(
+    incoming.blurb != null
+      ? incoming.blurb
+      : incoming.description != null
+        ? incoming.description
+        : (prev && prev.blurb) || ''
+  ).trim();
+  if (!blurb) throw new Error('21st Memory News needs a description');
+
+  const data = readNewsData();
+  const listed = (data.episodes || []).find((ep) => ep && ep.embed_url === embed_url) || null;
+
+  let meta = { duration: 0, watch_url: '', poster_url: '' };
+  try {
+    meta = await fetchRumbleMediaMeta(embed_url);
+  } catch (err) {
+    if (!listed && !(prev && prev.cover_image)) throw err;
+    console.log(`News metadata kept from the hub for ${title}: ${err.message}`);
+  }
+
+  let duration = String(incoming.duration || '').trim();
+  if (!duration) duration = formatClock(meta.duration) || (prev && prev.duration) || (listed && listed.duration) || '';
+  let watch_url = String(incoming.watch_url || '').trim();
+  if (!watch_url) watch_url = meta.watch_url || (prev && prev.watch_url) || (listed && listed.watch_url) || '';
+
+  const slug = comicSlug(title);
+  const cover_image =
+    incoming.cover_image ||
+    (prev && prev.cover_image) ||
+    (listed && listed.cover_image) ||
+    `images/news/${slug}-cover.webp`;
+  const sourceName = String(incoming.source || incoming.cover_source || '').trim();
+  const coverAbs = path.join(ROOT, cover_image);
+  if (sourceName) {
+    await placeComicCover(payload.source, sourceName, cover_image);
+  } else if (!fs.existsSync(coverAbs)) {
+    if (!meta.poster_url) {
+      throw new Error(
+        `21st Memory News cover missing for ${title}. Wait for Rumble's thumbnail and rerun install.`
+      );
+    }
+    await saveRemoteWebp(meta.poster_url, cover_image);
+    await compressImage(cover_image, { maxEdge: TOPIC_MAX_EDGE, quality: TOPIC_QUALITY });
+    console.log(`News cover: Rumble thumbnail → ${cover_image}`);
+  }
+
+  const news = { title, embed_url, blurb, cover_image };
+  if (watch_url) news.watch_url = watch_url;
+  if (duration) news.duration = duration;
+  const orderValue =
+    incoming.order != null && incoming.order !== ''
+      ? incoming.order
+      : (prev && prev.order) || (listed && listed.order);
+  if (orderValue != null && orderValue !== '') {
+    const order = Number(orderValue);
+    if (!Number.isFinite(order) || order <= 0) throw new Error('21st Memory News order must be a positive number');
+    news.order = order;
+  }
+
+  const episode = {
+    blurb: news.blurb,
+    cover_image: news.cover_image,
+    embed_url: news.embed_url,
+    series: (listed && listed.series) || RADIO_SERIES[payload.source] || payload.source,
+    title: news.title,
+    source: payload.source,
+    topic_id: payload.id
+  };
+  if (news.duration) episode.duration = news.duration;
+  if (news.watch_url) episode.watch_url = news.watch_url;
+  if (news.order) episode.order = news.order;
+
+  const episodes = Array.isArray(data.episodes) ? data.episodes.slice() : [];
+  const idx = episodes.findIndex((ep) => ep && ep.embed_url === embed_url);
+  if (idx >= 0) {
+    episodes[idx] = {
+      ...episodes[idx],
+      ...episode,
+      order: episodes[idx].order || episode.order
+    };
+  } else {
+    if (!episode.order) episode.order = 1000;
+    episodes.push(episode);
+  }
+  data.episodes = episodes;
+  fs.writeFileSync(path.join(ROOT, 'data', 'news.json'), JSON.stringify(data, null, 2) + '\n', 'utf8');
+  console.log(`News hub episode: ${title}`);
+
+  return news;
+}
+
 async function applyTopic(payload) {
   const source = payload.source;
   const topicId = payload.id;
@@ -599,8 +712,12 @@ async function applyTopic(payload) {
     !existingNode.is_placeholder &&
     existingNode.report &&
     !String(existingNode.report).includes('TODO');
+  // A live topic keeps its publish time. restamp_added is only for a
+  // replacement the user asked to put back on Recently added.
   next.added =
-    wasLive && existingNode.added ? existingNode.added : localIsoTimestamp();
+    wasLive && existingNode.added && !payload.restamp_added
+      ? existingNode.added
+      : localIsoTimestamp();
 
   if (!findAndUpdate(tree.topics, topicId, next)) {
     throw new Error(
@@ -636,6 +753,7 @@ async function applyTopic(payload) {
   const comic = await resolveComic(payload, existingHeavy);
   const immersive = await resolveImmersive(payload, existingHeavy);
   const radio = await resolveRadio(payload, existingHeavy);
+  const news = await resolveNews(payload, existingHeavy);
   const heavy = {
     id: topicId,
     report: next.report,
@@ -646,6 +764,7 @@ async function applyTopic(payload) {
   if (comic) heavy.comic = comic;
   if (immersive) heavy.immersive_audio = immersive;
   if (radio) heavy.old_time_radio = radio;
+  if (news) heavy.news = news;
   heavy.rumble_videos = next.rumble_videos;
   const sourceNode = findNode(tree.topics, topicId);
   if (sourceNode?.quiz) heavy.quiz = sourceNode.quiz;
@@ -659,6 +778,7 @@ async function applyTopic(payload) {
   if (comic && comic.cover_image) assertKebabWebp(comic.cover_image);
   if (immersive && immersive.cover_image) assertKebabWebp(immersive.cover_image);
   if (radio && radio.cover_image) assertKebabWebp(radio.cover_image);
+  if (news && news.cover_image) assertKebabWebp(news.cover_image);
 
   const updated = findNode(
     JSON.parse(fs.readFileSync(sourceFile, 'utf8')).topics,

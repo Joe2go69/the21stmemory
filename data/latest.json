@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "alice",
+      "topicId": "evidence-of-resets",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Evidence of Resets",
+      "description": "Evidence of Resets is the seams a planned cull left behind, where the cleanup did not quite cover the giants, the buried cities, the kept buildings, the downgraded machines, and the children placed in emptied cities.",
+      "topic_image": "images/alice/evidence-of-resets.webp",
+      "path": "dive/alice/evidence-of-resets.html",
+      "added": "2026-12-22T18:21:37-07:00"
+    },
+    {
       "sourceId": "breakdown",
       "topicId": "monatomic-gold",
       "series": "Mega Breakdown Board Notes & Highlights",
@@ -109,19 +119,19 @@
       "topic_image": "images/alice/amnesia-vortex.webp",
       "path": "dive/alice/amnesia-vortex.html",
       "added": "2026-12-16T01:51:15-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "colour-as-frequency",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Colour as Frequency",
-      "description": "Colour is a conscious frequency that begins as a tone in Light Sound and is translated into sight by the sol.",
-      "topic_image": "images/breakdown/colour-as-frequency.webp",
-      "path": "dive/breakdown/colour-as-frequency.html",
-      "added": "2026-12-14T23:03:21-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "alice",
+      "topicId": "evidence-of-resets",
+      "series": "Following Alice in the Rabbit Hole",
+      "title": "Evidence of Resets",
+      "description": "Evidence of Resets is the seams a planned cull left behind, where the cleanup did not quite cover the giants, the buried cities, the kept buildings, the downgraded machines, and the children placed in emptied cities.",
+      "topic_image": "images/alice/evidence-of-resets.webp",
+      "path": "dive/alice/evidence-of-resets.html",
+      "added": "2026-12-22T18:21:37-07:00"
+    },
     {
       "sourceId": "breakdown",
       "topicId": "monatomic-gold",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/atmospheric-repair.webp",
       "path": "dive/breakdown/atmospheric-repair.html",
       "added": "2026-12-21T09:27:39-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "inversion-tactics",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Inversion Tactics",
-      "description": "Inversion was the parasites' master tactic: everything good and positive was turned into its opposite while keeping enough of the original shape to pass as progress, benefit, care, or truth.",
-      "topic_image": "images/alice/inversion-tactics.webp",
-      "path": "dive/alice/inversion-tactics.html",
-      "added": "2026-12-21T07:39:26-07:00"
     }
   ],
   "featured": [
