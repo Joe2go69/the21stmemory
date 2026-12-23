@@ -547,6 +547,13 @@ function renderFooter(footerData, options = {}) {
           </div>
         </div>
       </div>
+    <nav class="mobile-bottom-nav" aria-label="Quick navigation">
+      <a href="${withBasePath('codex.html', basePath)}"><span aria-hidden="true">📚</span>Codex</a>
+      <a href="${withBasePath('listen/', basePath)}"><span aria-hidden="true">🎧</span>Listen</a>
+      <a href="${withBasePath('news/', basePath)}"><span aria-hidden="true">📰</span>News</a>
+      <a href="${withBasePath('books.html', basePath)}"><span aria-hidden="true">📖</span>Books</a>
+      <a href="${withBasePath('network.html', basePath)}"><span aria-hidden="true">•••</span>More</a>
+    </nav>
     </footer>`;
 }
 
