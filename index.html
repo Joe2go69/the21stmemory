@@ -249,11 +249,11 @@
         padding-top:.5rem!important;
       }
     </style>
-    <link rel="preload" href="assets/css/main.min.css?v=22" as="style">
+    <link rel="preload" href="assets/css/main.min.css?v=28" as="style">
     <link rel="preload" href="images/hero-atmosphere.webp?v=9" as="image">
     <link rel="stylesheet" href="assets/css/tailwind.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
-    <link rel="stylesheet" href="assets/css/main.min.css?v=22">
+    <link rel="stylesheet" href="assets/css/main.min.css?v=28">
         <style>
     .home-doors{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
     .home-door{position:relative;display:flex;flex-direction:column;gap:4px;background:#17102E;border:1px solid #2C2150;border-radius:16px;padding:20px;text-decoration:none;transition:border-color .2s,transform .2s;overflow:hidden}
@@ -282,8 +282,14 @@
       .home-readings{grid-template-columns:1fr}
       .home-door--media{min-height:170px}
     }
-    @media (max-width:520px){
-      .home-doors{grid-template-columns:1fr}
+    @media (max-width:760px){
+      .home-doors{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-left:-24px;margin-right:-24px;padding:2px 24px 6px}
+      .home-doors::-webkit-scrollbar{display:none}
+      .home-door{flex:0 0 72vw;scroll-snap-align:start}
+      .home-door--media{min-height:190px}
+      .home-readings{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-left:-24px;margin-right:-24px;padding:2px 24px 6px}
+      .home-readings::-webkit-scrollbar{display:none}
+      .home-readings>li{flex:0 0 82vw;scroll-snap-align:start}
     }
 
     .home-shelf-card__formats{margin:.55rem 0 0;color:#8F7FC4;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
@@ -407,11 +413,11 @@
                 </a>
             </div>
 
-            <div style="position:relative;border:1px solid #2C2150;border-radius:16px;overflow:hidden;margin-top:12px">
-                <img src="images/quizzes-banner-1280.webp" alt="" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-height:120px;object-fit:cover">
-                <span style="position:absolute;inset:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem;padding:1rem 1.5rem;background:linear-gradient(90deg,rgba(15,10,31,.88),rgba(15,10,31,.45))">
+            <div style="position:relative;border:1px solid #2C2150;border-radius:16px;overflow:hidden;margin-top:12px;min-height:132px">
+                <img src="images/quizzes-banner-800.webp" alt="" width="800" height="450" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+                <span style="position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem;padding:1.25rem 1.5rem;min-height:132px;box-sizing:border-box;background:linear-gradient(90deg,rgba(15,10,31,.88),rgba(15,10,31,.45))">
                     <span style="color:#F3EFFF;font-size:clamp(17px,2.5vw,22px);font-weight:700">Not sure where to start? Let the grid choose.</span>
-                    <a href="#random" class="js-random-topic" style="display:inline-block;border:1px solid #6B4FA8;border-radius:999px;padding:10px 26px;color:#fff;text-decoration:none;font-weight:800;font-size:17px;background:rgba(74,53,119,.75)">🎲 Random Topic</a>
+                    <a href="#random" class="js-random-topic" style="display:inline-block;border:1px solid #6B4FA8;border-radius:999px;padding:12px 26px;min-height:44px;box-sizing:border-box;color:#fff;flex:none;text-decoration:none;font-weight:800;font-size:17px;background:rgba(74,53,119,.75)">🎲 Random Topic</a>
                 </span>
             </div>
 

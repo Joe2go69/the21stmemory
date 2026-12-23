@@ -863,8 +863,13 @@ function renderVideos(videos) {
       const embed = escapeAttr(video.embed_url || '');
       const posterUrl = video.poster_url || '';
       const posterAttr = posterUrl ? ` data-poster-url="${escapeAttr(posterUrl)}"` : '';
-      const desc = video.description
-        ? `<p class="dive-video-card__desc">${escapeHtml(video.description)}</p>`
+      let descText = String(video.description || '').trim();
+      if (descText.toLowerCase().startsWith(rawTitle.toLowerCase())) {
+        descText = descText.slice(rawTitle.length).replace(/^\s*[—–\-:]\s*/, '').trim();
+        if (descText) descText = descText.charAt(0).toUpperCase() + descText.slice(1);
+      }
+      const desc = descText
+        ? `<p class="dive-video-card__desc">${escapeHtml(descText)}</p>`
         : '';
       return `<article class="dive-video-card content-card static-card">
         <div class="dive-video-card__frame">
@@ -1264,10 +1269,10 @@ ${jsonLd}
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}.deep-dive-hero,.deep-dive-hero-bg{background-color:#0F0A1F}.deep-dive-hero{min-height:22rem}@media (min-width:768px){.deep-dive-hero{min-height:30rem}}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=27" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=28" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=27">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=28">
 </head>
 <body class="cosmic-bg page-interior" data-dive-static="true" data-source="${escapeAttr(sourceId)}" data-topic="${escapeAttr(topic.id)}">
     <div id="reading-progress" class="reading-progress" aria-hidden="true" hidden>
