@@ -173,6 +173,9 @@ function renderNavbar(navbarData, options = {}) {
             ${desktopLinksHTML}
             ${ctaHTML}
           </div>
+          <button type="button" class="nav-search-btn" data-site-search aria-label="Search topics" aria-haspopup="dialog">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke-width="2"/><path stroke-linecap="round" stroke-width="2" d="m20 20-3.5-3.5"/></svg>
+          </button>
           <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
@@ -548,12 +551,21 @@ function renderFooter(footerData, options = {}) {
         </div>
       </div>
     <nav class="mobile-bottom-nav" aria-label="Quick navigation">
-      <a href="${withBasePath('codex.html', basePath)}"><span aria-hidden="true">📚</span>Codex</a>
-      <a href="${withBasePath('listen/', basePath)}"><span aria-hidden="true">🎧</span>Listen</a>
-      <a href="${withBasePath('news/', basePath)}"><span aria-hidden="true">📰</span>News</a>
-      <a href="${withBasePath('books.html', basePath)}"><span aria-hidden="true">📖</span>Books</a>
-      <a href="${withBasePath('network.html', basePath)}"><span aria-hidden="true">•••</span>More</a>
+      <a href="${withBasePath('codex.html', basePath)}" data-nav-key="codex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Codex</a>
+      <a href="${withBasePath('listen/', basePath)}" data-nav-key="listen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="7" rx="2"/><rect x="17" y="14" width="4" height="7" rx="2"/></svg>Listen</a>
+      <a href="${withBasePath('news/', basePath)}" data-nav-key="news"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2V5Z"/><path d="M17 8h2a1 1 0 0 1 1 1v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7M7 17h4"/></svg>News</a>
+      <a href="${withBasePath('books.html', basePath)}" data-nav-key="books"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-1.5-1.5-4-2-8-2v14c4 0 6.5.5 8 2 1.5-1.5 4-2 8-2V4c-4 0-6.5.5-8 2Z"/><path d="M12 6v14"/></svg>Books</a>
+      <a href="${withBasePath('network.html', basePath)}" data-nav-key="network"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5 6 16.8M12 7.5l6 9.3M7.5 19h9"/></svg>Network</a>
     </nav>
+    <div class="site-search" data-site-search-overlay hidden role="dialog" aria-modal="true" aria-label="Search topics">
+      <div class="site-search__panel">
+        <div class="site-search__bar">
+          <input type="search" class="site-search__input" data-site-search-input placeholder="Search all topics…" autocomplete="off" aria-label="Search all topics">
+          <button type="button" class="site-search__close" data-site-search-close aria-label="Close search">✕</button>
+        </div>
+        <div class="site-search__results" data-site-search-results></div>
+      </div>
+    </div>
     </footer>`;
 }
 

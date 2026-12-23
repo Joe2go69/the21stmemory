@@ -130,6 +130,10 @@ function buildSeoHead(page) {
 ${homeLink}${robots}    <link rel="icon" href="${favicon}" type="image/webp">
     <link rel="icon" href="${faviconPng}" type="image/png" sizes="48x48">
     <link rel="apple-touch-icon" href="${appleTouch}">
+    <link rel="manifest" href="https://21stmemory.com/manifest.webmanifest">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta property="og:type" content="website">
     <meta property="og:url" content="${pageUrl}">
     <meta property="og:site_name" content="${escapeAttr(brand.name)}">

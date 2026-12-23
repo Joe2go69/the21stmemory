@@ -162,6 +162,10 @@ function buildHead(series) {
     <link rel="icon" href="${baseUrl}/images/favicon.webp?v=${iconV}" type="image/webp">
     <link rel="icon" href="${baseUrl}/images/favicon-48.png?v=${iconV}" type="image/png" sizes="48x48">
     <link rel="apple-touch-icon" href="${baseUrl}/images/apple-touch-icon.png?v=${iconV}">
+    <link rel="manifest" href="https://21stmemory.com/manifest.webmanifest">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta property="og:type" content="website">
     <meta property="og:url" content="${url}">
     <meta property="og:site_name" content="${escapeAttr(brand.name)}">

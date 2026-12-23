@@ -61,8 +61,8 @@ function ensureCriticalPaint(html) {
   if (html.includes('<!-- Critical paint:')) return html;
 
   const markers = [
-    '    <link rel="preload" href="../../assets/css/main.min.css?v=32" as="style">',
-    '    <link rel="stylesheet" href="../../assets/css/main.min.css?v=32">',
+    '    <link rel="preload" href="../../assets/css/main.min.css?v=33" as="style">',
+    '    <link rel="stylesheet" href="../../assets/css/main.min.css?v=33">',
     '    <link rel="stylesheet" href="../../assets/css/quiz.css">',
   ];
   for (const marker of markers) {
@@ -82,11 +82,17 @@ function ensureThemeColor(html) {
 }
 
 const APPLE_TOUCH_ICON =
-  '<link rel="apple-touch-icon" href="https://21stmemory.com/images/apple-touch-icon.png?v=20260811b">';
+  '<link rel="apple-touch-icon" href="https://21stmemory.com/images/apple-touch-icon.png?v=20260811b">\n    <link rel="manifest" href="https://21stmemory.com/manifest.webmanifest">\n    <meta name="mobile-web-app-capable" content="yes">\n    <meta name="apple-mobile-web-app-capable" content="yes">\n    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">';
 
 /** iOS "Add to Home Screen" from a quiz should get the site icon, like every other page. */
 function ensureAppleTouchIcon(html) {
-  if (/rel=["']apple-touch-icon["']/.test(html)) return html;
+  if (/rel=["']apple-touch-icon["']/.test(html)) {
+    if (/manifest\.webmanifest/.test(html)) return html;
+    return html.replace(
+      /(<link rel="apple-touch-icon"[^>]*>)/,
+      '$1\n    <link rel="manifest" href="https://21stmemory.com/manifest.webmanifest">\n    <meta name="mobile-web-app-capable" content="yes">\n    <meta name="apple-mobile-web-app-capable" content="yes">\n    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">'
+    );
+  }
   return html.replace(
     /(\n([ \t]*)<link rel="icon" href="https:\/\/21stmemory\.com\/images\/favicon-48\.png[^>]*>)/,
     (m, line, indent) => `${line}\n${indent}${APPLE_TOUCH_ICON}`

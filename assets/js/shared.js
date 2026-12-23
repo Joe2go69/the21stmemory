@@ -1186,3 +1186,105 @@ function initSectionScrollSpy() {
     if (el) goRandom(ev);
   });
 })();
+
+// Modernize (Joe, 2026-12-22): shrinking mobile header, site search,
+// image shimmer-off, PWA registration. Nothing leaves the device.
+(function () {
+  var script = document.currentScript;
+  var base = '';
+  if (script && script.src) {
+    var m = script.src.match(/^(.*)assets\/js\/shared\.js/);
+    if (m) base = m[1];
+  }
+  // Shrinking header (mobile)
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () {
+      document.body.classList.toggle('header-shrunk', window.scrollY > 90);
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  // Shimmer off once loaded
+  document.querySelectorAll('img').forEach(function (img) {
+    if (img.complete && img.naturalWidth) img.classList.add('is-loaded');
+    else img.addEventListener('load', function () { img.classList.add('is-loaded'); }, { once: true });
+  });
+  // Site search overlay
+  var overlay = document.querySelector('[data-site-search-overlay]');
+  if (overlay && overlay.parentNode !== document.body) document.body.appendChild(overlay);
+  var input = overlay && overlay.querySelector('[data-site-search-input]');
+  var results = overlay && overlay.querySelector('[data-site-search-results]');
+  var index = null, lastFocus = null;
+  function render(list, q) {
+    if (!results) return;
+    if (!q) { results.innerHTML = '<p class="site-search__empty">Type to search every topic in the archive.</p>'; return; }
+    if (!list.length) { results.innerHTML = '<p class="site-search__empty">No topics match “' + q.replace(/</g, '&lt;') + '”.</p>'; return; }
+    results.innerHTML = list.slice(0, 30).map(function (p) {
+      return '<a class="site-search__result" href="' + base.replace(/\/$/, '') + p.path + '">' +
+        String(p.title).replace(/</g, '&lt;') + '<small>' + String(p.sourceId || '').replace(/-/g, ' ') + '</small></a>';
+    }).join('');
+  }
+  function doSearch() {
+    var q = (input.value || '').trim().toLowerCase();
+    if (!index) { render([], q); return; }
+    if (!q) { render([], ''); return; }
+    var words = q.split(/\s+/);
+    render(index.filter(function (p) {
+      var t = (p.title + ' ' + p.topicId.replace(/-/g, ' ')).toLowerCase();
+      return words.every(function (w) { return t.indexOf(w) !== -1; });
+    }), q);
+  }
+  function openSearch() {
+    if (!overlay) return;
+    lastFocus = document.activeElement;
+    overlay.hidden = false;
+    document.body.style.overflow = 'hidden';
+    render([], '');
+    if (!index) {
+      fetch(base + 'data/dive-manifest.json').then(function (r) { return r.json(); }).then(function (d) {
+        index = (d.pages || []).filter(function (p) { return p.live && p.path && p.title; });
+        doSearch();
+      }).catch(function () { index = []; });
+    }
+    setTimeout(function () { input && input.focus(); }, 30);
+  }
+  function closeSearch() {
+    if (!overlay) return;
+    overlay.hidden = true;
+    document.body.style.overflow = '';
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.addEventListener('click', function (ev) {
+    if (ev.target.closest && ev.target.closest('[data-site-search]')) openSearch();
+    if (ev.target.closest && ev.target.closest('[data-site-search-close]')) closeSearch();
+    if (ev.target === overlay) closeSearch();
+  });
+  if (input) input.addEventListener('input', doSearch);
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && overlay && !overlay.hidden) closeSearch();
+    if ((ev.metaKey || ev.ctrlKey) && ev.key.toLowerCase() === 'k') { ev.preventDefault(); openSearch(); }
+  });
+  // Bottom nav active section
+  (function () {
+    var p = location.pathname;
+    var key = null;
+    if (/\/(listen|radio)\//.test(p)) key = 'listen';
+    else if (/\/news\//.test(p)) key = 'news';
+    else if (/books\.html|\/comics\//.test(p)) key = 'books';
+    else if (/network\.html/.test(p)) key = 'network';
+    else if (/codex|series-|\/dive\/|\/quiz\/|quizzes/.test(p)) key = 'codex';
+    if (key) document.querySelectorAll('.mobile-bottom-nav a[data-nav-key]').forEach(function (a) {
+      if (a.getAttribute('data-nav-key') === key) { a.classList.add('is-active'); a.setAttribute('aria-current', 'page'); }
+    });
+  })();
+  // PWA
+  if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register(base + 'sw.js').catch(function () {});
+    });
+  }
+})();

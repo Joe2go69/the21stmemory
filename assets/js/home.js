@@ -462,14 +462,30 @@ function readLastDive() {
 function paintHomeResume() {
   const el = document.getElementById('home-resume');
   if (!el) return;
-  const item = readUnfinishedQuiz() || readThreeContinue() || readLastDive();
-  if (!item) {
+  const cards = [];
+  const dive = readLastDive();
+  if (dive) cards.push({ href: dive.href, eyebrow: 'Continue where you left off', title: dive.title, sub: 'Return to this topic →' });
+  const quiz = readUnfinishedQuiz();
+  if (quiz) cards.push({ href: quiz.href, eyebrow: 'Quiz in progress', title: quiz.title, sub: 'Pick up where you stopped →' });
+  try {
+    const listened = JSON.parse(localStorage.getItem('21m-immersive-listened') || '[]');
+    if (Array.isArray(listened) && listened.length) {
+      cards.push({ href: 'listen/', eyebrow: 'Keep listening', title: String(listened[listened.length - 1]), sub: listened.length + ' episode' + (listened.length === 1 ? '' : 's') + ' heard on this device →' });
+    }
+    const comics = JSON.parse(localStorage.getItem('21m-comics-read') || '[]');
+    if (Array.isArray(comics) && comics.length) {
+      cards.push({ href: 'comics/', eyebrow: 'Keep reading', title: comics.length + ' comic' + (comics.length === 1 ? '' : 's') + ' read', sub: 'Next in story order →' });
+    }
+  } catch (_) { /* private mode */ }
+  if (!cards.length) {
     el.hidden = true;
     el.textContent = '';
     return;
   }
   el.hidden = false;
-  el.innerHTML = `<a class="text-link" href="${escapeHtml(item.href)}">${escapeHtml(item.label)} · ${escapeHtml(item.title)}</a>`;
+  el.innerHTML = '<div class="home-continue">' + cards.map((c) =>
+    `<a class="home-continue__card" href="${escapeHtml(c.href)}"><small>${escapeHtml(c.eyebrow)}</small><strong>${escapeHtml(c.title)}</strong><span>${escapeHtml(c.sub)}</span></a>`
+  ).join('') + '</div>';
 }
 
 function initHomeTerrain() {
