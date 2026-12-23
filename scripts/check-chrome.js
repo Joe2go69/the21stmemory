@@ -85,6 +85,8 @@ for (const file of pages) {
     else if (nav[0] !== want.nav) problems.push(`${rel}: menu differs from navbar.json (run npm run build)`);
     if (!footer) problems.push(`${rel}: no <footer class="site-footer"> block`);
     else if (normFooter(footer[0]) !== normFooter(want.footer)) problems.push(`${rel}: footer differs from footer.json (run npm run build)`);
+    const navs = (html.match(/class="mobile-bottom-nav"/g) || []).length;
+    if (navs !== 1) problems.push(`${rel}: ${navs} mobile bottom navs (want exactly 1)`);
     checked++;
   }
 

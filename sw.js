@@ -1,5 +1,5 @@
 // 21st Memory service worker — offline for visited pages, fast static assets.
-const CACHE = '21m-v1';
+const CACHE = '21m-v2';
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['/', '/index.html', '/codex.html', '/listen/', '/news/', '/radio/', '/comics/', '/books.html'])).then(() => self.skipWaiting()));
 });

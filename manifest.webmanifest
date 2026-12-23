@@ -1,15 +1,36 @@
 {
-  "name": "21st Memory — Living Archive",
+  "name": "21st Memory \u2014 Living Archive",
   "short_name": "21st Memory",
-  "description": "The Great Remembering — topics, comics, radio, news and immersive audio from the Thalon Thor transmissions.",
+  "description": "The Great Remembering \u2014 topics, comics, radio, news and immersive audio from the Thalon Thor transmissions.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#0F0A1F",
   "theme_color": "#0F0A1F",
   "icons": [
-    { "src": "/images/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/images/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+    {
+      "src": "/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

@@ -24,6 +24,8 @@ const footerHTML = renderFooter(footerData, { basePath: BASE });
 
 const NAV_REGEX = /<nav class="navbar">[\s\S]*?<\/nav>/;
 const FOOTER_REGEX = /<footer class="site-footer">[\s\S]*?<\/footer>/;
+// Old bottom nav lived after </footer>; strip every copy, renderFooter re-adds one.
+const BOTTOM_NAV_REGEX = /\s*<nav class="mobile-bottom-nav"[\s\S]*?<\/nav>/g;
 const CRITICAL_PAINT = `    <!-- Critical paint: solid vault color before main.css (prevents white flash) -->
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
 `;
@@ -176,6 +178,7 @@ for (const file of quizFiles) {
     html = html.replace(NAV_REGEX, navbarHTML);
     changed = true;
   }
+  html = html.replace(BOTTOM_NAV_REGEX, '');
   if (FOOTER_REGEX.test(html)) {
     html = html.replace(FOOTER_REGEX, footerHTML);
     changed = true;

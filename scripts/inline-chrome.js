@@ -18,6 +18,8 @@ const NAV_MARKER = '<!-- SITE-NAV -->';
 const FOOTER_MARKER = '<!-- SITE-FOOTER -->';
 const NAV_REGEX = /<nav class="navbar">[\s\S]*?<\/nav>/;
 const FOOTER_REGEX = /<footer class="site-footer">[\s\S]*?<\/footer>/;
+// Old bottom nav lived after </footer>; strip every copy, renderFooter re-adds one.
+const BOTTOM_NAV_REGEX = /\s*<nav class="mobile-bottom-nav"[\s\S]*?<\/nav>/g;
 const SUPPORT_BLOCK = /<!-- SITE-SUPPORT-START -->[\s\S]*?<!-- SITE-SUPPORT-END -->/;
 
 const navbarData = JSON.parse(
@@ -47,6 +49,7 @@ function inlineChrome(html, file) {
     navUpdated = true;
   }
 
+  html = html.replace(BOTTOM_NAV_REGEX, '');
   if (html.includes(FOOTER_MARKER)) {
     html = html.replace(FOOTER_MARKER, footerHTML);
     footerUpdated = true;
