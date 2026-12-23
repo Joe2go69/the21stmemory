@@ -118,6 +118,7 @@ function staticEntries() {
     { path: '/listen/', priority: '0.9', changefreq: 'weekly' },
     { path: '/comics/', priority: '0.88', changefreq: 'weekly' },
     { path: '/radio/', priority: '0.88', changefreq: 'weekly' },
+    { path: '/news/', priority: '0.88', changefreq: 'weekly' },
     { path: '/support.html', priority: '0.85', changefreq: 'monthly' },
     { path: '/shop.html', priority: '0.8', changefreq: 'monthly' },
     { path: '/source.html', priority: '0.86', changefreq: 'monthly' },

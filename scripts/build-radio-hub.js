@@ -112,6 +112,14 @@ const html = `<!DOCTYPE html>
           <span style="display:block;color:#CFC3F2;font-size:15px;margin-top:2px">${episodes.length} episode${episodes.length === 1 ? '' : 's'} so far — new ones land here first</span>
         </span>
       </div>
+      <a href="../news/" style="display:block;position:relative;border:1px solid #2C2150;border-radius:16px;overflow:hidden;text-decoration:none;margin-bottom:1.5rem">
+        <img src="../images/news-banner-1280.webp" srcset="../images/news-banner-800.webp 800w, ../images/news-banner-1280.webp 1280w" sizes="(max-width: 800px) 100vw, 1152px" alt="" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-height:135px;object-fit:cover">
+        <span style="position:absolute;left:0;right:0;bottom:0;display:block;padding:2rem 1.5rem 1rem;background:linear-gradient(transparent,rgba(15,10,31,.94) 60%)">
+          <span style="display:block;color:#B7A6E8;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">News report</span>
+          <strong style="display:block;color:#F3EFFF;font-size:clamp(20px,3vw,26px);letter-spacing:-.01em">21st Memory News</strong>
+          <span style="display:block;color:#CFC3F2;font-size:15px;margin-top:2px">The news they buried — reports from the remembering →</span>
+        </span>
+      </a>
       <a href="../listen/" style="display:block;position:relative;border:1px solid #2C2150;border-radius:16px;overflow:hidden;text-decoration:none;margin-bottom:1.5rem">
         <img src="../images/immersion-banner-1280.webp" srcset="../images/immersion-banner-800.webp 800w, ../images/immersion-banner-1280.webp 1280w" sizes="(max-width: 800px) 100vw, 1152px" alt="" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-height:135px;object-fit:cover">
         <span style="position:absolute;left:0;right:0;bottom:0;display:block;padding:2rem 1.5rem 1rem;background:linear-gradient(transparent,rgba(15,10,31,.94) 60%)">

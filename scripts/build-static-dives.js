@@ -583,6 +583,11 @@ function mediaFlags(topic) {
     topic.old_time_radio.embed_url &&
     String(topic.old_time_radio.embed_url).trim()
   );
+  const hasNews = !!(
+    topic.news &&
+    topic.news.embed_url &&
+    String(topic.news.embed_url).trim()
+  );
   const hasVideos = getDefaultVideos(topic).length > 0;
   const hasReport = !!(topic.report && String(topic.report).trim() && !topic.report.includes('TODO'));
   return {
@@ -591,10 +596,11 @@ function mediaFlags(topic) {
     hasComic,
     hasImmersive,
     hasRadio,
+    hasNews,
     hasMediaPanel: hasInfographic || hasSlide,
     hasVideos,
     hasReport,
-    hasAny: hasInfographic || hasSlide || hasVideos || hasReport || hasComic || hasImmersive || hasRadio,
+    hasAny: hasInfographic || hasSlide || hasVideos || hasReport || hasComic || hasImmersive || hasRadio || hasNews,
   };
 }
 
@@ -642,50 +648,68 @@ function renderComicCard(comic) {
 // card body for the vertical player (centred, max ~420px desktop).
 // Data: topic.immersive_audio {title, embed_url, watch_url, duration, blurb,
 // cover_image, order}. Pages without the field render no pill, no section.
-function renderImmersiveCard(audio) {
-  if (!audio || !audio.embed_url) return '';
-  const cover = audio.cover_image ? withAsset(audio.cover_image) : '';
-  const duration = audio.duration ? escapeHtml(audio.duration) : '';
-  const blurb = audio.blurb ? `<p class="immersive-card__blurb mt-3">${escapeHtml(audio.blurb)}</p>` : '';
-  const meta = [duration ? `${duration}` : '', 'captioned', 'headphones recommended'].filter(Boolean).join(' · ');
-  return `<div class="immersive-card content-card p-6 md:p-8 flex flex-row gap-6 items-start" style="border:1px solid var(--accent-violet-bright)">
-          <button type="button" class="immersive-card__cover-wrap shrink-0" data-immersive-play data-embed="${escapeAttr(audio.embed_url)}" data-title="${escapeAttr(audio.title || 'Immersive Audio')}" aria-label="Play Immersion episode: ${escapeAttr(audio.title || '')}">
-            ${cover ? `<img src="${escapeAttr(cover)}" alt="Cover of ${escapeHtml(audio.title || 'the immersive audio')}" class="immersive-card__cover rounded-md" loading="lazy" decoding="async">` : ''}
+// Compact listen-format card (Joe, 2026-12-22 dive facelift): Immersion,
+// Radio and News share one Listen section, cards side by side in a grid
+// (stacked on mobile), each labelled with its format. Same play-in-place
+// player (data-immersive-play). Data per format: topic.immersive_audio /
+// topic.old_time_radio / topic.news {title, embed_url, watch_url,
+// duration, blurb, cover_image, order}.
+function renderListenCard(item, label, meta, buttonText, ariaVerb) {
+  if (!item || !item.embed_url) return '';
+  const cover = item.cover_image ? withAsset(item.cover_image) : '';
+  const duration = item.duration ? escapeHtml(item.duration) : '';
+  const blurb = item.blurb ? `<p class="immersive-card__blurb mt-2" style="font-size:14px">${escapeHtml(item.blurb)}</p>` : '';
+  const facts = [duration, 'captioned', 'headphones recommended'].filter(Boolean).join(' · ');
+  return `<div class="immersive-card content-card p-4 flex flex-row gap-4 items-start" style="border:1px solid var(--accent-violet-bright)">
+          <button type="button" class="immersive-card__cover-wrap shrink-0" data-immersive-play data-embed="${escapeAttr(item.embed_url)}" data-title="${escapeAttr(item.title || label)}" aria-label="${ariaVerb}: ${escapeAttr(item.title || '')}">
+            ${cover ? `<img src="${escapeAttr(cover)}" alt="Cover of ${escapeHtml(item.title || label)}" class="immersive-card__cover rounded-md" style="width:110px;height:110px" loading="lazy" decoding="async">` : ''}
             <span class="immersive-card__play" aria-hidden="true">▶</span>
             ${duration ? `<span class="immersive-card__duration">${duration}</span>` : ''}
           </button>
           <div class="immersive-card__body min-w-0">
-            <h3 class="immersive-card__title text-2xl md:text-3xl font-semibold" style="color:var(--accent-violet-text)">${escapeHtml(audio.title || 'Immersive Audio')}</h3>
-            <p class="immersive-card__meta text-lg mt-1" style="color:var(--text-muted)">21st Memory Immersion</p>
+            <p style="color:#B7A6E8;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:0">${label}</p>
+            <h3 class="immersive-card__title text-lg font-semibold mt-1" style="color:var(--accent-violet-text)">${escapeHtml(item.title || label)}</h3>
+            <p class="immersive-card__meta mt-1" style="color:var(--text-muted);font-size:14px">${meta}</p>
             ${blurb}
-            <p class="immersive-card__facts mt-3" style="color:var(--text-muted)">${escapeHtml(meta)}</p>
-            <button type="button" class="btn-primary immersive-card__cta inline-block mt-5" data-immersive-play data-embed="${escapeAttr(audio.embed_url)}" data-title="${escapeAttr(audio.title || 'Immersive Audio')}">Play immersive audio</button>
+            <p class="immersive-card__facts mt-2" style="color:var(--text-muted);font-size:13px">${escapeHtml(facts)}</p>
+            <button type="button" class="btn-primary immersive-card__cta inline-block mt-3" data-immersive-play data-embed="${escapeAttr(item.embed_url)}" data-title="${escapeAttr(item.title || label)}">${buttonText}</button>
           </div>
         </div>`;
 }
-
-// Old-Time Radio card. Same player as Immersive Audio. Data: topic.old_time_radio
-// {title, embed_url, watch_url, duration, blurb, cover_image, order}.
+function renderImmersiveCard(audio) {
+  return renderListenCard(audio, '🌊 Immersion', '21st Memory Immersion', 'Play immersive audio', 'Play Immersion episode');
+}
 function renderRadioCard(radio) {
-  if (!radio || !radio.embed_url) return '';
-  const cover = radio.cover_image ? withAsset(radio.cover_image) : '';
-  const duration = radio.duration ? escapeHtml(radio.duration) : '';
-  const blurb = radio.blurb ? `<p class="immersive-card__blurb mt-3">${escapeHtml(radio.blurb)}</p>` : '';
-  const meta = [duration ? `${duration}` : '', 'captioned', 'headphones recommended'].filter(Boolean).join(' · ');
-  return `<div class="immersive-card content-card p-6 md:p-8 flex flex-row gap-6 items-start" style="border:1px solid var(--accent-violet-bright)">
-          <button type="button" class="immersive-card__cover-wrap shrink-0" data-immersive-play data-embed="${escapeAttr(radio.embed_url)}" data-title="${escapeAttr(radio.title || 'Old-Time Radio')}" aria-label="Play radio episode: ${escapeAttr(radio.title || '')}">
-            ${cover ? `<img src="${escapeAttr(cover)}" alt="Cover of ${escapeHtml(radio.title || 'the radio episode')}" class="immersive-card__cover rounded-md" loading="lazy" decoding="async">` : ''}
-            <span class="immersive-card__play" aria-hidden="true">▶</span>
-            ${duration ? `<span class="immersive-card__duration">${duration}</span>` : ''}
-          </button>
-          <div class="immersive-card__body min-w-0">
-            <h3 class="immersive-card__title text-2xl md:text-3xl font-semibold" style="color:var(--accent-violet-text)">${escapeHtml(radio.title || 'Old-Time Radio')}</h3>
-            <p class="immersive-card__meta text-lg mt-1" style="color:var(--text-muted)">Old-Time Radio</p>
-            ${blurb}
-            <p class="immersive-card__facts mt-3" style="color:var(--text-muted)">${escapeHtml(meta)}</p>
-            <button type="button" class="btn-primary immersive-card__cta inline-block mt-5" data-immersive-play data-embed="${escapeAttr(radio.embed_url)}" data-title="${escapeAttr(radio.title || 'Old-Time Radio')}">Play radio episode</button>
-          </div>
-        </div>`;
+  return renderListenCard(radio, '📻 Radio', '21st Memory Radio', 'Play radio episode', 'Play radio episode');
+}
+function renderNewsCard(news) {
+  return renderListenCard(news, '📰 News', '21st Memory News', 'Play news report', 'Play news report');
+}
+// One Listen section grouping whichever of Immersion / Radio / News the
+// topic carries. Old #immersive-section / #radio-section anchors kept as
+// empty spans so existing links still land here.
+function renderListenSection(topic, flags) {
+  const cards = [
+    flags.hasImmersive ? renderImmersiveCard(topic.immersive_audio) : '',
+    flags.hasRadio ? renderRadioCard(topic.old_time_radio) : '',
+    flags.hasNews ? renderNewsCard(topic.news) : '',
+  ].filter(Boolean);
+  if (!cards.length) return '';
+  const links = [
+    flags.hasImmersive ? `<a href="${ASSET_BASE}listen/">All Immersion episodes →</a>` : '',
+    flags.hasRadio ? `<a href="${ASSET_BASE}radio/">All radio episodes →</a>` : '',
+    flags.hasNews ? `<a href="${ASSET_BASE}news/">All news reports →</a>` : '',
+  ].filter(Boolean).join(' · ');
+  return `
+    <div id="listen-section" class="dive-zone"><span id="immersive-section"></span><span id="radio-section"></span><span id="news-section"></span>
+      ${renderSectionHeading('Listen')}
+      <div class="max-w-6xl mx-auto px-6">
+        <p class="immersive-section__intro">Hear this topic — inside it, dramatised, or reported. Headphones recommended. ${links}</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:1rem">
+        ${cards.join('\n')}
+        </div>
+      </div>
+    </div>`;
 }
 
 function renderJumpPills(flags) {
@@ -702,12 +726,17 @@ function renderJumpPills(flags) {
   }
   if (flags.hasImmersive) {
     pills.push(
-      `<button type="button" data-jump-section="immersive-section" class="btn-jump-pill">Listen</button>`
+      `<button type="button" data-jump-section="listen-section" class="btn-jump-pill">🌊 Immersion</button>`
     );
   }
   if (flags.hasRadio) {
     pills.push(
-      `<button type="button" data-jump-section="radio-section" class="btn-jump-pill">Radio</button>`
+      `<button type="button" data-jump-section="listen-section" class="btn-jump-pill">📻 Radio</button>`
+    );
+  }
+  if (flags.hasNews) {
+    pills.push(
+      `<button type="button" data-jump-section="listen-section" class="btn-jump-pill">📰 News</button>`
     );
   }
   if (flags.hasVideos) {
@@ -1143,31 +1172,7 @@ ${heroBanner}
         : ''
     }
 
-    ${
-      flags.hasImmersive
-        ? `
-    <div id="immersive-section" class="dive-zone">
-      ${renderSectionHeading('21st Memory Immersion')}
-      <div class="max-w-6xl mx-auto px-6">
-        <p class="immersive-section__intro">Listen inside this topic — voices, music and tone, not a summary. <a href="${ASSET_BASE}listen/">All Immersion episodes →</a></p>
-        ${renderImmersiveCard(topic.immersive_audio)}
-      </div>
-    </div>`
-        : ''
-    }
-
-    ${
-      flags.hasRadio
-        ? `
-    <div id="radio-section" class="dive-zone">
-      ${renderSectionHeading('Old-Time Radio')}
-      <div class="max-w-6xl mx-auto px-6">
-        <p class="immersive-section__intro">An old-time radio drama from inside this topic — voices in the dark, headphones recommended. <a href="${ASSET_BASE}radio/">All radio episodes →</a></p>
-        ${renderRadioCard(topic.old_time_radio)}
-      </div>
-    </div>`
-        : ''
-    }
+    ${renderListenSection(topic, flags)}
 
     ${
       flags.hasVideos
@@ -1302,7 +1307,7 @@ ${bodyMain}
     <script src="${ASSET_BASE}assets/js/icons.js" defer></script>
     <script src="${ASSET_BASE}assets/js/topics-utils.js?v=1" defer></script>
     <script src="${ASSET_BASE}assets/js/shared.js" defer></script>
-    <script src="${ASSET_BASE}assets/js/dive-static.js?v=4" defer></script>${flags.hasImmersive || flags.hasRadio ? `\n    <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=2" defer></script>` : ''}
+    <script src="${ASSET_BASE}assets/js/dive-static.js?v=4" defer></script>${flags.hasImmersive || flags.hasRadio || flags.hasNews ? `\n    <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=2" defer></script>` : ''}
 </body>
 </html>
 `;
