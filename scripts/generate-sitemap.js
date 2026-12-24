@@ -122,7 +122,8 @@ function staticEntries() {
     { path: '/support.html', priority: '0.85', changefreq: 'monthly' },
     { path: '/shop.html', priority: '0.8', changefreq: 'monthly' },
     { path: '/source.html', priority: '0.86', changefreq: 'monthly' },
-    { path: '/mega-breakdown.html', priority: '0.84', changefreq: 'monthly' }
+    { path: '/mega-breakdown.html', priority: '0.84', changefreq: 'monthly' },
+    { path: '/privacy.html', priority: '0.4', changefreq: 'yearly' }
   ];
 }
 

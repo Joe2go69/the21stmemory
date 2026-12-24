@@ -262,7 +262,7 @@ function pickHomeSeries(items) {
   const byNewest = [...items].sort((a, b) => seriesTime(b.stats?.added) - seriesTime(a.stats?.added));
   const inProgress = byActivity.filter((i) => (Number(i.stats?.live) || 0) < (Number(i.stats?.total) || 0));
 
-  take(items.find((i) => i.source.start_here), 'Start here');
+  take(items.find((i) => i.source.start_here), 'Foundations');
   take(byNewest[0], 'Newest');
   inProgress.some((i) => take(i, 'Most active'));
   byActivity.forEach((i) => take(i, ''));
