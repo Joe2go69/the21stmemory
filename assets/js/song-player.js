@@ -20,15 +20,9 @@
     mini.classList.toggle('mini-player--expanded');
   });
   var posterEl = mini.querySelector('[data-mini-poster]');
-  var likeBtn = mini.querySelector('[data-mini-like]');
-  var currentId = null;
   function setSong(s) {
-    currentId = s.id;
     if (posterEl) posterEl.src = 'https://i.ytimg.com/vi/' + s.id + '/hqdefault.jpg';
   }
-  if (likeBtn) likeBtn.addEventListener('click', function () {
-    if (currentId) window.open('https://www.youtube.com/watch?v=' + currentId, '_blank', 'noopener');
-  });
 
   var songs = null;
   var last = -1;

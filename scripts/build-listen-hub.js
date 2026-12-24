@@ -216,7 +216,7 @@ const html = `<!DOCTYPE html>
     <script src="${ASSET_BASE}assets/js/listen-marks.js?v=2" defer></script>
     <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=3" defer></script>
     <script src="${ASSET_BASE}assets/js/hub-random.js?v=1" defer></script>
-    <script src="${ASSET_BASE}assets/js/song-player.js?v=4" defer></script>
+    <script src="${ASSET_BASE}assets/js/song-player.js?v=5" defer></script>
 </body>
 </html>
 `;
