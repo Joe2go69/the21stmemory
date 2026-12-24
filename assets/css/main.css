@@ -25463,3 +25463,64 @@ body.mini-open #back-to-top{opacity:0;pointer-events:none}
   .support-give-grid { grid-auto-rows: 1fr; }
   .support-give-card--gofundme { align-content: center; }
 }
+
+/* Give cards: the approved mockup layout restored (Joe, 2026-12-24).
+   The equal-height pass flattened the GoFundMe card into a banner with
+   its words in a row across the top; the mockup Joe approved stacks
+   each card — words at the top, the note low on the left, and the
+   button + QR anchored at the bottom (GoFundMe: action cluster at the
+   right). Equal desktop heights stay (grid-auto-rows above). */
+.support-give-card--gofundme {
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 1.4rem;
+}
+.support-give-card--gofundme .support-give-head {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  min-width: 0;
+}
+.support-give-card--gofundme .support-give-head .support-give-quiet {
+  margin-top: auto;
+}
+.support-give-card--gofundme .support-give-main {
+  flex: 0 1 auto;
+  width: auto;
+  margin-top: 0;
+  padding-top: 0;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+}
+.support-give-card--gofundme .support-give-actions {
+  flex: 0 1 320px;
+  width: 320px;
+  max-width: 100%;
+}
+.support-give-card--gofundme .support-give-qr {
+  width: 110px !important;
+}
+.support-give-qr {
+  width: 92px !important;
+}
+@media (max-width: 760px) {
+  .support-give-card--gofundme {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .support-give-card--gofundme .support-give-head {
+    flex: 0 1 auto;
+  }
+  .support-give-card--gofundme .support-give-main {
+    margin-top: 0.55rem;
+    width: 100%;
+  }
+  .support-give-card--gofundme .support-give-actions {
+    flex: 1 1 auto;
+    width: auto;
+  }
+}
