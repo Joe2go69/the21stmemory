@@ -25393,3 +25393,48 @@ body.mini-open #back-to-top{opacity:0;pointer-events:none}
 .mini-player--expanded .mini-player__tilebtn::after{content:"\2921";right:0;bottom:0;width:28px;height:28px;font-size:14px;line-height:28px;border-radius:8px}
 .mini-player__expandbtn::after{content:"\2922";font-size:13px}
 .mini-player--expanded .mini-player__expandbtn::after{content:"\2921"}
+
+/* Compact give cards (Joe, 2026-12-23): the QR shrinks to a small
+   tile at the left of the button row — no stacked plate, no dead
+   band. Replaces the desktop grid alignment scheme, which reserved
+   an address row in every card and left most of them half empty. */
+.support-give-card{padding:1rem 1.05rem 1.05rem;gap:.35rem}
+.support-give-card .support-card-media__img{opacity:.45}
+.support-give-desc{font-size:.92rem}
+.support-give-main{display:flex;flex-direction:row;align-items:center;gap:14px;width:100%;margin-top:auto;padding-top:.55rem}
+.support-give-qr-wrap{width:auto;flex:none;align-items:center;margin:0}
+.support-give-qr{width:76px;padding:.45rem;border-radius:.7rem}
+.support-give-qr__hint{display:none}
+.support-give-actions{flex:1;width:auto;min-width:0}
+.support-give-card--gofundme .support-give-qr{width:88px}
+.support-give-card--muse .support-give-main{flex-direction:row}
+@media (min-width:1024px){
+  .support-give-main{display:flex}
+  .support-give-actions{display:flex}
+  .support-give-qr-wrap{justify-self:auto}
+}
+@media (max-width:560px){
+  .support-give-qr{width:64px}
+}
+.support-give-qr{width:84px !important;padding:.45rem !important}
+.support-give-qr img{width:100%;height:auto}
+.support-give-card--gofundme .support-give-qr{width:96px !important}
+.support-give-desc{margin-bottom:.3rem}
+.support-give-quiet{margin-bottom:0}
+@media (max-width:560px){
+  .support-give-qr{width:72px !important}
+}
+.support-give-card--gofundme .support-give-main{margin-top:.9rem}
+
+/* Featured GoFundMe card: text left, action row right — a banner,
+   not a stretched column. */
+.support-give-card--gofundme{flex-direction:row;flex-wrap:wrap;align-items:center;gap:1.2rem}
+.support-give-card--gofundme .support-give-head{flex:1 1 330px;display:flex;flex-direction:column;gap:.35rem}
+.support-give-card--gofundme .support-give-main{flex:1 1 330px;margin-top:0}
+@media (max-width:760px){
+  .support-give-card--gofundme{flex-direction:column;align-items:stretch}
+}
+@media (max-width:760px){
+  .support-give-card--gofundme .support-give-head,
+  .support-give-card--gofundme .support-give-main{flex:0 1 auto}
+}
