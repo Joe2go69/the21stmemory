@@ -291,155 +291,121 @@ function renderSupportPage(footerData, options = {}) {
     })
     .join('');
 
-  const qrPlate = (src, alt, width, height) =>
+  const qrPlate = (src, alt) =>
     src
-      ? `<figure class="support-give-qr-wrap">
-              <div class="support-give-qr">
-                <img src="${src}" alt="${alt}" width="${width}" height="${height}" decoding="async" />
-              </div>
-              <figcaption class="support-give-qr__hint">Scan from another device</figcaption>
-            </figure>`
+      ? `<div class="support-give-qr">
+                <img src="${src}" alt="${alt}" width="640" height="640" decoding="async" />
+              </div>`
       : '';
 
-  const giveActions = (inner) =>
-    `<div class="support-give-main">${inner}</div>`;
+  const giveHead = (iconCls, iconSvg, label, tag) => `<div class="support-give-head">
+            <span class="support-give-icon ${iconCls}" aria-hidden="true">${iconSvg}</span>
+            <span class="support-give-label-row"><span class="support-give-label">${label}</span>${tag ? `<span class="support-give-tag">${tag}</span>` : ''}</span>
+          </div>`;
 
-  const gofundmeMedia = cardMedia(gofundme?.image);
+  const qrActions = (href, rel, buttonText) => `<div class="support-give-actions">
+                <a href="${href}" target="_blank" rel="${rel}" class="btn-primary">
+                  <span>${buttonText}</span>
+                </a>
+                <p class="support-give-scan">or scan with your phone</p>
+              </div>`;
+
+  const qrMain = (qr, actions) => `<div class="support-give-main">
+            <div class="support-give-qrrow">
+              ${qr}
+              ${actions}
+            </div>
+          </div>`;
+
   const gofundmeQrSrc = gofundme?.qrImage ? withBasePath(gofundme.qrImage, basePath) : '';
-  const gofundmeQr = qrPlate(
-    gofundmeQrSrc,
-    gofundme?.qrAlt || 'GoFundMe QR code for 21st Memory donations',
-    528,
-    528
-  );
   const gofundmeQuiet = (gofundme?.quiet || '').trim()
     ? `<p class="support-give-quiet">${gofundme.quiet.trim()}</p>`
     : '';
   const gofundmeCard = gofundme
-    ? `<article class="support-give-card memory-card static-card support-give-card--gofundme${gofundmeMedia ? ' has-media' : ''}${gofundmeQrSrc ? ' support-give-card--qr' : ''}">
-            ${gofundmeMedia}
-            <span class="support-give-icon support-give-icon--heart" aria-hidden="true">${SITE_ICON_SVGS.heart}</span>
-            <span class="support-give-label">${gofundme.label || 'GoFundMe'}</span>
+    ? `<article class="support-give-card support-give-card--gofundme">
+            ${giveHead('support-give-icon--heart', SITE_ICON_SVGS.heart, gofundme.label || 'GoFundMe')}
             <p class="support-give-desc">${gofundme.hint}</p>
             ${gofundmeQuiet}
-            ${giveActions(`${gofundmeQr}
-              <div class="support-give-actions">
-                <a href="${gofundme.href}" target="_blank" rel="noopener noreferrer" class="btn-primary">
-                  <span>${gofundme.buttonText || 'Give on GoFundMe'}</span>
-                </a>
-              </div>`)}
+            ${qrMain(
+              qrPlate(gofundmeQrSrc, gofundme?.qrAlt || 'GoFundMe QR code for 21st Memory donations'),
+              qrActions(gofundme.href, 'noopener noreferrer', gofundme.buttonText || 'Give on GoFundMe')
+            )}
           </article>`
     : '';
 
-  const paypalMedia = cardMedia(paypal?.image);
   const paypalQrSrc = paypal?.qrImage ? withBasePath(paypal.qrImage, basePath) : '';
-  const paypalQr = qrPlate(
-    paypalQrSrc,
-    paypal?.qrAlt || 'PayPal QR code for 21st Memory donations',
-    500,
-    500
-  );
   const paypalCard = paypal
-    ? `<article class="support-give-card memory-card static-card support-give-card--paypal${paypalMedia ? ' has-media' : ''}${paypalQrSrc ? ' support-give-card--qr' : ''}">
-            ${paypalMedia}
-            <span class="support-give-icon support-give-icon--heart" aria-hidden="true">${SITE_ICON_SVGS.heart}</span>
-            <span class="support-give-label">${paypal.label || 'PayPal'}</span>
+    ? `<article class="support-give-card support-give-card--paypal">
+            ${giveHead('support-give-icon--heart', SITE_ICON_SVGS.heart, paypal.label || 'PayPal')}
             <p class="support-give-desc">${paypal.hint}</p>
-            ${giveActions(`${paypalQr}
-              <div class="support-give-actions">
-                <a href="${paypal.href}" target="_blank" rel="noopener noreferrer" class="btn-primary">
-                  <span>${paypal.buttonText || 'Give on PayPal'}</span>
-                </a>
-              </div>`)}
+            ${qrMain(
+              qrPlate(paypalQrSrc, paypal?.qrAlt || 'PayPal QR code for 21st Memory donations'),
+              qrActions(paypal.href, 'noopener noreferrer', paypal.buttonText || 'Give on PayPal')
+            )}
           </article>`
     : '';
 
-  const starlinkMedia = cardMedia(starlink?.image);
   const starlinkQrSrc = starlink?.qrImage ? withBasePath(starlink.qrImage, basePath) : '';
-  const starlinkQr = qrPlate(
-    starlinkQrSrc,
-    starlink?.qrAlt || 'Starlink referral QR code for 21st Memory',
-    720,
-    720
-  );
   const starlinkCard = starlink
-    ? `<article class="support-give-card memory-card static-card support-give-card--starlink${starlinkMedia ? ' has-media' : ''}${starlinkQrSrc ? ' support-give-card--qr' : ''}">
-            ${starlinkMedia}
-            <span class="support-give-icon support-give-icon--starlink" aria-hidden="true">${SITE_ICON_SVGS.satellite}</span>
-            <span class="support-give-label-row"><span class="support-give-label">Starlink</span><span class="support-give-tag">Referral</span></span>
+    ? `<article class="support-give-card support-give-card--starlink">
+            ${giveHead('support-give-icon--starlink', SITE_ICON_SVGS.satellite, 'Starlink', 'Referral')}
             <p class="support-give-desc">${starlink.hint}</p>
-            ${giveActions(`${starlinkQr}
-              <div class="support-give-actions">
-                <a href="${starlink.href}" target="_blank" rel="sponsored noopener noreferrer" class="btn-primary">
-                  <span>${starlink.buttonText || 'Use the referral link'}</span>
-                </a>
-              </div>`)}
+            ${qrMain(
+              qrPlate(starlinkQrSrc, starlink?.qrAlt || 'Starlink referral QR code for 21st Memory'),
+              qrActions(starlink.href, 'sponsored noopener noreferrer', starlink.buttonText || 'Use the referral link')
+            )}
           </article>`
     : '';
 
   const qrSrc = withBasePath(s.qrImage || 'assets/images/bitcoin-qr.png', basePath);
   const qrAlt = s.qrAlt || 'Bitcoin QR code for 21st Memory donations';
-  const btcMedia = cardMedia(s.bitcoinImage);
-  const btcCard = `<article class="support-give-card memory-card static-card support-give-card--btc support-give-card--qr${btcMedia ? ' has-media' : ''}">
-            ${btcMedia}
-            <span class="support-give-icon support-give-icon--btc" aria-hidden="true">${bitcoinIconSvg()}</span>
-            <span class="support-give-label">Bitcoin</span>
+  const btcCard = `<article class="support-give-card support-give-card--btc">
+            ${giveHead('support-give-icon--btc', bitcoinIconSvg(), 'Bitcoin')}
             <p class="support-give-desc">${bitcoinHint}</p>
-            ${giveActions(`${qrPlate(qrSrc, qrAlt, 592, 592)}
-              <div class="support-give-actions">
+            <div class="support-give-main">
+              <div class="support-give-plate">
                 <code class="footer-support-address" id="btc-address" title="${btcAddress}">${btcDisplay}</code>
-                <button type="button" class="btn-primary footer-support-copy" data-copy-target="btc-address" data-copy-text="${btcAddress}" aria-label="Copy address (Bitcoin)"><span>Copy address</span></button>
-              </div>`)}
+                <button type="button" class="support-give-copy footer-support-copy" data-copy-target="btc-address" data-copy-text="${btcAddress}" aria-label="Copy address (Bitcoin)"><span>Copy</span></button>
+              </div>
+              <div class="support-give-qrrow">
+                ${qrPlate(qrSrc, qrAlt)}
+                <p class="support-give-scan support-give-scan--side">Scan with a wallet app to send to this address.</p>
+              </div>
+            </div>
           </article>`;
 
   const muse = s.muse;
-  const museMedia = cardMedia(muse?.image);
   const museQuiet = (muse?.quiet || '').trim()
     ? `<p class="support-give-quiet">${muse.quiet.trim()}</p>`
     : '';
   const museCard = muse
-    ? `<article class="support-give-card memory-card static-card support-give-card--muse${museMedia ? ' has-media' : ''} support-give-card--qr">
-            ${museMedia}
-            <span class="support-give-icon support-give-icon--muse" aria-hidden="true">${SITE_ICON_SVGS.sparkle}</span>
-            <span class="support-give-label-row"><span class="support-give-label">${muse.label || 'Muse'}</span><span class="support-give-tag">Referral</span></span>
+    ? `<article class="support-give-card support-give-card--muse">
+            ${giveHead('support-give-icon--muse', SITE_ICON_SVGS.sparkle, muse.label || 'Muse', 'Referral')}
             <p class="support-give-desc">${muse.desc}</p>
             ${museQuiet}
-            ${giveActions(`<figure class="support-give-qr-wrap">
-              <div class="support-give-code-plate">
+            <div class="support-give-main">
+              <div class="support-give-plate">
                 <code class="footer-support-address" id="muse-code" title="${muse.code}">${muse.code}</code>
-                <button type="button" class="btn-primary footer-support-copy" data-copy-target="muse-code" data-copy-text="${muse.code}" aria-label="Copy code (Muse invite)"><span>Copy code</span></button>
+                <button type="button" class="support-give-copy footer-support-copy" data-copy-target="muse-code" data-copy-text="${muse.code}" aria-label="Copy code (Muse invite)"><span>Copy</span></button>
               </div>
-            </figure>
               <div class="support-give-actions">
-                <div class="support-give-actions-stack">
                 <a href="${muse.href}" target="_blank" rel="sponsored noopener noreferrer" class="btn-primary">
                   <span>${muse.buttonText || 'Join Muse'}</span>
                 </a>
-                </div>
-              </div>`)}
+              </div>
+            </div>
           </article>`
     : '';
 
-  const shopMedia = cardMedia(shop?.image);
   const shopQrSrc = shop?.qrImage ? withBasePath(shop.qrImage, basePath) : '';
-  const shopQr = qrPlate(
-    shopQrSrc,
-    shop?.qrAlt || 'Shop QR code for the 21st Memory store',
-    720,
-    720
-  );
   const shopCard = shop
-    ? `<article class="support-give-card memory-card static-card support-give-card--shop${shopMedia ? ' has-media' : ''}${shopQrSrc ? ' support-give-card--qr' : ''}">
-            ${shopMedia}
-            <span class="support-give-icon support-give-icon--globe" aria-hidden="true">${SITE_ICON_SVGS.globe}</span>
-            <span class="support-give-label">${shop.label || 'Shop'}</span>
+    ? `<article class="support-give-card support-give-card--shop">
+            ${giveHead('support-give-icon--globe', SITE_ICON_SVGS.globe, shop.label || 'Shop')}
             <p class="support-give-desc">${shop.hint}</p>
-            ${giveActions(`${shopQr}
-              <div class="support-give-actions">
-                <a href="${shop.href}" target="_blank" rel="noopener noreferrer" class="btn-primary">
-                  <span>${shop.buttonText || 'See the shop'}</span>
-                </a>
-              </div>`)}
+            ${qrMain(
+              qrPlate(shopQrSrc, shop?.qrAlt || 'Shop QR code for the 21st Memory store'),
+              qrActions(shop.href, 'noopener noreferrer', shop.buttonText || 'See the shop')
+            )}
           </article>`
     : '';
 

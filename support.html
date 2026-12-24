@@ -115,10 +115,10 @@
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="assets/css/main.min.css?v=46" as="style">
+    <link rel="preload" href="assets/css/main.min.css?v=48" as="style">
     <link rel="stylesheet" href="assets/css/tailwind.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
-    <link rel="stylesheet" href="assets/css/main.min.css?v=46">
+    <link rel="stylesheet" href="assets/css/main.min.css?v=48">
 </head>
 <body class="cosmic-bg page-interior page-support">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -207,130 +207,124 @@
       <section id="give" class="support-give home-section-anchor" aria-labelledby="give-heading">
         <h2 class="section-eyebrow mb-5" id="give-heading">Ways to give</h2>
         <div class="support-give-grid">
-          <article class="support-give-card memory-card static-card support-give-card--gofundme has-media support-give-card--qr">
-            <span class="support-card-media" aria-hidden="true">
-            <img src="images/gofundme.webp" alt="" class="support-card-media__img" width="960" height="540" loading="lazy" decoding="async" />
-            <span class="support-card-media__scrim"></span>
-          </span>
+          <article class="support-give-card support-give-card--gofundme">
             <div class="support-give-head">
             <span class="support-give-icon support-give-icon--heart" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
-            <span class="support-give-label">GoFundMe</span>
+            <span class="support-give-label-row"><span class="support-give-label">GoFundMe</span></span>
+          </div>
             <p class="support-give-desc">Card or bank. Covers power, internet and the AI tools behind the videos.</p>
             <p class="support-give-quiet">The full story lives on the campaign page.</p>
-            </div>
-            <div class="support-give-main"><figure class="support-give-qr-wrap">
+            <div class="support-give-main">
+            <div class="support-give-qrrow">
               <div class="support-give-qr">
-                <img src="assets/images/gofundme-qr.png" alt="GoFundMe QR code for 21st Memory donations" width="528" height="528" decoding="async" />
+                <img src="assets/images/gofundme-qr.png" alt="GoFundMe QR code for 21st Memory donations" width="640" height="640" decoding="async" />
               </div>
-              <figcaption class="support-give-qr__hint">Scan from another device</figcaption>
-            </figure>
               <div class="support-give-actions">
                 <a href="https://gofund.me/a1603af10" target="_blank" rel="noopener noreferrer" class="btn-primary">
                   <span>Give on GoFundMe</span>
                 </a>
-              </div></div>
-          </article>
-          <article class="support-give-card memory-card static-card support-give-card--paypal has-media support-give-card--qr">
-            <span class="support-card-media" aria-hidden="true">
-            <img src="images/paypal.webp" alt="" class="support-card-media__img" width="960" height="540" loading="lazy" decoding="async" />
-            <span class="support-card-media__scrim"></span>
-          </span>
-            <span class="support-give-icon support-give-icon--heart" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
-            <span class="support-give-label">PayPal</span>
-            <p class="support-give-desc">A gift through PayPal, straight to the archive. Covers power, internet and the AI tools behind the videos.</p>
-            <div class="support-give-main"><figure class="support-give-qr-wrap">
-              <div class="support-give-qr">
-                <img src="assets/images/paypal-qr.png" alt="PayPal QR code for 21st Memory donations" width="500" height="500" decoding="async" />
+                <p class="support-give-scan">or scan with your phone</p>
               </div>
-              <figcaption class="support-give-qr__hint">Scan from another device</figcaption>
-            </figure>
+            </div>
+          </div>
+          </article>
+          <article class="support-give-card support-give-card--paypal">
+            <div class="support-give-head">
+            <span class="support-give-icon support-give-icon--heart" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+            <span class="support-give-label-row"><span class="support-give-label">PayPal</span></span>
+          </div>
+            <p class="support-give-desc">A gift through PayPal, straight to the archive. Covers power, internet and the AI tools behind the videos.</p>
+            <div class="support-give-main">
+            <div class="support-give-qrrow">
+              <div class="support-give-qr">
+                <img src="assets/images/paypal-qr.png" alt="PayPal QR code for 21st Memory donations" width="640" height="640" decoding="async" />
+              </div>
               <div class="support-give-actions">
                 <a href="https://paypal.me/joewimber" target="_blank" rel="noopener noreferrer" class="btn-primary">
                   <span>Give on PayPal</span>
                 </a>
-              </div></div>
+                <p class="support-give-scan">or scan with your phone</p>
+              </div>
+            </div>
+          </div>
           </article>
-          <article class="support-give-card memory-card static-card support-give-card--starlink has-media support-give-card--qr">
-            <span class="support-card-media" aria-hidden="true">
-            <img src="images/starlink.webp" alt="" class="support-card-media__img" width="960" height="540" loading="lazy" decoding="async" />
-            <span class="support-card-media__scrim"></span>
-          </span>
+          <article class="support-give-card support-give-card--starlink">
+            <div class="support-give-head">
             <span class="support-give-icon support-give-icon--starlink" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 7 9 3 5 7l4 4"/><path d="m17 11 4 4-4 4-4-4"/><path d="m8 12 4 4"/><circle cx="19" cy="5" r="2"/><path d="M15 15a6 6 0 0 1-6 6"/></svg></span>
             <span class="support-give-label-row"><span class="support-give-label">Starlink</span><span class="support-give-tag">Referral</span></span>
+          </div>
             <p class="support-give-desc">A new customer who orders through this link, and the archive, each get $100 after two months. Cash or service credit.</p>
-            <div class="support-give-main"><figure class="support-give-qr-wrap">
+            <div class="support-give-main">
+            <div class="support-give-qrrow">
               <div class="support-give-qr">
-                <img src="assets/images/starlink-qr.png" alt="Starlink referral QR code for 21st Memory" width="720" height="720" decoding="async" />
+                <img src="assets/images/starlink-qr.png" alt="Starlink referral QR code for 21st Memory" width="640" height="640" decoding="async" />
               </div>
-              <figcaption class="support-give-qr__hint">Scan from another device</figcaption>
-            </figure>
               <div class="support-give-actions">
                 <a href="https://starlink.com/residential?referral=RC-DF-13754617-58626-7" target="_blank" rel="sponsored noopener noreferrer" class="btn-primary">
                   <span>Use the referral link</span>
                 </a>
-              </div></div>
-          </article>
-          <article class="support-give-card memory-card static-card support-give-card--btc support-give-card--qr has-media">
-            <span class="support-card-media" aria-hidden="true">
-            <img src="images/bitcoin-preview.webp" alt="" class="support-card-media__img" width="960" height="540" loading="lazy" decoding="async" />
-            <span class="support-card-media__scrim"></span>
-          </span>
-            <span class="support-give-icon support-give-icon--btc" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 8.5h4.2a2 2 0 0 1 0 4H9.5zm0 4h4.6a2 2 0 0 1 0 4H9.5z"/><path d="M11 7v1.5M13 7v1.5M11 15.5V17M13 15.5V17"/></svg></span>
-            <span class="support-give-label">Bitcoin</span>
-            <p class="support-give-desc">Direct. No platform in the middle.</p>
-            <div class="support-give-main"><figure class="support-give-qr-wrap">
-              <div class="support-give-qr">
-                <img src="assets/images/bitcoin-qr.png" alt="Bitcoin QR code for 21st Memory donations" width="592" height="592" decoding="async" />
+                <p class="support-give-scan">or scan with your phone</p>
               </div>
-              <figcaption class="support-give-qr__hint">Scan from another device</figcaption>
-            </figure>
-              <div class="support-give-actions">
-                <code class="footer-support-address" id="btc-address" title="bc1qnwnappv4zjpvd24jmgyr67jagvcdl962dc9ksx">bc1qnwnappv4…62dc9ksx</code>
-                <button type="button" class="btn-primary footer-support-copy" data-copy-target="btc-address" data-copy-text="bc1qnwnappv4zjpvd24jmgyr67jagvcdl962dc9ksx" aria-label="Copy address (Bitcoin)"><span>Copy address</span></button>
-              </div></div>
+            </div>
+          </div>
           </article>
-          <article class="support-give-card memory-card static-card support-give-card--muse has-media support-give-card--qr">
-            <span class="support-card-media" aria-hidden="true">
-            <img src="images/codex-banner-960.webp" srcset="images/codex-banner-640.webp 640w, images/codex-banner-960.webp 960w" sizes="(max-width: 720px) 100vw, 380px" alt="" class="support-card-media__img" width="960" height="523" loading="lazy" decoding="async" />
-            <span class="support-card-media__scrim"></span>
-          </span>
+          <article class="support-give-card support-give-card--btc">
+            <div class="support-give-head">
+            <span class="support-give-icon support-give-icon--btc" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 8.5h4.2a2 2 0 0 1 0 4H9.5zm0 4h4.6a2 2 0 0 1 0 4H9.5z"/><path d="M11 7v1.5M13 7v1.5M11 15.5V17M13 15.5V17"/></svg></span>
+            <span class="support-give-label-row"><span class="support-give-label">Bitcoin</span></span>
+          </div>
+            <p class="support-give-desc">Direct. No platform in the middle.</p>
+            <div class="support-give-main">
+              <div class="support-give-plate">
+                <code class="footer-support-address" id="btc-address" title="bc1qnwnappv4zjpvd24jmgyr67jagvcdl962dc9ksx">bc1qnwnappv4…62dc9ksx</code>
+                <button type="button" class="support-give-copy footer-support-copy" data-copy-target="btc-address" data-copy-text="bc1qnwnappv4zjpvd24jmgyr67jagvcdl962dc9ksx" aria-label="Copy address (Bitcoin)"><span>Copy</span></button>
+              </div>
+              <div class="support-give-qrrow">
+                <div class="support-give-qr">
+                <img src="assets/images/bitcoin-qr.png" alt="Bitcoin QR code for 21st Memory donations" width="640" height="640" decoding="async" />
+              </div>
+                <p class="support-give-scan support-give-scan--side">Scan with a wallet app to send to this address.</p>
+              </div>
+            </div>
+          </article>
+          <article class="support-give-card support-give-card--muse">
+            <div class="support-give-head">
             <span class="support-give-icon support-give-icon--muse" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span>
             <span class="support-give-label-row"><span class="support-give-label">Muse</span><span class="support-give-tag">Referral</span></span>
+          </div>
             <p class="support-give-desc">The AI assistant that runs this archive's day-to-day work. Join with my code and we both get 1 billion Muse tokens — free for you, and it keeps the work going.</p>
             <p class="support-give-quiet">Redeem the code in Settings within 48 hours of joining.</p>
-            <div class="support-give-main"><figure class="support-give-qr-wrap">
-              <div class="support-give-code-plate">
+            <div class="support-give-main">
+              <div class="support-give-plate">
                 <code class="footer-support-address" id="muse-code" title="OV04CQ">OV04CQ</code>
-                <button type="button" class="btn-primary footer-support-copy" data-copy-target="muse-code" data-copy-text="OV04CQ" aria-label="Copy code (Muse invite)"><span>Copy code</span></button>
+                <button type="button" class="support-give-copy footer-support-copy" data-copy-target="muse-code" data-copy-text="OV04CQ" aria-label="Copy code (Muse invite)"><span>Copy</span></button>
               </div>
-            </figure>
               <div class="support-give-actions">
-                <div class="support-give-actions-stack">
                 <a href="https://muse.ai/join" target="_blank" rel="sponsored noopener noreferrer" class="btn-primary">
                   <span>Join Muse</span>
                 </a>
-                </div>
-              </div></div>
-          </article>
-          <article class="support-give-card memory-card static-card support-give-card--shop has-media support-give-card--qr">
-            <span class="support-card-media" aria-hidden="true">
-            <img src="images/shop-banner-960.webp" srcset="images/shop-banner-640.webp 640w, images/shop-banner-960.webp 960w" sizes="(max-width: 720px) 100vw, 380px" alt="" class="support-card-media__img" width="960" height="523" loading="lazy" decoding="async" />
-            <span class="support-card-media__scrim"></span>
-          </span>
-            <span class="support-give-icon support-give-icon--globe" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
-            <span class="support-give-label">Shop</span>
-            <p class="support-give-desc">Take the message out into the world. A shirt starts conversations a website can't — a small collection for those who want to carry the remembering with them, and wearing it supports the work behind it.</p>
-            <div class="support-give-main"><figure class="support-give-qr-wrap">
-              <div class="support-give-qr">
-                <img src="assets/images/shop-qr.png" alt="Shop QR code for the 21st Memory store" width="720" height="720" decoding="async" />
               </div>
-              <figcaption class="support-give-qr__hint">Scan from another device</figcaption>
-            </figure>
+            </div>
+          </article>
+          <article class="support-give-card support-give-card--shop">
+            <div class="support-give-head">
+            <span class="support-give-icon support-give-icon--globe" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+            <span class="support-give-label-row"><span class="support-give-label">Shop</span></span>
+          </div>
+            <p class="support-give-desc">Take the message out into the world. A shirt starts conversations a website can't — a small collection for those who want to carry the remembering with them, and wearing it supports the work behind it.</p>
+            <div class="support-give-main">
+            <div class="support-give-qrrow">
+              <div class="support-give-qr">
+                <img src="assets/images/shop-qr.png" alt="Shop QR code for the 21st Memory store" width="640" height="640" decoding="async" />
+              </div>
               <div class="support-give-actions">
                 <a href="https://shop.21stmemory.com" target="_blank" rel="noopener noreferrer" class="btn-primary">
                   <span>See the shop</span>
                 </a>
-              </div></div>
+                <p class="support-give-scan">or scan with your phone</p>
+              </div>
+            </div>
+          </div>
           </article>
         </div>
         <p class="support-give-referral-note">Starlink and Muse are referral links; we both get a credit.</p>

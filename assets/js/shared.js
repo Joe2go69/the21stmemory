@@ -593,9 +593,10 @@ function initNavbarScrollState() {
 }
 
 function initFooterSupportCopy() {
-  const copyBtn = document.querySelector('.footer-support-copy');
-  if (!copyBtn) return;
-
+  // Bind every copy button on the page (support page has several:
+  // Bitcoin address, Muse code, plus the footer one). Binding only
+  // the first match left the others dead.
+  document.querySelectorAll('.footer-support-copy').forEach((copyBtn) => {
   const targetId = copyBtn.getAttribute('data-copy-target');
   const target = targetId ? document.getElementById(targetId) : null;
   // Prefer inner label span so button sheen/stacking stays intact
@@ -655,6 +656,7 @@ function initFooterSupportCopy() {
         setLabel(originalLabel);
       }, 2500);
     }
+  });
   });
 }
 

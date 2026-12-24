@@ -22466,20 +22466,6 @@ a.support-way:focus-visible {
   margin-right: auto;
 }
 
-.support-give-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.85rem;
-  align-items: stretch;
-}
-
-@media (min-width: 1024px) {
-  .support-give-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.85rem;
-  }
-}
-
 .support-give-card,
 .support-way.has-media,
 a.support-way.has-media {
@@ -22541,36 +22527,68 @@ a.support-way.has-media .support-way__desc {
   color: #F8FAFC;
 }
 
+/* ------------------------------------------------------------------
+   Support give cards — one system (Joe, 2026-12-24). Six identical
+   cards: flat surface, icon + name header, one description, and an
+   action zone pinned to the bottom. QR plates are a fixed scannable
+   size on desktop and drop out on phones, where the button is the
+   action. Replaces every earlier give-card patch layer.
+   ------------------------------------------------------------------ */
+.support-give-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+  align-items: stretch;
+}
+
+@media (min-width: 640px) {
+  .support-give-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .support-give-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 .support-give-card {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 0.45rem;
+  gap: 0.75rem;
   height: 100%;
-  min-height: 0;
-  padding: 1.15rem 1.2rem 1.2rem;
+  padding: 1.4rem;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #1E1544 0%, #150E30 100%);
+  border: 1px solid rgba(167, 139, 250, 0.34);
+  box-shadow:
+    0 14px 34px rgba(0, 0, 0, 0.38),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
 }
 
-.support-give-card .btn-primary {
-  width: 100%;
-  margin-top: 0;
+.support-give-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
 }
 
 .support-give-icon {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 2.5rem;
-  height: 2.5rem;
-  border-radius: var(--radius-icon, 14px);
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 12px;
   color: var(--text-soft);
   background: rgba(91, 33, 182, 0.16);
   border: 1px solid rgba(124, 58, 237, 0.28);
 }
 
 .support-give-icon svg {
-  width: 1.25rem;
-  height: 1.25rem;
+  width: 1.3rem;
+  height: 1.3rem;
 }
 
 .support-give-icon--heart {
@@ -22602,13 +22620,12 @@ a.support-way.has-media .support-way__desc {
 .support-give-desc {
   margin: 0;
   font-size: var(--fs-sm);
-  line-height: 1.5;
+  line-height: 1.55;
   color: var(--text-muted);
-  flex: 0 1 auto;
 }
 
 .support-give-quiet {
-  margin: 0.1rem 0 0;
+  margin: 0;
   font-size: var(--fs-xs);
   font-weight: 500;
   line-height: 1.45;
@@ -22616,143 +22633,122 @@ a.support-way.has-media .support-way__desc {
 }
 
 .support-give-main {
+  margin-top: auto;
+  padding-top: 0.4rem;
   display: flex;
   flex-direction: column;
+  gap: 0.65rem;
+  width: 100%;
+}
+
+.support-give-qrrow {
+  display: flex;
+  gap: 0.9rem;
   align-items: stretch;
-  gap: 0.85rem;
-  width: 100%;
-  margin-top: 0.55rem;
-}
-
-.support-give-actions {
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-  width: 100%;
-  order: -1;
-}
-
-.support-give-qr-wrap {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.4rem;
-  width: 100%;
-  margin: 0;
-  order: 1;
 }
 
 .support-give-qr {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  flex: none;
   box-sizing: border-box;
-  width: min(10.5rem, 58vw);
-  margin: 0;
-  padding: 0.7rem;
-  border-radius: 0.95rem;
+  width: 140px;
+  height: 140px;
+  padding: 10px;
+  border-radius: 14px;
   background: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.92);
-  box-shadow:
-    0 16px 36px -16px rgba(0, 0, 0, 0.72),
-    0 0 0 1px rgba(15, 10, 31, 0.14);
-  filter: none;
-  mix-blend-mode: normal;
-  isolation: isolate;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
 }
 
 .support-give-qr img {
   display: block;
   width: 100%;
-  height: auto;
-  aspect-ratio: 1 / 1;
-  object-fit: contain;
-  background: #fff;
-  image-rendering: -webkit-optimize-contrast;
-  image-rendering: crisp-edges;
-  image-rendering: pixelated;
-  filter: none;
-  mix-blend-mode: normal;
-  opacity: 1;
+  height: 100%;
 }
 
-.support-give-qr__hint {
+.support-give-actions {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.support-give-actions .btn-primary {
+  width: 100%;
+  margin-top: 0;
+  font-size: 0.94rem;
+  padding-left: 0.7rem;
+  padding-right: 0.7rem;
+}
+
+.support-give-main > .support-give-actions .btn-primary {
+  min-height: 3rem;
+}
+
+.support-give-scan {
   margin: 0;
-  font-size: var(--fs-kicker);
-  font-style: normal;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  line-height: 1.35;
+  font-size: var(--fs-xs);
+  line-height: 1.4;
   color: var(--text-dim);
   text-align: center;
 }
 
-@media (min-width: 1024px) {
-  /*
-    Pin QR / address / button to the same rows across the three cards.
-    Bitcoin's address occupies row 2; the other cards leave that row empty
-    so every plate and every button share a line.
-  */
-  .support-give-main {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows:
-      auto
-      minmax(calc((0.75rem * 1.45) + 1rem + 2px), auto)
-      auto;
-    align-items: start;
-    justify-items: stretch;
-    gap: 0.5rem;
-    margin-top: auto;
-    width: 100%;
-  }
+.support-give-scan--side {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  text-align: left;
+}
 
-  .support-give-qr-wrap {
-    grid-row: 1;
-    order: 0;
-    justify-self: center;
-  }
+.support-give-plate {
+  display: flex;
+  gap: 0.5rem;
+}
 
-  .support-give-actions {
-    display: contents;
-  }
+.support-give-plate .footer-support-address {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  height: 3rem;
+  padding: 0 0.6rem;
+  box-sizing: border-box;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 12px;
+  color: #F1EBFF;
+  font-size: 0.84rem;
+  white-space: nowrap;
+  overflow: hidden;
+}
 
-  .support-give-card--qr .footer-support-address {
-    grid-row: 2;
-    margin: 0;
-  }
+.support-give-card--muse .support-give-plate .footer-support-address {
+  font-size: 1.05rem;
+  letter-spacing: 0.12em;
+}
 
-  .support-give-card--qr .btn-primary {
-    grid-row: 3;
-    margin-top: 0;
-    width: 100%;
-    justify-self: stretch;
-  }
+.support-give-copy {
+  flex: none;
+  height: 3rem;
+  padding: 0 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(167, 139, 250, 0.4);
+  background: rgba(124, 58, 237, 0.18);
+  color: #EDE9FE;
+  font-weight: 600;
+  font-size: 0.9rem;
+  font-family: inherit;
+  cursor: pointer;
+}
 
-  .support-give-qr {
-    width: 13rem;
-    max-width: 100%;
-    padding: 0.9rem;
-    border-radius: 1rem;
-  }
-
-  .support-give-qr__hint {
+/* Phones: the visitor is already holding the device they would scan
+   with, so QR plates drop out and the button carries the card. */
+@media (max-width: 767.98px) {
+  .support-give-qr,
+  .support-give-scan {
     display: none;
   }
-}
-
-.support-give-card--btc .footer-support-address {
-  width: 100%;
-  box-sizing: border-box;
-  text-align: center;
-  color: #F1EBFF;
-  background: rgba(0, 0, 0, 0.45);
-  border-color: rgba(255, 255, 255, 0.12);
-}
-
-.page-support .footer-support-address {
-  width: 100%;
-  box-sizing: border-box;
 }
 
 .dive-support-note {
@@ -24368,13 +24364,6 @@ button.support-way__share {
   cursor: pointer;
 }
 
-/* Support: no QR codes when the visitor is already on a phone */
-@media (max-width: 767.98px) {
-  .support-give-qr-wrap {
-    display: none !important;
-  }
-}
-
 
 /* ---------- Shop page (shop.html) ---------- */
 .page-shop .shop-panel {
@@ -24797,76 +24786,6 @@ a.support-way.has-media .support-way__desc,
   color: var(--text-secondary);
 }
 
-/* Dark inset frame, smaller white plate */
-.support-give-qr {
-  width: min(8.5rem, 52vw) !important;
-  max-width: 100%;
-  padding: 0.55rem !important;
-  background: #0C081C !important;
-  border: 1px solid rgba(196, 181, 253, 0.28) !important;
-  border-radius: 0.85rem !important;
-  box-shadow:
-    inset 0 0 0 1px rgba(0, 0, 0, 0.55),
-    0 10px 24px -14px rgba(0, 0, 0, 0.65) !important;
-}
-
-.support-give-qr img {
-  border-radius: 0.3rem;
-  background: #fff;
-}
-
-@media (min-width: 1024px) {
-  .support-give-qr {
-    width: 9rem !important;
-    padding: 0.6rem !important;
-  }
-}
-
-.support-give-code-plate {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.55rem;
-  box-sizing: border-box;
-  width: min(9rem, 100%);
-  min-height: 6.75rem;
-  margin: 0 auto;
-  padding: 0.7rem 0.75rem;
-  border-radius: 0.85rem;
-  background: #0C081C;
-  border: 1px solid rgba(196, 181, 253, 0.28);
-  box-shadow:
-    inset 0 0 0 1px rgba(0, 0, 0, 0.55),
-    0 10px 24px -14px rgba(0, 0, 0, 0.65);
-}
-
-.support-give-code-plate .footer-support-address {
-  margin: 0;
-  width: 100%;
-  text-align: center;
-}
-
-.support-give-code-plate .btn-primary {
-  width: 100%;
-  margin: 0;
-}
-
-.page-support .support-give-card--muse.support-give-card--qr .support-give-actions-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-  width: 100%;
-  grid-row: 3;
-}
-
-@media (max-width: 767.98px) {
-  /* Phone: QR already hidden; keep the Muse code plate visible (it is the code, not a QR). */
-  .support-give-card--muse .support-give-qr-wrap {
-    display: flex !important;
-  }
-}
-
 /* Catalog layout fix: list stays compact (no thumbs); grid is thumb + body in a row.
    Both views share .quiz-hub-section__grid, so grid rules must be scoped. */
 .quiz-hub-catalog--list .quiz-hub-card__thumb,
@@ -24925,27 +24844,6 @@ a.support-way.has-media .support-way__desc,
     height: 4.5rem;
   }
 }
-
-/* Muse code plate sits above the Join button on phones */
-.support-give-card--muse .support-give-main {
-  display: flex;
-  flex-direction: column;
-}
-.support-give-card--muse .support-give-qr-wrap {
-  order: 0 !important;
-}
-.support-give-card--muse .support-give-actions,
-.support-give-card--muse .support-give-actions-stack {
-  order: 1;
-}
-@media (max-width: 767.98px) {
-  .support-give-code-plate {
-    min-height: 0;
-    width: 100%;
-    max-width: none;
-  }
-}
-
 
 /* YouTube dubbed-playlist note under the Videos heading on dive pages */
 .yt-dub-note {
@@ -25368,16 +25266,10 @@ body.mini-open #back-to-top{opacity:0;pointer-events:none}
 .sup-chips{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:20px}
 .sup-chips__label{color:#8F81B8;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-right:4px}
 .sup-chip{border:1px solid #3A2B63;background:#1B1436;color:#D9CFFF;border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:600}
-.support-give-card{border:1px solid rgba(167,139,250,.38);box-shadow:0 0 0 1px rgba(139,61,255,.12),0 14px 34px rgba(0,0,0,.35)}
-.support-give-card--gofundme{grid-column:1/-1}
-.support-give-card--gofundme .support-give-main{flex-direction:row;align-items:center;gap:22px}
-.support-give-card--gofundme .support-give-actions{flex:1}
-.support-give-qr img{width:104px;height:104px}
-.support-give-qr__hint{font-size:11px;margin-top:6px}
 .support-story--page{max-width:46rem;text-align:left}
 .support-story--page p{margin-bottom:1em;line-height:1.65}
 .support-story-section{margin-top:8px}
-@media(max-width:760px){.support-give-card--gofundme .support-give-main{flex-direction:column}.sup-btn{min-width:0;width:100%}}
+@media(max-width:760px){.sup-btn{min-width:0;width:100%}}
 
 /* Song player: the slim tile shows the song's still cover, not the
    live video (Joe, 2026-12-23) — YouTube's big pause overlay never
@@ -25393,137 +25285,6 @@ body.mini-open #back-to-top{opacity:0;pointer-events:none}
 .mini-player--expanded .mini-player__tilebtn::after{content:"\2921";right:0;bottom:0;width:28px;height:28px;font-size:14px;line-height:28px;border-radius:8px}
 .mini-player__expandbtn::after{content:"\2922";font-size:13px}
 .mini-player--expanded .mini-player__expandbtn::after{content:"\2921"}
-
-/* Compact give cards (Joe, 2026-12-23): the QR shrinks to a small
-   tile at the left of the button row — no stacked plate, no dead
-   band. Replaces the desktop grid alignment scheme, which reserved
-   an address row in every card and left most of them half empty. */
-.support-give-card{padding:1rem 1.05rem 1.05rem;gap:.35rem}
-.support-give-card .support-card-media__img{opacity:.45}
-.support-give-desc{font-size:.92rem}
-.support-give-main{display:flex;flex-direction:row;align-items:center;gap:14px;width:100%;margin-top:auto;padding-top:.55rem}
-.support-give-qr-wrap{width:auto;flex:none;align-items:center;margin:0}
-.support-give-qr{width:76px;padding:.45rem;border-radius:.7rem}
-.support-give-qr__hint{display:none}
-.support-give-actions{flex:1;width:auto;min-width:0}
-.support-give-card--gofundme .support-give-qr{width:88px}
-.support-give-card--muse .support-give-main{flex-direction:row}
-@media (min-width:1024px){
-  .support-give-main{display:flex}
-  .support-give-actions{display:flex}
-  .support-give-qr-wrap{justify-self:auto}
-}
-@media (max-width:560px){
-  .support-give-qr{width:64px}
-}
-.support-give-qr{width:84px !important;padding:.45rem !important}
-.support-give-qr img{width:100%;height:auto}
-.support-give-card--gofundme .support-give-qr{width:96px !important}
-.support-give-desc{margin-bottom:.3rem}
-.support-give-quiet{margin-bottom:0}
-@media (max-width:560px){
-  .support-give-qr{width:72px !important}
-}
-.support-give-card--gofundme .support-give-main{margin-top:.9rem}
-
-/* Featured GoFundMe card: text left, action row right — a banner,
-   not a stretched column. */
-.support-give-card--gofundme{flex-direction:row;flex-wrap:wrap;align-items:center;gap:1.2rem}
-.support-give-card--gofundme .support-give-head{flex:1 1 330px;display:flex;flex-direction:column;gap:.35rem}
-.support-give-card--gofundme .support-give-main{flex:1 1 330px;margin-top:0}
-@media (max-width:760px){
-  .support-give-card--gofundme{flex-direction:column;align-items:stretch}
-}
-@media (max-width:760px){
-  .support-give-card--gofundme .support-give-head,
-  .support-give-card--gofundme .support-give-main{flex:0 1 auto}
-}
-
-/* Support give cards: one height for every card (Joe, 2026-12-23).
-   The Muse card ran tall because its code plate kept the old QR-tile
-   min-height and stacked the code over the button; the plate is now a
-   row, and desktop rows share one height. */
-.support-give-card--muse .support-give-code-plate {
-  flex-direction: row;
-  width: auto;
-  min-height: 0;
-  padding: 0.45rem 0.6rem;
-  gap: 0.6rem;
-}
-.support-give-card--muse .support-give-code-plate .footer-support-address {
-  width: auto;
-  white-space: nowrap;
-}
-.support-give-card--muse .support-give-code-plate .btn-primary {
-  width: auto;
-  white-space: nowrap;
-  padding: 0.5rem 0.8rem;
-}
-@media (min-width: 1024px) {
-  .support-give-grid { grid-auto-rows: 1fr; }
-  .support-give-card--gofundme { align-content: center; }
-}
-
-/* Give cards: the approved mockup layout restored (Joe, 2026-12-24).
-   The equal-height pass flattened the GoFundMe card into a banner with
-   its words in a row across the top; the mockup Joe approved stacks
-   each card — words at the top, the note low on the left, and the
-   button + QR anchored at the bottom (GoFundMe: action cluster at the
-   right). Equal desktop heights stay (grid-auto-rows above). */
-.support-give-card--gofundme {
-  flex-direction: row;
-  flex-wrap: nowrap;
-  align-items: stretch;
-  gap: 1.4rem;
-}
-.support-give-card--gofundme .support-give-head {
-  flex: 1 1 auto;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.35rem;
-  min-width: 0;
-}
-.support-give-card--gofundme .support-give-head .support-give-quiet {
-  margin-top: auto;
-}
-.support-give-card--gofundme .support-give-main {
-  flex: 0 1 auto;
-  width: auto;
-  margin-top: 0;
-  padding-top: 0;
-  flex-direction: row;
-  align-items: center;
-  gap: 16px;
-}
-.support-give-card--gofundme .support-give-actions {
-  flex: 0 1 320px;
-  width: 320px;
-  max-width: 100%;
-}
-.support-give-card--gofundme .support-give-qr {
-  width: 110px !important;
-}
-.support-give-qr {
-  width: 92px !important;
-}
-@media (max-width: 760px) {
-  .support-give-card--gofundme {
-    flex-direction: column;
-    align-items: stretch;
-  }
-  .support-give-card--gofundme .support-give-head {
-    flex: 0 1 auto;
-  }
-  .support-give-card--gofundme .support-give-main {
-    margin-top: 0.55rem;
-    width: 100%;
-  }
-  .support-give-card--gofundme .support-give-actions {
-    flex: 1 1 auto;
-    width: auto;
-  }
-}
 
 /* Song mini-player: stand out from the page, and keep the back-to-top
    arrow off it (Joe, 2026-12-24). The flat #150C2C bar blended into
