@@ -22,3 +22,20 @@ function groupHTML(title, countLabel, open, inner) {
       </details>`;
 }
 module.exports = { esc, filterHTML, groupHTML };
+
+// Random-pick card (Joe, 2026-12-23): replaces the START HERE badge on the
+// hub pages. Audio hubs play a random episode in place; the comics hub
+// opens a random comic. Behaviour lives in assets/js/hub-random.js.
+function randomCardHTML({ mode, sub, btn }) {
+  return `<div class="random-card" data-random-card data-random-mode="${esc(mode)}">
+      <div class="random-card__emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 3h5v5"/><path d="M4 20L21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg></div>
+      <div class="random-card__text">
+        <p class="random-card__eyebrow">Surprise me</p>
+        <p class="random-card__title">Let the grid choose</p>
+        <p class="random-card__sub">${esc(sub)}</p>
+      </div>
+      <button type="button" class="random-card__btn" data-random-go><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>${esc(btn)}</button>
+    </div>
+    `;
+}
+module.exports.randomCardHTML = randomCardHTML;

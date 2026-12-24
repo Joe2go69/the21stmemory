@@ -25272,3 +25272,19 @@ main h2.text-xl,main h2.text-2xl{letter-spacing:-.01em}
 .quiz-hub-section.is-collapsed .quiz-hub-section__grid{display:none !important}
 .quiz-hub-section.is-collapsed .quiz-hub-section__chev{transform:rotate(-90deg)}
 .quiz-hub-card__thumb img{filter:brightness(1.55) saturate(1.25) contrast(.96)}
+
+/* Random-pick card on hub pages (Joe, 2026-12-23) */
+.random-card{position:relative;display:flex;align-items:center;gap:16px;margin:0 0 1.25rem;padding:16px 20px;border-radius:16px;background:linear-gradient(120deg,rgba(139,61,255,.14),rgba(217,119,6,.10) 55%,rgba(99,102,241,.12)),var(--surface-inset);box-shadow:0 0 0 1px rgba(139,61,255,.35),0 10px 30px rgba(0,0,0,.35);overflow:hidden}
+.random-card::before{content:"";position:absolute;inset:0;border-radius:16px;padding:1px;background:linear-gradient(120deg,var(--accent-gold),var(--accent-violet-bright),var(--accent-indigo));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.random-card__emblem{flex:0 0 auto;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 32% 30%,rgba(217,119,6,.5),rgba(91,33,182,.55) 70%);box-shadow:inset 0 0 0 1px rgba(217,119,6,.55),0 4px 14px rgba(0,0,0,.4)}
+.random-card__emblem svg{width:26px;height:26px;stroke:#F5C877;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.random-card__text{flex:1 1 auto;min-width:0}
+.random-card__eyebrow{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-gold);margin:0 0 2px;font-weight:700}
+.random-card__title{font-size:1.22rem;font-weight:700;line-height:1.2;margin:0;color:#fff}
+.random-card__sub{font-size:.86rem;opacity:.75;margin:3px 0 0;line-height:1.35}
+.random-card__btn{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;border-radius:999px;padding:12px 20px;font-size:.95rem;font-weight:700;color:#fff;background:linear-gradient(120deg,var(--accent-gold-reverence),var(--accent-violet-hover));box-shadow:0 6px 18px rgba(124,58,237,.35);transition:transform .15s ease,box-shadow .15s ease}
+.random-card__btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(124,58,237,.45)}
+.random-card__btn:active{transform:translateY(0) scale(.98)}
+.random-card__btn svg{width:15px;height:15px;fill:#fff}
+.hub-picked{outline:2px solid var(--accent-gold);outline-offset:3px;border-radius:12px}
+@media(max-width:640px){.random-card{flex-wrap:wrap;padding:14px 16px;gap:12px}.random-card__emblem{width:44px;height:44px}.random-card__btn{width:100%;justify-content:center}}

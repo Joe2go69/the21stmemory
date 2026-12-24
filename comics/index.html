@@ -33,10 +33,10 @@
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="../assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="../assets/css/main.min.css?v=36" as="style">
+    <link rel="preload" href="../assets/css/main.min.css?v=37" as="style">
     <link rel="stylesheet" href="../assets/css/fonts.css">
     <link rel="stylesheet" href="../assets/css/tailwind.css">
-    <link rel="stylesheet" href="../assets/css/main.min.css?v=36">
+    <link rel="stylesheet" href="../assets/css/main.min.css?v=37">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -98,12 +98,22 @@
             <span style="display:block;color:#CFC3F2;font-size:13px;margin-top:2px;line-height:1.4">Test what you remember →</span>
           </span></a>
       </div>
+      <div class="random-card" data-random-card data-random-mode="comic">
+      <div class="random-card__emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 3h5v5"/><path d="M4 20L21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg></div>
+      <div class="random-card__text">
+        <p class="random-card__eyebrow">Surprise me</p>
+        <p class="random-card__title">Let the grid choose</p>
+        <p class="random-card__sub">Opens a random comic from this page. Wherever it lands is where you were meant to start.</p>
+      </div>
+      <button type="button" class="random-card__btn" data-random-go><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Open random comic</button>
+    </div>
+    
       <div data-hub-list>
       <div class="hub-featured" data-hub-search="alice behind the curtain of stars"><a href="../comics/behind-the-curtain-of-stars.html" class="block" data-comic-slug="behind-the-curtain-of-stars" aria-label="Read the comic: Behind the Curtain of Stars">
         <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
           <img src="../images/comics/behind-the-curtain-of-stars-cover.webp" alt="Cover of Behind the Curtain of Stars" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">
           <div class="min-w-0">
-            <h3 class="text-base md:text-lg font-semibold"><span style="color:var(--accent-gold)">Alice #1</span> — Behind the Curtain of Stars <span style="background:var(--accent-gold);color:#0F0A1F;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:700;vertical-align:2px">START HERE</span></h3>
+            <h3 class="text-base md:text-lg font-semibold"><span style="color:var(--accent-gold)">Alice #1</span> — Behind the Curtain of Stars</h3>
             <p class="text-sm text-mem-dim mt-0.5">12 pages<span class="comic-read-mark" style="display:none;align-items:center;gap:4px;margin-left:10px;color:#7ee2a8;font-weight:600">✓ Read</span></p>
           </div>
         </div>
@@ -410,5 +420,6 @@
     <script src="../assets/js/shared.js?v=15" defer></script>
     <script src="../assets/js/hub-filter.js?v=1" defer></script>
     <script src="../assets/js/comics-read.js" defer></script>
+    <script src="../assets/js/hub-random.js?v=1" defer></script>
 </body>
 </html>
