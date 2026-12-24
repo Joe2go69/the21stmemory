@@ -1274,6 +1274,7 @@ function initSectionScrollSpy() {
     var key = null;
     if (/\/(listen|radio)\//.test(p)) key = 'listen';
     else if (/\/news\//.test(p)) key = 'news';
+    else if (/\/comics\//.test(p)) key = 'comics';
     else if (/books\.html/.test(p)) key = 'books';
     else if (/network\.html/.test(p)) key = 'network';
     else if (/codex|series-|\/dive\/|\/quiz\/|quizzes/.test(p)) key = 'codex';

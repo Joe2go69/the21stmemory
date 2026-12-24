@@ -16,6 +16,10 @@
       "href": "listen/"
     },
     {
+      "text": "Comics",
+      "href": "comics/"
+    },
+    {
       "text": "Books",
       "href": "books.html"
     },
@@ -28,7 +32,7 @@
       "href": "support.html"
     },
     {
-      "text": "🎲",
+      "text": "\ud83c\udfb2",
       "href": "#random",
       "title": "Random topic",
       "class": "js-random-topic"
