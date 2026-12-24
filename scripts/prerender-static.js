@@ -150,6 +150,7 @@ function prerenderCodex() {
 
   // Archive stats (same numbers codex.js paints from data/archive-stats.json).
   const stats = readJson('data/archive-stats.json');
+  stats.soon = Math.max(0, stats.total - stats.live);
   const statsHtml = `
     <div class="codex-stats-bar codex-hub-panel">
       <div class="codex-stats-grid">
@@ -158,12 +159,12 @@ function prerenderCodex() {
           <div class="codex-stat-label">Series</div>
         </div>
         <div class="codex-stat">
-          <div class="codex-stat-value">${stats.total}</div>
-          <div class="codex-stat-label">Topics</div>
-        </div>
-        <div class="codex-stat">
           <div class="codex-stat-value">${stats.live}</div>
           <div class="codex-stat-label">Ready now</div>
+        </div>
+        <div class="codex-stat">
+          <div class="codex-stat-value">${stats.soon}</div>
+          <div class="codex-stat-label">On the way</div>
         </div>
       </div>
     </div>

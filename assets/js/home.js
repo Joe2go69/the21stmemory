@@ -18,7 +18,6 @@ function renderArchiveBadgeSkeleton() {
       <div class="codex-home-metric"><span class="skeleton skeleton-bar" style="width:3rem;height:2rem"></span><span class="skeleton skeleton-bar" style="width:5rem;height:0.65rem;margin-top:0.5rem"></span></div>
       <div class="codex-home-metric"><span class="skeleton skeleton-bar" style="width:3rem;height:2rem"></span><span class="skeleton skeleton-bar" style="width:5rem;height:0.65rem;margin-top:0.5rem"></span></div>
       <div class="codex-home-metric"><span class="skeleton skeleton-bar" style="width:3rem;height:2rem"></span><span class="skeleton skeleton-bar" style="width:5rem;height:0.65rem;margin-top:0.5rem"></span></div>
-      <div class="codex-home-metric"><span class="skeleton skeleton-bar" style="width:3rem;height:2rem"></span><span class="skeleton skeleton-bar" style="width:5rem;height:0.65rem;margin-top:0.5rem"></span></div>
     </div>
     <div class="codex-home-progress" aria-hidden="true">
       <span class="skeleton skeleton-bar" style="width:100%;height:0.35rem;border-radius:9999px"></span>
@@ -56,19 +55,19 @@ function renderLiveArchiveBadge(live, total, sources) {
   badge.setAttribute('aria-busy', 'false');
 
   badge.innerHTML = `
-    <p class="home-proof-explainer">${sourceCount} Codex series, broken into ${total} study topics.</p>
+    <p class="home-proof-explainer">${sourceCount} series · ${live} topics ready to read · ${soon} on the way.</p>
     <div class="codex-home-metrics-grid">
       <div class="codex-home-metric">
         <div class="codex-home-metric-value" data-count-to="${sourceCount}">${sourceCount}</div>
-        <div class="codex-home-metric-label">Source series</div>
-      </div>
-      <div class="codex-home-metric">
-        <div class="codex-home-metric-value" data-count-to="${total}">${total}</div>
-        <div class="codex-home-metric-label">Study topics</div>
+        <div class="codex-home-metric-label">Series</div>
       </div>
       <div class="codex-home-metric">
         <div class="codex-home-metric-value" data-count-to="${live}">${live}</div>
         <div class="codex-home-metric-label">Ready now</div>
+      </div>
+      <div class="codex-home-metric">
+        <div class="codex-home-metric-value" data-count-to="${soon}">${soon}</div>
+        <div class="codex-home-metric-label">On the way</div>
       </div>
     </div>
   `;
@@ -462,30 +461,41 @@ function readLastDive() {
 function paintHomeResume() {
   const el = document.getElementById('home-resume');
   if (!el) return;
-  const cards = [];
+  const items = [];
+  const three = readThreeContinue();
   const dive = readLastDive();
-  if (dive) cards.push({ href: dive.href, eyebrow: 'Continue where you left off', title: dive.title, sub: 'Return to this topic →' });
+  if (three) {
+    items.push({ href: three.href, eyebrow: three.label, title: three.title, sub: 'Pick up the three readings →' });
+  }
+  if (dive && !(three && three.href === dive.href)) {
+    items.push({ href: dive.href, eyebrow: 'Continue where you left off', title: dive.title, sub: 'Return to this topic →' });
+  }
   const quiz = readUnfinishedQuiz();
-  if (quiz) cards.push({ href: quiz.href, eyebrow: 'Quiz in progress', title: quiz.title, sub: 'Pick up where you stopped →' });
+  if (quiz) items.push({ href: quiz.href, eyebrow: 'Quiz in progress', title: quiz.title, sub: 'Pick up where you stopped →' });
   try {
     const listened = JSON.parse(localStorage.getItem('21m-immersive-listened') || '[]');
     if (Array.isArray(listened) && listened.length) {
-      cards.push({ href: 'listen/', eyebrow: 'Keep listening', title: String(listened[listened.length - 1]), sub: listened.length + ' episode' + (listened.length === 1 ? '' : 's') + ' heard on this device →' });
+      const last = String(listened[listened.length - 1] || '').trim();
+      items.push({ href: 'listen/', eyebrow: 'Keep listening', title: last || 'Listen', sub: listened.length + ' episode' + (listened.length === 1 ? '' : 's') + ' heard on this device →' });
     }
     const comics = JSON.parse(localStorage.getItem('21m-comics-read') || '[]');
     if (Array.isArray(comics) && comics.length) {
-      cards.push({ href: 'comics/', eyebrow: 'Keep reading', title: comics.length + ' comic' + (comics.length === 1 ? '' : 's') + ' read', sub: 'Next in story order →' });
+      items.push({ href: 'comics/', eyebrow: 'Keep reading', title: comics.length + ' comic' + (comics.length === 1 ? '' : 's') + ' read', sub: 'Back to comics →' });
     }
   } catch (_) { /* private mode */ }
-  if (!cards.length) {
+  if (!items.length) {
     el.hidden = true;
     el.textContent = '';
     return;
   }
+  const shown = items.slice(0, 3);
+  el.innerHTML = '<div class="home-welcome__inner">'
+    + '<p class="home-welcome__label"><span class="home-welcome__dot" aria-hidden="true"></span>Welcome back</p>'
+    + '<ul class="home-welcome__list">' + shown.map((c) =>
+      `<li><a class="home-welcome__item" href="${escapeHtml(c.href)}"><small>${escapeHtml(c.eyebrow)}</small><strong>${escapeHtml(c.title)}</strong><span class="home-welcome__go" aria-hidden="true">→</span></a></li>`
+    ).join('') + '</ul></div>';
   el.hidden = false;
-  el.innerHTML = '<div class="home-continue">' + cards.map((c) =>
-    `<a class="home-continue__card" href="${escapeHtml(c.href)}"><small>${escapeHtml(c.eyebrow)}</small><strong>${escapeHtml(c.title)}</strong><span>${escapeHtml(c.sub)}</span></a>`
-  ).join('') + '</div>';
+  document.body.classList.add('home-returning');
 }
 
 function initHomeTerrain() {
