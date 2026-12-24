@@ -25357,3 +25357,24 @@ body.mini-open #back-to-top{opacity:0;pointer-events:none}
 .comics-grid .hub-row__title{font-size:.93rem;line-height:1.3;display:block}
 .comics-grid .hub-row__chev{display:none}
 @media(max-width:760px){.comics-grid .hub-rows{grid-template-columns:repeat(2,1fr);gap:12px}.comics-grid .hub-row__main{padding:8px}.comics-grid .hub-row__title{font-size:.85rem}}
+
+/* Support page redesign (Joe, 2026-12-23): the ask leads. Hero carries
+   the two main give buttons and a where-it-goes chip strip; GoFundMe is
+   the featured full-width card; QR codes shrink to scan-from-another-
+   device size; the story sits below the giving as its own section. */
+.sup-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.sup-btn{min-width:230px;text-align:center}
+.sup-note{color:#A99BCB;font-size:.92rem;margin-top:14px;text-align:center}
+.sup-chips{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:20px}
+.sup-chips__label{color:#8F81B8;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-right:4px}
+.sup-chip{border:1px solid #3A2B63;background:#1B1436;color:#D9CFFF;border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:600}
+.support-give-card{border:1px solid rgba(167,139,250,.38);box-shadow:0 0 0 1px rgba(139,61,255,.12),0 14px 34px rgba(0,0,0,.35)}
+.support-give-card--gofundme{grid-column:1/-1}
+.support-give-card--gofundme .support-give-main{flex-direction:row;align-items:center;gap:22px}
+.support-give-card--gofundme .support-give-actions{flex:1}
+.support-give-qr img{width:104px;height:104px}
+.support-give-qr__hint{font-size:11px;margin-top:6px}
+.support-story--page{max-width:46rem;text-align:left}
+.support-story--page p{margin-bottom:1em;line-height:1.65}
+.support-story-section{margin-top:8px}
+@media(max-width:760px){.support-give-card--gofundme .support-give-main{flex-direction:column}.sup-btn{min-width:0;width:100%}}
