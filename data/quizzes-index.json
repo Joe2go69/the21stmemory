@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:19:13.493Z",
+  "generatedAt": "2026-12-24T08:20:48.374Z",
   "total": 408,
   "sources": [
     {
@@ -1054,11 +1054,12 @@
       "sourceTitle": "Following Alice in the Rabbit Hole",
       "sourceShort": "Foundational rabbit-hole series",
       "title": "Oopa Artifacts",
-      "subtitle": "Test your grasp of Oopa Artifacts — Out Of Place Artefacts, Energy Weapons, giants, Tuning Forks, Atmospheric Condensers, and the suppression of pre-reset proof.",
+      "subtitle": "Test your understanding of Oopa Artifacts — the leftovers a reset could not erase, the vaults and smelters that hid them, and the planted trail that replaced them.",
       "questionCount": 25,
       "href": "quiz/alice/oopa-artifacts.html",
       "diveHref": "dive/alice/oopa-artifacts.html",
       "key": "alice/oopa-artifacts",
+      "topicImage": "images/alice/oopa-artifacts.webp",
       "order": 69
     },
     {

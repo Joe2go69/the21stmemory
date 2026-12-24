@@ -612,10 +612,10 @@
             {
               "id": "oopa-artifacts",
               "title": "Oopa Artifacts",
-              "description": "The physical realm contains blatant physical evidence of high technological civilisations that existed prior to modern recorded history.",
-              "topic_image": "images/alice/oopa.webp",
+              "description": "An Oopa is an out-of-place artifact left behind by a high-technology civilization that came before the present one, sitting in a world whose official story says it cannot exist.",
+              "topic_image": "images/alice/oopa-artifacts.webp",
               "is_placeholder": false,
-              "added": "2026-07-19",
+              "added": "2026-12-24T01:15:40-07:00",
               "subtopics": [
                 {
                   "id": "titanic-switch",
