@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" style="color-scheme:dark;background-color:#0F0A1F">
 <head>
+    <script data-prerender-js>document.documentElement.classList.add('js')</script>
     <meta charset="UTF-8">
     <meta name="color-scheme" content="dark">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -114,6 +115,20 @@
     .codex-recent small{color:#A99BCB;font-size:12.5px}
     @media (max-width:700px){.codex-recent{grid-template-columns:1fr}}
     </style>
+    <noscript data-prerender-nojs><style>
+.codex-topic-index{margin-top:2.5rem;padding:1.5rem 1.25rem;border:1px solid #2C2150;border-radius:16px;background:#140E2A}
+.codex-topic-index__lead{color:#A99BCB;font-size:.95rem;margin:.25rem 0 1rem}
+.codex-topic-index__series{margin-top:1.5rem}
+.codex-topic-index__series h3{font-size:1.15rem;font-weight:600;color:#F3EFFF;margin:0 0 .5rem}
+.codex-topic-index__series h3 a{color:#F3EFFF;text-decoration:none}
+.codex-topic-index__meta{color:#A99BCB;font-size:.85rem;font-weight:500;margin-left:.35rem}
+.codex-topic-index ul{list-style:none;margin:0;padding-left:1rem;border-left:1px solid rgba(124,58,237,.25)}
+.codex-topic-index li{margin:.3rem 0;line-height:1.45}
+.codex-topic-index li a{color:#D9CFFF;text-decoration:none}
+.codex-topic-index li a:hover,.codex-topic-index li a:focus-visible{text-decoration:underline}
+.codex-topic-index li span{color:#CFC3F2}
+.codex-topic-index__soon{color:#8F81B8;font-size:.85em}
+</style></noscript>
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -150,7 +165,7 @@
     <main id="main">
     <noscript>
       <div class="noscript-notice max-w-6xl mx-auto px-6 pt-6">
-        <p><strong>JavaScript is required</strong> to search the Codex and browse transmissions. Please enable JavaScript, or return to the <a href="index.html">homepage</a>.</p>
+        <p>Search and filters need JavaScript. Every series and topic is listed below, and you can also return to the <a href="index.html">homepage</a>.</p>
       </div>
     </noscript>
 
@@ -183,16 +198,24 @@
             <span style="display:block;color:#CFC3F2;font-size:15px;margin-top:2px">Every topic has one — question by question, answers explained from the report. Optional, free, no account.</span>
           </span>
         </a>
-        <div id="codex-archive-stats" class="mb-4" aria-live="polite" aria-busy="true">
-            <div class="skeleton-panel codex-hub-panel" aria-hidden="true">
-                <div class="skeleton-grid skeleton-grid--4">
-                    <div class="skeleton skeleton-block" style="height:3.5rem"></div>
-                    <div class="skeleton skeleton-block" style="height:3.5rem"></div>
-                    <div class="skeleton skeleton-block" style="height:3.5rem"></div>
-                    <div class="skeleton skeleton-block" style="height:3.5rem"></div>
-                </div>
-                <div class="skeleton skeleton-bar" style="width:100%"></div>
-            </div>
+        <div id="codex-archive-stats" class="mb-4" aria-live="polite" aria-busy="false"><!-- prerender:codex-stats:start -->
+    <div class="codex-stats-bar codex-hub-panel">
+      <div class="codex-stats-grid">
+        <div class="codex-stat">
+          <div class="codex-stat-value">6</div>
+          <div class="codex-stat-label">Series</div>
+        </div>
+        <div class="codex-stat">
+          <div class="codex-stat-value">960</div>
+          <div class="codex-stat-label">Topics</div>
+        </div>
+        <div class="codex-stat">
+          <div class="codex-stat-value">408</div>
+          <div class="codex-stat-label">Ready now</div>
+        </div>
+      </div>
+    </div>
+  <!-- prerender:codex-stats:end -->
         </div>
         <div id="codex-toolbar" class="mb-3"></div>
 
@@ -331,8 +354,1301 @@
 <!-- codex-series-cards:end -->
         </div>
 
+<!-- prerender:codex-index:start -->
+<nav class="codex-topic-index" aria-label="All topics">
+<h2 class="codex-subhead text-xl font-semibold mt-12 mb-2">All topics by series</h2>
+<p class="codex-topic-index__lead">Every topic in the archive, series by series. Search and filters need JavaScript; this list works without it.</p>
+<section class="codex-topic-index__series">
+<h3><a href="series-alice.html">Following Alice in the Rabbit Hole</a> <span class="codex-topic-index__meta">113 topics</span></h3>
+<ul>
+<li><a href="dive/alice/essence-of-the-transmission.html">Essence of the Series</a></li>
+<li><a href="dive/alice/nature-of-reality.html">Nature of Reality</a><ul>
+<li><a href="dive/alice/simulation-reality.html">Simulation Reality</a><ul>
+<li><a href="dive/alice/3rd-density-overlays.html">3rd Density Overlays</a></li>
+<li><a href="dive/alice/fake-linear-time.html">Fake Linear Time</a><ul>
+<li><a href="dive/alice/time-back-home.html">Time Back Home</a></li>
+</ul></li>
+<li><a href="dive/alice/holographic-projection-dome.html">Holographic Projection Dome</a><ul>
+<li><a href="dive/alice/stars-as-projectors.html">Stars as Projectors</a></li>
+</ul></li>
+<li><a href="dive/alice/gravity-story.html">Gravity Story</a></li>
+</ul></li>
+<li><a href="dive/alice/cosmology.html">Cosmology</a><ul>
+<li><a href="dive/alice/flat-earth.html">Flat Earth</a></li>
+<li><a href="dive/alice/firmament.html">Firmament</a><ul>
+<li><a href="dive/alice/asteroid-weapons.html">Asteroid Weapons</a></li>
+<li><a href="dive/alice/space-is-white.html">Space Is White</a></li>
+</ul></li>
+<li><a href="dive/alice/ice-wall.html">Ice Wall</a><ul>
+<li><a href="dive/alice/oil-as-grease.html">Oil as Grease</a></li>
+</ul></li>
+<li><a href="dive/alice/gateway-10-system.html">Gateway-10 System</a><ul>
+<li><a href="dive/alice/centre-realm.html">Center Realm</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/alice/sun-and-moon.html">The Sun and Moon</a><ul>
+<li><a href="dive/alice/sol-soul-portal.html">Sol as a Soul Portal</a></li>
+<li><a href="dive/alice/moon-et-space-station.html">Moon as ET Space Station</a><ul>
+<li><a href="dive/alice/lunatic-frequencies.html">Lunatic Frequencies</a></li>
+</ul></li>
+<li><a href="dive/alice/lucifer-light-bearer.html">Lucifer as Light Bearer</a></li>
+</ul></li>
+<li><a href="dive/alice/organic-circuit.html">Organic Circuit</a><ul>
+<li><a href="dive/alice/spirit-tree.html">Spirit Tree</a></li>
+<li><a href="dive/alice/ley-lines-and-nodes.html">Ley Lines and Nodes</a><ul>
+<li><a href="dive/alice/crystal-altars.html">Crystal Altars</a></li>
+<li><a href="dive/alice/villages-on-nodes.html">Villages on Nodes</a></li>
+</ul></li>
+<li><a href="dive/alice/minerals-stay-down.html">Minerals Stay Down</a><ul>
+<li><a href="dive/alice/red-mercury.html">Red Mercury</a></li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/alice/parasitic-takeover.html">The Parasitic Takeover</a><ul>
+<li><a href="dive/alice/negative-entities.html">Negative Entities</a><ul>
+<li><a href="dive/alice/custodians.html">Custodians</a></li>
+<li><a href="dive/alice/anunnaki.html">Anunnaki</a><ul>
+<li><a href="dive/alice/zep-tepi-and-the-canyon.html">Zep Tepi and the Canyon</a></li>
+</ul></li>
+<li><a href="dive/alice/grey-ets.html">Grey ETs</a><ul>
+<li><a href="dive/alice/ghosts-are-a-gig.html">Ghosts Are a Gig</a></li>
+</ul></li>
+<li><a href="dive/alice/reptilians.html">Reptilians</a></li>
+<li><a href="dive/alice/niberians.html">Niberians</a></li>
+<li><a href="dive/alice/demons-and-sold-souls.html">Demons and Sold Souls</a></li>
+</ul></li>
+<li><a href="dive/alice/control-mechanisms.html">Control Mechanisms</a><ul>
+<li><a href="dive/alice/amnesia-vortex.html">Amnesia Vortex</a></li>
+<li><a href="dive/alice/frequency-fences.html">Frequency Fences</a></li>
+<li><a href="dive/alice/loosh-harvesting.html">Loosh Harvesting</a></li>
+<li><a href="dive/alice/adrenochrome-trade.html">Adrenochrome Trade</a></li>
+<li><a href="dive/alice/vatican-thirteen.html">Vatican Thirteen</a></li>
+</ul></li>
+<li><a href="dive/alice/inversion-tactics.html">Inversion Tactics</a><ul>
+<li><a href="dive/alice/density-suppression.html">Density Suppression</a></li>
+<li><a href="dive/alice/false-history.html">False History</a><ul>
+<li><a href="dive/alice/evolution-in-a-lab.html">Evolution in a Lab</a></li>
+<li><a href="dive/alice/path-of-invention.html">Path of Invention</a></li>
+<li><a href="dive/alice/language-inversion.html">Language Inversion</a></li>
+</ul></li>
+<li><a href="dive/alice/freemasonry.html">Freemasonry</a></li>
+<li><a href="dive/alice/disclosure-psyop.html">Disclosure Psyop</a></li>
+<li><a href="dive/alice/tv-and-radio.html">TV and Radio</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/alice/resets-hidden-history.html">Resets and Hidden History</a><ul>
+<li><a href="dive/alice/tartaria.html">Tartaria</a><ul>
+<li><a href="dive/alice/free-energy-architecture.html">Free Energy Architecture</a></li>
+<li><a href="dive/alice/atmospheric-condensers.html">Atmospheric Condensers</a></li>
+<li><a href="dive/alice/antiquity-technology.html">Antiquity Technology</a><ul>
+<li><a href="dive/alice/sung-into-stone.html">Sung into Stone</a></li>
+<li><a href="dive/alice/radium-and-kryptonite.html">Radium and Kryptonite</a></li>
+<li><a href="dive/alice/pneumatic-rail.html">Pneumatic Rail</a></li>
+</ul></li>
+<li><a href="dive/alice/drab-on-purpose.html">Drab on Purpose</a></li>
+</ul></li>
+<li><a href="dive/alice/evidence-of-resets.html">Evidence of Resets</a><ul>
+<li><a href="dive/alice/mud-floods.html">Mud-floods</a></li>
+<li><a href="dive/alice/orphan-trains.html">Orphan Trains</a><ul>
+<li><a href="dive/alice/dumb-nurseries.html">DUMB Nurseries</a></li>
+</ul></li>
+<li><a href="dive/alice/giant-skeletons.html">Giant Skeletons</a></li>
+<li><a href="dive/alice/oopa-artifacts.html">Oopa Artifacts</a><ul>
+<li><a href="dive/alice/titanic-switch.html">Titanic Switch</a></li>
+</ul></li>
+<li><a href="dive/alice/the-cover-up.html">The Cover-up</a></li>
+<li><a href="dive/alice/lunatic-asylums.html">Lunatic Asylums</a></li>
+<li><a href="dive/alice/dark-ages-leap.html">Dark Ages Leap</a></li>
+<li><a href="dive/alice/reset-seven-of-eight.html">Reset Seven of Eight</a></li>
+</ul></li>
+<li><a href="dive/alice/world-war-i.html">World War I</a><ul>
+<li><a href="dive/alice/eliminating-old-knowledge.html">Eliminating Old Knowledge</a></li>
+<li><a href="dive/alice/culling-survivors.html">Culling Survivors</a></li>
+<li><a href="dive/alice/energy-weapons.html">Energy Weapons</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/alice/3-strings-of-attachment.html">The 3 Strings of Attachment</a><ul>
+<li><a href="dive/alice/religion-false-gods.html">Religion (False Gods)</a></li>
+<li><a href="dive/alice/finance-fake-money.html">Finance (Fake Money)</a><ul>
+<li><a href="dive/alice/not-the-payout.html">Not the Payout</a></li>
+</ul></li>
+<li><a href="dive/alice/perceived-knowledge-lies.html">Perceived Knowledge (Lies)</a><ul>
+<li><a href="dive/alice/healthcare-compliance.html">Healthcare Compliance</a></li>
+<li><a href="dive/alice/truthers-without-the-intel.html">Truthers Without the Intel</a></li>
+<li><a href="dive/alice/trump-and-patton.html">Trump and Patton</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/alice/spiritual-awakening.html">Spiritual Awakening</a><ul>
+<li><a href="dive/alice/soul-family.html">Soul Family</a><ul>
+<li><a href="dive/alice/4000-ancients.html">4,000 Ancients</a></li>
+<li><a href="dive/alice/star-seeds.html">Star Seeds</a></li>
+<li><a href="dive/alice/twin-flames.html">Twin Flames</a></li>
+<li><a href="dive/alice/micro-suns.html">Micro Suns</a></li>
+<li><a href="dive/alice/taran-vessels.html">Taran Vessels</a></li>
+<li><a href="dive/alice/pleiadians.html">Pleiadians</a></li>
+</ul></li>
+<li><a href="dive/alice/ascension-event.html">Ascension Event</a><ul>
+<li><a href="dive/alice/ebs-disclosure.html">EBS Disclosure</a></li>
+<li><a href="dive/alice/fake-alien-invasion.html">Fake Alien Invasion</a><ul>
+<li><a href="dive/alice/project-blue-beam.html">Project Blue Beam</a></li>
+<li><a href="dive/alice/craft-that-do-not-land.html">Craft That Do Not Land</a></li>
+</ul></li>
+<li><a href="dive/alice/emf-white-flash.html">EMF White Flash</a></li>
+<li><a href="dive/alice/social-media-window.html">Social Media Window</a></li>
+<li><a href="dive/alice/scare-events.html">Scare Events</a></li>
+<li><a href="dive/alice/the-first-to-go.html">The First to Go</a></li>
+<li><a href="dive/alice/the-sky-event.html">The Sky Event</a></li>
+<li><a href="dive/alice/520-million.html">520 Million</a></li>
+</ul></li>
+<li><a href="dive/alice/npc-population.html">NPC Population</a><ul>
+<li><a href="dive/alice/non-player-characters.html">Non-Player Characters</a><ul>
+<li><a href="dive/alice/scripted-avenues.html">Scripted Avenues</a></li>
+</ul></li>
+<li><a href="dive/alice/97-percent-population.html">97 Percent Population</a></li>
+<li><a href="dive/alice/recycled-souls.html">Recycled Souls</a></li>
+<li><a href="dive/alice/child-npcs.html">Child NPCs</a></li>
+<li><a href="dive/alice/monster-nightmares.html">Monster Nightmares</a></li>
+</ul></li>
+</ul></li>
+</ul>
+</section>
+<section class="codex-topic-index__series">
+<h3><a href="series-revelations.html">A Brief Synopsis of Revelations</a> <span class="codex-topic-index__meta">118 topics</span></h3>
+<ul>
+<li><a href="dive/revelations/essence-of-the-transmission.html">Essence of the Series</a></li>
+<li><a href="dive/revelations/soul-architecture.html">Soul Architecture</a><ul>
+<li><a href="dive/revelations/proximal-sols.html">Proximal Sols</a></li>
+<li><a href="dive/revelations/taran-vessels.html">Taran Vessels</a><ul>
+<li><a href="dive/revelations/intelligence-first.html">Intelligence First</a></li>
+<li><a href="dive/revelations/fifteen-attributes.html">Fifteen Attributes</a></li>
+</ul></li>
+<li><a href="dive/revelations/arc-pod-protocol.html">Arc Pod Protocol</a><ul>
+<li><a href="dive/revelations/clueless-protocol.html">Clueless Protocol</a></li>
+<li><a href="dive/revelations/mission-insertion.html">Mission Insertion</a></li>
+<li><a href="dive/revelations/anunnaki-and-draco.html">Anunnaki and Draco</a></li>
+</ul></li>
+<li><a href="dive/revelations/homecoming-reunion.html">Homecoming Reunion</a><ul>
+<li><a href="dive/revelations/going-home.html">Going Home</a></li>
+<li><a href="dive/revelations/time-traveller-faces.html">Time Traveller Faces</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/revelations/simulation-field.html">Simulation Field</a><ul>
+<li><a href="dive/revelations/overlay-geography.html">Overlay Geography</a><ul>
+<li><a href="dive/revelations/chemtrail-portals.html">Chemtrail Portals</a></li>
+<li><a href="dive/revelations/portal-guards.html">Portal Guards</a></li>
+</ul></li>
+<li><a href="dive/revelations/digital-inserts.html">Digital Inserts</a><ul>
+<li><a href="dive/revelations/npc-ratio.html">NPC Ratio</a></li>
+<li><a href="dive/revelations/holographic-sleeves.html">Holographic Sleeves</a></li>
+</ul></li>
+<li><a href="dive/revelations/inner-illusion.html">Inner Illusion</a></li>
+<li><a href="dive/revelations/quantum-interface.html">Quantum Interface</a><ul>
+<li><a href="dive/revelations/pineal-crossover.html">Pineal Crossover</a></li>
+<li><a href="dive/revelations/five-brainwaves.html">Five Brainwaves</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/revelations/sovereign-accord.html">Sovereign Accord</a><ul>
+<li><a href="dive/revelations/field-law.html">Field Law</a></li>
+<li><a href="dive/revelations/manufactured-wants.html">Manufactured Wants</a><ul>
+<li><a href="dive/revelations/choice-architecture.html">Choice Architecture</a></li>
+<li><a href="dive/revelations/fifteen-minute-cities.html">Fifteen-Minute Cities</a></li>
+<li><a href="dive/revelations/salvation-lure.html">Salvation Lure</a><ul>
+<li><a href="dive/revelations/qfs.html">QFS</a></li>
+<li><a href="dive/revelations/nesara-gesara.html">NESARA / GESARA</a></li>
+<li><a href="dive/revelations/medbeds.html">MedBeds</a></li>
+<li><a href="dive/revelations/trump-1989.html">Trump 1989</a></li>
+<li><a href="dive/revelations/white-hats.html">White Hats</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/revelations/mk-ultra-craft.html">MK-Ultra Craft</a><ul>
+<li><a href="dive/revelations/emotional-scoring.html">Emotional Scoring</a></li>
+<li><a href="dive/revelations/gat-programs.html">GAT Programs</a></li>
+<li><a href="dive/revelations/empathy-trap.html">Empathy Trap</a></li>
+<li><a href="dive/revelations/ghost-stories.html">Ghost Stories</a></li>
+</ul></li>
+<li><a href="dive/revelations/subtle-help.html">Subtle Help</a><ul>
+<li><a href="dive/revelations/ayahuasca-vine.html">Ayahuasca Vine</a></li>
+<li><a href="dive/revelations/pineal-dmt.html">Pineal DMT</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/revelations/custodian-control.html">Custodian Control</a><ul>
+<li><a href="dive/revelations/legal-capture.html">Legal Capture</a><ul>
+<li><a href="dive/revelations/birth-bond.html">Birth Bond</a></li>
+<li><a href="dive/revelations/usury-trap.html">Usury Trap</a></li>
+</ul></li>
+<li><a href="dive/revelations/occult-orders.html">Occult Orders</a><ul>
+<li><a href="dive/revelations/freemasonic-orders.html">Freemasonic Orders</a></li>
+<li><a href="dive/revelations/owl-current.html">Owl Current</a><ul>
+<li><a href="dive/revelations/vril-club.html">Vril Club</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/revelations/counterfeit-systems.html">Counterfeit Systems</a><ul>
+<li><a href="dive/revelations/re-legion.html">Re-Legion</a></li>
+<li><a href="dive/revelations/world-wide-web.html">World Wide Web</a></li>
+<li><a href="dive/revelations/academic-distortion.html">Academic Distortion</a><ul>
+<li><a href="dive/revelations/rockefeller-schools.html">Rockefeller Schools</a></li>
+<li><a href="dive/revelations/mars-ticket.html">Mars Ticket</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/revelations/medical-harvest.html">Medical Harvest</a><ul>
+<li><a href="dive/revelations/iatrogenic-death.html">Iatrogenic Death</a></li>
+<li><a href="dive/revelations/human-2-0.html">Human 2.0</a><ul>
+<li><a href="dive/revelations/hate-chip.html">Hate Chip</a></li>
+</ul></li>
+<li><a href="dive/revelations/covid-vaccine.html">Covid Vaccine</a></li>
+<li><a href="dive/revelations/watch-the-water.html">Watch the Water</a></li>
+</ul></li>
+<li><a href="dive/revelations/bone-vaults.html">Bone Vaults</a></li>
+</ul></li>
+<li><a href="dive/revelations/reset-harvest.html">Reset Harvest</a><ul>
+<li><a href="dive/revelations/reset-sequence.html">Reset Sequence</a><ul>
+<li><a href="dive/revelations/stone-age-restart.html">Stone Age Restart</a></li>
+<li><a href="dive/revelations/story-stages.html">Story Stages</a></li>
+<li><a href="dive/revelations/mudfloods.html">Mudfloods</a></li>
+<li><a href="dive/revelations/world-fairs.html">World Fairs</a></li>
+</ul></li>
+<li><a href="dive/revelations/harvest-toll.html">Harvest Toll</a><ul>
+<li><a href="dive/revelations/loosh.html">Loosh</a></li>
+<li><a href="dive/revelations/organ-harvest.html">Organ Harvest</a></li>
+<li><a href="dive/revelations/positive-loosh.html">Positive Loosh</a></li>
+</ul></li>
+<li><a href="dive/revelations/clone-genetics.html">Clone Genetics</a><ul>
+<li><a href="dive/revelations/dumb-repopulation.html">DUMB Repopulation</a></li>
+<li><a href="dive/revelations/weaponized-species.html">Weaponized Species</a></li>
+</ul></li>
+<li><a href="dive/revelations/roswell-checkmate.html">Roswell Checkmate</a><ul>
+<li><a href="dive/revelations/anukim-strike.html">Anakim Strike</a><ul>
+<li><a href="dive/revelations/inner-earth.html">Inner Earth</a></li>
+<li><a href="dive/revelations/petrified-giants.html">Petrified Giants</a></li>
+</ul></li>
+<li><a href="dive/revelations/transistor-leak.html">Transistor Leak</a><ul>
+<li><a href="dive/revelations/technology-swaps.html">Technology Swaps</a></li>
+</ul></li>
+<li><a href="dive/revelations/invasion-script.html">Invasion Script</a><ul>
+<li><a href="dive/revelations/ssp-psyops.html">SSP Psyops</a></li>
+<li><a href="dive/revelations/fema-camps.html">FEMA Camps</a></li>
+<li><a href="dive/revelations/sky-net-1.html">Sky-Net 1</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/revelations/great-reset.html">Great Reset</a><ul>
+<li><a href="dive/revelations/8th-reset.html">8th Reset</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/revelations/tartarian-memory.html">Tartarian Memory</a><ul>
+<li><a href="dive/revelations/square-mile.html">Square Mile</a><ul>
+<li><a href="dive/revelations/population-math.html">Population Math</a></li>
+<li><a href="dive/revelations/banks-as-current.html">Banks as Current</a></li>
+<li><a href="dive/revelations/free-energy.html">Free Energy</a></li>
+</ul></li>
+<li><a href="dive/revelations/harmonic-architecture.html">Harmonic Architecture</a><ul>
+<li><a href="dive/revelations/living-fabric.html">Living Fabric</a></li>
+<li><a href="dive/revelations/sound-masonry.html">Sound Masonry</a></li>
+<li><a href="dive/revelations/432-hertz.html">432 Hertz</a></li>
+<li><a href="dive/revelations/becker-hagens-grid.html">Becker Hagens Grid</a></li>
+</ul></li>
+<li><a href="dive/revelations/moorish-metropolis.html">Moorish Metropolis</a></li>
+<li><a href="dive/revelations/lemurian-tongue.html">Lemurian Tongue</a></li>
+<li><a href="dive/revelations/tpc-mirrors.html">TPC Mirrors</a></li>
+</ul></li>
+<li><a href="dive/revelations/organic-circuitboard.html">Organic Circuitboard</a><ul>
+<li><a href="dive/revelations/axis-mundi.html">Axis Mundi</a><ul>
+<li><a href="dive/revelations/spirit-tree.html">Spirit Tree</a></li>
+<li><a href="dive/revelations/cain-periphery.html">Cain Periphery</a></li>
+</ul></li>
+<li><a href="dive/revelations/mineral-components.html">Mineral Components</a></li>
+<li><a href="dive/revelations/living-garden.html">Living Garden</a><ul>
+<li><a href="dive/revelations/miracle-soil.html">Miracle Soil</a></li>
+<li><a href="dive/revelations/impossible-trees.html">Impossible Trees</a></li>
+</ul></li>
+<li><a href="dive/revelations/plane-of-worlds.html">Plane of Worlds</a><ul>
+<li><a href="dive/revelations/the-cube.html">The Cube</a><ul>
+<li><a href="dive/revelations/external-domes.html">External Domes</a></li>
+</ul></li>
+<li><a href="dive/revelations/density-stack.html">Density Stack</a></li>
+<li><a href="dive/revelations/terrarium-seal.html">Terrarium Seal</a><ul>
+<li><a href="dive/revelations/ice-wall.html">Ice Wall</a><ul>
+<li><a href="dive/revelations/oil-as-grease.html">Oil as Grease</a></li>
+</ul></li>
+<li><a href="dive/revelations/projection-dome.html">Projection Dome</a></li>
+</ul></li>
+</ul></li>
+</ul></li>
+</ul>
+</section>
+<section class="codex-topic-index__series">
+<h3><a href="series-ascension.html">The Long-Awaited Ascension Process</a> <span class="codex-topic-index__meta">39 topics</span></h3>
+<ul>
+<li><a href="dive/ascension/essence-of-the-transmission.html">Essence of the Series</a></li>
+<li><a href="dive/ascension/quartz-crystal-technology.html">Quartz Crystal Technology</a><ul>
+<li><a href="dive/ascension/implanted-conductors.html">Implanted Conductors</a><ul>
+<li><a href="dive/ascension/ground-placement.html">Ground Placement</a></li>
+<li><a href="dive/ascension/time-travel-preparation.html">Time Travel Preparation</a></li>
+</ul></li>
+<li><a href="dive/ascension/memory-technology.html">Memory Technology</a><ul>
+<li><a href="dive/ascension/crystalline-storage.html">Crystalline Storage</a></li>
+<li><a href="dive/ascension/plasma-connection.html">Plasma Connection</a></li>
+<li><a href="dive/ascension/other-world-conductors.html">Other-World Conductors</a></li>
+</ul></li>
+<li><a href="dive/ascension/internal-timers.html">Internal Timers</a></li>
+</ul></li>
+<li><a href="dive/ascension/solar-activation.html">Solar Activation</a><ul>
+<li><a href="dive/ascension/sun-flash-event.html">Sun Flash Event</a><ul>
+<li><a href="dive/ascension/et-activation.html">ET Activation</a></li>
+<li><a href="dive/ascension/bright-light-charge.html">Bright Light Charge</a></li>
+</ul></li>
+<li><a href="dive/ascension/aether-interaction.html">Aether Interaction</a><ul>
+<li><a href="dive/ascension/new-aether-reaction.html">New Aether Reaction</a><ul>
+<li><a href="dive/ascension/free-energy.html">Free Energy</a></li>
+</ul></li>
+<li><a href="dive/ascension/positive-frequencies.html">Positive Frequencies</a></li>
+</ul></li>
+<li><a href="dive/ascension/em-pulses.html">E.M. Pulses</a></li>
+</ul></li>
+<li><a href="dive/ascension/the-three-flashes.html">The Three Flashes</a><ul>
+<li><a href="dive/ascension/first-flash.html">First Flash</a><ul>
+<li><a href="dive/ascension/jump-backward.html">Jump Backward</a></li>
+<li><a href="dive/ascension/memory-upload.html">Memory Upload</a></li>
+</ul></li>
+<li><a href="dive/ascension/second-flash.html">Second Flash</a></li>
+<li><a href="dive/ascension/third-flash.html">Third Flash</a></li>
+</ul></li>
+<li><a href="dive/ascension/healing-and-ascension.html">Healing and Ascension</a><ul>
+<li><a href="dive/ascension/healing-sanctuaries.html">Healing Sanctuaries</a></li>
+<li><a href="dive/ascension/ascension-criteria.html">Ascension Criteria</a><ul>
+<li><a href="dive/ascension/dna-strand.html">DNA Strand</a></li>
+</ul></li>
+<li><a href="dive/ascension/do-not-react.html">Do Not React</a></li>
+</ul></li>
+<li><a href="dive/ascension/supervisory-oversight.html">Supervisory Oversight</a><ul>
+<li><a href="dive/ascension/et-support.html">ET Support</a></li>
+<li><a href="dive/ascension/organizational-alliances.html">Organizational Alliances</a></li>
+</ul></li>
+<li><a href="dive/ascension/the-homecoming.html">The Homecoming</a><ul>
+<li><a href="dive/ascension/portal-transition.html">Portal Transition</a></li>
+<li><a href="dive/ascension/unified-reality.html">Unified Reality</a><ul>
+<li><a href="dive/ascension/pineal-and-vessel.html">Pineal and Vessel</a></li>
+</ul></li>
+<li><a href="dive/ascension/four-elements.html">Four Elements</a></li>
+<li><a href="dive/ascension/scare-events.html">Scare Events</a></li>
+</ul></li>
+</ul>
+</section>
+<section class="codex-topic-index__series">
+<h3><a href="series-breakdown.html">Mega Breakdown Board Notes &amp; Highlights</a> <span class="codex-topic-index__meta">136 of 151 ready</span></h3>
+<ul>
+<li><a href="dive/breakdown/essence-of-the-transmission.html">Essence of the Series</a></li>
+<li><a href="dive/breakdown/the-purge-phases.html">The Purge Phases</a><ul>
+<li><a href="dive/breakdown/phase-one-three.html">Phase One-Three</a><ul>
+<li><a href="dive/breakdown/targeting-parasites.html">Targeting Parasites</a></li>
+<li><a href="dive/breakdown/infrastructure-sweep.html">Infrastructure Sweep</a></li>
+<li><a href="dive/breakdown/underground-dismantling.html">Underground Dismantling</a></li>
+</ul></li>
+<li><a href="dive/breakdown/phase-four-six.html">Phases Four - Six</a><ul>
+<li><a href="dive/breakdown/narrative-maintenance.html">Narrative Maintenance</a></li>
+<li><a href="dive/breakdown/trigger-events.html">Trigger Events</a></li>
+<li><a href="dive/breakdown/lockdown-window.html">Lockdown Window</a></li>
+</ul></li>
+<li><a href="dive/breakdown/phase-seven-eight.html">Phase Seven - Eight</a><ul>
+<li><a href="dive/breakdown/truth-disclosure.html">Truth Disclosure</a></li>
+<li><a href="dive/breakdown/stabilization-process.html">Stabilization Process</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/breakdown/blackout-timeline.html">Blackout Timeline</a><ul>
+<li><a href="dive/breakdown/the-first-72-hours.html">The First 72 Hours</a><ul>
+<li><a href="dive/breakdown/comms-blackout.html">Comms Blackout</a></li>
+<li><a href="dive/breakdown/npc-glitching.html">NPC Glitching</a></li>
+<li><a href="dive/breakdown/frequency-fracture.html">Frequency Fracture</a></li>
+</ul></li>
+<li><a href="dive/breakdown/physical-indicators.html">Physical Indicators</a><ul>
+<li><a href="dive/breakdown/skull-buzzing.html">Skull Buzzing</a></li>
+<li><a href="dive/breakdown/muted-environment.html">Muted Environment</a></li>
+<li><a href="dive/breakdown/atmospheric-pop.html">Atmospheric Pop</a></li>
+<li><a href="dive/breakdown/drop-in-tone.html">Drop in Tone</a></li>
+<li><a href="dive/breakdown/sharp-edge.html">Sharp Edge</a></li>
+<li><a href="dive/breakdown/silence-before-the-snap.html">Silence Before the Snap</a></li>
+</ul></li>
+<li><a href="dive/breakdown/ebs-operation.html">EBS Operation</a><ul>
+<li><a href="dive/breakdown/military-broadcasts.html">Military Broadcasts</a></li>
+<li><a href="dive/breakdown/mass-reveal.html">Mass Reveal</a></li>
+<li><a href="dive/breakdown/truth-packages.html">Truth Packages</a></li>
+</ul></li>
+<li><a href="dive/breakdown/scare-sequence.html">Scare Sequence</a><ul>
+<li><a href="dive/breakdown/ai-war-theatre.html">A.I. War Theatre</a></li>
+<li><a href="dive/breakdown/staged-world-war-iii.html">Staged World War III</a></li>
+<li><a href="dive/breakdown/project-blue-beam.html">Project Blue Beam</a></li>
+<li><a href="dive/breakdown/scripted-exposure.html">Scripted Exposure</a><ul>
+<li><a href="dive/breakdown/digital-id-script.html">Digital ID Script</a></li>
+<li><a href="dive/breakdown/scripted-virus.html">Scripted Virus</a></li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/breakdown/reality-constructs.html">Reality Constructs</a><ul>
+<li><a href="dive/breakdown/3d-overlay.html">3D Overlay</a><ul>
+<li><a href="dive/breakdown/frequency-trick.html">Frequency Trick</a></li>
+<li><a href="dive/breakdown/perception-solidity.html">Perception Solidity</a></li>
+<li><a href="dive/breakdown/matrix-scaffolding.html">Matrix Scaffolding</a></li>
+</ul></li>
+<li><a href="dive/breakdown/the-cube-system.html">The Cube System</a><ul>
+<li><a href="dive/breakdown/hard-drive-framework.html">Hard Drive Framework</a></li>
+<li><a href="dive/breakdown/eight-domes.html">Eight Domes</a></li>
+<li><a href="dive/breakdown/layered-simulations.html">Layered Simulations</a></li>
+</ul></li>
+<li><a href="dive/breakdown/original-realm.html">Original Realm</a><ul>
+<li><a href="dive/breakdown/crystalline-architecture.html">Crystalline Architecture</a></li>
+<li><a href="dive/breakdown/vibrant-reality.html">Vibrant Reality</a></li>
+<li><a href="dive/breakdown/second-realm.html">Second Realm</a></li>
+</ul></li>
+<li><a href="dive/breakdown/sound-to-light.html">Sound to Light</a></li>
+<li><a href="dive/breakdown/travel-is-frequency.html">Travel Is Frequency</a><ul>
+<li><a href="dive/breakdown/communication-cables.html">Communication Cables</a></li>
+<li><a href="dive/breakdown/seven-overlay-bands.html">Seven Overlay Bands</a></li>
+</ul></li>
+<li><a href="dive/breakdown/projection-dome-tech.html">Projection Dome Tech</a></li>
+<li><a href="dive/breakdown/inner-earth-layers.html">Inner Earth Layers</a></li>
+</ul></li>
+<li><a href="dive/breakdown/grid-systems.html">Grid Systems</a><ul>
+<li><a href="dive/breakdown/energy-nodes.html">Energy Nodes</a><ul>
+<li><a href="dive/breakdown/lava-core-nodes.html">Lava Core Nodes</a></li>
+<li><a href="dive/breakdown/harmonic-lenses.html">Harmonic Lenses</a></li>
+<li><a href="dive/breakdown/celestial-anchors.html">Celestial Anchors</a></li>
+<li><a href="dive/breakdown/inter-dimensional-anchors.html">Inter-dimensional Anchors</a></li>
+</ul></li>
+<li><a href="dive/breakdown/crystalline-networks.html">Crystalline Networks</a><ul>
+<li><a href="dive/breakdown/source-code-storage.html">Source Code Storage</a></li>
+<li><a href="dive/breakdown/ley-line-optics.html">Ley Line Optics</a></li>
+<li><a href="dive/breakdown/starseed-keys.html">Starseed Keys</a></li>
+</ul></li>
+<li><a href="dive/breakdown/the-spirit-tree.html">The Spirit Tree</a><ul>
+<li><a href="dive/breakdown/central-axis.html">Central Axis</a></li>
+<li><a href="dive/breakdown/hyperborean-heart.html">Hyperborean Heart</a></li>
+<li><a href="dive/breakdown/source-bridge.html">Source Bridge</a></li>
+<li><a href="dive/breakdown/hyperborea-valve.html">Hyperborea Valve</a></li>
+<li><a href="dive/breakdown/black-crystal-locks.html">Black Crystal Locks</a></li>
+</ul></li>
+<li><a href="dive/breakdown/star-forts-and-obelisks.html">Star Forts and Obelisks</a></li>
+<li><a href="dive/breakdown/star-nodes.html">Star Nodes</a><ul>
+<li><a href="dive/breakdown/thuban-and-polaris.html">Thuban and Polaris</a></li>
+<li><a href="dive/breakdown/axis-laburnum.html">Axis Laburnum</a></li>
+</ul></li>
+<li><a href="dive/breakdown/colour-as-frequency.html">Colour as Frequency</a></li>
+<li><a href="dive/breakdown/council-of-12-suns.html">Council of 12 Suns</a></li>
+<li><a href="dive/breakdown/sun-and-moon.html">Sun and Moon</a><ul>
+<li><a href="dive/breakdown/solar-pulses.html">Solar Pulses</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/breakdown/healing-sanctuaries.html">Healing Sanctuaries</a><ul>
+<li><a href="dive/breakdown/water-domes.html">Water Domes</a><ul>
+<li><a href="dive/breakdown/emotional-mending.html">Emotional Mending</a></li>
+<li><a href="dive/breakdown/liquid-sound.html">Liquid Sound</a></li>
+<li><a href="dive/breakdown/memory-restoration.html">Memory Restoration</a></li>
+</ul></li>
+<li><a href="dive/breakdown/crystal-halls.html">Crystal Halls</a><ul>
+<li><a href="dive/breakdown/mental-realignment.html">Mental Realignment</a></li>
+<li><a href="dive/breakdown/rainbow-fractals.html">Rainbow Fractals</a></li>
+<li><a href="dive/breakdown/overlay-clearing.html">Overlay Clearing</a></li>
+</ul></li>
+<li><a href="dive/breakdown/star-pods.html">Star Pods</a><ul>
+<li><a href="dive/breakdown/timeline-healing.html">Timeline Healing</a></li>
+<li><a href="dive/breakdown/soul-reweaving.html">Soul Reweaving</a></li>
+<li><a href="dive/breakdown/nebulae-resting.html">Nebulae Resting</a></li>
+</ul></li>
+<li><a href="dive/breakdown/ground-healers.html">Ground Healers</a></li>
+<li><a href="dive/breakdown/atmospheric-repair.html">Atmospheric Repair</a><ul>
+<li><a href="dive/breakdown/monatomic-gold.html">Monatomic Gold</a></li>
+<li><a href="dive/breakdown/spray-craft.html">Spray Craft</a></li>
+</ul></li>
+</ul></li>
+<li><a href="dive/breakdown/population-types.html">Population Types</a><ul>
+<li><a href="dive/breakdown/npc-programs.html">NPC Programs</a><ul>
+<li><a href="dive/breakdown/background-fragments.html">Background Fragments</a></li>
+<li><a href="dive/breakdown/ai-shells.html">A.I. Shells</a></li>
+<li><a href="dive/breakdown/code-dissolution.html">Code Dissolution</a></li>
+</ul></li>
+<li><a href="dive/breakdown/human-sols.html">Human Sols</a><ul>
+<li><a href="dive/breakdown/true-sparks.html">True Sparks</a></li>
+<li><a href="dive/breakdown/healing-path.html">Healing Path</a></li>
+<li><a href="dive/breakdown/spirit-inversion.html">Spirit Inversion</a></li>
+<li><a href="dive/breakdown/fracture-of-tara.html">Fracture of Tara</a></li>
+<li><span>Pleiadian Line <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><a href="dive/breakdown/et-sols.html">ET Sols</a><ul>
+<li><a href="dive/breakdown/resonating-army.html">Resonating Army</a></li>
+<li><a href="dive/breakdown/lyran-lineage.html">Lyran Lineage</a><ul>
+<li><span>Sirius A and B <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><a href="dive/breakdown/homecoming-path.html">Homecoming Path</a></li>
+<li><span>Pollarians <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Giants <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Ikaij <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Who Sells Their Sol <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><a href="dive/breakdown/parasite-mechanics.html">Parasite Mechanics</a><ul>
+<li><a href="dive/breakdown/mind-weapons.html">Mind Weapons</a><ul>
+<li><a href="dive/breakdown/voice-to-skull.html">Voice to Skull</a></li>
+<li><a href="dive/breakdown/scalar-frequencies.html">Scalar Frequencies</a></li>
+<li><a href="dive/breakdown/amnesia-vortex.html">Amnesia Vortex</a></li>
+</ul></li>
+<li><a href="dive/breakdown/control-tech.html">Control Tech</a><ul>
+<li><a href="dive/breakdown/vatican-archive.html">Vatican Archive</a></li>
+<li><a href="dive/breakdown/saturn-cube.html">Saturn Cube</a></li>
+<li><a href="dive/breakdown/lunar-inversion.html">Lunar Inversion</a></li>
+</ul></li>
+<li><a href="dive/breakdown/historic-resets.html">Historic Resets</a><ul>
+<li><a href="dive/breakdown/titanic-op.html">Titanic Op</a></li>
+<li><a href="dive/breakdown/1666-node-war.html">1666 Node War</a></li>
+<li><a href="dive/breakdown/tartarian-erasure.html">Tartarian Erasure</a></li>
+<li><span>Guy Fawkes Night <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Custodian Sell-outs <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Five Parasitic Races <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Anunnaki <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Draconians <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Greys and the Rebellion <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Niburians <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Five Masters <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><a href="dive/breakdown/the-homecoming.html">The Homecoming</a><ul>
+<li><a href="dive/breakdown/ascension-event.html">Ascension Event</a><ul>
+<li><a href="dive/breakdown/frequency-lock.html">Frequency Lock</a></li>
+<li><a href="dive/breakdown/solar-gate.html">Solar Gate</a></li>
+<li><a href="dive/breakdown/resonance-bridge.html">Resonance Bridge</a></li>
+<li><span>Phasing Out <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><a href="dive/breakdown/reunion-mechanics.html">Reunion Mechanics</a><ul>
+<li><a href="dive/breakdown/solar-parents.html">Solar Parents</a></li>
+<li><a href="dive/breakdown/origin-point.html">Origin Point</a></li>
+<li><a href="dive/breakdown/memory-flood.html">Memory Flood</a></li>
+</ul></li>
+<li><a href="dive/breakdown/living-crafts.html">Living Crafts</a><ul>
+<li><a href="dive/breakdown/crystalline-arks.html">Crystalline Arks</a></li>
+<li><a href="dive/breakdown/pilot-bonding.html">Pilot Bonding</a></li>
+<li><a href="dive/breakdown/plasma-membranes.html">Plasma Membranes</a></li>
+</ul></li>
+</ul></li>
+</ul>
+</section>
+<section class="codex-topic-index__series">
+<h3><a href="series-special-requests.html">Special Requests</a> <span class="codex-topic-index__meta">2 topics</span></h3>
+<ul>
+<li><a href="dive/special-requests/original-vessel-recovery.html">Original Vessel Recovery</a></li>
+<li><a href="dive/special-requests/occupancy-layers-the-false-rescue.html">Occupancy Layers &amp; the False Rescue</a></li>
+</ul>
+</section>
+<section class="codex-topic-index__series">
+<h3><a href="series-mind-map.html">The Master Mind Map</a> <span class="codex-topic-index__meta">537 topics · coming soon</span></h3>
+<ul>
+<li><span>Essence of the Transmission <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Beings &amp; Factions <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Anunnaki and Draco <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Alpha Draco <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Omicron Draco <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Orion <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Yahweh <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Council of 12 Suns <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Raphael <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Sell-outs <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Rothschild <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Five Masters <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The Aktun <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Council of Parasitic Races <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Draconians <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Greys and the Rebellion <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Ikaij <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Kai <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Lyran Lineage <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Sirius A and B <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Negative Entities <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Anunnaki <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Custodians <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The Custodian Lands <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Early Custodians <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Demons and Sold Souls <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The Exile Realm <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Grey ETs <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Maitrax / Maitra <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Nibirans <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Reptilians <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Siaka <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Etamines <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Pleiadeans <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Polarians <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Rapa Nui <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Resonating Army <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Solar Parents <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Celecia <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Supervision of the New Known Lands <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>ET Support <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Organizational Alliances <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The G.A.A. / Galactic Alliance <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Space Force <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Councils and Ambassadors <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Galactic War <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Giants <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>She-Ki <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Anakim <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Vril <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Whitehats <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The Generals <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Cynocephali and the Mythical Peoples <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Law of One <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Lantians of Pegasus <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Saturnians <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Ancestrals <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Taurians of Aldebaran <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Circle-Environments <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Cassiopeians and the Hiurenk Portal <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Thalon <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Kalo <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Aldo <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Eldo <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Angels <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Andromedans <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Arcturians <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Men in Black (Tall Whites) <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Energy, the Grid &amp; Technology <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The New Aether <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Positive Frequencies <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>E.M. Pulses <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Schumann Resonance <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>Tartarian Technology <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Radium and Kryptonite <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Tesla <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Atmospheric Condensers <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Current into Currency <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Black Sun <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Free Energy <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Power Stations and Pylons <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Free Energy (Post-Flash) <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Harmonic Architecture <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>432 Hertz <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>440 Hertz <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Living Fabric <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Sound Masonry <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Tartarian Telecommunications <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Solar Tones <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Coral Castle and Edward Leedskalnin <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Ley Lines and Nodes <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Color as Frequency <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Crystalline Networks <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Ley Line Optics <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Source Code Storage <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Starseed Keys <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Energy Nodes <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Celestial Anchors <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Harmonic Lenses <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Inter-dimensional Anchors <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Star Forts and Obelisks <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Star Nodes <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Thuban and Polaris <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Villages on Nodes <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Becker Hagens Grid <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Orb-Force <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Quartz Crystals <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Implanted Conductors <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Ground Placement <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Internal Timers <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Memory Technology <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Crystalline Storage <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Other-World Conductors <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Plasma Connection <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Crystal Resonance <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>TPC Mirrors <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Frequency Codes <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The Codes <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>Healing &amp; the Restored Realm <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Healing Sanctuaries <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Atmospheric Repair <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Monatomic Gold <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Spray Craft <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Chemtrails <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Crystal Halls <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Rainbow Fractals <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Ground Healers <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Star Pods <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Water Domes <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Liquid Sound <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Y557 — the Second Earth <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Rehearsal World <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>Healing and Ascension <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Reunion Mechanics <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Memory Flood <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Origin Point <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Kingdom of the Dead <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>2nd Realm <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Crystalline Architecture <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Sound to Light <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Travel Is Frequency <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Communication Cables <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Trade Without Money (the Tartarian System) <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Hidden History &amp; the Resets <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Bone Vaults <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Chinese and Caucasian Peoples <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Fake History <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Evolution in a Lab <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Path of Invention <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Darwin and the Invention of Evolution <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Culling <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Clone Genetics <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>DUMB Repopulation <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>DUMB Nurseries <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Birthing Centers <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Doubles and Synthetics <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Great Reset <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Harvest Toll <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Reset Sequence <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Stone Age Restart <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Story Stages <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Year Without a Summer, 1816–1819 <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>World Fairs <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Roswell Checkmate <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Anakim Strike <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Petrified Giants <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Transistor Leak <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Technology Swaps <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li><span>The Reset Cycle <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>1666 Node War <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Evidence of Resets <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Dark Ages Leap <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Giant Skeletons <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Lunatic Asylums <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Mudfloods <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Terraforming <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Oopa Artifacts <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Orphan Trains <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Reset Seven of Eight <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The Galapagos Islands <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Cover-up <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Dragons and the Dinosaur Cover Story <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Maya Calendar <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Great Flood (Realm-3 Creation) <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Guy Fawkes Night <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Tartaria <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Drab on Purpose <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Witch Trials <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Tartarian Erasure <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Titanic Operation <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>World War I <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Energy Weapons <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Great War <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Seven Resets — A Dated Chronology <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Pyramids <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Gobekli Tepe <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Atlantis <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Asgard <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Valiant Thor <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Lemuria <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Tartarian Memory <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Lemurian Tongue <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Moorish Metropolis <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Square Mile (London) <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Cesare Borgia <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Voynich Manuscript <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Zep Tepi <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Hopi <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Grand Canyon <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>The Red Sea Event <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Moses <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Mini-Resets <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Time-Split <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Lures, Psyops &amp; Discernment <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Ashyana Deane and Keylontic Science <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Fake Disclosure <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>False Messages and Channelers <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Empathy Trap <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Ghost Stories <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Golden Ticket to Mars <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Secret Space Program Psyops <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Cheese in the Trap <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>MedBeds <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>NESARA / GESARA <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Quantum Financial System (QFS) <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Q (the Anon Interface) <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Trump and Patton <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Fake Truthers <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Astrology <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Tarot <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Flashes &amp; the Homecoming <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Homecoming Path <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Reunion <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Sun Activation <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Sun Flash Event <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Bright Light Charge <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>ET Activation <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>EMF White Flash <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>The Long-Awaited Ascension <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Portal Transition <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Homecoming (Resonance Bridge) <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Ascension Event <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Craft That Do Not Land <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Frequency Lock <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Phasing Out <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Solar Gate <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Living Crafts <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Crystalline Arcs <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Arks <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Pilot Bonding <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Plasma Membranes <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Mother Ships <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>Thousands, Millions, Billions <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Three Flashes <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Dome Pixelation <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>First Flash <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Memory Upload <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Second Flash <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Third Flash <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Watch the Water <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Fluoride <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>The Parasitic System — Control &amp; Harvest <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Asteroid Weapons <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Black Crystalline Valve Locks <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Custodian Rule <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Counterfeit Systems <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Academic Distortion <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The Rockefeller Education System <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Re-Legion <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>World Wide Web <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Legal Capture <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Birth Bond <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Cestui Que Vie <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Usury Trap <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Common Law Pushback <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Medical Harvest <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Covid Vaccine <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Human 2.0 <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Hate Chip <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Iatrogenic Death <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Occult Orders <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Owl Current <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Vril Society <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Red Shoes <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Club <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Divide and Conquer <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Leaders as One Team <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Secret Covenant <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>FEMA Camps <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Loosh <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The Farm <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Organ Harvest <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Positive Energy <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Sovereign Accord <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>MK-Ultra <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Emotional Scoring <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Gifted and Talented Programs (GAT) <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Manufactured Wants <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Choice Architecture <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Fifteen-Minute Cities <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Free Will <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Parasitic Inversion <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Seven Sins <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Three Strings <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Finance (Fake Money) <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Tax <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Promissory Note <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Perceived Knowledge (Lies) <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Healthcare Compliance <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Religion (False Gods) <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Jesus <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Bible <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Satan <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Church <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Christmas <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Enoch <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>The Parasite–Custodian Takeover <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Control Mechanisms <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Adrenochrome Trade <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Grown Meat and Fake Food <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Loosh Harvesting <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Fear of Death <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Vaping <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Vatican Thirteen <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Parasite Mechanics <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Control Technology <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Saturn Cube <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Vatican Archive <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>5G <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>HAARP <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Mind Weapons <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Amnesia Vortex <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Scalar Frequencies <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Voice to Skull <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li><span>Inversion Tactics <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Density Suppression <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Freemasonry <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Crime Families <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Knights Templar <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Druids <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Gender Inversion <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>TV and Radio <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Hollywood <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li><span>Weaponized Species <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Hack-the-Stack <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Purge, the Blackout &amp; the Scare Sequence <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The Golden Ticket <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Cut <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Communications Blackout <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Frequency Fracture <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>NPC Glitching <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Physical Indicators <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Drop in Tone <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Sharp Edge <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Silence Before the Snap <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>Do Not React <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Fake Alien Invasion <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Project Blue Beam <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Scare Events <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>A.I. War Theater <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Scripted Exposure <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Digital ID Script <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Scripted Virus <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Staged World War III <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Fall of the Temples <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Great Spiritual Awakening <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Emergency Broadcast System Disclosure (EBS) <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Mass Reveal <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Truth Packages <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Alive List <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Social Media Window <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The First to Go <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Sky Event <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Great Purge <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Phases One–Three <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Infrastructure Sweep <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Targeting Parasites <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Underground Dismantling <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Phases Four–Six <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Lockdown Window <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Narrative Maintenance <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Trigger Events <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Phases Seven–Eight <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Stabilization Process <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Truth Disclosure <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>Time Travel Preparation <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Project Looking Glass <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>The Realm — Structure &amp; Cosmology <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Axis LABORUM <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Five Elements <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Inner Earth <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The Labyrinth <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Agartha <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Moon as ET Space Station <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Nature of Reality <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Cosmology <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Firmament <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Space Is White <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Flat Earth <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Mars <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Jupiter <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Ocean as Plasma <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Fake Linear Time <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Gravity Story <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Sun and Moon <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Lucifer as Light Bearer <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Northern Lights / Aurora Borealis <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Venus / Lands of Venus <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Sol as a Soul Portal <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Reincarnation <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Karma <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Renacer <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>Eclipses <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>Organic Circuitboard <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Gateway-10 System <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Density Stack <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>External Domes <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Dome of Forgotten Gods <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Dome of Forgotten Humans <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Lost Souls of Tara <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Sheol <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Hiva <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Dome of Portals <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The Three Exit Portals <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Summer Portal <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Dome of Titans <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Titans <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Dome of Silence <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>5 Peaks <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Terrarium Seal <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Ice Wall <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Oil as Grease <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Antarctica <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Operation Highjump <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li><span>Stargates (Astral Portals) <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Dyatlov Portal <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Living Garden <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Mineral Components <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Minerals Stay Down <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Red Mercury <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Spirit Tree <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Cain Periphery <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Hyperborea Valve <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Hyperborean Heart <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Meru / Mount Meru <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Axis Mundi / Tree of Life <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>The Ancestral Republic <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Backup Beacons <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>El Area <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Wormholes <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Terra Incognita <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Little Continents / Inner Continents <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Unknown Lands <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Dark Matter <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Ancient Lands of Anuk <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Bermuda Triangle <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Arcs (Doorways) <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Simulation &amp; the Overlay <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The Parasitic Overlay <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Frequency Trick <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Matrix Scaffolding <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Autistic Children and Harmonic Scaffolding <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Cloaking Technology <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The 33 Bands <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Projection Dome <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Skynet 1 <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Valves <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Cell <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Seven Overlay Bands <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Holographic Matrix <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Digital Inserts <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Inner Illusion <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Overlay Geography <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Chemtrail Portals <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Portal Guards <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Aviation Fraud <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>NASA <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>Quantum Interface <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Manifestation <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Simulation Reality <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Simulation Domes <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Skynet 2 <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Cube <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Cube Memory <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Eight Domes <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>The Golden Dome <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>The Black Cube System <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Sol, the Vessel &amp; Humanity <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>520 Million <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Georgia Guidestones <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Avatar Chambers <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Five Primary Brainwave Frequencies <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>NPC Population <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Child NPCs <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Monster Nightmares <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Non-Player Characters <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>NPC Programs <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>A.I. Shells <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Code Dissolution <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li><span>The Original Vessel <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The True Crossover <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Pineal Gland <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Population Types <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Human Sols <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Fracture of Tara <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Starseeds <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Who Sells Their Sol <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Hybrids <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Soul Architecture <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Arc Pod Protocol <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Clueless Protocol <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Mission Insertion <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Frequency Compression &amp; Soul Layering <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>The Ark of the Covenant <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Proximal Sols <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Taran Vessels <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Fifteen Attributes <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Intelligence First <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Animal DNA <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Time Traveler Faces <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Dreams <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Akashic Records <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Con-Sol <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>The Original Vessel <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Telepathy <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Higher Self <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Soul Entry at Birth <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Oversoul <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Soul Family <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>4,000 Ancients <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Micro Suns <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Twin Flames <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Werni <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul></li>
+<li><span>Spirit Guides <span class="codex-topic-index__soon">(coming soon)</span></span><ul>
+<li><span>Ayahuasca Vine <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+<li><span>Pineal DMT <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+<li><span>Twins <span class="codex-topic-index__soon">(coming soon)</span></span></li>
+</ul></li>
+</ul>
+</section>
+</nav>
+<!-- prerender:codex-index:end -->
             <h2 class="codex-subhead text-xl font-semibold mt-12 mb-2">Recently added</h2>
-        <div id="codex-recent" class="codex-recent"></div>
+        <div id="codex-recent" class="codex-recent"><!-- prerender:codex-recent:start --><a href="dive/alice/oopa-artifacts.html"><strong>Oopa Artifacts</strong><small>Following Alice in the Rabbit Hole</small></a><a href="dive/breakdown/fracture-of-tara.html"><strong>Fracture of Tara</strong><small>Mega Breakdown Board Notes &amp; Highlights</small></a><a href="dive/alice/mud-floods.html"><strong>Mud-floods</strong><small>Following Alice in the Rabbit Hole</small></a><!-- prerender:codex-recent:end --></div>
         <script>
         fetch('data/latest.json').then(r=>r.json()).then(d=>{
           const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
