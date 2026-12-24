@@ -10,7 +10,7 @@ module.exports = {
   },
   slide_deck_pdf_url: 'https://drive.google.com/file/d/1qrQfY3fwMOJFNlYLMBqsCpxp19NYWltl/view?usp=sharing',
   rumble_videos: [
-    { title: 'NPC Ratio & Sim Lore', embed_url: 'https://rumble.com/embed/v7dmsie/?pub=4p0ieu', description: 'NPC Ratio & Sim Lore — How the 97/3 baseline of non-player characters maintains matrix stability and steers public consensus.' },
+    { title: 'NPC Ratio & Simulation Facts', embed_url: 'https://rumble.com/embed/v7dmsie/?pub=4p0ieu', description: 'NPC Ratio & Simulation Facts — How the 97/3 baseline of non-player characters maintains matrix stability and steers public consensus.' },
     { title: '97 percent of people are biological facsimiles', embed_url: 'https://rumble.com/embed/v7dmsvm/?pub=4p0ieu', description: '97 percent of people are biological facsimiles — Soulless non-player characters programmed to adopt official media narratives and enforce societal compliance.' }
   ],
   report: `# NPC Ratio
