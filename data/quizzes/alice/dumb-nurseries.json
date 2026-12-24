@@ -146,34 +146,34 @@
   },
   {
    "number": 5,
-   "question": "What biological material is systematically harvested from living surface children prior to a population reset?",
+   "question": "What biological material is taken from the sols to grow the next crop?",
    "options": [
     {
      "label": "A",
-     "text": "Cloned seedlings",
+     "text": "Blood samples drawn from adults at the world's fairs and stored in the exhibition halls between seasons.",
      "isCorrect": false,
-     "rationale": "Seedlings are the offspring grown afterward, not the material taken from children beforehand."
+     "rationale": "The material is stem cells held in the underground laboratories, not fairground blood samples."
     },
     {
      "label": "B",
-     "text": "Stem cells",
+     "text": "Stem cells, taken from the sols including from children across different timelines and held under the ground to clone and propagate subsequent generations.",
      "isCorrect": true,
-     "rationale": "Stem cells are harvested from living children prior to liquidation and then used to clone later generations."
+     "rationale": "Stem cells, taken from the sols including from children across different timelines and held under the ground to clone and propagate subsequent generations."
     },
     {
      "label": "C",
-     "text": "Loosh extractions",
+     "text": "Hair and bone fragments gathered from the burial mounds opened during the railroad expansion works.",
      "isCorrect": false,
-     "rationale": "Loosh is energetic sustenance drawn from traumatized captives, not the cellular material taken from children."
+     "rationale": "Mound material belongs to the giant evidence, not to the nurseries' sourcing."
     },
     {
      "label": "D",
-     "text": "Harvested organs",
+     "text": "Tissue harvested from the asylum populations after their confinement had run its full course.",
      "isCorrect": false,
-     "rationale": "Organ harvesting is a daily base function, while the material taken from living children before liquidation is stem cells."
+     "rationale": "The sourcing is from the sols across timelines, held under the ground for the cloning program."
     }
    ],
-   "hint": "Look at the source material taken from living children before liquidation.",
+   "hint": "It is the same material named in the orphan teaching.",
    "correctAnswer": "B"
   },
   {
@@ -338,35 +338,35 @@
   },
   {
    "number": 11,
-   "question": "What happens to biological stem cells once they are extracted from surface children prior to a reset?",
+   "question": "What happens to the stem cells once they are taken?",
    "options": [
     {
      "label": "A",
-     "text": "They are held in the 5,000-bed asylums as energetic sustenance for parasitic entities while the cities are rebuilt.",
+     "text": "They are returned to the surface families once the repopulation of each city has been completed.",
      "isCorrect": false,
-     "rationale": "Energetic sustenance comes from traumatized captives in the asylums, not from the stem cells."
+     "rationale": "The cells are kept under the ground as the stock of the cloning program."
     },
     {
      "label": "B",
-     "text": "They are loaded onto regional rail lines and dispersed into vacant urban centers.",
-     "isCorrect": false,
-     "rationale": "Rail lines later disperse the cloned children, not the stem-cell samples themselves."
+     "text": "They are preserved in the subterranean D.U.M.B. laboratories and used to initiate the large-scale growing of the next parentless crop.",
+     "isCorrect": true,
+     "rationale": "They are preserved in the subterranean D.U.M.B. laboratories and used to initiate the large-scale growing of the next parentless crop."
     },
     {
      "label": "C",
-     "text": "They are transferred directly into DUMB vats to initiate large-scale cloning protocols.",
-     "isCorrect": true,
-     "rationale": "The samples are transferred directly into subterranean DUMB laboratories and used to initiate large-scale cloning protocols."
+     "text": "They are displayed in museum basements alongside the fossilized artifacts of the previous civilization.",
+     "isCorrect": false,
+     "rationale": "Museum basements hold the out-of-place artifacts; the cells go to the laboratories."
     },
     {
      "label": "D",
-     "text": "They are spent at once in industrial-scale termination once their utility has ended.",
+     "text": "They are destroyed once a single generation of foundling children has been produced from them.",
      "isCorrect": false,
-     "rationale": "Execution ends subjects whose utility is over, while these samples are preserved to start the next cloning run."
+     "rationale": "The pipeline is cyclical across resets, not a single generation's use."
     }
    ],
-   "hint": "Follow the genetic samples from the children into the laboratories.",
-   "correctAnswer": "C"
+   "hint": "The laboratories are where the crop begins.",
+   "correctAnswer": "B"
   },
   {
    "number": 12,

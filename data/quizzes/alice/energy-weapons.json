@@ -106,30 +106,30 @@
       "options": [
         {
           "label": "A",
-          "text": "Volcanic flows cooled by a sudden pressure drop.",
+          "text": "Ancient nuclear detonations at test sites across the old world's deserts",
           "isCorrect": false,
-          "rationale": "The glassy terrain is catalogued with anomalous relics as weapon residue, not as ordinary lava."
+          "rationale": "No nuke has ever been made, so ancient glass cannot be a bomb's residue."
         },
         {
           "label": "B",
-          "text": "Ancient atmospheric nuclear detonations.",
+          "text": "Lightning strikes fusing surface sand during storms over the mountains",
           "isCorrect": false,
-          "rationale": "Nuclear weapons were never built, so they cannot be the source of the glass."
+          "rationale": "The glass deposits are attributed to cohesion-changing weapons, not lightning."
         },
         {
           "label": "C",
-          "text": "Thermal and frequency discharges.",
+          "text": "Ancient energy weapons, changing the molecular and subatomic cohesion of the material they touched",
           "isCorrect": true,
-          "rationale": "Those deposits are thermal and frequency discharges from ancient energy weapons, not atomic explosions."
+          "rationale": "Desert glass was caused by ancient energy weapons changing the cohesion of the material they touched."
         },
         {
           "label": "D",
-          "text": "Ancient quartz laid down by high-velocity meteor strikes.",
+          "text": "Volcanic eruptions scattering molten rock across the desert floors",
           "isCorrect": false,
-          "rationale": "Impact stories and volcano stories stand in for a frequency discharge. The glass is weapon residue."
+          "rationale": "Vitrification by volcano is the cover reading; the telling assigns the glass to weapons."
         }
       ],
-      "hint": "Think about the residue left when subatomic bonds are rewritten.",
+      "hint": "The mechanism is cohesion change, not blast heat.",
       "correctAnswer": "C"
     },
     {
@@ -166,34 +166,34 @@
     },
     {
       "number": 6,
-      "question": "What do institutional summaries do with OOPA reports on these anomalies?",
+      "question": "What do museums themselves say about displaying finds like the fossilized hat and book?",
       "options": [
         {
           "label": "A",
-          "text": "They relabel every vitrified deposit as modern industrial waste.",
+          "text": "Unexplained finds are displayed first, and explanations are written afterward",
           "isCorrect": false,
-          "rationale": "The deposits stay in the anomaly record. They are not filed as factory waste."
+          "rationale": "The rule runs the other way: unexplained finds are kept off display."
         },
         {
           "label": "B",
-          "text": "They credit every petrified item to a cold-fusion shop experiment.",
+          "text": "Unexplained finds are lent to private collectors until a theory is ready",
           "isCorrect": false,
-          "rationale": "Cold fusion is suppressed with the rest of that physics. It is not the public explanation."
+          "rationale": "The hat and book sit in basements and private collections, not on loan circuits."
         },
         {
           "label": "C",
-          "text": "They put petrified human forms on open display as proof of an ancient atomic war.",
+          "text": "Unexplained finds are photographed and published in museum catalogs",
           "isCorrect": false,
-          "rationale": "Unexplained pieces are kept off display. An atomic war is the story these records refuse to drop."
+          "rationale": "The rule keeps such finds out of catalogs and cases alike."
         },
         {
           "label": "D",
-          "text": "They catalog the physical anomalies and still omit that no nuke was ever made.",
+          "text": "Things that cannot be explained cannot be displayed, and if they cannot be explained, they are not displayed",
           "isCorrect": true,
-          "rationale": "The compilations catalog physical anomalies, while the summaries omit that no nuke was ever made."
+          "rationale": "The museum rule is stated openly: what cannot be explained cannot be displayed, and is not displayed."
         }
       ],
-      "hint": "Notice what is listed, and what is left unsaid about nuclear weapons.",
+      "hint": "The rule is stated openly, and it filters the record.",
       "correctAnswer": "D"
     },
     {
@@ -410,23 +410,35 @@
     },
     {
       "number": 14,
-      "question": "True or False: Grow-space is inhabitable planetary territory used to cultivate human populations.",
+      "question": "What is the desert glass found in remote deserts and mountains around the world?",
       "options": [
         {
           "label": "A",
-          "text": "True",
-          "isCorrect": true,
-          "rationale": "Grow-space is inhabitable planetary territory the overlords require to cultivate human populations."
+          "text": "Glass fused by ancient nuclear detonations, left radioactive in the ground where the old wars were fought.",
+          "isCorrect": false,
+          "rationale": "No nuclear weapon has ever been made, let alone used; the glass is not a bomb's residue."
         },
         {
           "label": "B",
-          "text": "False",
+          "text": "The residue energy weapons leave in open ground — the signature of frequency devices that change the cohesion of matter.",
+          "isCorrect": true,
+          "rationale": "All the desert glass in remote deserts and mountains was caused by ancient energy weapons, not by ancient nuclear weapons."
+        },
+        {
+          "label": "C",
+          "text": "Sand melted by the thirty-second EMF of a previous awakening, when the overlays of an earlier cycle were stripped away.",
           "isCorrect": false,
-          "rationale": "Vitrified desert and the projection dome are not the name of that cultivation territory."
+          "rationale": "The EMF misreading belongs to the coming event; the desert glass is energy weapon residue from the resets past."
+        },
+        {
+          "label": "D",
+          "text": "Volcanic glass traded across the old world and scattered by the railroad expansion that opened up the burial mounds.",
+          "isCorrect": false,
+          "rationale": "The glass is a weapon's signature in open ground, not a traded volcanic material."
         }
       ],
-      "hint": "Think about land that fallout would spoil for thousands of years.",
-      "correctAnswer": "A"
+      "hint": "Think about which weapon family leaves glass in open ground, and which weapon does not exist.",
+      "correctAnswer": "B"
     },
     {
       "number": 15,
@@ -546,98 +558,98 @@
     },
     {
       "number": 19,
-      "question": "Who initiates the terminal white flash that dissolves the artificial projection dome?",
+      "question": "What will survivors mistake the thirty-second flash and its aftermath for?",
       "options": [
         {
           "label": "A",
-          "text": "The Galactic Ancestral Alliance.",
+          "text": "A nuclear attack, and the pixelation that follows it for ET energy weapon damage",
           "isCorrect": true,
-          "rationale": "The Galactic Ancestral Alliance initiates the terminal white flash and removes dimensional overlays."
+          "rationale": "Survivors will take the flash for a nuke attack and the pixelation for energy weapon damage."
         },
         {
           "label": "B",
-          "text": "Human political despots with no planetary mechanism.",
+          "text": "A solar storm, and the quiet that follows it for a power failure",
           "isCorrect": false,
-          "rationale": "An erratic human despot is not trusted with this class of power, and does not run the flash."
+          "rationale": "The event is the EMF stripping overlays, not a weather phenomenon."
         },
         {
           "label": "C",
-          "text": "Parasitic overlords guarding the cultivation territory.",
+          "text": "A volcanic eruption, and the ash that follows it for weapon smoke",
           "isCorrect": false,
-          "rationale": "Those overlords keep the deceptive overlays. They do not dissolve the dome."
+          "rationale": "The light is the thirty-second flash, not an eruption."
         },
         {
           "label": "D",
-          "text": "Institutional curators who compile the OOPA records.",
+          "text": "An earthquake, and the shaking that follows it for artillery fire",
           "isCorrect": false,
-          "rationale": "Those curators store anomalies. They do not start the planetary flash."
+          "rationale": "The pixelation is overlay removal, not artillery or seismic damage."
         }
       ],
-      "hint": "Think about who strips the overlay rather than who maintains it.",
+      "hint": "Both mistakes are recorded in advance, so they can be recognized.",
       "correctAnswer": "A"
     },
     {
       "number": 20,
-      "question": "In the lineage of reset mechanisms, what role do energy weapons play?",
+      "question": "At what scale does the Christian account record the petrifactions of resets past?",
       "options": [
         {
           "label": "A",
-          "text": "Non-physical fields thrown off by collective panic.",
+          "text": "A single village was vitrified, and a handful of animals were turned to stone",
           "isCorrect": false,
-          "rationale": "Panic is what the nuclear story produces. The weapons themselves are physical hardware."
+          "rationale": "The recorded scale is cities melted and hundreds of giants petrified."
         },
         {
           "label": "B",
-          "text": "The final technical manifestation of physical pacification and geological restructuring.",
+          "text": "Grand Canyon cities were melted by energy weapons, and hundreds of giants were petrified there",
           "isCorrect": true,
-          "rationale": "That is their place in the lineage: physical pacification and geological restructuring."
+          "rationale": "In the Christian account, Grand Canyon cities were melted by energy weapons and hundreds of giants petrified there."
         },
         {
           "label": "C",
-          "text": "Generators that power the artificial reality projection.",
+          "text": "Ships at sea were petrified in a harbor during a single reset night",
           "isCorrect": false,
-          "rationale": "The projection is an overlay. These weapons restructure matter. They do not run the dome."
+          "rationale": "The petrifaction account is set in the Grand Canyon cities, not a harbor."
         },
         {
           "label": "D",
-          "text": "Clean-up tools for radioactive fallout from earlier resets.",
+          "text": "A forest of trees was turned to stone across one valley floor",
           "isCorrect": false,
-          "rationale": "Nuclear weapons were never built, so there is no radiological fallout for them to clear."
+          "rationale": "Trees turned to stone are part of the weapons' effects, but the canyon account is cities and giants."
         }
       ],
-      "hint": "Think about physical pacification and the reshaping of ground.",
+      "hint": "Cities and giants, in a canyon.",
       "correctAnswer": "B"
     },
     {
       "number": 21,
-      "question": "What happens to non-player characters in the planetary EMF discharge?",
+      "question": "What will the realm's change during the thirty-second EMF actually be?",
       "options": [
         {
           "label": "A",
-          "text": "They are petrified into stone monoliths across desert ground.",
+          "text": "An energy weapon strike on the cities, petrifying the buildings and the people caught inside them.",
           "isCorrect": false,
-          "rationale": "Stone conversion is an energy-weapon effect on biological forms, not the EMF clearance."
+          "rationale": "The pixelation will be assumed to be weapon damage, but it is the overlay coming off, not a strike."
         },
         {
           "label": "B",
-          "text": "They are transmuted into the petrified pieces stored in museum basements.",
+          "text": "A nuclear detonation over the central realm, whose light survivors will correctly identify from their training.",
           "isCorrect": false,
-          "rationale": "Those basement pieces came from organic forms hit by frequency weapons."
+          "rationale": "No nuke has ever been made; the light is the EMF, not a detonation."
         },
         {
           "label": "C",
-          "text": "They are cleared as the artificial overlays are stripped away.",
+          "text": "Layers of overlays stripped away, leaving bleed-through scaffolding and semi-pixelated buildings after the light dissipates.",
           "isCorrect": true,
-          "rationale": "The electro magnetic frequency discharge strips artificial overlays and clears non-player characters with them."
+          "rationale": "During the EMF the realm itself will change: overlays stripped, bleed-through scaffolding and semi-pixelated buildings afterward."
         },
         {
           "label": "D",
-          "text": "They are drafted into overlord military units.",
+          "text": "A hologram battle staged in the sky, after which the realm returns to exactly the state it was in before the flash.",
           "isCorrect": false,
-          "rationale": "They are part of the overlay. The discharge clears them rather than recruiting them."
+          "rationale": "The realm itself changes during the EMF; it does not return to its prior state."
         }
       ],
-      "hint": "Separate the overlay clearance from petrification of a living body.",
+      "hint": "Separate the overlay coming off from the two explanations the old world prepared for it.",
       "correctAnswer": "C"
     },
     {
@@ -706,34 +718,34 @@
     },
     {
       "number": 24,
-      "question": "How is cold fusion placed in the parasitic technological order?",
+      "question": "How is the energy weapons technology related to cold fusion?",
       "options": [
         {
           "label": "A",
-          "text": "A fear story swapped in to replace the nuclear annihilation threat.",
+          "text": "It is a branch of cold fusion research published by university laboratories",
           "isCorrect": false,
-          "rationale": "The nuclear threat is the psychological deception. Cold fusion is a physical technology."
+          "rationale": "The relationship is stated in the telling, not in laboratory literature."
         },
         {
           "label": "B",
-          "text": "A combustion engine that produces the atmospheric white flash.",
+          "text": "It is the military name for cold fusion reactors mounted on vehicles",
           "isCorrect": false,
-          "rationale": "Cold fusion is non-combustive, and the white flash is the planetary EMF event."
+          "rationale": "Cold fusion names a technology family, not a vehicle mount."
         },
         {
           "label": "C",
-          "text": "A non-combustive manufacturing science, cousin to the energy weapons.",
+          "text": "It is a cousin to cold fusion — frequency devices that change the cohesion of matter directly",
           "isCorrect": true,
-          "rationale": "Cold fusion technology is that cousin, a physical manufacturing science used by parasitic forces."
+          "rationale": "The technology is a cousin to cold fusion, in the telling's own word."
         },
         {
           "label": "D",
-          "text": "A higher-density ability that builds through pure harmonic sound.",
+          "text": "It is unrelated to cold fusion, which belongs to a separate technology family",
           "isCorrect": false,
-          "rationale": "Sound, intention, and harmonic architecture sit above these manufactured tools."
+          "rationale": "The telling explicitly makes the two technologies cousins."
         }
       ],
-      "hint": "Decide whether it is a machine science or another fear story.",
+      "hint": "The telling names the relationship in one word: cousin.",
       "correctAnswer": "C"
     },
     {

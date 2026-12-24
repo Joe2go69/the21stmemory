@@ -82,34 +82,34 @@
     },
     {
       "number": 3,
-      "question": "What does the label Dark Ages do inside the post-reset story?",
+      "question": "Why was the era named the Dark Ages?",
       "options": [
         {
           "label": "A",
-          "text": "It records a shortage of formal schooling across rural districts after the factories opened.",
+          "text": "Because its people kept no written records of their own daily affairs",
           "isCorrect": false,
-          "rationale": "Schooling was imposed to replace elder memory. The label is not a note about rural classrooms."
+          "rationale": "The era left records and artifacts in abundance; the darkness is the label, not a record shortage."
         },
         {
           "label": "B",
-          "text": "It buries the memory of Tartaria and treats pre-existing masterpieces as if nothing sophisticated came before mechanization.",
+          "text": "Because it held far too much developed technology — free energy and aerial flight — for the cover-up narrative to invent excuses for",
           "isCorrect": true,
-          "rationale": "Dark Ages is the fraudulent chronological label used to bury the memory of that world."
+          "rationale": "The era was called dark because its developed technology — free energy and aerial flight — could not be explained away."
         },
         {
           "label": "C",
-          "text": "It measures the gap between classical antiquity and the rise of feudal monarchies, and it treats that gap as an ordinary pause in the royal records.",
+          "text": "Because a series of volcanic winters darkened its skies for generations in the period's own chronicles and songs",
           "isCorrect": false,
-          "rationale": "That is ordinary epoch talk. The label is used to bury a civilization, not to measure feudal time."
+          "rationale": "The name belongs to the cover-up narrative, not to weather."
         },
         {
           "label": "D",
-          "text": "It dates a pause in Tartarian building between feudal courts and the later monarchies.",
+          "text": "Because its rulers banned lamps and candles outside the great churches",
           "isCorrect": false,
-          "rationale": "The label does not date a pause in Tartarian work. It denies that sophisticated work existed at all."
+          "rationale": "The naming served the post-reset story, not church lighting rules."
         }
       ],
-      "hint": "Think about why an era would be marked down as illiterate and empty.",
+      "hint": "The name describes the cover story's problem, not the era's lighting.",
       "correctAnswer": "B"
     },
     {
@@ -514,34 +514,34 @@
     },
     {
       "number": 18,
-      "question": "What did early locomotives originally use before coal and steam were enforced?",
+      "question": "How did a locomotive's Atmospheric Condenser actually work alongside coal?",
       "options": [
         {
           "label": "A",
-          "text": "Solar thermal panels mounted along the roofs of the rolling stock.",
+          "text": "The condenser replaced coal altogether, and the locomotives ran with empty tenders on every route",
           "isCorrect": false,
-          "rationale": "Solar panels are not the system named on those early locomotives."
+          "rationale": "Coal was still burned; the condenser cut its use by forty to sixty percent rather than replacing it."
         },
         {
           "label": "B",
-          "text": "Atmospheric energy augmentation systems.",
+          "text": "Coal got the locomotive moving; at speed, induction through the condenser raised performance and cut coal use by forty to sixty percent",
           "isCorrect": true,
-          "rationale": "Coal monopolies erased the self-powering atmospheric energy augmentation systems those locomotives had."
+          "rationale": "Coal started the locomotive; at twenty miles per hour and above, the condenser's induction took over and cut coal use by forty to sixty percent."
         },
         {
           "label": "C",
-          "text": "Coal gasification burners built to stretch each load of fossil fuel.",
+          "text": "The condenser burned coal more slowly by restricting air to the firebox on long grades",
           "isCorrect": false,
-          "rationale": "Coal was the replacement imposed on the lines, not the original power."
+          "rationale": "The mechanism was electromagnetic induction from the grid, not firebox restriction."
         },
         {
           "label": "D",
-          "text": "Geothermal conduits poured into the rail ties under the new tracks.",
+          "text": "The condenser was a decorative dome with no function beyond company branding",
           "isCorrect": false,
-          "rationale": "The original system was atmospheric augmentation, not heat drawn up through the ties."
+          "rationale": "The dome was a working resonator, as the 1887 removal order confirms."
         }
       ],
-      "hint": "Think about the power that fossil fuel was brought in to replace.",
+      "hint": "Coal still had a job at the start of the run.",
       "correctAnswer": "B"
     },
     {

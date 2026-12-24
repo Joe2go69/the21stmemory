@@ -4,7 +4,7 @@
   "sourceId": "alice",
   "topicTitle": "TV and Radio",
   "title": "TV and Radio",
-  "subtitle": "Test your understanding of TV and Radio — NPC programming, thought-avenues, broadcast archetypes, and the institutions that lock perception.",
+  "subtitle": "Test your understanding of TV and Radio — broadcast programming, character archetypes, and the herd effect that locks perception.",
   "totalQuestions": 25,
   "extractedAt": "2026-11-09T12:42:17.152Z",
   "reflection": {
@@ -50,66 +50,66 @@
     },
     {
       "number": 2,
-      "question": "What percentage of the population is identified as Non-Player Characters (NPCs) proper?",
+      "question": "How does television mainly program its viewers?",
       "options": [
         {
           "label": "A",
-          "text": "Fifty to sixty percent of the population, inside the ninety-seven percent non-real share that also holds inserts and sleeves.",
+          "text": "Through the types of shows they watch, bringing them to conform and to hold their characters' opinions",
           "isCorrect": true,
-          "rationale": "NPCs proper are fifty to sixty percent; ninety-seven percent is the whole non-real share, inserts and sleeves included."
+          "rationale": "Correct. Through the types of shows they watch, bringing them to conform and to hold their characters' opinions."
         },
         {
           "label": "B",
-          "text": "Ninety-seven percent of the population, with every non-real being counted as an NPC proper and no other category beside them.",
+          "text": "By broadcasting emergency alerts that order viewers to change their behavior",
           "isCorrect": false,
-          "rationale": "Ninety-seven percent is the whole non-real share; NPCs proper are fifty to sixty percent of the population."
+          "rationale": "No. Through the types of shows they watch, bringing them to conform and to hold their characters' opinions."
         },
         {
           "label": "C",
-          "text": "Eighty-five percent of the population, with the remaining fifteen percent divided between real sols and every other category.",
+          "text": "By teaching viewers the history of the realm as it actually happened",
           "isCorrect": false,
-          "rationale": "NPCs proper are fifty to sixty percent, inside the ninety-seven percent non-real share of the population."
+          "rationale": "No. Through the types of shows they watch, bringing them to conform and to hold their characters' opinions."
         },
         {
           "label": "D",
-          "text": "Seventy-three percent of the population, with inserts and sleeves counted inside that same figure rather than beside it.",
+          "text": "Through subliminal flashes hidden between the frames of each program",
           "isCorrect": false,
-          "rationale": "NPCs proper are fifty to sixty percent; inserts and sleeves are thirty to forty percent beside them."
+          "rationale": "No. Through the types of shows they watch, bringing them to conform and to hold their characters' opinions."
         }
       ],
-      "hint": "Check the Key Terminology entry: NPCs proper versus the whole non-real share.",
+      "hint": "By type of show.",
       "correctAnswer": "A"
     },
     {
       "number": 3,
-      "question": "What are Thought-Avenues?",
+      "question": "What does a character stereotype supply to the viewer?",
       "options": [
         {
           "label": "A",
-          "text": "Spontaneous insights generated through autonomous cognitive initiative outside any broadcast outlet.",
+          "text": "A detailed education in the true history of the realm and its resets",
           "isCorrect": false,
-          "rationale": "These tracks are pre-engineered, and non-player characters lack autonomous cognitive initiative."
+          "rationale": "No. A ready-made self to inhabit: the Homer Simpson man, the pop singer's attire, the bow-tied solicitor."
         },
         {
           "label": "B",
-          "text": "Formal school education and peer pressure that lock perception into a standardized matrix.",
+          "text": "Protection from the programming carried by every other broadcast type",
           "isCorrect": false,
-          "rationale": "Schools and peers interlock with broadcasts, but thought-avenues are the cognitive perimeters themselves."
+          "rationale": "No. A ready-made self to inhabit: the Homer Simpson man, the pop singer's attire, the bow-tied solicitor."
         },
         {
           "label": "C",
-          "text": "Scripted broadcast narratives that stand in for natural human awareness inside inversion tactics.",
+          "text": "A method for singing and weaving an original identity into existence",
           "isCorrect": false,
-          "rationale": "That replacement is the job of the broadcast nodes, while thought-avenues are the tracks a person thinks along."
+          "rationale": "No. A ready-made self to inhabit: the Homer Simpson man, the pop singer's attire, the bow-tied solicitor."
         },
         {
           "label": "D",
-          "text": "Pre-engineered tracks and cognitive perimeters used to process daily experiences and interact with reality.",
+          "text": "A ready-made self to inhabit: the Homer Simpson man, the pop singer's attire, the bow-tied solicitor",
           "isCorrect": true,
-          "rationale": "Thought-avenues are pre-engineered tracks and cognitive perimeters through which non-player characters process daily experiences and interact with reality."
+          "rationale": "Correct. A ready-made self to inhabit: the Homer Simpson man, the pop singer's attire, the bow-tied solicitor."
         }
       ],
-      "hint": "Look at the Key Terminology entry for the tracks non-player characters think along.",
+      "hint": "A self off the shelf.",
       "correctAnswer": "D"
     },
     {
@@ -242,66 +242,66 @@
     },
     {
       "number": 8,
-      "question": "What is the defined purpose of Programming?",
+      "question": "What is programming, as the broadcast system practices it?",
       "options": [
         {
           "label": "A",
-          "text": "Encouraging autonomous cognitive initiative and distance from broadcast outlets.",
+          "text": "The scheduling of emergency broadcasts during the communications cut",
           "isCorrect": false,
-          "rationale": "Programming installs predetermined opinions into people who lack autonomous cognitive initiative."
+          "rationale": "No. The installation of a character whose opinions the viewer then generates in his own voice."
         },
         {
           "label": "B",
-          "text": "Removing school curricula and print literature so media consumption falls away.",
+          "text": "The writing of computer software for the Secret Space Program's psyops",
           "isCorrect": false,
-          "rationale": "School and print interlock with broadcast programming rather than being removed by it."
+          "rationale": "No. The installation of a character whose opinions the viewer then generates in his own voice."
         },
         {
           "label": "C",
-          "text": "Scheduling daily television lineups and radio hours so the outlets stay on the air.",
+          "text": "A course of schooling given to orphan children after each major reset",
           "isCorrect": false,
-          "rationale": "Here programming means installing thought-avenues and behavioral boundaries, not a broadcast schedule."
+          "rationale": "No. The installation of a character whose opinions the viewer then generates in his own voice."
         },
         {
           "label": "D",
-          "text": "Systematically installing predetermined thought-avenues, opinions, and behavioral boundaries into non-player characters.",
+          "text": "The installation of a character whose opinions the viewer then generates in his own voice",
           "isCorrect": true,
-          "rationale": "Programming installs opinions and behavioral boundaries into non-player characters through broadcast media and societal institutions."
+          "rationale": "Correct. The installation of a character whose opinions the viewer then generates in his own voice."
         }
       ],
-      "hint": "Look at the Key Terminology entry for how opinions and boundaries get installed.",
+      "hint": "The character generates the beliefs.",
       "correctAnswer": "D"
     },
     {
       "number": 9,
-      "question": "How do controlled internet 'truth' channels function within the broader broadcast framework?",
+      "question": "What appearance do the media manufacture for the herd?",
       "options": [
         {
           "label": "A",
-          "text": "They focus on commercial fashion trends rather than cognitive boundary maintenance.",
+          "text": "That the population is deeply divided about every product and opinion offered",
           "isCorrect": false,
-          "rationale": "Fashion stereotypes are a separate mechanic, while these channels help hold perception inside the matrix."
+          "rationale": "No. That everyone else is doing and believing the thing, so each person follows the herd into line."
         },
         {
           "label": "B",
-          "text": "They open genuine avenues of liberation from broadcast narratives.",
+          "text": "That television has been switched off in most homes across the whole realm",
           "isCorrect": false,
-          "rationale": "Liberation is seeing how television and radio manufacture opinions, not as following these channels."
+          "rationale": "No. That everyone else is doing and believing the thing, so each person follows the herd into line."
         },
         {
           "label": "C",
-          "text": "They work on their own to dismantle artificial persona archetypes, borrowed persona shells, and the fixed identity templates people occupy.",
+          "text": "That the thinking man's television is the one medium free of programming",
           "isCorrect": false,
-          "rationale": "These channels are controlled and interlock with broadcast media rather than dismantling it."
+          "rationale": "No. That everyone else is doing and believing the thing, so each person follows the herd into line."
         },
         {
           "label": "D",
-          "text": "They interlock with broadcast media, schools, and peers to lock individual perception into a standardized matrix.",
+          "text": "That everyone else is doing and believing the thing, so each person follows the herd into line",
           "isCorrect": true,
-          "rationale": "With formal school education and workplace and social peers, these channels help lock individual perception into a standardized matrix."
+          "rationale": "Correct. That everyone else is doing and believing the thing, so each person follows the herd into line."
         }
       ],
-      "hint": "Read the Core Revelations passage on outlets that do not work alone.",
+      "hint": "Everyone else is doing it.",
       "correctAnswer": "D"
     },
     {
@@ -376,7 +376,7 @@
           "label": "A",
           "text": "They make up a small share of the population set apart from broadcast outlets.",
           "isCorrect": false,
-          "rationale": "They comprise ninety-seven percent of the population and rely on those outlets."
+          "rationale": "They are not set apart from broadcast outlets at all; they rely on those outlets for their avenues of thought."
         },
         {
           "label": "B",
@@ -402,34 +402,34 @@
     },
     {
       "number": 13,
-      "question": "Besides setting opinions and thought-avenues, how do media networks maintain control over the public?",
+      "question": "Besides opinions, what does broadcast install that outlasts them?",
       "options": [
         {
           "label": "A",
-          "text": "By pressing viewers into the bow-tie solicitor persona on every specialized show.",
+          "text": "A working knowledge of the lattice membrane network and its nodal points",
           "isCorrect": false,
-          "rationale": "The bow-tie solicitor is one borrowed exterior, not the means of public emotional control."
+          "rationale": "No. Conformity of range: what can be joked about, what can be wanted, what a person of my type does next."
         },
         {
           "label": "B",
-          "text": "By leveraging broadcast outlets to guide mass emotional reactions.",
+          "text": "Conformity of range: what can be joked about, what can be wanted, what a person of my type does next",
           "isCorrect": true,
-          "rationale": "Media networks leverage these outlets to guide mass emotional reactions while maintaining tight emotional control over the public."
+          "rationale": "Correct. Conformity of range: what can be joked about, what can be wanted, what a person of my type does next."
         },
         {
           "label": "C",
-          "text": "By cutting off schools, workplace peers, and the other secondary institutions.",
+          "text": "The ability to recognize a replica sol inside a laboratory-created species",
           "isCorrect": false,
-          "rationale": "Those institutions coordinate with the broadcasts to keep non-player characters insulated from authentic reality."
+          "rationale": "No. Conformity of range: what can be joked about, what can be wanted, what a person of my type does next."
         },
         {
           "label": "D",
-          "text": "By swapping print literature for unedited radio transmissions across daily life.",
+          "text": "Detailed memories of the Tartarian civilization and its free-energy grid",
           "isCorrect": false,
-          "rationale": "Print literature interlocks with television and radio rather than being swapped out."
+          "rationale": "No. Conformity of range: what can be joked about, what can be wanted, what a person of my type does next."
         }
       ],
-      "hint": "Look at the closing sentences of the cognitive boundary section.",
+      "hint": "Range, not just views.",
       "correctAnswer": "B"
     },
     {
@@ -466,66 +466,66 @@
     },
     {
       "number": 15,
-      "question": "Which secondary societal institutions coordinate with television and radio messaging?",
+      "question": "Which string of control does broadcast serve in the home?",
       "options": [
         {
           "label": "A",
-          "text": "Personality archetypes, dietary preferences like pizza, trendy visual attire of pop singers, and the low-effort cartoon caricature men copy.",
+          "text": "The communications cut, which follows the scare events in the flow of the endgame",
           "isCorrect": false,
-          "rationale": "Those are broadcast templates and consumer shifts, not the secondary institutions in the matrix."
+          "rationale": "No. Perceived Knowledge, with Religion and Finance: the three attachments that hold a sol in the realm."
         },
         {
           "label": "B",
-          "text": "School curricula, social pressure from peers, print literature, and controlled internet 'truth' channels.",
+          "text": "Perceived Knowledge, with Religion and Finance: the three attachments that hold a sol in the realm",
           "isCorrect": true,
-          "rationale": "Messaging coordinates with secondary societal institutions including school curricula and social pressure from peers, and print literature joins the channels that keep people insulated from authentic reality."
+          "rationale": "Correct. Perceived Knowledge, with Religion and Finance: the three attachments that hold a sol in the realm."
         },
         {
           "label": "C",
-          "text": "The Homer Simpson stereotype, the bow-tie solicitor, and pop singer costumes.",
+          "text": "The reset narrative taught to orphan children in the schools of the new population",
           "isCorrect": false,
-          "rationale": "Those are identity and aesthetic templates inside the broadcasts, not the coordinating institutions."
+          "rationale": "No. Perceived Knowledge, with Religion and Finance: the three attachments that hold a sol in the realm."
         },
         {
           "label": "D",
-          "text": "Autonomous cognitive initiative, genuine self-awareness, and natural human awareness.",
+          "text": "The disclosure menu, which offers a flawed belief option for every type of seeker",
           "isCorrect": false,
-          "rationale": "Those are what the framework replaces or withholds, not partner institutions."
+          "rationale": "No. Perceived Knowledge, with Religion and Finance: the three attachments that hold a sol in the realm."
         }
       ],
-      "hint": "Read Core Revelations and Broader Context for the partner outlets.",
+      "hint": "One of the three strings.",
       "correctAnswer": "B"
     },
     {
       "number": 16,
-      "question": "What happens when non-player characters repeatedly interact with television and radio broadcasts?",
+      "question": "What happens as viewers repeatedly take in their type of show?",
       "options": [
         {
           "label": "A",
-          "text": "They disrupt the links among formal school education, workplace and social peers, print literature, and controlled internet channels.",
+          "text": "Viewers gradually stop watching and return to building their own identities",
           "isCorrect": false,
-          "rationale": "Repeated contact keeps them on the tracks and reinforces the interlocking outlets."
+          "rationale": "No. Each type of person becomes slightly more that type: the everyman coarser, the consumer trendier."
         },
         {
           "label": "B",
-          "text": "They develop autonomous cognitive initiative apart from broadcast narratives.",
+          "text": "The characters begin to copy the viewers' opinions instead of the reverse",
           "isCorrect": false,
-          "rationale": "Continued contact installs programming in people who lack autonomous cognitive initiative."
+          "rationale": "No. Each type of person becomes slightly more that type: the everyman coarser, the consumer trendier."
         },
         {
           "label": "C",
-          "text": "They discard borrowed persona shells and leave the established tracks.",
+          "text": "Radio listeners are released from programming because their medium uses speech",
           "isCorrect": false,
-          "rationale": "Discarding those shells follows from recognizing the fabrications, not from staying tuned in."
+          "rationale": "No. Each type of person becomes slightly more that type: the everyman coarser, the consumer trendier."
         },
         {
           "label": "D",
-          "text": "They realize their designated thought-avenues and maintain cognitive activity within pre-approved parameters.",
+          "text": "Each type of person becomes slightly more that type: the everyman coarser, the consumer trendier",
           "isCorrect": true,
-          "rationale": "They meet those avenues by repeatedly interacting with television and radio programming, and cognitive activity remains safely inside the pre-set limits."
+          "rationale": "Correct. Each type of person becomes slightly more that type: the everyman coarser, the consumer trendier."
         }
       ],
-      "hint": "Read the cognitive boundary section on repeated contact with programming.",
+      "hint": "More the type, each time.",
       "correctAnswer": "D"
     },
     {
@@ -642,9 +642,9 @@
         },
         {
           "label": "C",
-          "text": "That ninety-seven percent of the population already holds full self-awareness.",
+          "text": "That most of the population already holds full self-awareness and needs no broadcast identity.",
           "isCorrect": false,
-          "rationale": "That share lacks autonomous cognitive initiative and takes identity from broadcast outlets."
+          "rationale": "Most of the population lacks autonomous cognitive initiative and takes identity from broadcast outlets, which is what has to be seen through."
         },
         {
           "label": "D",
@@ -658,34 +658,34 @@
     },
     {
       "number": 21,
-      "question": "What outcome follows when someone abandons media-driven opinions and artificial identity types?",
+      "question": "What follows when someone sees the mold their character came from?",
       "options": [
         {
           "label": "A",
-          "text": "They break out of established thought-avenues and discard borrowed persona shells.",
+          "text": "They can decline the borrowed self instead of defending its opinions as their own",
           "isCorrect": true,
-          "rationale": "Seeing the fabrications lets them discard borrowed persona shells and leave the established tracks."
+          "rationale": "Correct. They can decline the borrowed self instead of defending its opinions as their own."
         },
         {
           "label": "B",
-          "text": "They join the ninety-seven percent who take their identity, language, and worldview from television and radio outlets.",
+          "text": "They must argue with every broadcast until the programming stops for everyone",
           "isCorrect": false,
-          "rationale": "Abandoning media-driven opinion is the move away from that reliance, not into it."
+          "rationale": "No. They can decline the borrowed self instead of defending its opinions as their own."
         },
         {
           "label": "C",
-          "text": "They align daily habits more closely with the low-effort cartoon caricature.",
+          "text": "They are reassigned to a more intellectual type of program by the networks",
           "isCorrect": false,
-          "rationale": "That caricature is a borrowed shell being discarded, not a closer fit."
+          "rationale": "No. They can decline the borrowed self instead of defending its opinions as their own."
         },
         {
           "label": "D",
-          "text": "They reinforce the cognitive perimeter held by schools and workplace peers.",
+          "text": "Their opinions are replaced at once by the opinions of a different character",
           "isCorrect": false,
-          "rationale": "Leaving the tracks works against the perimeter those institutions help hold."
+          "rationale": "No. They can decline the borrowed self instead of defending its opinions as their own."
         }
       ],
-      "hint": "Read the closing Strategic Implications sentence on persona shells and thought-avenues.",
+      "hint": "See the mold, decline it.",
       "correctAnswer": "A"
     },
     {
@@ -710,22 +710,22 @@
     },
     {
       "number": 23,
-      "question": "True or False: Media networks leverage broadcast outlets to guide mass emotional reactions and keep tight emotional control over the public.",
+      "question": "True or False: Radio is the Thinking Man's Television, programming its listeners in the register of thought.",
       "options": [
         {
           "label": "A",
           "text": "True",
           "isCorrect": true,
-          "rationale": "Those networks leverage the outlets to guide mass emotional reactions while maintaining tight emotional control over the public."
+          "rationale": "Correct. Radio is the Thinking Man's Television."
         },
         {
           "label": "B",
           "text": "False",
           "isCorrect": false,
-          "rationale": "The cognitive boundary section says the networks guide mass emotional reactions and maintain tight emotional control."
+          "rationale": "No. Radio is the Thinking Man's Television."
         }
       ],
-      "hint": "Look at the closing lines of the cognitive boundary section.",
+      "hint": "The flattering trap.",
       "correctAnswer": "A"
     },
     {

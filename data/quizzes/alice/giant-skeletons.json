@@ -114,34 +114,34 @@
     },
     {
       "number": 4,
-      "question": "What size range do Giant skeletal remains span?",
+      "question": "What are the giant remains found in the mounds?",
       "options": [
         {
           "label": "A",
-          "text": "Humanoid remains from about 7 to 9 feet tall, found singly in caves and described in local papers as unusually tall people of the time.",
+          "text": "The fossilized bones of large extinct animals, misread as humanoid by the newspaper reports of the period.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Giants measure from 12 feet to over 35 meters tall, buried in mounds across the landscape."
+          "rationale": "The reports and the confiscation response concern giant humanoid remains, not misread animal bones."
         },
         {
           "label": "B",
-          "text": "Exceptionally large humanoid remains from 12 feet to over 35 meters tall, entombed in mounds across the terrain.",
+          "text": "Exceptionally large humanoid remains of the giants of the earlier resets, entombed in burial mounds across the terrain and unearthed by the works of the new world.",
           "isCorrect": true,
-          "rationale": "Giants measure from 12 feet to over 35 meters tall, buried in mounds across the landscape."
+          "rationale": "Exceptionally large humanoid remains of the giants of the earlier resets, entombed in burial mounds across the terrain and unearthed by the works of the new world."
         },
         {
           "label": "C",
-          "text": "Remains from 2 to 5 meters tall, found in the foundations of old cathedrals and described as the original builders of the domes.",
+          "text": "Stone formations shaped by erosion into forms that merely suggested oversized human skeletons.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Giants measure from 12 feet to over 35 meters tall, buried in mounds across the landscape."
+          "rationale": "Petrified giants are a separate fate; the mound remains are skeletal burials that were confiscated."
         },
         {
           "label": "D",
-          "text": "Remains from 50 to 100 meters tall, found beneath the Ice Wall and kept by the Custodians in the vaults of the Vatican.",
+          "text": "Hoax constructions assembled by showmen to draw crowds during the world's fair exhibitions.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Giants measure from 12 feet to over 35 meters tall, buried in mounds across the landscape."
+          "rationale": "The finds triggered official confiscation and nondisclosure agreements, not fairground exhibition."
         }
       ],
-      "hint": "12 feet to over 35 meters — mound-entombed humanoids.",
+      "hint": "Think about who the smaller giants were said to be.",
       "correctAnswer": "B"
     },
     {
@@ -346,34 +346,34 @@
     },
     {
       "number": 12,
-      "question": "What extreme isolated measurements are cited for skulls and femurs?",
+      "question": "What figure is given for the giant remains found in the United States?",
       "options": [
         {
           "label": "A",
-          "text": "Skulls about 1 meter tall by 60 centimeters wide, and femurs reaching up to 3 meters in length, recovered from the deepest of the railway mounds.",
+          "text": "Several hundred uncatalogued specimens held in private collections and small regional museum stores.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Isolated finds include ~2m by 1.5m skulls and femurs up to 30m, with full skeletons from 12 feet to 35+ meters."
+          "rationale": "The given figure is more than 10,000, and the Smithsonian destroyed them."
         },
         {
           "label": "B",
-          "text": "Skulls about 2 meters tall by 1.5 meters wide, and femurs reaching up to 30 meters in length.",
+          "text": "More than 10,000 giants found in the United States, mentioned as fact by Abraham Lincoln and destroyed by the Smithsonian, the Vatican of Archaeology.",
           "isCorrect": true,
-          "rationale": "Isolated finds include ~2m by 1.5m skulls and femurs up to 30m, with full skeletons from 12 feet to 35+ meters."
+          "rationale": "More than 10,000 giants found in the United States, mentioned as fact by Abraham Lincoln and destroyed by the Smithsonian, the Vatican of Archaeology."
         },
         {
           "label": "C",
-          "text": "Skulls about 5 meters tall by 4 meters wide, and femurs reaching up to 100 meters in length, recovered beneath the Ice Wall.",
+          "text": "A few dozen disputed fragments whose existence rests on a single newspaper report from the period.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Isolated finds include ~2m by 1.5m skulls and femurs up to 30m, with full skeletons from 12 feet to 35+ meters."
+          "rationale": "Lincoln mentioned the giants as fact; the record is far larger than one report."
         },
         {
           "label": "D",
-          "text": "Skulls about 50 centimeters tall by 40 centimeters wide, and femurs about 1.5 meters long, recovered from coastal caves.",
+          "text": "An unknown number, because no count of the American finds appears anywhere in the teaching.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Isolated finds include ~2m by 1.5m skulls and femurs up to 30m, with full skeletons from 12 feet to 35+ meters."
+          "rationale": "A count is given: more than 10,000 in the United States alone."
         }
       ],
-      "hint": "Skulls ~2m x 1.5m; femurs up to 30m; bodies 12ft—35m+.",
+      "hint": "The count comes with a president's name attached.",
       "correctAnswer": "B"
     },
     {
@@ -506,35 +506,35 @@
     },
     {
       "number": 17,
-      "question": "Where do confiscated giants and Oopa's go?",
+      "question": "What happens to confiscated giant skeletons?",
       "options": [
         {
           "label": "A",
-          "text": "Private collections owned by the railroad magnates, kept in their estates and passed down within their families.",
+          "text": "They are placed on rotating exhibition in the national museum so scholars can study them in public.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Giants and Oopa's go to sealed Smithsonian sub-basement vaults, Vatican-style, accessible only to elite bloodlines and parasitic controllers."
+          "rationale": "Confiscated remains are removed from public view, not exhibited."
         },
         {
           "label": "B",
-          "text": "University laboratories, where they are studied in secret and labeled as unusual specimens of known animals.",
-          "isCorrect": false,
-          "rationale": "Not what the report says. Giants and Oopa's go to sealed Smithsonian sub-basement vaults, Vatican-style, accessible only to elite bloodlines and parasitic controllers."
+          "text": "They vanish into deep storage under official control, and the public record closes over the find behind a nondisclosure agreement.",
+          "isCorrect": true,
+          "rationale": "They vanish into deep storage under official control, and the public record closes over the find behind a nondisclosure agreement."
         },
         {
           "label": "C",
-          "text": "Sealed vaults beneath the Smithsonian — like the 13 hidden subterranean levels beneath the Vatican.",
-          "isCorrect": true,
-          "rationale": "Giants and Oopa's go to sealed Smithsonian sub-basement vaults, Vatican-style, accessible only to elite bloodlines and parasitic controllers."
+          "text": "They are returned to the burial mounds once university researchers finish measuring and photographing them.",
+          "isCorrect": false,
+          "rationale": "The discoverer surrenders the photographs; the remains do not go back."
         },
         {
           "label": "D",
-          "text": "The Moon station, where they are shipped by the Greys and used in the genetic programs of the Custodians.",
+          "text": "They are transferred to the discoverer's local authority and kept in the town archive as a civic record.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Giants and Oopa's go to sealed Smithsonian sub-basement vaults, Vatican-style, accessible only to elite bloodlines and parasitic controllers."
+          "rationale": "The escalation runs to the Smithsonian or its counterparts, not to a town archive."
         }
       ],
-      "hint": "Smithsonian sealed vaults — elite/parasite access only.",
-      "correctAnswer": "C"
+      "hint": "Follow the protocol: police, university, then the institution.",
+      "correctAnswer": "B"
     },
     {
       "number": 18,
@@ -570,98 +570,98 @@
     },
     {
       "number": 19,
-      "question": "Why do Giants and advanced Oopa's demolish the fake evolutionary timeline?",
+      "question": "Why can the controllers not leave the giant evidence in the open?",
       "options": [
         {
           "label": "A",
-          "text": "Freemasons display a few giants each year to support Darwin's theory, which raises questions the textbooks cannot answer.",
+          "text": "Because the remains are too fragile to survive exposure to air outside controlled storage conditions.",
           "isCorrect": false,
-          "rationale": "Not what the report says. 35m skeletons and advanced fossilized texts cannot fit ape-to-human globe evolution, so evidence is buried to block public awakening."
+          "rationale": "Fragility is not the reason given; the evolutionary narrative is."
         },
         {
           "label": "B",
-          "text": "The Mudflood produced new species of apes overnight, which contradicts the slow process described in the textbooks.",
-          "isCorrect": false,
-          "rationale": "Not what the report says. 35m skeletons and advanced fossilized texts cannot fit ape-to-human globe evolution, so evidence is buried to block public awakening."
+          "text": "Because skeletons of that scale cannot be explained inside a narrative of apes evolving into modern humans, so the evidence is swept under the rug to protect the story.",
+          "isCorrect": true,
+          "rationale": "Because skeletons of that scale cannot be explained inside a narrative of apes evolving into modern humans, so the evidence is swept under the rug to protect the story."
         },
         {
           "label": "C",
-          "text": "Controllers cannot explain 35-meter skeletons or advanced fossilized texts within a story of apes evolving into modern humans.",
-          "isCorrect": true,
-          "rationale": "35m skeletons and advanced fossilized texts cannot fit ape-to-human globe evolution, so evidence is buried to block public awakening."
+          "text": "Because rival institutions dispute ownership of the finds and the courts have frozen all display of them.",
+          "isCorrect": false,
+          "rationale": "The suppression is a cover-up, not an ownership dispute."
         },
         {
           "label": "D",
-          "text": "Evolution predicted 35-meter humans long ago, and the skeletons only confirm what the textbooks already teach.",
+          "text": "Because the public has shown no interest in the finds whenever they were reported in the newspapers.",
           "isCorrect": false,
-          "rationale": "Not what the report says. 35m skeletons and advanced fossilized texts cannot fit ape-to-human globe evolution, so evidence is buried to block public awakening."
+          "rationale": "Hundreds of newspaper reports show the finds were news; they were scrubbed afterward."
         }
       ],
-      "hint": "35m skeletons + advanced texts ≠ ape-to-human globe story.",
-      "correctAnswer": "C"
+      "hint": "Ask which taught story the bones break.",
+      "correctAnswer": "B"
     },
     {
       "number": 20,
-      "question": "What is suppressed about the Grand Canyon region?",
+      "question": "What carries the Grand Canyon's giant evidence?",
       "options": [
         {
           "label": "A",
-          "text": "A network of sealed caves holding Tartarian free-energy machines, discovered by miners in the 1880s and closed off by the government under the cover of mining safety rules.",
+          "text": "A headquarters complex whose landmark names are presented as the settled center of the First Time era.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Grand Canyon holds Egyptian/Anuk Zep Tepi headquarters markers and underground-city reports Smithsonian branded hoax to suppress non-human high-tech history."
+          "rationale": "The canyon's giant evidence is the petrified giants and melted cities, not a settled headquarters claim."
         },
         {
           "label": "B",
-          "text": "A giant burial ground beneath the canyon floor, exposed by floods in the 1920s and later covered by the dams and reservoirs built along the Colorado River.",
-          "isCorrect": false,
-          "rationale": "Not what the report says. Grand Canyon holds Egyptian/Anuk Zep Tepi headquarters markers and underground-city reports Smithsonian branded hoax to suppress non-human high-tech history."
+          "text": "The petrifactions of resets past, when its cities were melted by energy weapons and hundreds of giants were petrified there, turned to stone rather than frightened.",
+          "isCorrect": true,
+          "rationale": "The petrifactions of resets past, when its cities were melted by energy weapons and hundreds of giants were petrified there, turned to stone rather than frightened."
         },
         {
           "label": "C",
-          "text": "The remains of a crystalline temple at the canyon's rim, hidden by Overlays and marked on old maps as a natural rock formation shaped like a dome.",
+          "text": "Burial mounds opened by railroad cuts, which exposed rows of giant skeletons across the canyon floor.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Grand Canyon holds Egyptian/Anuk Zep Tepi headquarters markers and underground-city reports Smithsonian branded hoax to suppress non-human high-tech history."
+          "rationale": "The railroad mound finds belong to the wider American record; the canyon's are petrifactions."
         },
         {
           "label": "D",
-          "text": "Egyptian and Anuk names on Grand Canyon landmarks mark Zep Tepi headquarters, plus early 20th-century finds of advanced remains that were seized and suppressed.",
-          "isCorrect": true,
-          "rationale": "Grand Canyon holds Egyptian/Anuk Zep Tepi headquarters markers and underground-city reports Smithsonian branded hoax to suppress non-human high-tech history."
+          "text": "Newspaper microfiche reports of canyon skeletons that continued appearing into the 1970s.",
+          "isCorrect": false,
+          "rationale": "The newspaper record is the general suppression evidence, not the canyon's specific signature."
         }
       ],
-      "hint": "Anuk/Egyptian Zep Tepi names + underground city called \"hoax.\"",
-      "correctAnswer": "D"
+      "hint": "Petrified, not frightened.",
+      "correctAnswer": "B"
     },
     {
       "number": 21,
-      "question": "Who repopulated after Great Tartary's catastrophic termination?",
+      "question": "Who was placed into the emptied cities above the mounds?",
       "options": [
         {
           "label": "A",
-          "text": "Freemason scholars who openly taught Tartarian free energy and rebuilt the old cities exactly as they had stood before.",
+          "text": "Settler families brought in from overseas who had no connection to the civilization that built the cities.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Post-Tartary repopulation used mind-wiped NPCs and underground-grown cloned Orphans trained into false history while claiming surviving architecture."
+          "rationale": "The placed population is the grown orphan crop, the sols themselves."
         },
         {
           "label": "B",
-          "text": "New populations of mind-wiped NPC entities and cloned Orphans grown underground, trained to accept a false historical timeline.",
+          "text": "Mind-wiped sols grown under the ground from their own stem cells, the orphans, trained to accept a completely false historical timeline.",
           "isCorrect": true,
-          "rationale": "Post-Tartary repopulation used mind-wiped NPCs and underground-grown cloned Orphans trained into false history while claiming surviving architecture."
+          "rationale": "Mind-wiped sols grown under the ground from their own stem cells, the orphans, trained to accept a completely false historical timeline."
         },
         {
           "label": "C",
-          "text": "Giants revived from Smithsonian vaults who returned to the surface as living guides for the remaining survivors.",
+          "text": "Surviving Tartarian adults released from the asylums once the new narrative had been fully prepared.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Post-Tartary repopulation used mind-wiped NPCs and underground-grown cloned Orphans trained into false history while claiming surviving architecture."
+          "rationale": "The asylums held the remembering; the cities were filled with the new crop."
         },
         {
           "label": "D",
-          "text": "Unaltered pre-reset adults who kept their full generational memory and passed the true history to their children.",
+          "text": "Administrative staff seconded from the institutions that carried out the confiscation of the remains.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Post-Tartary repopulation used mind-wiped NPCs and underground-grown cloned Orphans trained into false history while claiming surviving architecture."
+          "rationale": "The institutions confiscated evidence; the population came from the nurseries."
         }
       ],
-      "hint": "Mind-wiped NPCs + cloned Orphans trained on false history.",
+      "hint": "The orphans are the sols themselves.",
       "correctAnswer": "B"
     },
     {
@@ -698,35 +698,35 @@
     },
     {
       "number": 23,
-      "question": "Why was World War 1 initiated in this cover-up framework?",
+      "question": "What was the First World War used to remove, in this teaching?",
       "options": [
         {
           "label": "A",
-          "text": "To cull the remaining population aged 15 to 55 who still held memory of the pre-reset world, natural medicine, and the earth's true shape.",
-          "isCorrect": true,
-          "rationale": "WW1 culled ages 15—55 still carrying pre-reset memory, natural medicine knowledge, and true Earth shape — protecting imposed ignorance."
+          "text": "The railroad magnates who had overseen the cutting of the burial mounds during the expansion works.",
+          "isCorrect": false,
+          "rationale": "The war's target was the memory-keeping generation, not the magnates."
         },
         {
           "label": "B",
-          "text": "To distract the public from the Mudflood clean-up, keeping attention on the front lines while the buried cities were quietly excavated.",
-          "isCorrect": false,
-          "rationale": "Not what the report says. WW1 culled ages 15—55 still carrying pre-reset memory, natural medicine knowledge, and true Earth shape — protecting imposed ignorance."
+          "text": "The last generation taught the old knowledge, the remaining population that still held generational memory of the pre-reset world, natural medicine, and the true shape of the earth.",
+          "isCorrect": true,
+          "rationale": "The last generation taught the old knowledge, the remaining population that still held generational memory of the pre-reset world, natural medicine, and the true shape of the earth."
         },
         {
           "label": "C",
-          "text": "To protect home-schooling flat-earth teachers from persecution and to expand the herbal colleges that survived the last reset.",
+          "text": "The newspaper archives that had reported the giant discoveries throughout the previous century.",
           "isCorrect": false,
-          "rationale": "Not what the report says. WW1 culled ages 15—55 still carrying pre-reset memory, natural medicine knowledge, and true Earth shape — protecting imposed ignorance."
+          "rationale": "The newspaper record survived into the 1970s; the war culled people, not archives."
         },
         {
           "label": "D",
-          "text": "To force the Smithsonian to open its vaults, since the war created demand for public exhibitions about ancient giants and warriors.",
+          "text": "The asylum buildings themselves, demolished so their original purpose could no longer be examined.",
           "isCorrect": false,
-          "rationale": "Not what the report says. WW1 culled ages 15—55 still carrying pre-reset memory, natural medicine knowledge, and true Earth shape — protecting imposed ignorance."
+          "rationale": "The asylums are a separate containment artifact; the war removed the generation that remembered."
         }
       ],
-      "hint": "Cull ages 15—55 — kill pre-reset memory, herbs, true Earth shape.",
-      "correctAnswer": "A"
+      "hint": "Its target was memory, held by a generation.",
+      "correctAnswer": "B"
     },
     {
       "number": 24,
