@@ -42,6 +42,18 @@ function escapeHtml(value) {
     .replace(/"/g, '&quot;');
 }
 
+/** Turn the entities marked already wrote back into characters, so escapeHtml() escapes them once, not twice. */
+function decodeHtmlEntities(value) {
+  return String(value ?? '')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&');
+}
+
 function escapeAttr(value) {
   return escapeHtml(value).replace(/'/g, '&#39;');
 }
@@ -343,8 +355,8 @@ function enhanceTerminologyHtml(html) {
         const liHtml = liMatch[1];
         const strongMatch = liHtml.match(/<strong[^>]*>([\s\S]*?)<\/strong>/i);
         if (!strongMatch) continue;
-        const term = strongMatch[1]
-          .replace(/<[^>]+>/g, '')
+        // marked already escaped the text (Plato&#39;s), so decode before escaping it again
+        const term = decodeHtmlEntities(strongMatch[1].replace(/<[^>]+>/g, ''))
           .trim()
           .replace(/[:：]\s*$/, '');
         if (!term) continue;
@@ -744,6 +756,49 @@ function renderJumpPills(flags) {
     <div class="jump-to-pills dive-section-seg" id="jump-to-pills" role="navigation" aria-label="Topic sections">${pills.join('')}</div>`;
 }
 
+/**
+ * The homepage's three starter readings ("The farm in three readings") chain into each other.
+ * Only these three pages get the strip; series Previous/Next stay as they are.
+ */
+const STARTER_READINGS = [
+  { sourceId: 'revelations', id: 'harvest-toll', title: 'Harvest Toll' },
+  { sourceId: 'revelations', id: 'terrarium-seal', title: 'Terrarium Seal' },
+  { sourceId: 'ascension', id: 'do-not-react', title: 'Do Not React' },
+];
+
+function starterReadingIndex(sourceId, topicId) {
+  return STARTER_READINGS.findIndex((r) => r.sourceId === sourceId && r.id === topicId);
+}
+
+function renderStarterPath(sourceId, topicId, placement) {
+  const idx = starterReadingIndex(sourceId, topicId);
+  if (idx < 0) return '';
+  const total = STARTER_READINGS.length;
+  const next = STARTER_READINGS[idx + 1];
+  const nextHref = next ? `${ASSET_BASE}dive/${next.sourceId}/${next.id}.html` : '';
+  const steps = STARTER_READINGS.map((r, i) => {
+    const state = i < idx ? 'done' : i === idx ? 'current' : 'todo';
+    const label = `${String(i + 1).padStart(2, '0')} ${escapeHtml(r.title)}`;
+    return i === idx
+      ? `<li class="starter-path__step starter-path__step--${state}" aria-current="step">${label}</li>`
+      : `<li class="starter-path__step starter-path__step--${state}"><a href="${escapeAttr(`${ASSET_BASE}dive/${r.sourceId}/${r.id}.html`)}">${label}</a></li>`;
+  }).join('');
+  const kicker = `<p class="starter-path__kicker">The farm · Reading ${idx + 1} of ${total}</p>`;
+  if (placement === 'top') {
+    const go = next
+      ? `<a class="starter-path__next" href="${escapeAttr(nextHref)}">Next reading: ${escapeHtml(next.title)} <span aria-hidden="true">→</span></a>`
+      : `<a class="starter-path__next" href="${ASSET_BASE}series-alice.html">After this: Alice <span aria-hidden="true">→</span></a>`;
+    return `<nav class="starter-path starter-path--top" aria-label="The farm in three readings">${kicker}<ol class="starter-path__steps">${steps}</ol>${go}</nav>`;
+  }
+  const body = next
+    ? `<h2 class="starter-path__title">Next reading: ${escapeHtml(next.title)}</h2>
+      <div class="starter-path__actions"><a class="btn-primary" href="${escapeAttr(nextHref)}">Continue to reading ${idx + 2} <span aria-hidden="true">→</span></a></div>`
+    : `<h2 class="starter-path__title">You’ve finished the three readings.</h2>
+      <p class="starter-path__lead">Continue with Alice, the foundational series, in reading order. Or open the Codex and follow any thread.</p>
+      <div class="starter-path__actions"><a class="btn-primary" href="${ASSET_BASE}series-alice.html">Continue with Alice <span aria-hidden="true">→</span></a><a class="btn-secondary" href="${ASSET_BASE}codex.html">Explore the Codex</a><a class="text-link" href="${ASSET_BASE}index.html#oracle">Ask the 21st Oracle →</a></div>`;
+  return `<nav class="starter-path starter-path--end content-card static-card" aria-label="The farm in three readings">${kicker}<ol class="starter-path__steps">${steps}</ol>${body}</nav>`;
+}
+
 function renderPrevNext({ prev, next, sourceId }) {
   if (!prev && !next) return '';
   const slot = (entry, direction) => {
@@ -1041,7 +1096,7 @@ function buildPage({
     bodyMain = `
     <div class="max-w-6xl mx-auto px-6 page-shell pb-4">
       <div id="lesson-header" class="mb-10">
-        ${breadcrumbs}
+        ${breadcrumbs}${renderStarterPath(sourceId, topic.id, 'top')}
         <div class="deep-dive-hero${heroClass}">
 ${heroBanner}
           <div class="deep-dive-hero-content">
@@ -1080,7 +1135,7 @@ ${heroBanner}
     bodyMain = `
     <div class="max-w-6xl mx-auto px-6 page-shell dive-hero-shell">
       <div id="lesson-header">
-        ${breadcrumbs}
+        ${breadcrumbs}${renderStarterPath(sourceId, topic.id, 'top')}
         <div class="deep-dive-hero${heroClass}">
 ${heroBanner}
           <div class="deep-dive-hero-content">
@@ -1216,11 +1271,11 @@ ${heroBanner}
             </div>
           </div>
         </div>
-        ${renderPrevNext({ prev, next, sourceId })}
+        ${renderStarterPath(sourceId, topic.id, 'end')}${renderPrevNext({ prev, next, sourceId })}
         ${continueBlock}
       </div>
     </div>`
-        : `<div class="max-w-6xl mx-auto px-6 mb-12">${renderPrevNext({ prev, next, sourceId })}${continueBlock}</div>`
+        : `<div class="max-w-6xl mx-auto px-6 mb-12">${renderStarterPath(sourceId, topic.id, 'end')}${renderPrevNext({ prev, next, sourceId })}${continueBlock}</div>`
     }`;
   }
 
@@ -1273,10 +1328,10 @@ ${jsonLd}
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}.deep-dive-hero,.deep-dive-hero-bg{background-color:#0F0A1F}.deep-dive-hero{min-height:22rem}@media (min-width:768px){.deep-dive-hero{min-height:30rem}}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=36" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=37" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=36">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=37">
 </head>
 <body class="cosmic-bg page-interior" data-dive-static="true" data-source="${escapeAttr(sourceId)}" data-topic="${escapeAttr(topic.id)}">
     <div id="reading-progress" class="reading-progress" aria-hidden="true" hidden>

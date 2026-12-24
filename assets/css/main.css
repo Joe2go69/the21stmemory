@@ -18047,7 +18047,8 @@ a.topic-root-card {
   margin-top: 0.35rem !important;
 }
 
-/* Final: never stretch Oracle/Media to equal empty height */
+/* Oracle/Media pair: stacked on phones; on desktop both cards share one height
+   and the Oracle art panel grows to fill its card, so there is no empty hole. */
 .home-feature-pair__grid {
   align-items: start !important;
 }
@@ -18056,6 +18057,22 @@ a.topic-root-card {
 .home-feature-pair .home-banner--pair {
   height: auto !important;
   flex: none !important;
+}
+@media (min-width: 960px) {
+  .home-feature-pair__grid { align-items: stretch !important; }
+  .home-feature-pair__col { display: flex; flex-direction: column; }
+  .home-feature-pair .home-feature-pair__col > .oracle-banner,
+  .home-feature-pair .home-feature-pair__col > .media-banner { flex: 1 1 auto !important; }
+  .home-feature-pair .oracle-banner .oracle-banner-media {
+    flex: 1 1 auto !important;
+    height: auto !important;
+    max-height: none !important;
+    min-height: 12rem !important;
+  }
+  .home-feature-pair .oracle-banner .oracle-banner-img {
+    height: 100% !important;
+    max-height: none !important;
+  }
 }
 .home-feature-pair .oracle-banner-actions,
 .home-feature-pair .media-banner-actions {
@@ -23999,11 +24016,10 @@ a.quiz-hub-card.has-resume {
   max-width: 100%;
   box-sizing: border-box;
 }
+/* Chips fill the row at a readable minimum width, so a long single word
+   (Telecommunications, Leedskalnin) never has to break mid-word. */
 @media (min-width: 640px) {
-  .topic-section-children { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (min-width: 1024px) {
-  .topic-section-children { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .topic-section-children { grid-template-columns: repeat(auto-fill, minmax(min(100%, 10.5rem), 1fr)); }
 }
 .topic-section-group,
 .topic-section-header,
@@ -24021,13 +24037,120 @@ a.quiz-hub-card.has-resume {
 .topic-leaf-btn__label {
   min-width: 0;
   white-space: normal;
-  overflow-wrap: anywhere;
+  word-break: normal;
+  overflow-wrap: break-word;
+  hyphens: manual;
 }
 .topic-section-name .topic-badge,
 .category-toggle-btn .topic-badge,
 .topic-leaf-btn .topic-badge,
 .topic-control-count {
   flex-shrink: 0;
+}
+/* Calm "Soon" marks in the topic tree: still visible, no longer loud pills */
+.topic-category-block .topic-badge {
+  padding: 0.1rem 0.4rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #A99BCB;
+  background: transparent;
+  border-color: rgba(167, 139, 250, 0.28);
+}
+.topic-category-block .topic-badge--corner {
+  color: #C4B5FD;
+  background: rgba(15, 10, 31, 0.72);
+}
+/* Collapsed limbs say "coming soon" in their count; open limbs already show the Soon badge */
+.topic-category-block:not(.is-collapsed) .topic-category-count__soon { display: none; }
+
+/* =============================================
+   STARTER PATH — the homepage's three readings, chained
+   (Harvest Toll → Terrarium Seal → Do Not React → Alice)
+   ============================================= */
+.starter-path {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  border: 1px solid rgba(167, 139, 250, 0.28);
+  border-radius: 14px;
+  background: rgba(26, 20, 51, 0.72);
+}
+.starter-path--top {
+  margin: 0.75rem 0 1.25rem;
+  padding: 0.6rem 0.75rem 0.6rem 1rem;
+}
+.starter-path__kicker {
+  margin: 0;
+  color: #C4B5FD;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.starter-path__steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+}
+.starter-path__step + .starter-path__step::before {
+  content: "→";
+  margin-right: 0.5rem;
+  color: #6B5A99;
+}
+.starter-path__step a {
+  color: #A99BCB;
+  text-decoration: none;
+}
+.starter-path__step a:hover,
+.starter-path__step a:focus-visible { color: #F3EFFF; text-decoration: underline; }
+.starter-path__step--current { color: #F3EFFF; font-weight: 700; }
+.starter-path__next {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 44px;
+  margin-left: auto;
+  padding: 0 1rem;
+  border: 1px solid #6B4FA8;
+  border-radius: 999px;
+  background: rgba(74, 53, 119, 0.55);
+  color: #F3EFFF;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.starter-path__next:hover,
+.starter-path__next:focus-visible { border-color: #A78BFA; background: rgba(91, 33, 182, 0.55); }
+.starter-path--end {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin: 2rem 0 0;
+  padding: 1.5rem 1.5rem 1.6rem;
+}
+.starter-path__title {
+  margin: 0.25rem 0 0;
+  color: #F3EFFF;
+  font-size: clamp(1.25rem, 2.4vw, 1.5rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+.starter-path__lead { margin: 0; color: #D9D0F5; max-width: 40rem; }
+.starter-path__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-top: 0.25rem;
+}
+@media (max-width: 639px) {
+  .starter-path--top .starter-path__steps { display: none; }
+  .starter-path--top .starter-path__next { margin-left: 0; width: 100%; justify-content: center; }
 }
 
 /* =============================================

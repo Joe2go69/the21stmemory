@@ -152,11 +152,15 @@ function topicOrDescendantMatches(item, statusFilter) {
   return (item.subtopics || []).some((child) => topicOrDescendantMatches(child, statusFilter));
 }
 
-function renderTopicLeaf(sourceId, leaf, extraClass = '', staggerIndex = 0) {
+function renderTopicLeaf(sourceId, leaf, extraClass = '', staggerIndex = 0, parentSoon = false) {
   if (!shouldShowTopic(leaf, topicsPageState.filters.status)) return '';
   const leafPh = leaf.is_placeholder;
   const leafClasses = `topic-leaf-btn topic-leaf-enter ${extraClass}${leafPh ? ' topic-leaf-btn--soon opacity-50 grayscale-[0.5]' : ''}`.trim();
-  const leafBadge = leafPh ? '<span class="topic-badge topic-badge--inline">Soon</span>' : '';
+  // When the parent group is itself coming soon, its header carries the one "Soon" badge;
+  // each leaf stays visible (dimmed, titled "Coming soon") with screen-reader text instead of its own pill.
+  const leafBadge = leafPh
+    ? (parentSoon ? '<span class="sr-only"> (coming soon)</span>' : '<span class="topic-badge topic-badge--inline">Soon</span>')
+    : '';
   const topicAttrs = `data-topic-id="${TopicUtils.escapeAttr(leaf.id)}" id="topic-${TopicUtils.escapeAttr(leaf.id)}" style="--leaf-i:${staggerIndex}"`;
   const label = `<span class="topic-leaf-btn__label">${TopicUtils.escapeHtml(leaf.title)}</span>${leafBadge}`;
   if (leafPh) {
@@ -171,6 +175,7 @@ function renderTopicLeaf(sourceId, leaf, extraClass = '', staggerIndex = 0) {
 
 function renderSubtopic(sourceId, sub, options = {}) {
   const hasChildren = sub.subtopics && sub.subtopics.length > 0;
+  const parentSoon = !!options.parentSoon;
   const spanAttr = options.span ? ' style="grid-column:1 / -1"' : '';
 
   if (hasChildren) {
@@ -179,13 +184,15 @@ function renderSubtopic(sourceId, sub, options = {}) {
     );
     if (visibleLeaves.length && topicOrDescendantMatches(sub, topicsPageState.filters.status)) {
       const subPh = sub.is_placeholder;
-      const subBadge = subPh ? '<span class="topic-badge topic-badge--section">Soon</span>' : '';
+      const subBadge = subPh
+        ? (parentSoon ? '<span class="sr-only"> (coming soon)</span>' : '<span class="topic-badge topic-badge--section">Soon</span>')
+        : '';
       const sectionId = `section-${sub.id}`;
       const expanded = TopicUtils.isSectionExpanded(sourceId, sectionId, true);
 
       let leavesHTML = visibleLeaves.map((leaf, i) => {
-        if (leaf.subtopics?.length) return renderSubtopic(sourceId, leaf, { span: true });
-        return renderTopicLeaf(sourceId, leaf, '', i);
+        if (leaf.subtopics?.length) return renderSubtopic(sourceId, leaf, { span: true, parentSoon: subPh });
+        return renderTopicLeaf(sourceId, leaf, '', i, subPh);
       }).join('');
       if (!leavesHTML) return '';
 
@@ -218,7 +225,9 @@ function renderSubtopic(sourceId, sub, options = {}) {
 
   if (!shouldShowTopic(sub, topicsPageState.filters.status)) return '';
   const subPh = sub.is_placeholder;
-  const subBadge = subPh ? '<span class="topic-badge topic-badge--section">Soon</span>' : '';
+  const subBadge = subPh
+    ? (parentSoon ? '<span class="sr-only"> (coming soon)</span>' : '<span class="topic-badge topic-badge--section">Soon</span>')
+    : '';
   const topicAttrs = `data-topic-id="${TopicUtils.escapeAttr(sub.id)}" id="topic-${TopicUtils.escapeAttr(sub.id)}"`;
   const label = `<span class="category-toggle-btn__label flex-1 min-w-0">${TopicUtils.escapeHtml(sub.title)}</span>${subBadge}`;
   const row = subPh
@@ -275,7 +284,11 @@ function categoryStateKey(categoryId) {
   return `cat-${categoryId}`;
 }
 
-function defaultCategoryExpanded() {
+/** Series whose limbs start collapsed on every screen size (big title-only maps read as a tree, not a wall). */
+const TREE_COLLAPSED_SERIES = new Set(['mind-map']);
+
+function defaultCategoryExpanded(sourceId) {
+  if (TREE_COLLAPSED_SERIES.has(sourceId)) return false;
   const mobile = typeof window.matchMedia === 'function' && window.matchMedia(TREE_MOBILE_QUERY).matches;
   return !mobile;
 }
@@ -296,7 +309,7 @@ function renderCategoryBlock(sourceId, category) {
 
   let subsHTML = '';
   if (category.subtopics?.length) {
-    subsHTML = category.subtopics.map(sub => renderSubtopic(sourceId, sub)).join('');
+    subsHTML = category.subtopics.map(sub => renderSubtopic(sourceId, sub, { parentSoon: !!isPh })).join('');
     if (subsHTML) {
       subsHTML = `<div class="topic-section-subs">${subsHTML}</div>`;
     }
@@ -307,7 +320,7 @@ function renderCategoryBlock(sourceId, category) {
 
   const stateKey = categoryStateKey(category.id);
   const singleCategory = topicsPageState.filters.category === category.id;
-  const expanded = singleCategory || TopicUtils.isSectionExpanded(sourceId, stateKey, defaultCategoryExpanded());
+  const expanded = singleCategory || TopicUtils.isSectionExpanded(sourceId, stateKey, defaultCategoryExpanded(sourceId));
   const bodyId = `category-${category.id}-body`;
   const disclosureLabel = `${expanded ? 'Hide' : 'Show'} topics in ${category.title}`;
 
@@ -318,7 +331,7 @@ function renderCategoryBlock(sourceId, category) {
           </div>
           <div class="topic-root-content">
             <h3 class="topic-category-title">${TopicUtils.escapeHtml(category.title)}</h3>
-            ${sourceId === 'special-requests' && subCount === 0 ? '' : `<span class="topic-category-count">${subCount} ${subCount === 1 ? 'topic' : 'topics'}</span>`}
+            ${sourceId === 'special-requests' && subCount === 0 ? '' : `<span class="topic-category-count">${subCount} ${subCount === 1 ? 'topic' : 'topics'}${isPh ? '<span class="topic-category-count__soon"> · coming soon</span>' : ''}</span>`}
             <p class="topic-category-desc">${TopicUtils.escapeHtml(category.description || '')}</p>
             <div class="topic-root-footer">
               <span class="explore-badge ${isPh ? 'explore-badge--soon' : ''}">
@@ -1123,7 +1136,9 @@ async function loadSourceViewer() {
       <div class="topics-categories-section">
         <div class="flex items-center justify-between gap-4 mb-10">
           <h2 class="text-4xl font-semibold tracking-tight">Topics by Category</h2>
-          <p class="hidden md:block text-xs text-mem-dim tracking-wide m-0">Click any card to dive deep</p>
+          ${TREE_COLLAPSED_SERIES.has(sourceId)
+            ? '<p class="hidden md:block text-xs text-mem-dim tracking-wide m-0">Open a limb to see its topics</p>'
+            : '<p class="hidden md:block text-xs text-mem-dim tracking-wide m-0">Click any card to dive deep</p>'}
         </div>
         <div id="topics-list"></div>
       </div>
