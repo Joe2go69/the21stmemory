@@ -121,7 +121,10 @@ function renderNavItem(link, className, basePath = '') {
   const navKey = !isExternal ? dataNavValue(rawHref) : '';
   const dataNav = navKey ? ` data-nav="${navKey}"` : '';
   const title = link.title ? ` title="${link.title}" aria-label="${link.title}"` : '';
-  return `<a href="${href}" class="${navLinkClasses(link, className)}"${dataNav}${attrs}${title}>${link.text}</a>`;
+  const label = link.class && link.class.includes('js-random-topic')
+    ? `<img src="${withBasePath('assets/images/random-die.svg', basePath)}" alt="" class="nav-die" width="21" height="21" decoding="async">`
+    : link.text;
+  return `<a href="${href}" class="${navLinkClasses(link, className)}"${dataNav}${attrs}${title}>${label}</a>`;
 }
 
 function renderBrandMark(basePath, options = {}) {

@@ -761,7 +761,7 @@ function renderPrevNext({ prev, next, sourceId }) {
     </a>`;
   };
   return `<nav class="topic-prev-next" aria-label="Topic navigation">${slot(prev, 'prev')}${slot(next, 'next')}</nav>
-  <p style="text-align:center;margin:1.25rem 0 0"><span style="color:#B7A6E8;font-size:15px;margin-right:.6rem">Another fragment?</span><a href="#random" class="js-random-topic" style="display:inline-block;border:1px solid #4A3577;border-radius:999px;padding:8px 20px;color:#F3EFFF;text-decoration:none;font-weight:700;background:rgba(74,53,119,.35)">🎲 Random Topic</a></p>`;
+  <p style="text-align:center;margin:1.25rem 0 0"><span style="color:#B7A6E8;font-size:15px;margin-right:.6rem">Another fragment?</span><a href="#random" class="js-random-topic" style="display:inline-block;border:1px solid #4A3577;border-radius:999px;padding:8px 20px;color:#F3EFFF;text-decoration:none;font-weight:700;background:rgba(74,53,119,.35)"><img src="${ASSET_BASE}assets/images/random-die.svg" alt="" width="16" height="16" style="vertical-align:-3px" decoding="async"> Random Topic</a></p>`;
 }
 
 function resolveQuiz(topic, sourceId) {

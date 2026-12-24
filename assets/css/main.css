@@ -25288,3 +25288,31 @@ main h2.text-xl,main h2.text-2xl{letter-spacing:-.01em}
 .random-card__btn svg{width:15px;height:15px;fill:#fff}
 .hub-picked{outline:2px solid var(--accent-gold);outline-offset:3px;border-radius:12px}
 @media(max-width:640px){.random-card{flex-wrap:wrap;padding:14px 16px;gap:12px}.random-card__emblem{width:44px;height:44px}.random-card__btn{width:100%;justify-content:center}}
+
+/* Random song card + corner mini player, Listen hub (Joe, 2026-12-23) */
+.song-card{position:relative;margin:0 0 1.25rem;padding:16px 20px;border-radius:16px;background:linear-gradient(120deg,rgba(217,119,6,.13),rgba(139,61,255,.12) 60%,rgba(99,102,241,.10)),var(--surface-inset);box-shadow:0 0 0 1px rgba(217,119,6,.35),0 10px 30px rgba(0,0,0,.35);overflow:hidden}
+.song-card::before{content:"";position:absolute;inset:0;border-radius:16px;padding:1px;background:linear-gradient(120deg,var(--accent-violet-bright),var(--accent-gold),var(--accent-indigo));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.song-card__row{display:flex;align-items:center;gap:16px}
+.song-card__emblem{flex:0 0 auto;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 32% 30%,rgba(139,61,255,.5),rgba(217,119,6,.45) 75%);box-shadow:inset 0 0 0 1px rgba(139,61,255,.55),0 4px 14px rgba(0,0,0,.4)}
+.song-card__emblem svg{width:25px;height:25px;fill:#CDBFFF}
+.song-card__text{flex:1 1 auto;min-width:0}
+.song-card__eyebrow{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-violet-bright);margin:0 0 2px;font-weight:700}
+.song-card__title{font-size:1.22rem;font-weight:700;line-height:1.2;margin:0;color:#fff}
+.song-card__sub{font-size:.86rem;opacity:.75;margin:3px 0 0;line-height:1.35}
+.song-card__btn{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;border-radius:999px;padding:12px 20px;font-size:.95rem;font-weight:700;color:#fff;background:linear-gradient(120deg,var(--accent-violet-hover),var(--accent-gold-reverence));box-shadow:0 6px 18px rgba(217,119,6,.30);transition:transform .15s ease,box-shadow .15s ease}
+.song-card__btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(217,119,6,.40)}
+.song-card__btn:active{transform:translateY(0) scale(.98)}
+.song-card__btn svg{width:15px;height:15px;fill:#fff}
+@media(max-width:640px){.song-card{padding:14px 16px}.song-card__row{flex-wrap:wrap;gap:12px}.song-card__emblem{width:44px;height:44px}.song-card__btn{width:100%;justify-content:center}}
+.mini-player{position:fixed;right:20px;bottom:20px;width:348px;max-width:calc(100vw - 24px);z-index:1200;border-radius:14px;overflow:hidden;background:#150C2C;box-shadow:0 0 0 1px rgba(139,61,255,.45),0 18px 44px rgba(0,0,0,.55)}
+.mini-player__frame{position:relative;width:100%;padding-top:56.25%;background:#000}
+.mini-player__frame>div,.mini-player__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mini-player__bar{display:flex;align-items:center;gap:8px;padding:9px 10px}
+.mini-player__now{flex:1 1 auto;min-width:0;font-size:.8rem;line-height:1.25}
+.mini-player__now span{display:block;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-gold);font-weight:700}
+.mini-player__now strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fff;font-weight:600}
+.mini-player__ctl{flex:0 0 auto;width:36px;height:36px;border-radius:50%;border:1px solid rgba(139,61,255,.5);background:rgba(139,61,255,.16);color:#fff;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:.85rem}
+.mini-player__ctl:hover{background:rgba(139,61,255,.32)}
+.mini-player__next{flex:0 0 auto;border:0;cursor:pointer;border-radius:999px;padding:9px 13px;font-size:.8rem;font-weight:700;color:#fff;background:linear-gradient(120deg,var(--accent-violet-hover),var(--accent-gold-reverence))}
+@media(max-width:760px){.mini-player{right:12px;left:12px;width:auto;bottom:76px}}
+body.mini-open #back-to-top{opacity:0;pointer-events:none}

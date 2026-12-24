@@ -9,7 +9,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const BASE_URL = 'https://21stmemory.com';
 const { renderNavbar, renderFooter } = require('./chrome-renderer');
-const { filterHTML, groupHTML, randomCardHTML } = require('./lib/hub-list');
+const { filterHTML, groupHTML, randomCardHTML, songCardHTML, miniPlayerHTML } = require('./lib/hub-list');
 
 const SERIES_SHORT = {
   alice: 'Alice',
@@ -163,10 +163,10 @@ const html = `<!DOCTYPE html>
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=37" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=38" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=37">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=38">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -190,12 +190,14 @@ const html = `<!DOCTYPE html>
         { img: 'news-banner', eyebrow: '📰 News report', title: '21st Memory News', line: 'The news they buried →', href: '../news/' },
       ])}
       ${randomCardHTML({ mode: 'audio', sub: 'Plays a random immersion from this page. No choosing \u2014 just press it and listen.', btn: 'Play random' })}
+      ${songCardHTML(ASSET_BASE + 'data/soundtrack.json')}
       <div data-hub-list>
       ${items.length > 2 ? filterHTML('Filter episodes…') : ''}
       ${sections || `<p class="text-mem-dim mb-12">No Immersion episodes yet — the first one is on its way.</p>`}
       </div>
     </div>
     </main>
+    ${miniPlayerHTML()}
 
     ${footerHTML}
     <script src="${ASSET_BASE}assets/js/icons.js" defer></script>
@@ -204,6 +206,7 @@ const html = `<!DOCTYPE html>
     <script src="${ASSET_BASE}assets/js/listen-marks.js?v=2" defer></script>
     <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=3" defer></script>
     <script src="${ASSET_BASE}assets/js/hub-random.js?v=1" defer></script>
+    <script src="${ASSET_BASE}assets/js/song-player.js?v=1" defer></script>
 </body>
 </html>
 `;
