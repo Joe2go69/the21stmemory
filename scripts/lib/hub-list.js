@@ -51,7 +51,7 @@ function songCardHTML(listUrl) {
         <div class="song-card__text">
           <p class="song-card__eyebrow">21st Memory Soundtrack</p>
           <p class="song-card__title">Play a random song</p>
-          <p class="song-card__sub">One press starts a random song in a small corner player, so you can keep exploring while it plays. It rolls on to the next song by itself. All <span data-song-count>…</span> songs in the draw.</p>
+          <p class="song-card__sub">One press starts a random song in a small corner player. It plays while you scroll through the hub, and when it ends the next one starts by itself. Every song in the soundtrack is in the draw.</p>
         </div>
         <button type="button" class="song-card__btn" data-song-go><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><span>Play a song</span></button>
       </div>
