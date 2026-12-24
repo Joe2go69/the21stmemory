@@ -188,12 +188,12 @@ function renderArchiveStats() {
           <div class="codex-stat-label">Series</div>
         </div>
         <div class="codex-stat">
-          <div class="codex-stat-value">${total}</div>
-          <div class="codex-stat-label">Topics</div>
-        </div>
-        <div class="codex-stat">
           <div class="codex-stat-value">${live}</div>
           <div class="codex-stat-label">Ready now</div>
+        </div>
+        <div class="codex-stat">
+          <div class="codex-stat-value">${soon}</div>
+          <div class="codex-stat-label">On the way</div>
         </div>
       </div>
     </div>

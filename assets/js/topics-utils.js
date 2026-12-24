@@ -973,7 +973,7 @@ const TopicUtils = {
     const layouts = {
       'codex-stats': `
         <div class="skeleton-panel codex-hub-panel">
-          <div class="skeleton-grid skeleton-grid--4">${block('3.5rem')}${block('3.5rem')}${block('3.5rem')}${block('3.5rem')}</div>
+          <div class="skeleton-grid skeleton-grid--4">${block('3.5rem')}${block('3.5rem')}${block('3.5rem')}</div>
           ${bar('100%')}
         </div>`,
       'codex-grid': `

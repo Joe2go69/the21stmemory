@@ -248,30 +248,80 @@
         color:#B8A4F5!important;
         text-shadow:0 1px 14px rgba(0,0,0,.5)!important;
       }
+
+      /* Phase 2 (2.2): crystal lotus framed beside the headline on desktop, above it on phones */
+      @media (min-width:901px){
+        #home-vault .home-hero-media{
+          background-size:auto 104%!important;
+          background-position:calc(50% + 22vw) 50%!important;
+        }
+        #home-vault .home-hero-media__scrim{
+          background:
+            linear-gradient(90deg,rgba(15,10,31,.96) 0%,rgba(15,10,31,.9) 30%,rgba(15,10,31,.55) 46%,rgba(15,10,31,.08) 62%,rgba(15,10,31,0) 75%),
+            linear-gradient(180deg,rgba(15,10,31,.35) 0%,rgba(15,10,31,0) 30%,rgba(15,10,31,.12) 72%,#0F0A1F 100%)!important;
+        }
+        #home-vault .home-hero-inner{
+          max-width:72rem!important;
+          align-items:flex-start!important;
+          text-align:left!important;
+          padding-left:clamp(1.5rem,4.5vw,4rem)!important;
+          padding-right:clamp(1.5rem,4.5vw,4rem)!important;
+        }
+        #home-vault .home-hero-inner>*{max-width:35rem!important;margin-left:0!important;margin-right:0!important}
+        #home-vault .page-hero-title{font-size:clamp(3.4rem,6.2vw,5.6rem)!important}
+        #home-vault .home-hero-lead{max-width:32rem!important}
+        #home-vault .home-hero-purpose{max-width:33rem!important}
+        #home-vault .home-hero-actions{justify-content:flex-start!important}
+      }
+      @media (min-width:641px) and (max-width:900px){
+        #home-vault .home-hero-media{background-size:auto 62%!important;background-position:50% 0%!important;transform-origin:50% 20%!important}
+        #home-vault .home-hero-media__scrim{background:linear-gradient(180deg,rgba(15,10,31,.12) 0%,rgba(15,10,31,0) 25%,rgba(15,10,31,.35) 45%,rgba(15,10,31,.9) 58%,rgba(15,10,31,.95) 75%,#0F0A1F 100%)!important}
+        #home-vault .home-hero-inner{justify-content:flex-end!important;padding-bottom:3rem!important}
+      }
+      @media (max-width:640px){
+        #home-vault .home-hero-media{
+          background-size:125% auto!important;
+          background-position:50% 0%!important;
+          transform-origin:50% 20%!important;
+        }
+        #home-vault .home-hero-media__scrim{
+          background:linear-gradient(180deg,rgba(15,10,31,.18) 0%,rgba(15,10,31,0) 22%,rgba(15,10,31,.25) 40%,rgba(15,10,31,.86) 52%,rgba(15,10,31,.94) 70%,#0F0A1F 100%)!important;
+        }
+        #home-vault .home-hero-inner{
+          justify-content:flex-end!important;
+          padding:.75rem 1.25rem calc(4.75rem + env(safe-area-inset-bottom,0px))!important;
+        }
+        #home-vault .home-hero-kicker{margin-bottom:.4rem!important}
+        #home-vault .page-hero-title{font-size:2.6rem!important;margin-bottom:.45rem!important}
+        #home-vault .home-hero-lead{margin-bottom:.5rem!important;line-height:1.45!important}
+        #home-vault .home-hero-purpose{margin:.45rem auto .8rem!important;line-height:1.45!important;font-size:15.5px!important}
+        #home-vault .home-hero-actions--solo{margin-bottom:.5rem!important}
+        #home-vault .home-hero-credit{margin-top:.5rem!important}
+      }
       body.page-home .home-proof-strip{
         margin-top:0!important;
         padding-top:.5rem!important;
       }
     </style>
-    <link rel="preload" href="assets/css/main.min.css?v=37" as="style">
+    <link rel="preload" href="assets/css/main.min.css?v=38" as="style">
     <link rel="preload" href="images/hero-atmosphere.webp?v=9" as="image">
     <link rel="stylesheet" href="assets/css/tailwind.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
-    <link rel="stylesheet" href="assets/css/main.min.css?v=37">
+    <link rel="stylesheet" href="assets/css/main.min.css?v=38">
         <style>
-    .home-doors{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+    .home-doors{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
     .home-door{position:relative;display:flex;flex-direction:column;gap:4px;background:#17102E;border:1px solid #2C2150;border-radius:16px;padding:20px;text-decoration:none;transition:border-color .2s,transform .2s;overflow:hidden}
     .home-door:hover{border-color:rgba(167,139,250,.65);transform:translateY(-2px)}
     .home-door__icon{width:40px;height:40px;border-radius:11px;background:#241A47;color:#CDBFFF;display:flex;align-items:center;justify-content:center;font-size:17px;margin-bottom:8px}
     .home-door strong{color:#F3EFFF;font-size:19px;letter-spacing:-.01em}
     .home-door small{color:#A99BCB;font-size:13.5px;line-height:1.45}
     .home-door__go{position:absolute;top:18px;right:18px;color:#B7A6E8;font-size:17px}
-    .home-door--media{padding:0;justify-content:flex-end;min-height:175px}
+    .home-door--media{padding:0;justify-content:flex-end;min-height:250px}
     .home-door--media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-    .home-door__body{position:relative;display:block;padding:44px 16px 16px;background:linear-gradient(transparent,rgba(15,10,31,.92) 55%)}
+    .home-door__body{position:relative;display:block;padding:56px 22px 20px;background:linear-gradient(transparent,rgba(15,10,31,.92) 55%)}
     .home-door__body strong,.home-door__body small{display:block}
-    .home-door__body strong{font-size:17px;line-height:1.25}
-    .home-door__body small{font-size:12.5px}
+    .home-door__body strong{font-size:21px;line-height:1.25;letter-spacing:-.01em}
+    .home-door__body small{font-size:14px;margin-top:3px}
     .home-readings{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;list-style:none;margin:0;padding:0}
     .home-reading{display:block;background:#17102E;border:1px solid #2C2150;border-radius:16px;overflow:hidden;text-decoration:none;height:100%;transition:border-color .2s,transform .2s}
     .home-reading:hover{border-color:rgba(167,139,250,.65);transform:translateY(-2px)}
@@ -281,16 +331,22 @@
     .home-reading strong{display:block;color:#F3EFFF;font-size:16.5px;line-height:1.3}
     .home-reading small{display:block;color:#A99BCB;font-size:13.5px;line-height:1.5;margin:6px 0 10px}
     .home-reading__link{color:#CDBFFF;font-size:13.5px;font-weight:600}
+    @media (max-width:1100px){
+      .home-doors{grid-template-columns:repeat(2,1fr)}
+      .home-door--media{min-height:230px}
+    }
     @media (max-width:900px){
       .home-doors{grid-template-columns:repeat(2,1fr)}
       .home-readings{grid-template-columns:1fr}
       .home-door--media{min-height:170px}
     }
     @media (max-width:760px){
-      .home-doors{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-left:-24px;margin-right:-24px;padding:2px 24px 6px}
-      .home-doors::-webkit-scrollbar{display:none}
-      .home-door{flex:0 0 72vw;scroll-snap-align:start}
-      .home-door--media{min-height:190px}
+      .home-doors{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+      .home-door--media{min-height:168px}
+      .home-door__body{padding:40px 14px 14px}
+      .home-door__body strong{font-size:16px;line-height:1.25}
+      .home-door__body small{font-size:12.5px}
+      .home-door__go{top:12px;right:12px;font-size:15px}
       .home-readings{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-left:-24px;margin-right:-24px;padding:2px 24px 6px}
       .home-readings::-webkit-scrollbar{display:none}
       .home-readings>li{flex:0 0 82vw;scroll-snap-align:start}
@@ -375,6 +431,9 @@
         </div>
       </div>
     </header>
+
+    <!-- WELCOME BACK — returning readers only (hidden until saved progress is found) -->
+    <aside id="home-resume" class="home-welcome" aria-label="Welcome back" hidden></aside>
 
     <!-- START — the three readings, Random Topic, then the doors -->
     <section id="start" class="home-section-anchor" aria-labelledby="terrain-title">
@@ -485,7 +544,6 @@
                 <div class="home-shelf__head">
                     <h2 id="home-recent-title" class="section-eyebrow home-shelf__title">Recently added</h2>
                 </div>
-                <p id="home-resume" class="home-resume" hidden></p>
                 <div id="home-recent-grid" class="home-shelf__grid" aria-busy="true"></div>
                 <p class="home-shelf__foot">
                     <a href="codex.html" class="text-link">Explore the Codex</a>
@@ -499,7 +557,6 @@
         <div class="max-w-4xl mx-auto px-6">
             <div id="live-archive-badge" class="home-proof-card home-proof-card--hud codex-home-metrics" aria-live="polite" aria-busy="true">
                 <div class="codex-home-metrics-grid" aria-hidden="true">
-                    <div class="codex-home-metric"><span class="skeleton skeleton-bar" style="width:3rem;height:2rem"></span><span class="skeleton skeleton-bar" style="width:5rem;height:0.65rem;margin-top:0.5rem"></span></div>
                     <div class="codex-home-metric"><span class="skeleton skeleton-bar" style="width:3rem;height:2rem"></span><span class="skeleton skeleton-bar" style="width:5rem;height:0.65rem;margin-top:0.5rem"></span></div>
                     <div class="codex-home-metric"><span class="skeleton skeleton-bar" style="width:3rem;height:2rem"></span><span class="skeleton skeleton-bar" style="width:5rem;height:0.65rem;margin-top:0.5rem"></span></div>
                     <div class="codex-home-metric"><span class="skeleton skeleton-bar" style="width:3rem;height:2rem"></span><span class="skeleton skeleton-bar" style="width:5rem;height:0.65rem;margin-top:0.5rem"></span></div>
@@ -527,7 +584,7 @@
             <p class="section-eyebrow mb-5">Books</p>
             <article class="memory-card static-card p-6 md:p-8" aria-labelledby="home-books-title">
                 <h2 id="home-books-title" class="source-card-title mb-3">Now in book form — free to download</h2>
-                <p class="source-card-deck">Alice, Ascension and Revelations, gathered into seven books. Every report with its infographic, as free PDF and EPUB. Read them anywhere, share them with anyone.</p>
+                <p class="source-card-deck">Alice, Ascension and Revelations, gathered into seven books — the Alice volumes in their revised Version 3 editions. Every report with its infographic, as free PDF and EPUB. Read them anywhere, share them with anyone.</p>
                 <div class="book-card__actions">
                     <a href="books.html" class="btn-primary">Browse the books</a>
                     <a href="books/following-alice-in-the-rabbit-hole-volume-1.pdf" class="text-link" download>Read Alice, Volume One (PDF) →</a>
@@ -753,6 +810,6 @@
     </footer>
     <script src="assets/js/icons.js" defer></script>
     <script src="assets/js/shared.js?v=15" defer></script>
-    <script src="assets/js/home.js?v=21" defer></script>
+    <script src="assets/js/home.js?v=22" defer></script>
 </body>
 </html>
