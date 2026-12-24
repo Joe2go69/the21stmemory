@@ -24060,6 +24060,8 @@ a.quiz-hub-card.has-resume {
   color: #C4B5FD;
   background: rgba(15, 10, 31, 0.72);
 }
+/* Coming-soon leaves stay fully visible, in a softer ink than ready topics */
+.topic-category-block .topic-leaf-btn--soon .topic-leaf-btn__label { color: #B8ACDD; font-weight: 500; }
 /* Collapsed limbs say "coming soon" in their count; open limbs already show the Soon badge */
 .topic-category-block:not(.is-collapsed) .topic-category-count__soon { display: none; }
 
