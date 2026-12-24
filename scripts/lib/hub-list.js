@@ -60,7 +60,7 @@ function songCardHTML(listUrl) {
 }
 function miniPlayerHTML() {
   return `<div class="mini-player" data-mini hidden>
-      <div class="mini-player__frame"><div data-mini-frame></div></div>
+      <div class="mini-player__frame"><div data-mini-frame></div><button type="button" class="mini-player__tilebtn" data-mini-expand aria-label="Show or hide the video"></button></div>
       <div class="mini-player__bar">
         <div class="mini-player__now"><span>Now playing</span><strong data-mini-now></strong></div>
         <button type="button" class="mini-player__ctl" data-mini-pause aria-label="Pause or resume">⏸</button>

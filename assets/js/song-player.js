@@ -15,6 +15,10 @@
   var pauseBtn = mini.querySelector('[data-mini-pause]');
   var nextBtn = mini.querySelector('[data-mini-next]');
   var closeBtn = mini.querySelector('[data-mini-close]');
+  var expandBtn = mini.querySelector('[data-mini-expand]');
+  if (expandBtn) expandBtn.addEventListener('click', function () {
+    mini.classList.toggle('mini-player--expanded');
+  });
 
   var songs = null;
   var last = -1;
@@ -131,6 +135,7 @@
     if (player) player.stopVideo();
     if (fallbackFrame) { fallbackFrame.src = ''; }
     mini.hidden = true;
+    mini.classList.remove('mini-player--expanded');
     document.body.classList.remove('mini-open');
     if (btt) { btt.style.display = ''; btt = null; }
     setPlaying(false);
