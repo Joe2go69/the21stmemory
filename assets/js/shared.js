@@ -1274,7 +1274,7 @@ function initSectionScrollSpy() {
     var key = null;
     if (/\/(listen|radio)\//.test(p)) key = 'listen';
     else if (/\/news\//.test(p)) key = 'news';
-    else if (/books\.html|\/comics\//.test(p)) key = 'books';
+    else if (/books\.html/.test(p)) key = 'books';
     else if (/network\.html/.test(p)) key = 'network';
     else if (/codex|series-|\/dive\/|\/quiz\/|quizzes/.test(p)) key = 'codex';
     if (key) document.querySelectorAll('.mobile-bottom-nav a[data-nav-key]').forEach(function (a) {

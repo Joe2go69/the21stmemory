@@ -78,10 +78,20 @@ function cardHTML(c) {
         </div>`;
 }
 
+const TILE_COLORS = {
+  alice: ['#8B3DFF', '#5B21B6'],
+  breakdown: ['#D97706', '#92400E'],
+  revelations: ['#6366F1', '#3730A3'],
+  ascension: ['#0D9488', '#115E59'],
+  'special-requests': ['#E11D63', '#9F1239'],
+  'mind-map': ['#7C3AED', '#4C1D95'],
+};
+function tileHTML(c) {
+  const [a, b] = TILE_COLORS[c.sourceId] || ['#7C3AED', '#4C1D95'];
+  return `<span class="hub-tile" style="background:linear-gradient(135deg,${a},${b})"><span class="hub-tile__num">${c.number}</span></span>`;
+}
 function rowHTML(c) {
-  const cover = c.cover
-    ? `<img src="${ASSET_BASE}${c.cover}" alt="" loading="lazy" decoding="async">`
-    : '';
+  const cover = tileHTML(c);
   const search = `${c.series} ${c.title}`.toLowerCase();
   return `<div class="immersive-hub-card hub-row" data-immersive-title="${esc(c.title)}" data-hub-search="${esc(search)}">
           <div class="hub-row__main">
@@ -163,10 +173,10 @@ const html = `<!DOCTYPE html>
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=40" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=42" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=40">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=42">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -175,7 +185,7 @@ const html = `<!DOCTYPE html>
     <div class="max-w-6xl mx-auto px-6 page-shell">
       <div class="mt-6 mb-8">
         <h1 class="page-hero-title--dive">Listen</h1>
-        <p class="text-mem-dim mt-3">Five ways to listen. <strong>Immersion</strong> below — each topic heard from inside, voices, music and tone carrying what the report explains; press play right on the card, headphones recommended. <strong>Radio</strong> — old-time radio dramas, voices in the dark. <strong>News</strong> — reports from the remembering, the news they buried. <strong>Soundtrack</strong> — songs of the Great Remembering on YouTube. <strong>Podcast</strong> — every long video as audio, on Spotify and podcast apps.</p>
+        <p class="text-mem-dim mt-3">Every topic, heard from inside — voices, music and tone carrying what the report explains. Press play on any episode; headphones recommended.</p>
         <p id="listen-progress" class="mt-2" style="color:var(--accent-violet-text);font-weight:600"></p>
         <p class="mt-3" style="display:flex;gap:10px;flex-wrap:wrap">
           <a href="https://open.spotify.com/show/02Z4eZIUCpXQ2bxVT1mLcQ" target="_blank" rel="noopener noreferrer" style="border:1px solid #2C2150;border-radius:999px;padding:7px 12px;color:#CDBFFF;text-decoration:none;font-weight:600;font-size:13px">Podcast on Spotify →</a>

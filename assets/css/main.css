@@ -25336,3 +25336,11 @@ main h2.text-xl,main h2.text-2xl{letter-spacing:-.01em}
 .mini-player__tilebtn::after{content:"\2922";position:absolute;right:3px;bottom:3px;width:16px;height:16px;border-radius:50%;background:rgba(21,12,44,.85);color:#fff;font-size:10px;line-height:16px;text-align:center}
 
 body.mini-open #back-to-top{opacity:0;pointer-events:none}
+
+/* Designed episode tiles on the audio hubs (Joe, 2026-12-23): the
+   episode covers are near-black (measured 8-27/255), so rows use a
+   series-tinted numbered tile instead of a black slab. */
+.hub-tile{display:flex;align-items:center;justify-content:center;width:56px;height:56px;position:relative}
+.hub-tile::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.28),transparent 55%)}
+.hub-tile__num{font-size:1.35rem;font-weight:800;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5);letter-spacing:.01em}
+.mini-player[hidden]{display:none}

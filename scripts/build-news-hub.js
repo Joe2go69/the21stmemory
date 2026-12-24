@@ -50,10 +50,11 @@ function cardHTML(ep, i) {
         </div>`;
 }
 
+function tileHTML(n) {
+  return `<span class="hub-tile" style="background:linear-gradient(135deg,#2563EB,#1E3A8A)"><span class="hub-tile__num">${n}</span></span>`;
+}
 function rowHTML(ep, i) {
-  const cover = ep.cover_image
-    ? `<img src="${ASSET_BASE}${esc(ep.cover_image)}" alt="" loading="lazy" decoding="async">`
-    : '';
+  const cover = tileHTML(i + 1);
   const search = `News ${ep.series || ''} ${ep.title}`.toLowerCase();
   return `<div class="immersive-hub-card hub-row" data-immersive-title="${esc(ep.title)}" data-hub-search="${esc(search)}">
           <div class="hub-row__main">
@@ -125,10 +126,10 @@ const html = `<!DOCTYPE html>
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=37" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=42" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=37">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=42">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
