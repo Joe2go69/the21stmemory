@@ -55,6 +55,8 @@ function initQuizzesHub() {
   let sortMode = 'az';
   let viewMode = 'list';
   let catalogLoaded = cards.length > 0;
+  // Catalog pre-rendered by scripts/prerender-static.js: wire its section toggles.
+  if (catalogLoaded) bindSectionHeads();
   let catalogLoading = false;
   let quizIndex = null;
 
@@ -453,6 +455,25 @@ function initQuizzesHub() {
 </a>`;
   }
 
+  /** Series headers in the catalog collapse/expand their quiz list (also for the pre-rendered catalog). */
+  function bindSectionHeads() {
+    root.querySelectorAll('.quiz-hub-section__head').forEach(function (head) {
+      if (head.getAttribute('data-section-bound') === '1') return;
+      head.setAttribute('data-section-bound', '1');
+      head.setAttribute('role', 'button');
+      head.setAttribute('tabindex', '0');
+      head.setAttribute('aria-expanded', 'true');
+      function toggle(e) {
+        if (e.target.closest('a')) return;
+        var sec = head.closest('.quiz-hub-section');
+        sec.classList.toggle('is-collapsed');
+        head.setAttribute('aria-expanded', String(!sec.classList.contains('is-collapsed')));
+      }
+      head.addEventListener('click', toggle);
+      head.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(e); } });
+    });
+  }
+
   function renderCatalogFromIndex(index) {
     const sources = index.sources || [];
     const bySource = {};
@@ -508,19 +529,8 @@ ${rows}
       .join('\n');
 
     root.innerHTML = html;
-    root.querySelectorAll('.quiz-hub-section__head').forEach(function (head) {
-      head.setAttribute('role', 'button');
-      head.setAttribute('tabindex', '0');
-      head.setAttribute('aria-expanded', 'true');
-      function toggle(e) {
-        if (e.target.closest('a')) return;
-        var sec = head.closest('.quiz-hub-section');
-        sec.classList.toggle('is-collapsed');
-        head.setAttribute('aria-expanded', String(!sec.classList.contains('is-collapsed')));
-      }
-      head.addEventListener('click', toggle);
-      head.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(e); } });
-    });
+    bindSectionHeads();
+
     catalogLoaded = true;
     refreshCardLists();
     paintAllProgress();

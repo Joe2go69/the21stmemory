@@ -1079,7 +1079,11 @@ async function loadSourceViewer() {
   let indexPromise = null;
 
   if (rawSource) {
-    paintSourceHeroShell(rawSource);
+    // Series pages ship the full header pre-rendered (scripts/prerender-static.js).
+    // Keep it on screen until the data arrives instead of swapping in the short shell.
+    if (!(headerEl && headerEl.querySelector('.source-hero-desc, .breadcrumb'))) {
+      paintSourceHeroShell(rawSource);
+    }
     indexPromise = TopicUtils.fetchSourceIndex(rawSource);
   }
   if (container && !container.querySelector('.skeleton, #topics-controls, .source-card')) {

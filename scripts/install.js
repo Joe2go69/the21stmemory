@@ -123,6 +123,9 @@ async function run(kind, source, id) {
   if (news && news.embed_url) sitemapPaths.push('/news/');
   patchSitemap(sitemapPaths);
 
+  // Keep the pre-rendered hub/quiz HTML (static topic + quiz links) current.
+  runScript('prerender-static.js', []);
+
   const result = verifyInstall({ source, id, kind });
   printReport(result);
   if (!result.ok) process.exit(1);

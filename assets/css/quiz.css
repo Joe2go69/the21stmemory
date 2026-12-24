@@ -1387,3 +1387,32 @@ body.quiz-is-playing .page-shell {
     min-height: 56rem;
   }
 }
+
+/* Static quiz text (scripts/prerender-static.js): shown without JavaScript and
+   until quiz.js paints the interactive start card, then removed from view. */
+html.js .quiz-static { display: none !important; }
+.quiz-static {
+  max-width: 46rem;
+  margin: 1.5rem auto 0;
+  padding: 1.5rem;
+  border: 1px solid #2C2150;
+  border-radius: 16px;
+  background: #140E2A;
+  color: #D9CFFF;
+}
+.quiz-static .quiz-title { margin: .25rem 0 .5rem; }
+.quiz-static__links { margin: .75rem 0; }
+.quiz-static__note { color: #A99BCB; font-size: .92rem; line-height: 1.55; }
+.quiz-static__h2 { color: #F3EFFF; font-size: 1.15rem; font-weight: 600; margin: 1.5rem 0 .75rem; }
+.quiz-static__list { list-style: none; margin: 0; padding: 0; }
+.quiz-static__q { margin: 0 0 .5rem; }
+.quiz-static details { border: 1px solid #2C2150; border-radius: 12px; background: #17102E; }
+.quiz-static summary { cursor: pointer; padding: .8rem 1rem; color: #F3EFFF; line-height: 1.45; }
+.quiz-static__num { color: #B7A6E8; font-weight: 600; margin-right: .25rem; }
+.quiz-static__options { list-style: none; margin: 0; padding: 0 1rem .5rem; }
+.quiz-static__option { padding: .45rem 0; border-top: 1px solid rgba(124, 58, 237, .18); line-height: 1.45; }
+.quiz-static__label { color: #B7A6E8; font-weight: 600; margin-right: .3rem; }
+.quiz-static__option--correct { color: #F3EFFF; }
+.quiz-static__correct { color: #9BE7B4; font-weight: 600; font-size: .85em; }
+.quiz-static__why { display: block; color: #A99BCB; font-size: .9rem; margin: .15rem 0 0 1.4rem; }
+.quiz-static__section { margin: 0; padding: 0 1rem .8rem; font-size: .9rem; }

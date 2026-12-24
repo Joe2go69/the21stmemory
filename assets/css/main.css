@@ -25426,3 +25426,11 @@ body.mini-open #back-to-top{opacity:0;pointer-events:none}
     0 22px 48px rgba(0, 0, 0, 0.65);
 }
 body.mini-open #back-to-top { display: none !important; }
+
+/* Static pre-rendering (scripts/prerender-static.js) */
+/* The Codex topic index is for readers and crawlers without JavaScript;
+   with JavaScript the interactive Codex (series cards + search) is unchanged. */
+html.js .codex-topic-index { display: none !important; }
+/* Series pages: the pre-rendered topic tree sits in a plain wrapper until the
+   inline swap script unwraps it (desktop) or swaps in the phone tree. */
+#topics-container > [data-tree-variant="desktop"] { display: block; }

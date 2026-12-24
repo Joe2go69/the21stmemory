@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" data-series-id="alice" style="color-scheme:dark;background-color:#0F0A1F">
 <head>
+    <script data-prerender-js>document.documentElement.classList.add('js')</script>
     <meta charset="UTF-8">
     <meta name="color-scheme" content="dark">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -113,7 +114,13 @@
     <link rel="stylesheet" href="assets/css/tailwind.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
     <link rel="stylesheet" href="assets/css/main.min.css?v=37">
-    </head>
+        <noscript data-prerender-nojs><style>
+/* Without JavaScript the disclosure buttons cannot open, so show every limb. */
+.topic-category-body[hidden]{display:block!important}
+.topic-section-children{max-height:none!important;opacity:1!important}
+.topic-category-disclosure,.topic-section-disclosure,#topics-tree-toggle-slot{display:none!important}
+</style></noscript>
+</head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
     <nav class="navbar">
@@ -149,20 +156,50 @@
     <main id="main">
     <noscript>
       <div class="noscript-notice max-w-6xl mx-auto px-6 pt-6">
-        <p><strong>JavaScript is required</strong> to browse topics in this series. Please enable JavaScript, or explore the <a href="codex.html">Codex</a>.</p>
+        <p>Search and filters need JavaScript. Every topic in this series is listed below, or explore the <a href="codex.html">Codex</a>.</p>
       </div>
     </noscript>
 
     <div class="max-w-6xl mx-auto px-6 page-shell pb-12">
-        <div id="source-header" class="source-hero-host mb-0" aria-busy="true">
-    <article class="source-hero" aria-busy="true" style="background-color:#0F0A1F">
+        <div id="source-header" class="source-hero-host mb-0" aria-busy="false">
+    
+      <nav aria-label="Breadcrumb" class="mb-5">
+        <ol class="breadcrumb flex flex-wrap items-center gap-x-1 gap-y-1 text-sm text-mem-muted">
+          <li class="breadcrumb-item flex items-center gap-1">
+            <a href="codex.html" class="breadcrumb-link">Codex</a>
+          </li>
+          <li class="breadcrumb-item flex items-center gap-1">
+            <span class="breadcrumb-sep text-mem-dim" aria-hidden="true">›</span>
+            <span class="text-white font-medium" aria-current="page">Following Alice in the Rabbit Hole</span>
+          </li>
+        </ol>
+      </nav>
+    
+    <article class="source-hero static-card" aria-labelledby="source-hero-title" style="background-color:#0F0A1F;min-height:12rem">
       <div class="source-hero-grid">
         <div class="source-hero-copy">
-          <p class="source-hero-eyebrow">Foundational rabbit-hole series</p>
+          <p class="source-hero-eyebrow">The foundational series. Reality, the farm, and how the overlay works.</p>
           <h1 id="source-hero-title" class="source-hero-title">Following Alice in the Rabbit Hole</h1>
+          <p class="source-hero-deck">Essence, the parasitic takeover, resets, and awakening</p>
+          <p class="source-hero-meta">113 topics · Complete</p>
+          <div class="source-hero-progress" aria-hidden="true">
+            <div class="source-hero-progress__fill" style="width:100%"></div>
+          </div>
+          <div class="source-hero-desc"><p>The way into the nature of this realm and the parasitic system around it: hidden history, multiple resets, giants, ancient civilizations, the origins of the Sol, and the mechanics of the Great Spiritual Awakening now in progress.</p><p>This powerful series exposes the dark truths of the Vatican’s underground operations, the real function of the Moon, the Amnesia Vortex, and provides the clear path to breaking free from this inverted matrix toward genuine spiritual liberation and awakening.</p></div>
+          <div class="source-hero-actions">
+            <a href="#explore-topics" class="btn-primary source-hero-jump">Jump to topics <span aria-hidden="true">↓</span></a>
+            
+            <a href="https://drive.google.com/file/d/14mKHQDHnHiOoHyIS_yzc4xIzaH_MpBxM/view" target="_blank" rel="noopener noreferrer" class="btn-secondary source-hero-pdf">
+         <span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span>
+         View original PDF
+       </a>
+            
+            <a href="https://rumble.com/playlists/CyKgxahaLx0" target="_blank" rel="noopener noreferrer" class="text-link">Watch the full playlist on Rumble →</a>
+            <a href="codex.html" class="text-link source-hero-back">← Back to Codex</a>
+          </div>
         </div>
-        <div class="source-hero-media" style="background-color:#0F0A1F">
-          <img src="images/alice-codex-card.webp" srcset="images/thumbs/series/alice-codex-card-480.webp 480w, images/thumbs/series/alice-codex-card-800.webp 800w, images/alice-codex-card.webp 1152w" sizes="(max-width: 899px) calc(100vw - 48px), 460px" data-srcset-fallback data-full-src="images/alice-codex-card.webp" alt="" class="source-hero-img" width="640" height="800" loading="eager" fetchpriority="high" decoding="async" style="background-color:#0F0A1F">
+        <div class="source-hero-media" style="background-color:#0F0A1F;min-height:12rem">
+          <img src="images/alice-codex-card.webp" srcset="images/thumbs/series/alice-codex-card-480.webp 480w, images/thumbs/series/alice-codex-card-800.webp 800w, images/alice-codex-card.webp 1152w" sizes="(max-width: 899px) calc(100vw - 48px), 460px" data-srcset-fallback data-full-src="images/alice-codex-card.webp" alt="Following Alice in the Rabbit Hole" class="source-hero-img" width="640" height="800" loading="eager" fetchpriority="high" data-img-fallback decoding="async" style="background-color:#0F0A1F"><button type="button" class="hero-zoom-btn" data-series-hero-zoom aria-label="View full image"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></button>
           <span class="source-hero-media-fade" aria-hidden="true"></span>
         </div>
       </div>
@@ -174,13 +211,2004 @@
         <div id="explore-topics" style="scroll-margin-top: 7rem;" class="home-section-anchor mb-6">
             <p class="section-eyebrow">Explore topics</p>
         </div>
-        <div id="topics-container" class="min-h-[400px]" aria-busy="true">
-            <div class="skeleton-panel" aria-hidden="true">
-                <div class="skeleton skeleton-bar" style="width:50%"></div>
-                <div class="skeleton skeleton-category-card static-card mt-6" style="background-color:#0F0A1F"><div class="skeleton skeleton-block" style="height:5rem"></div></div>
-                <div class="skeleton skeleton-category-card static-card mt-6" style="background-color:#0F0A1F"><div class="skeleton skeleton-block" style="height:5rem"></div></div>
-            </div>
+        <div id="topics-container" class="min-h-[400px]" aria-busy="false">
+<!-- prerender:tree-desktop:start --><div data-tree-variant="desktop">
+      <div id="topics-controls">
+    <div class="topics-filter-sticky-wrap">
+      <div class="topics-filter-panel archive-toolbar codex-hub-panel">
+        <div class="codex-search-row">
+          <label class="codex-search-field" for="topics-search-input">
+            <span class="codex-search-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <input
+              id="topics-search-input"
+              type="search"
+              class="codex-search-input"
+              placeholder="Search this transmission…"
+              value=""
+              autocomplete="off"
+              spellcheck="false"
+            >
+          </label>
         </div>
+        <div class="topics-filter-toolbar">
+          <div class="topics-filter-section topics-filter-section--status archive-filter-row">
+            <span class="topics-filter-label">Status</span>
+            <div class="topics-filter-btn-group">
+      <button type="button" data-filter-status="all" class="topic-control-btn active">
+        All<span class="topic-control-count">113</span>
+      </button>
+    
+      <button type="button" data-filter-status="ready" class="topic-control-btn ">
+        Ready<span class="topic-control-count">113</span>
+      </button>
+    
+      <button type="button" data-filter-status="soon" class="topic-control-btn ">
+        Soon<span class="topic-control-count">0</span>
+      </button>
+    </div>
+          </div>
+          <div class="topics-filter-section topics-filter-section--category archive-filter-row ">
+            <span class="topics-filter-label">Category</span>
+            <div class="topics-filter-btn-group">
+    <button type="button" data-filter-category="all" class="topic-control-btn topic-control-btn-sm active">
+      All
+    </button>
+  
+    <button type="button" data-filter-category="nature-of-reality" class="topic-control-btn topic-control-btn-sm ">
+      Nature of Reality
+    </button>
+  
+    <button type="button" data-filter-category="parasitic-takeover" class="topic-control-btn topic-control-btn-sm ">
+      The Parasitic Takeover
+    </button>
+  
+    <button type="button" data-filter-category="resets-hidden-history" class="topic-control-btn topic-control-btn-sm ">
+      Resets and Hidden History
+    </button>
+  
+    <button type="button" data-filter-category="3-strings-of-attachment" class="topic-control-btn topic-control-btn-sm ">
+      The 3 Strings of Attachment
+    </button>
+  
+    <button type="button" data-filter-category="spiritual-awakening" class="topic-control-btn topic-control-btn-sm ">
+      Spiritual Awakening
+    </button>
+  </div>
+          </div>
+          <div id="topics-tree-toggle-slot" class="topics-tree-toggle-slot"><button type="button" class="topic-control-btn topics-tree-toggle" data-tree-toggle-all aria-controls="topics-list" data-mode="collapse">Collapse all</button>
+            
+            <span class="sr-only" aria-live="polite" data-tree-toggle-live></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+      <div id="topics-main-root-section">
+    <div class="topics-main-root-section" data-source="alice">
+      <div class="topics-main-root-header">
+        <h2 class="topics-main-root-heading">Where to Begin</h2>
+        <p class="topics-main-root-subheading">Start with the Essence of the Series — a complete overview before exploring each category below.</p>
+      </div>
+      
+    <div class="topic-main-root-block" data-category-id="essence-of-the-transmission">
+      <p class="topic-main-root-eyebrow">Root transmission</p>
+      <a href="/dive/alice/essence-of-the-transmission.html"
+         class="topic-main-root-card group" data-topic-id="essence-of-the-transmission" id="topic-essence-of-the-transmission">
+        <div class="topic-main-root-media">
+          <img src="images/alice/alice-root.webp" srcset="images/thumbs/alice/alice-root-320.webp 320w, images/thumbs/alice/alice-root-640.webp 640w, images/thumbs/alice/alice-root-960.webp 960w, images/alice/alice-root.webp 1400w" sizes="(max-width: 719px) 440px, 580px" data-srcset-fallback alt="Essence of the Series visual" class="topic-card-img w-full h-full object-cover" loading="eager">
+          <span class="topic-main-root-media-fade" aria-hidden="true"></span>
+        </div>
+        <div class="topic-main-root-content">
+          <div class="topic-main-root-badges">
+            <div class="topic-main-root-badge">Essence · Start here</div>
+            <div class="topic-main-root-lang-chip" aria-label="Videos available in 12 languages">Videos in 12 languages</div>
+          </div>
+          <h3 class="topic-main-root-title">Essence of the Series</h3>
+          <p class="topic-main-root-desc">The cornerstone summary of the entire Alice transmission — encompassing the Great Spiritual Awakening, the 178,000-year reset cycle, and the path to true multidimensional sovereignty.</p>
+          <div class="topic-main-root-footer">
+            <span class="topic-main-root-explore">
+              Begin the transmission <span aria-hidden="true">→</span>
+            </span>
+          </div>
+        </div></a>
+    </div>
+  
+    </div>
+    <div class="topics-section-divider" aria-hidden="true">
+      <span class="topics-section-divider__line"></span>
+      <span class="topics-section-divider__label">Explore by category</span>
+      <span class="topics-section-divider__line"></span>
+    </div>
+  </div>
+      <div class="topics-categories-section">
+        <div class="flex items-center justify-between gap-4 mb-10">
+          <h2 class="text-4xl font-semibold tracking-tight">Topics by Category</h2>
+          <p class="hidden md:block text-xs text-mem-dim tracking-wide m-0">Click any card to dive deep</p>
+        </div>
+        <div id="topics-list">
+    <div class="mb-12 relative topic-category-block" data-category-id="nature-of-reality" data-category-state="cat-nature-of-reality" data-expanded="true">
+      <div class="topic-category-head">
+        <a href="/dive/alice/nature-of-reality.html"
+           class="topic-root-card group mb-6" data-topic-id="nature-of-reality" id="topic-nature-of-reality">
+          <div class="topic-root-media">
+            <img src="images/nature-of-reality.webp" alt="Nature of Reality visual" class="topic-card-img w-full h-full object-cover" loading="lazy">
+            <span class="topic-root-media-fade" aria-hidden="true"></span>
+          </div>
+          <div class="topic-root-content">
+            <h3 class="topic-category-title">Nature of Reality</h3>
+            <span class="topic-category-count">4 topics</span>
+            <p class="topic-category-desc">The true nature of our simulated existence.</p>
+            <div class="topic-root-footer">
+              <span class="explore-badge ">
+                Explore category <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+          </a>
+        
+      <button type="button" class="topic-category-disclosure" aria-expanded="true" aria-controls="category-nature-of-reality-body" data-toggle-category aria-label="Hide topics in Nature of Reality">
+        <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+      </button>
+      </div>
+      <div id="category-nature-of-reality-body" class="topic-category-body" data-category-body>
+        <div class="topic-section-subs">
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-simulation-reality">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="simulation-reality" id="topic-simulation-reality">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-simulation-reality-children" data-toggle-section aria-label="Hide nested topics in Simulation Reality">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/simulation-reality.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Simulation Reality</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">4</span></a>
+          </div>
+        </div>
+        <div id="section-simulation-reality-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/3rd-density-overlays.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="3rd-density-overlays" id="topic-3rd-density-overlays" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">3rd Density Overlays</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-fake-linear-time">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="fake-linear-time" id="topic-fake-linear-time">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-fake-linear-time-children" data-toggle-section aria-label="Hide nested topics in Fake Linear Time">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/fake-linear-time.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Fake Linear Time</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-fake-linear-time-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/time-back-home.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="time-back-home" id="topic-time-back-home" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Time Back Home</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-holographic-projection-dome">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="holographic-projection-dome" id="topic-holographic-projection-dome">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-holographic-projection-dome-children" data-toggle-section aria-label="Hide nested topics in Holographic Projection Dome">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/holographic-projection-dome.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Holographic Projection Dome</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-holographic-projection-dome-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/stars-as-projectors.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="stars-as-projectors" id="topic-stars-as-projectors" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Stars as Projectors</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/gravity-story.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="gravity-story" id="topic-gravity-story" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Gravity Story</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-cosmology">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="cosmology" id="topic-cosmology">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-cosmology-children" data-toggle-section aria-label="Hide nested topics in Cosmology">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/cosmology.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Cosmology</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">4</span></a>
+          </div>
+        </div>
+        <div id="section-cosmology-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/flat-earth.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="flat-earth" id="topic-flat-earth" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Flat Earth</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-firmament">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="firmament" id="topic-firmament">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-firmament-children" data-toggle-section aria-label="Hide nested topics in Firmament">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/firmament.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Firmament</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">2</span></a>
+          </div>
+        </div>
+        <div id="section-firmament-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/asteroid-weapons.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="asteroid-weapons" id="topic-asteroid-weapons" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Asteroid Weapons</span>
+    </a>
+  
+    <a href="/dive/alice/space-is-white.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="space-is-white" id="topic-space-is-white" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Space Is White</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-ice-wall">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="ice-wall" id="topic-ice-wall">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-ice-wall-children" data-toggle-section aria-label="Hide nested topics in Ice Wall">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/ice-wall.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Ice Wall</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-ice-wall-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/oil-as-grease.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="oil-as-grease" id="topic-oil-as-grease" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Oil as Grease</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-gateway-10-system">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="gateway-10-system" id="topic-gateway-10-system">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-gateway-10-system-children" data-toggle-section aria-label="Hide nested topics in Gateway-10 System">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/gateway-10-system.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Gateway-10 System</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-gateway-10-system-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/centre-realm.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="centre-realm" id="topic-centre-realm" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Center Realm</span>
+    </a>
+  
+        </div>
+      </div>
+    
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-sun-and-moon">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="sun-and-moon" id="topic-sun-and-moon">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-sun-and-moon-children" data-toggle-section aria-label="Hide nested topics in The Sun and Moon">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/sun-and-moon.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">The Sun and Moon</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">3</span></a>
+          </div>
+        </div>
+        <div id="section-sun-and-moon-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/sol-soul-portal.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="sol-soul-portal" id="topic-sol-soul-portal" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Sol as a Soul Portal</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-moon-et-space-station">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="moon-et-space-station" id="topic-moon-et-space-station">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-moon-et-space-station-children" data-toggle-section aria-label="Hide nested topics in Moon as ET Space Station">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/moon-et-space-station.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Moon as ET Space Station</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-moon-et-space-station-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/lunatic-frequencies.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="lunatic-frequencies" id="topic-lunatic-frequencies" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Lunatic Frequencies</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/lucifer-light-bearer.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="lucifer-light-bearer" id="topic-lucifer-light-bearer" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Lucifer as Light Bearer</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-organic-circuit">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="organic-circuit" id="topic-organic-circuit">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-organic-circuit-children" data-toggle-section aria-label="Hide nested topics in Organic Circuit">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/organic-circuit.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Organic Circuit</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">3</span></a>
+          </div>
+        </div>
+        <div id="section-organic-circuit-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/spirit-tree.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="spirit-tree" id="topic-spirit-tree" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Spirit Tree</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-ley-lines-and-nodes">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="ley-lines-and-nodes" id="topic-ley-lines-and-nodes">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-ley-lines-and-nodes-children" data-toggle-section aria-label="Hide nested topics in Ley Lines and Nodes">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/ley-lines-and-nodes.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Ley Lines and Nodes</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">2</span></a>
+          </div>
+        </div>
+        <div id="section-ley-lines-and-nodes-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/crystal-altars.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="crystal-altars" id="topic-crystal-altars" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Crystal Altars</span>
+    </a>
+  
+    <a href="/dive/alice/villages-on-nodes.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="villages-on-nodes" id="topic-villages-on-nodes" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Villages on Nodes</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-minerals-stay-down">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="minerals-stay-down" id="topic-minerals-stay-down">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-minerals-stay-down-children" data-toggle-section aria-label="Hide nested topics in Minerals Stay Down">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/minerals-stay-down.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Minerals Stay Down</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-minerals-stay-down-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/red-mercury.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="red-mercury" id="topic-red-mercury" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Red Mercury</span>
+    </a>
+  
+        </div>
+      </div>
+    
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  
+    <div class="mb-12 relative topic-category-block" data-category-id="parasitic-takeover" data-category-state="cat-parasitic-takeover" data-expanded="true">
+      <div class="topic-category-head">
+        <a href="/dive/alice/parasitic-takeover.html"
+           class="topic-root-card group mb-6" data-topic-id="parasitic-takeover" id="topic-parasitic-takeover">
+          <div class="topic-root-media">
+            <img src="images/alice/parasite.webp" srcset="images/thumbs/alice/parasite-320.webp 320w, images/thumbs/alice/parasite-640.webp 640w, images/thumbs/alice/parasite-960.webp 960w, images/alice/parasite.webp 1400w" sizes="(max-width: 639px) 126px, 480px" data-srcset-fallback alt="The Parasitic Takeover visual" class="topic-card-img w-full h-full object-cover" loading="lazy">
+            <span class="topic-root-media-fade" aria-hidden="true"></span>
+          </div>
+          <div class="topic-root-content">
+            <h3 class="topic-category-title">The Parasitic Takeover</h3>
+            <span class="topic-category-count">3 topics</span>
+            <p class="topic-category-desc">How negative entities control humanity.</p>
+            <div class="topic-root-footer">
+              <span class="explore-badge ">
+                Explore category <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+          </a>
+        
+      <button type="button" class="topic-category-disclosure" aria-expanded="true" aria-controls="category-parasitic-takeover-body" data-toggle-category aria-label="Hide topics in The Parasitic Takeover">
+        <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+      </button>
+      </div>
+      <div id="category-parasitic-takeover-body" class="topic-category-body" data-category-body>
+        <div class="topic-section-subs">
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-negative-entities">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="negative-entities" id="topic-negative-entities">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-negative-entities-children" data-toggle-section aria-label="Hide nested topics in Negative Entities">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/negative-entities.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Negative Entities</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">6</span></a>
+          </div>
+        </div>
+        <div id="section-negative-entities-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/custodians.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="custodians" id="topic-custodians" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Custodians</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-anunnaki">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="anunnaki" id="topic-anunnaki">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-anunnaki-children" data-toggle-section aria-label="Hide nested topics in Anunnaki">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/anunnaki.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Anunnaki</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-anunnaki-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/zep-tepi-and-the-canyon.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="zep-tepi-and-the-canyon" id="topic-zep-tepi-and-the-canyon" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Zep Tepi and the Canyon</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-grey-ets">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="grey-ets" id="topic-grey-ets">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-grey-ets-children" data-toggle-section aria-label="Hide nested topics in Grey ETs">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/grey-ets.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Grey ETs</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-grey-ets-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/ghosts-are-a-gig.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="ghosts-are-a-gig" id="topic-ghosts-are-a-gig" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Ghosts Are a Gig</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/reptilians.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="reptilians" id="topic-reptilians" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Reptilians</span>
+    </a>
+  
+    <a href="/dive/alice/niberians.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="niberians" id="topic-niberians" style="--leaf-i:4">
+      <span class="topic-leaf-btn__label">Niberians</span>
+    </a>
+  
+    <a href="/dive/alice/demons-and-sold-souls.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="demons-and-sold-souls" id="topic-demons-and-sold-souls" style="--leaf-i:5">
+      <span class="topic-leaf-btn__label">Demons and Sold Souls</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-control-mechanisms">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="control-mechanisms" id="topic-control-mechanisms">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-control-mechanisms-children" data-toggle-section aria-label="Hide nested topics in Control Mechanisms">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/control-mechanisms.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Control Mechanisms</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">5</span></a>
+          </div>
+        </div>
+        <div id="section-control-mechanisms-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/amnesia-vortex.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="amnesia-vortex" id="topic-amnesia-vortex" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Amnesia Vortex</span>
+    </a>
+  
+    <a href="/dive/alice/frequency-fences.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="frequency-fences" id="topic-frequency-fences" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Frequency Fences</span>
+    </a>
+  
+    <a href="/dive/alice/loosh-harvesting.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="loosh-harvesting" id="topic-loosh-harvesting" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Loosh Harvesting</span>
+    </a>
+  
+    <a href="/dive/alice/adrenochrome-trade.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="adrenochrome-trade" id="topic-adrenochrome-trade" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Adrenochrome Trade</span>
+    </a>
+  
+    <a href="/dive/alice/vatican-thirteen.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="vatican-thirteen" id="topic-vatican-thirteen" style="--leaf-i:4">
+      <span class="topic-leaf-btn__label">Vatican Thirteen</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-inversion-tactics">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="inversion-tactics" id="topic-inversion-tactics">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-inversion-tactics-children" data-toggle-section aria-label="Hide nested topics in Inversion Tactics">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/inversion-tactics.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Inversion Tactics</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">5</span></a>
+          </div>
+        </div>
+        <div id="section-inversion-tactics-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/density-suppression.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="density-suppression" id="topic-density-suppression" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Density Suppression</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-false-history">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="false-history" id="topic-false-history">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-false-history-children" data-toggle-section aria-label="Hide nested topics in False History">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/false-history.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">False History</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">3</span></a>
+          </div>
+        </div>
+        <div id="section-false-history-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/evolution-in-a-lab.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="evolution-in-a-lab" id="topic-evolution-in-a-lab" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Evolution in a Lab</span>
+    </a>
+  
+    <a href="/dive/alice/path-of-invention.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="path-of-invention" id="topic-path-of-invention" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Path of Invention</span>
+    </a>
+  
+    <a href="/dive/alice/language-inversion.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="language-inversion" id="topic-language-inversion" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Language Inversion</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/freemasonry.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="freemasonry" id="topic-freemasonry" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Freemasonry</span>
+    </a>
+  
+    <a href="/dive/alice/disclosure-psyop.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="disclosure-psyop" id="topic-disclosure-psyop" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Disclosure Psyop</span>
+    </a>
+  
+    <a href="/dive/alice/tv-and-radio.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="tv-and-radio" id="topic-tv-and-radio" style="--leaf-i:4">
+      <span class="topic-leaf-btn__label">TV and Radio</span>
+    </a>
+  
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  
+    <div class="mb-12 relative topic-category-block" data-category-id="resets-hidden-history" data-category-state="cat-resets-hidden-history" data-expanded="true">
+      <div class="topic-category-head">
+        <a href="/dive/alice/resets-hidden-history.html"
+           class="topic-root-card group mb-6" data-topic-id="resets-hidden-history" id="topic-resets-hidden-history">
+          <div class="topic-root-media">
+            <img src="images/alice/resets-hidden-history.webp" srcset="images/thumbs/alice/resets-hidden-history-320.webp 320w, images/thumbs/alice/resets-hidden-history-640.webp 640w, images/thumbs/alice/resets-hidden-history-960.webp 960w, images/alice/resets-hidden-history.webp 1400w" sizes="(max-width: 639px) 126px, 480px" data-srcset-fallback alt="Resets and Hidden History visual" class="topic-card-img w-full h-full object-cover" loading="lazy">
+            <span class="topic-root-media-fade" aria-hidden="true"></span>
+          </div>
+          <div class="topic-root-content">
+            <h3 class="topic-category-title">Resets and Hidden History</h3>
+            <span class="topic-category-count">3 topics</span>
+            <p class="topic-category-desc">A reset is a planned harvest that ends a civilization, wipes its memory, and repopulates its emptied cities, and the eighth and final reset was stopped.</p>
+            <div class="topic-root-footer">
+              <span class="explore-badge ">
+                Explore category <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+          </a>
+        
+      <button type="button" class="topic-category-disclosure" aria-expanded="true" aria-controls="category-resets-hidden-history-body" data-toggle-category aria-label="Hide topics in Resets and Hidden History">
+        <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+      </button>
+      </div>
+      <div id="category-resets-hidden-history-body" class="topic-category-body" data-category-body>
+        <div class="topic-section-subs">
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-tartaria">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="tartaria" id="topic-tartaria">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-tartaria-children" data-toggle-section aria-label="Hide nested topics in Tartaria">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/tartaria.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Tartaria</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">4</span></a>
+          </div>
+        </div>
+        <div id="section-tartaria-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/free-energy-architecture.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="free-energy-architecture" id="topic-free-energy-architecture" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Free Energy Architecture</span>
+    </a>
+  
+    <a href="/dive/alice/atmospheric-condensers.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="atmospheric-condensers" id="topic-atmospheric-condensers" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Atmospheric Condensers</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-antiquity-technology">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="antiquity-technology" id="topic-antiquity-technology">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-antiquity-technology-children" data-toggle-section aria-label="Hide nested topics in Antiquity Technology">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/antiquity-technology.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Antiquity Technology</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">3</span></a>
+          </div>
+        </div>
+        <div id="section-antiquity-technology-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/sung-into-stone.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="sung-into-stone" id="topic-sung-into-stone" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Sung into Stone</span>
+    </a>
+  
+    <a href="/dive/alice/radium-and-kryptonite.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="radium-and-kryptonite" id="topic-radium-and-kryptonite" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Radium and Kryptonite</span>
+    </a>
+  
+    <a href="/dive/alice/pneumatic-rail.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="pneumatic-rail" id="topic-pneumatic-rail" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Pneumatic Rail</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/drab-on-purpose.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="drab-on-purpose" id="topic-drab-on-purpose" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Drab on Purpose</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-evidence-of-resets">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="evidence-of-resets" id="topic-evidence-of-resets">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-evidence-of-resets-children" data-toggle-section aria-label="Hide nested topics in Evidence of Resets">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/evidence-of-resets.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Evidence of Resets</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">8</span></a>
+          </div>
+        </div>
+        <div id="section-evidence-of-resets-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/mud-floods.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="mud-floods" id="topic-mud-floods" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Mud-floods</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-orphan-trains">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="orphan-trains" id="topic-orphan-trains">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-orphan-trains-children" data-toggle-section aria-label="Hide nested topics in Orphan Trains">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/orphan-trains.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Orphan Trains</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-orphan-trains-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/dumb-nurseries.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="dumb-nurseries" id="topic-dumb-nurseries" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">DUMB Nurseries</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/giant-skeletons.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="giant-skeletons" id="topic-giant-skeletons" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Giant Skeletons</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-oopa-artifacts">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="oopa-artifacts" id="topic-oopa-artifacts">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-oopa-artifacts-children" data-toggle-section aria-label="Hide nested topics in Oopa Artifacts">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/oopa-artifacts.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Oopa Artifacts</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-oopa-artifacts-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/titanic-switch.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="titanic-switch" id="topic-titanic-switch" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Titanic Switch</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/the-cover-up.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="the-cover-up" id="topic-the-cover-up" style="--leaf-i:4">
+      <span class="topic-leaf-btn__label">The Cover-up</span>
+    </a>
+  
+    <a href="/dive/alice/lunatic-asylums.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="lunatic-asylums" id="topic-lunatic-asylums" style="--leaf-i:5">
+      <span class="topic-leaf-btn__label">Lunatic Asylums</span>
+    </a>
+  
+    <a href="/dive/alice/dark-ages-leap.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="dark-ages-leap" id="topic-dark-ages-leap" style="--leaf-i:6">
+      <span class="topic-leaf-btn__label">Dark Ages Leap</span>
+    </a>
+  
+    <a href="/dive/alice/reset-seven-of-eight.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="reset-seven-of-eight" id="topic-reset-seven-of-eight" style="--leaf-i:7">
+      <span class="topic-leaf-btn__label">Reset Seven of Eight</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-world-war-i">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="world-war-i" id="topic-world-war-i">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-world-war-i-children" data-toggle-section aria-label="Hide nested topics in World War I">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/world-war-i.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">World War I</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">3</span></a>
+          </div>
+        </div>
+        <div id="section-world-war-i-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/eliminating-old-knowledge.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="eliminating-old-knowledge" id="topic-eliminating-old-knowledge" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Eliminating Old Knowledge</span>
+    </a>
+  
+    <a href="/dive/alice/culling-survivors.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="culling-survivors" id="topic-culling-survivors" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Culling Survivors</span>
+    </a>
+  
+    <a href="/dive/alice/energy-weapons.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="energy-weapons" id="topic-energy-weapons" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Energy Weapons</span>
+    </a>
+  
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  
+    <div class="mb-12 relative topic-category-block" data-category-id="3-strings-of-attachment" data-category-state="cat-3-strings-of-attachment" data-expanded="true">
+      <div class="topic-category-head">
+        <a href="/dive/alice/3-strings-of-attachment.html"
+           class="topic-root-card group mb-6" data-topic-id="3-strings-of-attachment" id="topic-3-strings-of-attachment">
+          <div class="topic-root-media">
+            <img src="images/alice/the-3-strings-of-attachment.webp" srcset="images/thumbs/alice/the-3-strings-of-attachment-320.webp 320w, images/thumbs/alice/the-3-strings-of-attachment-640.webp 640w, images/thumbs/alice/the-3-strings-of-attachment-960.webp 960w, images/alice/the-3-strings-of-attachment.webp 1400w" sizes="(max-width: 639px) 126px, 480px" data-srcset-fallback alt="The 3 Strings of Attachment visual" class="topic-card-img w-full h-full object-cover" loading="lazy">
+            <span class="topic-root-media-fade" aria-hidden="true"></span>
+          </div>
+          <div class="topic-root-content">
+            <h3 class="topic-category-title">The 3 Strings of Attachment</h3>
+            <span class="topic-category-count">3 topics</span>
+            <p class="topic-category-desc">Three strings hold people ambushed inside the overlay: religion, financial fear, and knowledge or intelligence.</p>
+            <div class="topic-root-footer">
+              <span class="explore-badge ">
+                Explore category <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+          </a>
+        
+      <button type="button" class="topic-category-disclosure" aria-expanded="true" aria-controls="category-3-strings-of-attachment-body" data-toggle-category aria-label="Hide topics in The 3 Strings of Attachment">
+        <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+      </button>
+      </div>
+      <div id="category-3-strings-of-attachment-body" class="topic-category-body" data-category-body>
+        <div class="topic-section-subs">
+    <div class="topic-section-group">
+      <div class="topic-section-header"><a href="/dive/alice/religion-false-gods.html" class="category-toggle-btn" data-topic-id="religion-false-gods" id="topic-religion-false-gods"><span class="category-toggle-btn__label flex-1 min-w-0">Religion (False Gods)</span></a></div>
+    </div>
+  
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-finance-fake-money">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="finance-fake-money" id="topic-finance-fake-money">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-finance-fake-money-children" data-toggle-section aria-label="Hide nested topics in Finance (Fake Money)">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/finance-fake-money.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Finance (Fake Money)</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-finance-fake-money-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/not-the-payout.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="not-the-payout" id="topic-not-the-payout" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Not the Payout</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-perceived-knowledge-lies">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="perceived-knowledge-lies" id="topic-perceived-knowledge-lies">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-perceived-knowledge-lies-children" data-toggle-section aria-label="Hide nested topics in Perceived Knowledge (Lies)">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/perceived-knowledge-lies.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Perceived Knowledge (Lies)</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">3</span></a>
+          </div>
+        </div>
+        <div id="section-perceived-knowledge-lies-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/healthcare-compliance.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="healthcare-compliance" id="topic-healthcare-compliance" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Healthcare Compliance</span>
+    </a>
+  
+    <a href="/dive/alice/truthers-without-the-intel.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="truthers-without-the-intel" id="topic-truthers-without-the-intel" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Truthers Without the Intel</span>
+    </a>
+  
+    <a href="/dive/alice/trump-and-patton.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="trump-and-patton" id="topic-trump-and-patton" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Trump and Patton</span>
+    </a>
+  
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  
+    <div class="mb-12 relative topic-category-block" data-category-id="spiritual-awakening" data-category-state="cat-spiritual-awakening" data-expanded="true">
+      <div class="topic-category-head">
+        <a href="/dive/alice/spiritual-awakening.html"
+           class="topic-root-card group mb-6" data-topic-id="spiritual-awakening" id="topic-spiritual-awakening">
+          <div class="topic-root-media">
+            <img src="images/alice/spiritual-awakening.webp" srcset="images/thumbs/alice/spiritual-awakening-320.webp 320w, images/thumbs/alice/spiritual-awakening-640.webp 640w, images/thumbs/alice/spiritual-awakening-960.webp 960w, images/alice/spiritual-awakening.webp 1400w" sizes="(max-width: 639px) 126px, 480px" data-srcset-fallback alt="Spiritual Awakening visual" class="topic-card-img w-full h-full object-cover" loading="lazy">
+            <span class="topic-root-media-fade" aria-hidden="true"></span>
+          </div>
+          <div class="topic-root-content">
+            <h3 class="topic-category-title">Spiritual Awakening</h3>
+            <span class="topic-category-count">3 topics</span>
+            <p class="topic-category-desc">The Great Spiritual Awakening is the revelations being spoon-fed at great speed into a lethargic and apathetic awareness.</p>
+            <div class="topic-root-footer">
+              <span class="explore-badge ">
+                Explore category <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+          </a>
+        
+      <button type="button" class="topic-category-disclosure" aria-expanded="true" aria-controls="category-spiritual-awakening-body" data-toggle-category aria-label="Hide topics in Spiritual Awakening">
+        <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+      </button>
+      </div>
+      <div id="category-spiritual-awakening-body" class="topic-category-body" data-category-body>
+        <div class="topic-section-subs">
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-soul-family">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="soul-family" id="topic-soul-family">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-soul-family-children" data-toggle-section aria-label="Hide nested topics in Soul Family">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/soul-family.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Soul Family</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">6</span></a>
+          </div>
+        </div>
+        <div id="section-soul-family-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/4000-ancients.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="4000-ancients" id="topic-4000-ancients" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">4,000 Ancients</span>
+    </a>
+  
+    <a href="/dive/alice/star-seeds.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="star-seeds" id="topic-star-seeds" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Star Seeds</span>
+    </a>
+  
+    <a href="/dive/alice/twin-flames.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="twin-flames" id="topic-twin-flames" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Twin Flames</span>
+    </a>
+  
+    <a href="/dive/alice/micro-suns.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="micro-suns" id="topic-micro-suns" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Micro Suns</span>
+    </a>
+  
+    <a href="/dive/alice/taran-vessels.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="taran-vessels" id="topic-taran-vessels" style="--leaf-i:4">
+      <span class="topic-leaf-btn__label">Taran Vessels</span>
+    </a>
+  
+    <a href="/dive/alice/pleiadians.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="pleiadians" id="topic-pleiadians" style="--leaf-i:5">
+      <span class="topic-leaf-btn__label">Pleiadians</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-ascension-event">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="ascension-event" id="topic-ascension-event">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-ascension-event-children" data-toggle-section aria-label="Hide nested topics in Ascension Event">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/ascension-event.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Ascension Event</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">8</span></a>
+          </div>
+        </div>
+        <div id="section-ascension-event-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/ebs-disclosure.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="ebs-disclosure" id="topic-ebs-disclosure" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">EBS Disclosure</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-fake-alien-invasion">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="fake-alien-invasion" id="topic-fake-alien-invasion">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-fake-alien-invasion-children" data-toggle-section aria-label="Hide nested topics in Fake Alien Invasion">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/fake-alien-invasion.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Fake Alien Invasion</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">2</span></a>
+          </div>
+        </div>
+        <div id="section-fake-alien-invasion-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/project-blue-beam.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="project-blue-beam" id="topic-project-blue-beam" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Project Blue Beam</span>
+    </a>
+  
+    <a href="/dive/alice/craft-that-do-not-land.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="craft-that-do-not-land" id="topic-craft-that-do-not-land" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Craft That Do Not Land</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/emf-white-flash.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="emf-white-flash" id="topic-emf-white-flash" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">EMF White Flash</span>
+    </a>
+  
+    <a href="/dive/alice/social-media-window.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="social-media-window" id="topic-social-media-window" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Social Media Window</span>
+    </a>
+  
+    <a href="/dive/alice/scare-events.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="scare-events" id="topic-scare-events" style="--leaf-i:4">
+      <span class="topic-leaf-btn__label">Scare Events</span>
+    </a>
+  
+    <a href="/dive/alice/the-first-to-go.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="the-first-to-go" id="topic-the-first-to-go" style="--leaf-i:5">
+      <span class="topic-leaf-btn__label">The First to Go</span>
+    </a>
+  
+    <a href="/dive/alice/the-sky-event.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="the-sky-event" id="topic-the-sky-event" style="--leaf-i:6">
+      <span class="topic-leaf-btn__label">The Sky Event</span>
+    </a>
+  
+    <a href="/dive/alice/520-million.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="520-million" id="topic-520-million" style="--leaf-i:7">
+      <span class="topic-leaf-btn__label">520 Million</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-npc-population">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="npc-population" id="topic-npc-population">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-npc-population-children" data-toggle-section aria-label="Hide nested topics in NPC Population">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/npc-population.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">NPC Population</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">5</span></a>
+          </div>
+        </div>
+        <div id="section-npc-population-children" class="topic-section-children" data-section-children>
+          
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-non-player-characters">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="non-player-characters" id="topic-non-player-characters">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-non-player-characters-children" data-toggle-section aria-label="Hide nested topics in Non-Player Characters">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/non-player-characters.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Non-Player Characters</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-non-player-characters-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/scripted-avenues.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="scripted-avenues" id="topic-scripted-avenues" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Scripted Avenues</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/97-percent-population.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="97-percent-population" id="topic-97-percent-population" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">97 Percent Population</span>
+    </a>
+  
+    <a href="/dive/alice/recycled-souls.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="recycled-souls" id="topic-recycled-souls" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Recycled Souls</span>
+    </a>
+  
+    <a href="/dive/alice/child-npcs.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="child-npcs" id="topic-child-npcs" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Child NPCs</span>
+    </a>
+  
+    <a href="/dive/alice/monster-nightmares.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="monster-nightmares" id="topic-monster-nightmares" style="--leaf-i:4">
+      <span class="topic-leaf-btn__label">Monster Nightmares</span>
+    </a>
+  
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+      </div>
+    </div><!-- prerender:tree-desktop:end --><!-- prerender:tree-mobile:start --><template data-tree-variant="mobile">
+      <div id="topics-controls">
+    <div class="topics-filter-sticky-wrap">
+      <div class="topics-filter-panel archive-toolbar codex-hub-panel">
+        <div class="codex-search-row">
+          <label class="codex-search-field" for="topics-search-input">
+            <span class="codex-search-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <input
+              id="topics-search-input"
+              type="search"
+              class="codex-search-input"
+              placeholder="Search this transmission…"
+              value=""
+              autocomplete="off"
+              spellcheck="false"
+            >
+          </label>
+        </div>
+        <div class="topics-filter-toolbar">
+          <div class="topics-filter-section topics-filter-section--status archive-filter-row">
+            <span class="topics-filter-label">Status</span>
+            <div class="topics-filter-btn-group">
+      <button type="button" data-filter-status="all" class="topic-control-btn active">
+        All<span class="topic-control-count">113</span>
+      </button>
+    
+      <button type="button" data-filter-status="ready" class="topic-control-btn ">
+        Ready<span class="topic-control-count">113</span>
+      </button>
+    
+      <button type="button" data-filter-status="soon" class="topic-control-btn ">
+        Soon<span class="topic-control-count">0</span>
+      </button>
+    </div>
+          </div>
+          <div class="topics-filter-section topics-filter-section--category archive-filter-row ">
+            <span class="topics-filter-label">Category</span>
+            <div class="topics-filter-btn-group">
+    <button type="button" data-filter-category="all" class="topic-control-btn topic-control-btn-sm active">
+      All
+    </button>
+  
+    <button type="button" data-filter-category="nature-of-reality" class="topic-control-btn topic-control-btn-sm ">
+      Nature of Reality
+    </button>
+  
+    <button type="button" data-filter-category="parasitic-takeover" class="topic-control-btn topic-control-btn-sm ">
+      The Parasitic Takeover
+    </button>
+  
+    <button type="button" data-filter-category="resets-hidden-history" class="topic-control-btn topic-control-btn-sm ">
+      Resets and Hidden History
+    </button>
+  
+    <button type="button" data-filter-category="3-strings-of-attachment" class="topic-control-btn topic-control-btn-sm ">
+      The 3 Strings of Attachment
+    </button>
+  
+    <button type="button" data-filter-category="spiritual-awakening" class="topic-control-btn topic-control-btn-sm ">
+      Spiritual Awakening
+    </button>
+  </div>
+          </div>
+          <div id="topics-tree-toggle-slot" class="topics-tree-toggle-slot"><button type="button" class="topic-control-btn topics-tree-toggle" data-tree-toggle-all aria-controls="topics-list" data-mode="expand">Expand all</button>
+            
+            <span class="sr-only" aria-live="polite" data-tree-toggle-live></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+      <div id="topics-main-root-section">
+    <div class="topics-main-root-section" data-source="alice">
+      <div class="topics-main-root-header">
+        <h2 class="topics-main-root-heading">Where to Begin</h2>
+        <p class="topics-main-root-subheading">Start with the Essence of the Series — a complete overview before exploring each category below.</p>
+      </div>
+      
+    <div class="topic-main-root-block" data-category-id="essence-of-the-transmission">
+      <p class="topic-main-root-eyebrow">Root transmission</p>
+      <a href="/dive/alice/essence-of-the-transmission.html"
+         class="topic-main-root-card group" data-topic-id="essence-of-the-transmission" id="topic-essence-of-the-transmission">
+        <div class="topic-main-root-media">
+          <img src="images/alice/alice-root.webp" srcset="images/thumbs/alice/alice-root-320.webp 320w, images/thumbs/alice/alice-root-640.webp 640w, images/thumbs/alice/alice-root-960.webp 960w, images/alice/alice-root.webp 1400w" sizes="(max-width: 719px) 440px, 580px" data-srcset-fallback alt="Essence of the Series visual" class="topic-card-img w-full h-full object-cover" loading="eager">
+          <span class="topic-main-root-media-fade" aria-hidden="true"></span>
+        </div>
+        <div class="topic-main-root-content">
+          <div class="topic-main-root-badges">
+            <div class="topic-main-root-badge">Essence · Start here</div>
+            <div class="topic-main-root-lang-chip" aria-label="Videos available in 12 languages">Videos in 12 languages</div>
+          </div>
+          <h3 class="topic-main-root-title">Essence of the Series</h3>
+          <p class="topic-main-root-desc">The cornerstone summary of the entire Alice transmission — encompassing the Great Spiritual Awakening, the 178,000-year reset cycle, and the path to true multidimensional sovereignty.</p>
+          <div class="topic-main-root-footer">
+            <span class="topic-main-root-explore">
+              Begin the transmission <span aria-hidden="true">→</span>
+            </span>
+          </div>
+        </div></a>
+    </div>
+  
+    </div>
+    <div class="topics-section-divider" aria-hidden="true">
+      <span class="topics-section-divider__line"></span>
+      <span class="topics-section-divider__label">Explore by category</span>
+      <span class="topics-section-divider__line"></span>
+    </div>
+  </div>
+      <div class="topics-categories-section">
+        <div class="flex items-center justify-between gap-4 mb-10">
+          <h2 class="text-4xl font-semibold tracking-tight">Topics by Category</h2>
+          <p class="hidden md:block text-xs text-mem-dim tracking-wide m-0">Click any card to dive deep</p>
+        </div>
+        <div id="topics-list">
+    <div class="mb-12 relative topic-category-block is-collapsed" data-category-id="nature-of-reality" data-category-state="cat-nature-of-reality" data-expanded="false">
+      <div class="topic-category-head">
+        <a href="/dive/alice/nature-of-reality.html"
+           class="topic-root-card group mb-6" data-topic-id="nature-of-reality" id="topic-nature-of-reality">
+          <div class="topic-root-media">
+            <img src="images/nature-of-reality.webp" alt="Nature of Reality visual" class="topic-card-img w-full h-full object-cover" loading="lazy">
+            <span class="topic-root-media-fade" aria-hidden="true"></span>
+          </div>
+          <div class="topic-root-content">
+            <h3 class="topic-category-title">Nature of Reality</h3>
+            <span class="topic-category-count">4 topics</span>
+            <p class="topic-category-desc">The true nature of our simulated existence.</p>
+            <div class="topic-root-footer">
+              <span class="explore-badge ">
+                Explore category <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+          </a>
+        
+      <button type="button" class="topic-category-disclosure" aria-expanded="false" aria-controls="category-nature-of-reality-body" data-toggle-category aria-label="Show topics in Nature of Reality">
+        <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+      </button>
+      </div>
+      <div id="category-nature-of-reality-body" class="topic-category-body" data-category-body hidden>
+        <div class="topic-section-subs">
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-simulation-reality">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="simulation-reality" id="topic-simulation-reality">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-simulation-reality-children" data-toggle-section aria-label="Hide nested topics in Simulation Reality">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/simulation-reality.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Simulation Reality</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">4</span></a>
+          </div>
+        </div>
+        <div id="section-simulation-reality-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/3rd-density-overlays.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="3rd-density-overlays" id="topic-3rd-density-overlays" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">3rd Density Overlays</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-fake-linear-time">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="fake-linear-time" id="topic-fake-linear-time">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-fake-linear-time-children" data-toggle-section aria-label="Hide nested topics in Fake Linear Time">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/fake-linear-time.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Fake Linear Time</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-fake-linear-time-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/time-back-home.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="time-back-home" id="topic-time-back-home" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Time Back Home</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-holographic-projection-dome">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="holographic-projection-dome" id="topic-holographic-projection-dome">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-holographic-projection-dome-children" data-toggle-section aria-label="Hide nested topics in Holographic Projection Dome">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/holographic-projection-dome.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Holographic Projection Dome</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-holographic-projection-dome-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/stars-as-projectors.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="stars-as-projectors" id="topic-stars-as-projectors" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Stars as Projectors</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/gravity-story.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="gravity-story" id="topic-gravity-story" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Gravity Story</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-cosmology">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="cosmology" id="topic-cosmology">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-cosmology-children" data-toggle-section aria-label="Hide nested topics in Cosmology">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/cosmology.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Cosmology</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">4</span></a>
+          </div>
+        </div>
+        <div id="section-cosmology-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/flat-earth.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="flat-earth" id="topic-flat-earth" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Flat Earth</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-firmament">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="firmament" id="topic-firmament">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-firmament-children" data-toggle-section aria-label="Hide nested topics in Firmament">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/firmament.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Firmament</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">2</span></a>
+          </div>
+        </div>
+        <div id="section-firmament-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/asteroid-weapons.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="asteroid-weapons" id="topic-asteroid-weapons" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Asteroid Weapons</span>
+    </a>
+  
+    <a href="/dive/alice/space-is-white.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="space-is-white" id="topic-space-is-white" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Space Is White</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-ice-wall">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="ice-wall" id="topic-ice-wall">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-ice-wall-children" data-toggle-section aria-label="Hide nested topics in Ice Wall">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/ice-wall.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Ice Wall</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-ice-wall-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/oil-as-grease.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="oil-as-grease" id="topic-oil-as-grease" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Oil as Grease</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-gateway-10-system">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="gateway-10-system" id="topic-gateway-10-system">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-gateway-10-system-children" data-toggle-section aria-label="Hide nested topics in Gateway-10 System">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/gateway-10-system.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Gateway-10 System</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-gateway-10-system-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/centre-realm.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="centre-realm" id="topic-centre-realm" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Center Realm</span>
+    </a>
+  
+        </div>
+      </div>
+    
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-sun-and-moon">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="sun-and-moon" id="topic-sun-and-moon">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-sun-and-moon-children" data-toggle-section aria-label="Hide nested topics in The Sun and Moon">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/sun-and-moon.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">The Sun and Moon</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">3</span></a>
+          </div>
+        </div>
+        <div id="section-sun-and-moon-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/sol-soul-portal.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="sol-soul-portal" id="topic-sol-soul-portal" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Sol as a Soul Portal</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-moon-et-space-station">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="moon-et-space-station" id="topic-moon-et-space-station">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-moon-et-space-station-children" data-toggle-section aria-label="Hide nested topics in Moon as ET Space Station">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/moon-et-space-station.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Moon as ET Space Station</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-moon-et-space-station-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/lunatic-frequencies.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="lunatic-frequencies" id="topic-lunatic-frequencies" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Lunatic Frequencies</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/lucifer-light-bearer.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="lucifer-light-bearer" id="topic-lucifer-light-bearer" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Lucifer as Light Bearer</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-organic-circuit">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="organic-circuit" id="topic-organic-circuit">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-organic-circuit-children" data-toggle-section aria-label="Hide nested topics in Organic Circuit">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/organic-circuit.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Organic Circuit</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">3</span></a>
+          </div>
+        </div>
+        <div id="section-organic-circuit-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/spirit-tree.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="spirit-tree" id="topic-spirit-tree" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Spirit Tree</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-ley-lines-and-nodes">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="ley-lines-and-nodes" id="topic-ley-lines-and-nodes">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-ley-lines-and-nodes-children" data-toggle-section aria-label="Hide nested topics in Ley Lines and Nodes">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/ley-lines-and-nodes.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Ley Lines and Nodes</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">2</span></a>
+          </div>
+        </div>
+        <div id="section-ley-lines-and-nodes-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/crystal-altars.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="crystal-altars" id="topic-crystal-altars" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Crystal Altars</span>
+    </a>
+  
+    <a href="/dive/alice/villages-on-nodes.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="villages-on-nodes" id="topic-villages-on-nodes" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Villages on Nodes</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-minerals-stay-down">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="minerals-stay-down" id="topic-minerals-stay-down">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-minerals-stay-down-children" data-toggle-section aria-label="Hide nested topics in Minerals Stay Down">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/minerals-stay-down.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Minerals Stay Down</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-minerals-stay-down-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/red-mercury.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="red-mercury" id="topic-red-mercury" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Red Mercury</span>
+    </a>
+  
+        </div>
+      </div>
+    
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  
+    <div class="mb-12 relative topic-category-block is-collapsed" data-category-id="parasitic-takeover" data-category-state="cat-parasitic-takeover" data-expanded="false">
+      <div class="topic-category-head">
+        <a href="/dive/alice/parasitic-takeover.html"
+           class="topic-root-card group mb-6" data-topic-id="parasitic-takeover" id="topic-parasitic-takeover">
+          <div class="topic-root-media">
+            <img src="images/alice/parasite.webp" srcset="images/thumbs/alice/parasite-320.webp 320w, images/thumbs/alice/parasite-640.webp 640w, images/thumbs/alice/parasite-960.webp 960w, images/alice/parasite.webp 1400w" sizes="(max-width: 639px) 126px, 480px" data-srcset-fallback alt="The Parasitic Takeover visual" class="topic-card-img w-full h-full object-cover" loading="lazy">
+            <span class="topic-root-media-fade" aria-hidden="true"></span>
+          </div>
+          <div class="topic-root-content">
+            <h3 class="topic-category-title">The Parasitic Takeover</h3>
+            <span class="topic-category-count">3 topics</span>
+            <p class="topic-category-desc">How negative entities control humanity.</p>
+            <div class="topic-root-footer">
+              <span class="explore-badge ">
+                Explore category <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+          </a>
+        
+      <button type="button" class="topic-category-disclosure" aria-expanded="false" aria-controls="category-parasitic-takeover-body" data-toggle-category aria-label="Show topics in The Parasitic Takeover">
+        <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+      </button>
+      </div>
+      <div id="category-parasitic-takeover-body" class="topic-category-body" data-category-body hidden>
+        <div class="topic-section-subs">
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-negative-entities">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="negative-entities" id="topic-negative-entities">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-negative-entities-children" data-toggle-section aria-label="Hide nested topics in Negative Entities">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/negative-entities.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Negative Entities</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">6</span></a>
+          </div>
+        </div>
+        <div id="section-negative-entities-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/custodians.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="custodians" id="topic-custodians" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Custodians</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-anunnaki">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="anunnaki" id="topic-anunnaki">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-anunnaki-children" data-toggle-section aria-label="Hide nested topics in Anunnaki">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/anunnaki.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Anunnaki</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-anunnaki-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/zep-tepi-and-the-canyon.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="zep-tepi-and-the-canyon" id="topic-zep-tepi-and-the-canyon" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Zep Tepi and the Canyon</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-grey-ets">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="grey-ets" id="topic-grey-ets">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-grey-ets-children" data-toggle-section aria-label="Hide nested topics in Grey ETs">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/grey-ets.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Grey ETs</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-grey-ets-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/ghosts-are-a-gig.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="ghosts-are-a-gig" id="topic-ghosts-are-a-gig" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Ghosts Are a Gig</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/reptilians.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="reptilians" id="topic-reptilians" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Reptilians</span>
+    </a>
+  
+    <a href="/dive/alice/niberians.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="niberians" id="topic-niberians" style="--leaf-i:4">
+      <span class="topic-leaf-btn__label">Niberians</span>
+    </a>
+  
+    <a href="/dive/alice/demons-and-sold-souls.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="demons-and-sold-souls" id="topic-demons-and-sold-souls" style="--leaf-i:5">
+      <span class="topic-leaf-btn__label">Demons and Sold Souls</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-control-mechanisms">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="control-mechanisms" id="topic-control-mechanisms">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-control-mechanisms-children" data-toggle-section aria-label="Hide nested topics in Control Mechanisms">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/control-mechanisms.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Control Mechanisms</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">5</span></a>
+          </div>
+        </div>
+        <div id="section-control-mechanisms-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/amnesia-vortex.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="amnesia-vortex" id="topic-amnesia-vortex" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Amnesia Vortex</span>
+    </a>
+  
+    <a href="/dive/alice/frequency-fences.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="frequency-fences" id="topic-frequency-fences" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Frequency Fences</span>
+    </a>
+  
+    <a href="/dive/alice/loosh-harvesting.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="loosh-harvesting" id="topic-loosh-harvesting" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Loosh Harvesting</span>
+    </a>
+  
+    <a href="/dive/alice/adrenochrome-trade.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="adrenochrome-trade" id="topic-adrenochrome-trade" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Adrenochrome Trade</span>
+    </a>
+  
+    <a href="/dive/alice/vatican-thirteen.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="vatican-thirteen" id="topic-vatican-thirteen" style="--leaf-i:4">
+      <span class="topic-leaf-btn__label">Vatican Thirteen</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-inversion-tactics">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="inversion-tactics" id="topic-inversion-tactics">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-inversion-tactics-children" data-toggle-section aria-label="Hide nested topics in Inversion Tactics">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/inversion-tactics.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Inversion Tactics</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">5</span></a>
+          </div>
+        </div>
+        <div id="section-inversion-tactics-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/density-suppression.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="density-suppression" id="topic-density-suppression" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Density Suppression</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-false-history">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="false-history" id="topic-false-history">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-false-history-children" data-toggle-section aria-label="Hide nested topics in False History">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/false-history.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">False History</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">3</span></a>
+          </div>
+        </div>
+        <div id="section-false-history-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/evolution-in-a-lab.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="evolution-in-a-lab" id="topic-evolution-in-a-lab" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Evolution in a Lab</span>
+    </a>
+  
+    <a href="/dive/alice/path-of-invention.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="path-of-invention" id="topic-path-of-invention" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Path of Invention</span>
+    </a>
+  
+    <a href="/dive/alice/language-inversion.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="language-inversion" id="topic-language-inversion" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Language Inversion</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/freemasonry.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="freemasonry" id="topic-freemasonry" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Freemasonry</span>
+    </a>
+  
+    <a href="/dive/alice/disclosure-psyop.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="disclosure-psyop" id="topic-disclosure-psyop" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Disclosure Psyop</span>
+    </a>
+  
+    <a href="/dive/alice/tv-and-radio.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="tv-and-radio" id="topic-tv-and-radio" style="--leaf-i:4">
+      <span class="topic-leaf-btn__label">TV and Radio</span>
+    </a>
+  
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  
+    <div class="mb-12 relative topic-category-block is-collapsed" data-category-id="resets-hidden-history" data-category-state="cat-resets-hidden-history" data-expanded="false">
+      <div class="topic-category-head">
+        <a href="/dive/alice/resets-hidden-history.html"
+           class="topic-root-card group mb-6" data-topic-id="resets-hidden-history" id="topic-resets-hidden-history">
+          <div class="topic-root-media">
+            <img src="images/alice/resets-hidden-history.webp" srcset="images/thumbs/alice/resets-hidden-history-320.webp 320w, images/thumbs/alice/resets-hidden-history-640.webp 640w, images/thumbs/alice/resets-hidden-history-960.webp 960w, images/alice/resets-hidden-history.webp 1400w" sizes="(max-width: 639px) 126px, 480px" data-srcset-fallback alt="Resets and Hidden History visual" class="topic-card-img w-full h-full object-cover" loading="lazy">
+            <span class="topic-root-media-fade" aria-hidden="true"></span>
+          </div>
+          <div class="topic-root-content">
+            <h3 class="topic-category-title">Resets and Hidden History</h3>
+            <span class="topic-category-count">3 topics</span>
+            <p class="topic-category-desc">A reset is a planned harvest that ends a civilization, wipes its memory, and repopulates its emptied cities, and the eighth and final reset was stopped.</p>
+            <div class="topic-root-footer">
+              <span class="explore-badge ">
+                Explore category <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+          </a>
+        
+      <button type="button" class="topic-category-disclosure" aria-expanded="false" aria-controls="category-resets-hidden-history-body" data-toggle-category aria-label="Show topics in Resets and Hidden History">
+        <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+      </button>
+      </div>
+      <div id="category-resets-hidden-history-body" class="topic-category-body" data-category-body hidden>
+        <div class="topic-section-subs">
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-tartaria">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="tartaria" id="topic-tartaria">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-tartaria-children" data-toggle-section aria-label="Hide nested topics in Tartaria">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/tartaria.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Tartaria</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">4</span></a>
+          </div>
+        </div>
+        <div id="section-tartaria-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/free-energy-architecture.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="free-energy-architecture" id="topic-free-energy-architecture" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Free Energy Architecture</span>
+    </a>
+  
+    <a href="/dive/alice/atmospheric-condensers.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="atmospheric-condensers" id="topic-atmospheric-condensers" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Atmospheric Condensers</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-antiquity-technology">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="antiquity-technology" id="topic-antiquity-technology">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-antiquity-technology-children" data-toggle-section aria-label="Hide nested topics in Antiquity Technology">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/antiquity-technology.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Antiquity Technology</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">3</span></a>
+          </div>
+        </div>
+        <div id="section-antiquity-technology-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/sung-into-stone.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="sung-into-stone" id="topic-sung-into-stone" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Sung into Stone</span>
+    </a>
+  
+    <a href="/dive/alice/radium-and-kryptonite.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="radium-and-kryptonite" id="topic-radium-and-kryptonite" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Radium and Kryptonite</span>
+    </a>
+  
+    <a href="/dive/alice/pneumatic-rail.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="pneumatic-rail" id="topic-pneumatic-rail" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Pneumatic Rail</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/drab-on-purpose.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="drab-on-purpose" id="topic-drab-on-purpose" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Drab on Purpose</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-evidence-of-resets">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="evidence-of-resets" id="topic-evidence-of-resets">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-evidence-of-resets-children" data-toggle-section aria-label="Hide nested topics in Evidence of Resets">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/evidence-of-resets.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Evidence of Resets</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">8</span></a>
+          </div>
+        </div>
+        <div id="section-evidence-of-resets-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/mud-floods.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="mud-floods" id="topic-mud-floods" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Mud-floods</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-orphan-trains">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="orphan-trains" id="topic-orphan-trains">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-orphan-trains-children" data-toggle-section aria-label="Hide nested topics in Orphan Trains">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/orphan-trains.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Orphan Trains</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-orphan-trains-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/dumb-nurseries.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="dumb-nurseries" id="topic-dumb-nurseries" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">DUMB Nurseries</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/giant-skeletons.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="giant-skeletons" id="topic-giant-skeletons" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Giant Skeletons</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-oopa-artifacts">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="oopa-artifacts" id="topic-oopa-artifacts">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-oopa-artifacts-children" data-toggle-section aria-label="Hide nested topics in Oopa Artifacts">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/oopa-artifacts.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Oopa Artifacts</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-oopa-artifacts-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/titanic-switch.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="titanic-switch" id="topic-titanic-switch" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Titanic Switch</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/the-cover-up.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="the-cover-up" id="topic-the-cover-up" style="--leaf-i:4">
+      <span class="topic-leaf-btn__label">The Cover-up</span>
+    </a>
+  
+    <a href="/dive/alice/lunatic-asylums.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="lunatic-asylums" id="topic-lunatic-asylums" style="--leaf-i:5">
+      <span class="topic-leaf-btn__label">Lunatic Asylums</span>
+    </a>
+  
+    <a href="/dive/alice/dark-ages-leap.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="dark-ages-leap" id="topic-dark-ages-leap" style="--leaf-i:6">
+      <span class="topic-leaf-btn__label">Dark Ages Leap</span>
+    </a>
+  
+    <a href="/dive/alice/reset-seven-of-eight.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="reset-seven-of-eight" id="topic-reset-seven-of-eight" style="--leaf-i:7">
+      <span class="topic-leaf-btn__label">Reset Seven of Eight</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-world-war-i">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="world-war-i" id="topic-world-war-i">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-world-war-i-children" data-toggle-section aria-label="Hide nested topics in World War I">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/world-war-i.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">World War I</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">3</span></a>
+          </div>
+        </div>
+        <div id="section-world-war-i-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/eliminating-old-knowledge.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="eliminating-old-knowledge" id="topic-eliminating-old-knowledge" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Eliminating Old Knowledge</span>
+    </a>
+  
+    <a href="/dive/alice/culling-survivors.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="culling-survivors" id="topic-culling-survivors" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Culling Survivors</span>
+    </a>
+  
+    <a href="/dive/alice/energy-weapons.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="energy-weapons" id="topic-energy-weapons" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Energy Weapons</span>
+    </a>
+  
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  
+    <div class="mb-12 relative topic-category-block is-collapsed" data-category-id="3-strings-of-attachment" data-category-state="cat-3-strings-of-attachment" data-expanded="false">
+      <div class="topic-category-head">
+        <a href="/dive/alice/3-strings-of-attachment.html"
+           class="topic-root-card group mb-6" data-topic-id="3-strings-of-attachment" id="topic-3-strings-of-attachment">
+          <div class="topic-root-media">
+            <img src="images/alice/the-3-strings-of-attachment.webp" srcset="images/thumbs/alice/the-3-strings-of-attachment-320.webp 320w, images/thumbs/alice/the-3-strings-of-attachment-640.webp 640w, images/thumbs/alice/the-3-strings-of-attachment-960.webp 960w, images/alice/the-3-strings-of-attachment.webp 1400w" sizes="(max-width: 639px) 126px, 480px" data-srcset-fallback alt="The 3 Strings of Attachment visual" class="topic-card-img w-full h-full object-cover" loading="lazy">
+            <span class="topic-root-media-fade" aria-hidden="true"></span>
+          </div>
+          <div class="topic-root-content">
+            <h3 class="topic-category-title">The 3 Strings of Attachment</h3>
+            <span class="topic-category-count">3 topics</span>
+            <p class="topic-category-desc">Three strings hold people ambushed inside the overlay: religion, financial fear, and knowledge or intelligence.</p>
+            <div class="topic-root-footer">
+              <span class="explore-badge ">
+                Explore category <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+          </a>
+        
+      <button type="button" class="topic-category-disclosure" aria-expanded="false" aria-controls="category-3-strings-of-attachment-body" data-toggle-category aria-label="Show topics in The 3 Strings of Attachment">
+        <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+      </button>
+      </div>
+      <div id="category-3-strings-of-attachment-body" class="topic-category-body" data-category-body hidden>
+        <div class="topic-section-subs">
+    <div class="topic-section-group">
+      <div class="topic-section-header"><a href="/dive/alice/religion-false-gods.html" class="category-toggle-btn" data-topic-id="religion-false-gods" id="topic-religion-false-gods"><span class="category-toggle-btn__label flex-1 min-w-0">Religion (False Gods)</span></a></div>
+    </div>
+  
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-finance-fake-money">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="finance-fake-money" id="topic-finance-fake-money">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-finance-fake-money-children" data-toggle-section aria-label="Hide nested topics in Finance (Fake Money)">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/finance-fake-money.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Finance (Fake Money)</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-finance-fake-money-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/not-the-payout.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="not-the-payout" id="topic-not-the-payout" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Not the Payout</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-perceived-knowledge-lies">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="perceived-knowledge-lies" id="topic-perceived-knowledge-lies">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-perceived-knowledge-lies-children" data-toggle-section aria-label="Hide nested topics in Perceived Knowledge (Lies)">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/perceived-knowledge-lies.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Perceived Knowledge (Lies)</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">3</span></a>
+          </div>
+        </div>
+        <div id="section-perceived-knowledge-lies-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/healthcare-compliance.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="healthcare-compliance" id="topic-healthcare-compliance" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Healthcare Compliance</span>
+    </a>
+  
+    <a href="/dive/alice/truthers-without-the-intel.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="truthers-without-the-intel" id="topic-truthers-without-the-intel" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Truthers Without the Intel</span>
+    </a>
+  
+    <a href="/dive/alice/trump-and-patton.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="trump-and-patton" id="topic-trump-and-patton" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Trump and Patton</span>
+    </a>
+  
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  
+    <div class="mb-12 relative topic-category-block is-collapsed" data-category-id="spiritual-awakening" data-category-state="cat-spiritual-awakening" data-expanded="false">
+      <div class="topic-category-head">
+        <a href="/dive/alice/spiritual-awakening.html"
+           class="topic-root-card group mb-6" data-topic-id="spiritual-awakening" id="topic-spiritual-awakening">
+          <div class="topic-root-media">
+            <img src="images/alice/spiritual-awakening.webp" srcset="images/thumbs/alice/spiritual-awakening-320.webp 320w, images/thumbs/alice/spiritual-awakening-640.webp 640w, images/thumbs/alice/spiritual-awakening-960.webp 960w, images/alice/spiritual-awakening.webp 1400w" sizes="(max-width: 639px) 126px, 480px" data-srcset-fallback alt="Spiritual Awakening visual" class="topic-card-img w-full h-full object-cover" loading="lazy">
+            <span class="topic-root-media-fade" aria-hidden="true"></span>
+          </div>
+          <div class="topic-root-content">
+            <h3 class="topic-category-title">Spiritual Awakening</h3>
+            <span class="topic-category-count">3 topics</span>
+            <p class="topic-category-desc">The Great Spiritual Awakening is the revelations being spoon-fed at great speed into a lethargic and apathetic awareness.</p>
+            <div class="topic-root-footer">
+              <span class="explore-badge ">
+                Explore category <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+          </a>
+        
+      <button type="button" class="topic-category-disclosure" aria-expanded="false" aria-controls="category-spiritual-awakening-body" data-toggle-category aria-label="Show topics in Spiritual Awakening">
+        <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+      </button>
+      </div>
+      <div id="category-spiritual-awakening-body" class="topic-category-body" data-category-body hidden>
+        <div class="topic-section-subs">
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-soul-family">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="soul-family" id="topic-soul-family">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-soul-family-children" data-toggle-section aria-label="Hide nested topics in Soul Family">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/soul-family.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Soul Family</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">6</span></a>
+          </div>
+        </div>
+        <div id="section-soul-family-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/4000-ancients.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="4000-ancients" id="topic-4000-ancients" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">4,000 Ancients</span>
+    </a>
+  
+    <a href="/dive/alice/star-seeds.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="star-seeds" id="topic-star-seeds" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Star Seeds</span>
+    </a>
+  
+    <a href="/dive/alice/twin-flames.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="twin-flames" id="topic-twin-flames" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Twin Flames</span>
+    </a>
+  
+    <a href="/dive/alice/micro-suns.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="micro-suns" id="topic-micro-suns" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Micro Suns</span>
+    </a>
+  
+    <a href="/dive/alice/taran-vessels.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="taran-vessels" id="topic-taran-vessels" style="--leaf-i:4">
+      <span class="topic-leaf-btn__label">Taran Vessels</span>
+    </a>
+  
+    <a href="/dive/alice/pleiadians.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="pleiadians" id="topic-pleiadians" style="--leaf-i:5">
+      <span class="topic-leaf-btn__label">Pleiadians</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-ascension-event">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="ascension-event" id="topic-ascension-event">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-ascension-event-children" data-toggle-section aria-label="Hide nested topics in Ascension Event">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/ascension-event.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Ascension Event</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">8</span></a>
+          </div>
+        </div>
+        <div id="section-ascension-event-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/ebs-disclosure.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="ebs-disclosure" id="topic-ebs-disclosure" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">EBS Disclosure</span>
+    </a>
+  
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-fake-alien-invasion">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="fake-alien-invasion" id="topic-fake-alien-invasion">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-fake-alien-invasion-children" data-toggle-section aria-label="Hide nested topics in Fake Alien Invasion">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/fake-alien-invasion.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Fake Alien Invasion</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">2</span></a>
+          </div>
+        </div>
+        <div id="section-fake-alien-invasion-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/project-blue-beam.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="project-blue-beam" id="topic-project-blue-beam" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Project Blue Beam</span>
+    </a>
+  
+    <a href="/dive/alice/craft-that-do-not-land.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="craft-that-do-not-land" id="topic-craft-that-do-not-land" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">Craft That Do Not Land</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/emf-white-flash.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="emf-white-flash" id="topic-emf-white-flash" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">EMF White Flash</span>
+    </a>
+  
+    <a href="/dive/alice/social-media-window.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="social-media-window" id="topic-social-media-window" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Social Media Window</span>
+    </a>
+  
+    <a href="/dive/alice/scare-events.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="scare-events" id="topic-scare-events" style="--leaf-i:4">
+      <span class="topic-leaf-btn__label">Scare Events</span>
+    </a>
+  
+    <a href="/dive/alice/the-first-to-go.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="the-first-to-go" id="topic-the-first-to-go" style="--leaf-i:5">
+      <span class="topic-leaf-btn__label">The First to Go</span>
+    </a>
+  
+    <a href="/dive/alice/the-sky-event.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="the-sky-event" id="topic-the-sky-event" style="--leaf-i:6">
+      <span class="topic-leaf-btn__label">The Sky Event</span>
+    </a>
+  
+    <a href="/dive/alice/520-million.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="520-million" id="topic-520-million" style="--leaf-i:7">
+      <span class="topic-leaf-btn__label">520 Million</span>
+    </a>
+  
+        </div>
+      </div>
+    
+      <div class="topic-section-group" data-expanded="true" data-section-id="section-npc-population">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="npc-population" id="topic-npc-population">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-npc-population-children" data-toggle-section aria-label="Hide nested topics in NPC Population">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/npc-population.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">NPC Population</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">5</span></a>
+          </div>
+        </div>
+        <div id="section-npc-population-children" class="topic-section-children" data-section-children>
+          
+      <div class="topic-section-group" style="grid-column:1 / -1" data-expanded="true" data-section-id="section-non-player-characters">
+        <div class="topic-section-header">
+          <div class="topic-section-row category-toggle-btn" data-topic-id="non-player-characters" id="topic-non-player-characters">
+            <button type="button" class="topic-section-disclosure" aria-expanded="true" aria-controls="section-non-player-characters-children" data-toggle-section aria-label="Hide nested topics in Non-Player Characters">
+              <span class="chevron" aria-hidden="true"><span class="card-icon card-icon-sm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></span>
+            </button>
+            <a href="/dive/alice/non-player-characters.html" class="topic-section-name"><span class="category-toggle-btn__label flex-1 min-w-0">Non-Player Characters</span><span class="topic-control-count flex-shrink-0" aria-hidden="true">1</span></a>
+          </div>
+        </div>
+        <div id="section-non-player-characters-children" class="topic-section-children" data-section-children>
+          
+    <a href="/dive/alice/scripted-avenues.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="scripted-avenues" id="topic-scripted-avenues" style="--leaf-i:0">
+      <span class="topic-leaf-btn__label">Scripted Avenues</span>
+    </a>
+  
+        </div>
+      </div>
+    
+    <a href="/dive/alice/97-percent-population.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="97-percent-population" id="topic-97-percent-population" style="--leaf-i:1">
+      <span class="topic-leaf-btn__label">97 Percent Population</span>
+    </a>
+  
+    <a href="/dive/alice/recycled-souls.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="recycled-souls" id="topic-recycled-souls" style="--leaf-i:2">
+      <span class="topic-leaf-btn__label">Recycled Souls</span>
+    </a>
+  
+    <a href="/dive/alice/child-npcs.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="child-npcs" id="topic-child-npcs" style="--leaf-i:3">
+      <span class="topic-leaf-btn__label">Child NPCs</span>
+    </a>
+  
+    <a href="/dive/alice/monster-nightmares.html" class="topic-leaf-btn topic-leaf-enter" data-topic-id="monster-nightmares" id="topic-monster-nightmares" style="--leaf-i:4">
+      <span class="topic-leaf-btn__label">Monster Nightmares</span>
+    </a>
+  
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+      </div>
+    </template><!-- prerender:tree-mobile:end --><script data-prerender-mobile-swap>(function(){var s=document.currentScript,c=s.parentNode;if(window.matchMedia&&matchMedia("(max-width: 767px)").matches){var d=c.querySelector(':scope > [data-tree-variant="desktop"]'),t=c.querySelector(':scope > template[data-tree-variant="mobile"]');if(d&&t){d.replaceWith(t.content.cloneNode(true));}if(t)t.remove();}else{var m=c.querySelector(':scope > template[data-tree-variant="mobile"]');if(m)m.remove();var k=c.querySelector(':scope > [data-tree-variant="desktop"]');if(k){while(k.firstChild)c.insertBefore(k.firstChild,k);k.remove();}}s.remove();})()</script></div>
     </div>
 
     </main>
@@ -264,6 +2292,6 @@
     <script src="assets/js/topics-utils.js?v=1" defer></script>
     <script src="assets/js/render-utils.js" defer></script>
     <script src="assets/js/shared.js?v=15" defer></script>
-    <script src="assets/js/topics.js?v=2" defer></script>
+    <script src="assets/js/topics.js?v=3" defer></script>
 </body>
 </html>
