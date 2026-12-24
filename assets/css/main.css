@@ -25524,3 +25524,19 @@ body.mini-open #back-to-top{opacity:0;pointer-events:none}
     width: auto;
   }
 }
+
+/* Song mini-player: stand out from the page, and keep the back-to-top
+   arrow off it (Joe, 2026-12-24). The flat #150C2C bar blended into
+   the site's dark violet ground; it now carries a lit violet edge, a
+   soft halo, and a deeper lift. While the player is open the
+   back-to-top button is fully hidden — its scroll handler could
+   re-show it over the player's right edge. */
+.mini-player {
+  background: linear-gradient(135deg, #2A1650 0%, #1B0F38 55%, #150C2C 100%);
+  border: 1px solid rgba(167, 139, 250, 0.9);
+  box-shadow:
+    0 0 0 1px rgba(167, 139, 250, 0.35),
+    0 0 28px rgba(139, 61, 255, 0.5),
+    0 22px 48px rgba(0, 0, 0, 0.65);
+}
+body.mini-open #back-to-top { display: none !important; }
