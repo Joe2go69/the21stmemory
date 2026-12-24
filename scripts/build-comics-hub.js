@@ -93,15 +93,14 @@ function rowHTML(c) {
           </span>
         </a>`;
 }
-const featured = comics[0] || null;
 let groupIndex = 0;
 const sections = SERIES_ORDER
   .map((sourceId) => {
-    const list = comics.filter((c) => c.sourceId === sourceId && c !== featured);
+    const list = comics.filter((c) => c.sourceId === sourceId);
     const total = comics.filter((c) => c.sourceId === sourceId).length;
     if (!total) return '';
     const open = groupIndex++ === 0;
-    return groupHTML(list[0]?.series || featured.series, `${total} comic${total === 1 ? '' : 's'}, in story order`, open, list.map(rowHTML).join('\n'));
+    return groupHTML(list[0].series, `${total} comic${total === 1 ? '' : 's'}, in story order`, open, list.map(rowHTML).join('\n'));
   })
   .join('\n');
 
@@ -186,7 +185,6 @@ const html = `<!DOCTYPE html>
       ])}
       ${randomCardHTML({ mode: 'comic', sub: 'Opens a random comic from this page. Wherever it lands is where you were meant to start.', btn: 'Open random comic' })}
       <div data-hub-list>
-      ${featured ? `<div class="hub-featured" data-hub-search="${esc((featured.series + ' ' + featured.title).toLowerCase())}">${cardHTML(featured)}</div>` : ''}
       ${comics.length > 2 ? filterHTML('Filter comics…') : ''}
       ${sections || `<p class="text-mem-dim mb-12">No comics yet — the first one is on its way.</p>`}
       </div>

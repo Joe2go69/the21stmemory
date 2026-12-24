@@ -95,15 +95,14 @@ function rowHTML(c) {
           </div>
         </div>`;
 }
-const featured = items[0] || null;
 let groupIndex = 0;
 const sections = SERIES_ORDER
   .map((sourceId) => {
-    const list = items.filter((c) => c.sourceId === sourceId && c !== featured);
+    const list = items.filter((c) => c.sourceId === sourceId);
     const total = items.filter((c) => c.sourceId === sourceId).length;
     if (!total) return '';
     const open = groupIndex++ === 0;
-    return groupHTML(list[0]?.series || featured.series, `${total} Immersion episode${total === 1 ? '' : 's'}, in order`, open, list.map(rowHTML).join('\n'));
+    return groupHTML(list[0].series, `${total} Immersion episode${total === 1 ? '' : 's'}, in order`, open, list.map(rowHTML).join('\n'));
   })
   .join('\n');
 
@@ -192,7 +191,6 @@ const html = `<!DOCTYPE html>
       ])}
       ${randomCardHTML({ mode: 'audio', sub: 'Plays a random immersion from this page. No choosing \u2014 just press it and listen.', btn: 'Play random' })}
       <div data-hub-list>
-      ${featured ? `<div class="hub-featured" data-hub-search="${esc((featured.series + ' ' + featured.title).toLowerCase())}">${cardHTML(featured)}</div>` : ''}
       ${items.length > 2 ? filterHTML('Filter episodes…') : ''}
       ${sections || `<p class="text-mem-dim mb-12">No Immersion episodes yet — the first one is on its way.</p>`}
       </div>

@@ -153,9 +153,8 @@ const html = `<!DOCTYPE html>
       ])}
       ${randomCardHTML({ mode: 'audio', sub: 'Plays a random bulletin from this page. No choosing \u2014 just press it and listen.', btn: 'Play random' })}
       <div data-hub-list>
-      ${episodes[0] ? `<div class="hub-featured" data-hub-search="${esc(('News ' + (episodes[0].series || '') + ' ' + episodes[0].title).toLowerCase())}">${cardHTML(episodes[0], 0)}</div>` : ''}
       ${episodes.length > 2 ? filterHTML('Filter episodes…') : ''}
-      ${episodes.length > 1 ? groupHTML('Episodes', episodes.length + ' episode' + (episodes.length === 1 ? '' : 's') + ', in order', true, episodes.slice(1).map((ep, i) => rowHTML(ep, i + 1)).join('\n')) : ''}
+      ${episodes.length ? groupHTML('Episodes', episodes.length + ' episode' + (episodes.length === 1 ? '' : 's') + ', in order', true, episodes.map((ep, i) => rowHTML(ep, i)).join('\n')) : ''}
       </div>
     </div>
     </main>
