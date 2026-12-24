@@ -163,10 +163,10 @@ const html = `<!DOCTYPE html>
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=37" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=42" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=37">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=42">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -184,7 +184,7 @@ const html = `<!DOCTYPE html>
         { img: 'quizzes-banner', eyebrow: '🧠 Quizzes', title: '21st Memory Quizzes', line: 'Test what you remember →', href: '../quizzes.html' },
       ])}
       ${randomCardHTML({ mode: 'comic', sub: 'Opens a random comic from this page. Wherever it lands is where you were meant to start.', btn: 'Open random comic' })}
-      <div data-hub-list>
+      <div class="comics-grid" data-hub-list>
       ${comics.length > 2 ? filterHTML('Filter comics…') : ''}
       ${sections || `<p class="text-mem-dim mb-12">No comics yet — the first one is on its way.</p>`}
       </div>

@@ -25344,3 +25344,16 @@ body.mini-open #back-to-top{opacity:0;pointer-events:none}
 .hub-tile::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.28),transparent 55%)}
 .hub-tile__num{font-size:1.35rem;font-weight:800;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5);letter-spacing:.01em}
 .mini-player[hidden]{display:none}
+
+/* Comics hub cover grid (Joe, 2026-12-23): comics are browsed by
+   cover, so the hub list becomes a portrait cover grid. Scoped to
+   .comics-grid so the audio hubs keep their rows. */
+.comics-grid .hub-rows{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.comics-grid .hub-row{border-radius:14px;overflow:hidden}
+.comics-grid .hub-row__main{flex-direction:column;align-items:stretch;gap:0;padding:10px}
+.comics-grid .hub-row__thumb{flex:none;width:100%;height:auto;aspect-ratio:9/14;border-radius:9px}
+.comics-grid .hub-row__thumb img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.comics-grid .hub-row__body{padding:10px 2px 2px;min-width:0}
+.comics-grid .hub-row__title{font-size:.93rem;line-height:1.3;display:block}
+.comics-grid .hub-row__chev{display:none}
+@media(max-width:760px){.comics-grid .hub-rows{grid-template-columns:repeat(2,1fr);gap:12px}.comics-grid .hub-row__main{padding:8px}.comics-grid .hub-row__title{font-size:.85rem}}
