@@ -175,7 +175,7 @@
     },
     {
      "label": "B",
-     "text": "Only 33rd Degree Freemasons without extraterrestrial involvement.",
+     "text": "Just 33rd Degree Freemasons without extraterrestrial involvement.",
      "isCorrect": false,
      "rationale": "Freemasons are human collaborators; living truth roots design in parasitic factions."
     },
@@ -187,7 +187,7 @@
     },
     {
      "label": "D",
-     "text": "Only the Greys operating alone.",
+     "text": "Just the Greys operating alone.",
      "isCorrect": false,
      "rationale": "Multiple factions, not a single operator."
     }
@@ -201,13 +201,13 @@
    "options": [
     {
      "label": "A",
-     "text": "It publicly funds orphan hospitals around the world and has spent decades working to end the trade entirely.",
+     "text": "It publicly funds orphan hospitals around the world and has spent decades working to end the trade in full.",
      "isCorrect": false,
      "rationale": "The Vatican as a central headquarters of the trade, not a reformer of the harvest."
     },
     {
      "label": "B",
-     "text": "It only stores Loosh batteries in surface vaults and has no underground levels or holding facilities.",
+     "text": "It just stores Loosh batteries in surface vaults and has no underground levels or holding facilities.",
      "isCorrect": false,
      "rationale": "Lunatic Asylums are described as Loosh Batteries after Re-sets; Vatican storage is adrenochrome warehouses underground."
     },
@@ -219,7 +219,7 @@
     },
     {
      "label": "D",
-     "text": "It is irrelevant to adrenochrome logistics, which are run entirely from Swiss banking vaults instead.",
+     "text": "It is irrelevant to adrenochrome logistics, which are run in full from Swiss banking vaults instead.",
      "isCorrect": false,
      "rationale": "Major hubs under highly guarded infrastructure including the Vatican."
     }
@@ -245,7 +245,7 @@
     },
     {
      "label": "C",
-     "text": "Only one drop per child is taken by design.",
+     "text": "Just one drop per child is taken by design.",
      "isCorrect": false,
      "rationale": "The claim is that not a single drop is missed or wasted, not a one-drop limit."
     },
@@ -303,7 +303,7 @@
     },
     {
      "label": "B",
-     "text": "Leaders are paid exclusively in free energy credits that only the parasitic factions can issue.",
+     "text": "Leaders are paid exclusively in free energy credits that just the parasitic factions can issue.",
      "isCorrect": false,
      "rationale": "Payment in free energy is not the mechanism described."
     },
@@ -351,7 +351,9 @@
      "isCorrect": false,
      "rationale": "Their purpose is growing cloned children for harvesting, not processing the fluid."
     }
-   ]
+   ],
+   "correctAnswer": "C",
+   "hint": "Think about deep Underground Military Bases where cloned children are grown in subterranean facilities for organ harvesting."
   },
   {
    "number": 12,
@@ -451,34 +453,34 @@
   },
   {
    "number": 15,
-   "question": "Besides Vatican warehouses, where else do elites keep personal adrenochrome reserves?",
+   "question": "Besides the Vatican warehouses, where else did the trade run localized holding and harvesting sites?",
    "options": [
     {
      "label": "A",
-     "text": "In sealed vaults beneath the Smithsonian's storage annexes.",
+     "text": "In sealed private cellars beneath elite wine estates, held as personal reserves for individual families.",
      "isCorrect": false,
-     "rationale": "Not what the report says. Adrenochrome cellars in basements of elite estates like Châteaux Don Perignon."
+     "rationale": "Not what the report says. The localized sites were D.U.M.B.S. beneath major corporate outlets."
     },
     {
      "label": "B",
-     "text": "In the Lunatic Asylums that were built ahead of the Re-sets.",
+     "text": "In the Lunatic Asylums that were built ahead of the Resets, converted into long-term storage depots.",
      "isCorrect": false,
-     "rationale": "Not what the report says. Adrenochrome cellars in basements of elite estates like Châteaux Don Perignon."
+     "rationale": "Not what the report says. The localized sites were D.U.M.B.S. beneath major corporate outlets."
     },
     {
      "label": "C",
-     "text": "In cellars beneath elite estates such as Châteaux Don Perignon.",
+     "text": "In D.U.M.B.S. beneath major corporate outlets, serving as localized containment, execution and harvesting centers.",
      "isCorrect": true,
-     "rationale": "Adrenochrome cellars in basements of elite estates like Châteaux Don Perignon."
+     "rationale": "D.U.M.B.S. positioned beneath major corporate outlets served as localized containment, execution and harvesting centers."
     },
     {
      "label": "D",
-     "text": "In cold-storage rooms aboard the Moon station's harvest decks.",
+     "text": "In cold-storage rooms aboard the Moon station's harvest decks, between the loosh draw-off cycles.",
      "isCorrect": false,
-     "rationale": "Not what the report says. Adrenochrome cellars in basements of elite estates like Châteaux Don Perignon."
+     "rationale": "Not what the report says. The localized sites were D.U.M.B.S. beneath major corporate outlets."
     }
    ],
-   "hint": "Personal reserves versus institutional warehouses.",
+   "hint": "Think of the underground network beneath everyday surface businesses.",
    "correctAnswer": "C"
   },
   {
@@ -515,33 +517,35 @@
   },
   {
    "number": 17,
-   "question": "Where do high-level elites maintain personal adrenochrome reserves?",
+   "question": "Where was adrenochrome stockpiled at the center of the trade?",
    "options": [
     {
      "label": "A",
-     "text": "In 'Adrenochrome cellars' in the basements of elite estates like Châteaux Dom Pérignon.",
-     "isCorrect": true,
-     "rationale": "The report states that high-level elites maintain personal reserves, such as the 'Adrenochrome cellars' located in the basements of elite estates like Châteaux Dom Pérignon."
+     "text": "In surface bank vaults in Switzerland, held under ordinary commercial storage contracts.",
+     "isCorrect": false,
+     "rationale": "The stockpile sat underground with the operation itself, not in surface commercial vaults."
     },
     {
      "label": "B",
-     "text": "In the Vatican's centralized spare adrenochrome warehouses.",
-     "isCorrect": false,
-     "rationale": "The Vatican warehouses are the hierarchy's central stores, not personal elite reserves."
+     "text": "In the adrenochrome warehouses across the 13 levels beneath the Vatican, beside the cages and slaughterhouses.",
+     "isCorrect": true,
+     "rationale": "Correct. The Vatican's subterranean levels held the centralized warehouses, with the cages and harvesting in the same complex."
     },
     {
      "label": "C",
-     "text": "In refrigerated vaults beneath the Walmart D.U.M.B.S. sites.",
+     "text": "In lunar storage aboard the moon station, chilled in the Grey technical levels between transits.",
      "isCorrect": false,
-     "rationale": "The Walmart sites are containment and harvesting centers, not personal cellars."
+     "rationale": "The moon station belongs to the loosh and transit systems; the adrenochrome stockpile was beneath the Vatican."
     },
     {
      "label": "D",
-     "text": "In the lunar station's storage banks beneath Mt Meru.",
+     "text": "In cathedral treasuries across Europe, displayed as relics under glass for visiting pilgrims.",
      "isCorrect": false,
-     "rationale": "The Black Sun banks store loosh energy, not personal adrenochrome reserves."
+     "rationale": "The trade's stores were hidden underground stockpiles, not displayed relics."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "Think of the one address where production, storage and consumption shared a roof."
   },
   {
    "number": 18,
@@ -571,7 +575,9 @@
      "isCorrect": false,
      "rationale": "Cathedrals cap nodes; the D.U.M.B.S. named here are beneath corporate outlets."
     }
-   ]
+   ],
+   "correctAnswer": "A",
+   "hint": "Think about beneath Walmart outlets."
   },
   {
    "number": 19,
@@ -597,7 +603,7 @@
     },
     {
      "label": "D",
-     "text": "To announce the EBS schedule to NPCs through coded light pulses only programs can read.",
+     "text": "To announce the EBS schedule to NPCs through coded light pulses just programs can read.",
      "isCorrect": false,
      "rationale": "EBS is the later disclosure event, not a lunar broadcast purpose here."
     }
@@ -649,7 +655,7 @@
     },
     {
      "label": "B",
-     "text": "Only in the Alice Codex footer.",
+     "text": "Just in the Alice Codex footer.",
      "isCorrect": false,
      "rationale": "The Guidestones, not the website footer."
     },
@@ -735,34 +741,34 @@
   },
   {
    "number": 24,
-   "question": "What happens to the NPC population when the psychological devastation of the trade’s exposure hits?",
+   "question": "What is the state of the adrenochrome trade now?",
    "options": [
     {
      "label": "A",
-     "text": "They are promoted to become the new 33rd Degree leadership class, running the matrix for the parasites.",
+     "text": "It continues at reduced volume through the surviving D.U.M.B.S. network under new management.",
      "isCorrect": false,
-     "rationale": "Catatonia and collapse, not promotion."
+     "rationale": "The occupation that ran the trade is dismantled; no successor management took the network over."
     },
     {
      "label": "B",
-     "text": "They experience total catatonia and psychological collapse, initiating physical evaporation via the EMF flash.",
+     "text": "It was halted as the G.A.A. dismantled the parasitic mechanisms, and the harvest system has no collector left running it.",
      "isCorrect": true,
-     "rationale": "NPC catatonia/psychological collapse initiates physical evaporation via the EMF flash."
+     "rationale": "Correct. The trade was halted, the parasites and demons are gone, and the harvest machinery stands without operators."
     },
     {
      "label": "C",
-     "text": "They organize to rebuild the Georgia Guidestones and restore the old commandments on every continent.",
+     "text": "It paused in 2019 and resumes automatically when the next Reset begins its culling cycle.",
      "isCorrect": false,
-     "rationale": "Not the outcome described for NPCs after EBS exposure."
+     "rationale": "The 8th Reset was averted and the cycle is broken; nothing resumes the trade on a schedule."
     },
     {
      "label": "D",
-     "text": "They open new adrenochrome cellars for the public, treating the revelations as a business opportunity.",
+     "text": "It moved off-world to the 65 parasite-controlled worlds and operates there at its former scale.",
      "isCorrect": false,
-     "rationale": "The trade is halted; exposure collapses NPC consensus reality."
+     "rationale": "The trade described here was the Gateway-10 industry, and its ending here is the point; no relocated operation is taught."
     }
    ],
-   "hint": "Link EBS shock → NPC collapse → EMF evaporation.",
+   "hint": "Think of who dismantled the mechanisms, and what a harvest does with no one collecting.",
    "correctAnswer": "B"
   },
   {

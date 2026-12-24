@@ -4,12 +4,12 @@
  "sourceId": "alice",
  "topicTitle": "Ghosts Are a Gig",
  "title": "Ghosts Are a Gig",
- "subtitle": "Test your understanding of Ghosts Are a Gig — fear tricks, Grey orb stagings, telepathic readings, and the rapid soul turnover.",
+ "subtitle": "Test your understanding of Ghosts Are a Gig — fear tricks, Grey orb stagings, telepathic readings, and the rapid sol turnover.",
  "totalQuestions": 25,
  "extractedAt": "2026-11-05T22:26:33.026Z",
  "reflection": {
   "title": "Reflection",
-  "body": "Hauntings staged with Grey orbs are technical productions, so the dread of purgatory and poltergeist activity can drop. A reading that names private details is stored memory from the living client, or a medium working the room. The soul is processed into a new infant in a different country within minutes, which is why summons and clones miss the person."
+  "body": "Hauntings staged with Grey orbs are technical productions, so the dread of purgatory and poltergeist activity can drop. A reading that names private details is stored memory from the living client, or a medium working the room. The sol is processed into a new infant in a different country within minutes, which is why summons and clones miss the person."
  },
  "relatedTopic": {
   "href": "/dive/alice/ghosts-are-a-gig.html",
@@ -156,7 +156,7 @@
     },
     {
      "label": "B",
-     "text": "Because the Vatican portals can only process souls that arrive inside a physical vessel.",
+     "text": "Because the Vatican portals can process sols that arrive inside a physical vessel, and turn away the rest.",
      "isCorrect": false,
      "rationale": "The portals process souls after death; the housing requirement is about loosh extraction."
     },
@@ -172,7 +172,9 @@
      "isCorrect": true,
      "rationale": "The report states the parasitic containment system cannot permit souls to wander unhoused: parasites require human souls bound inside physical bodies to extract loosh and sustain their energetic infrastructure."
     }
-   ]
+   ],
+   "correctAnswer": "D",
+   "hint": "Bound in bodies, for loosh."
   },
   {
    "number": 6,
@@ -544,7 +546,7 @@
     },
     {
      "label": "C",
-     "text": "Only after the previous vessel's memories fully decay.",
+     "text": "After the previous vessel's memories have fully decayed.",
      "isCorrect": false,
      "rationale": "Memories are wiped by the processing itself, inside the same short window."
     },
@@ -554,7 +556,9 @@
      "isCorrect": true,
      "rationale": "The report states that within approximately fifteen to twenty minutes — and strictly under thirty minutes — the soul is routed across the globe into a newly born infant in a different country, with all memory of its prior existence wiped."
     }
-   ]
+   ],
+   "correctAnswer": "D",
+   "hint": "Minutes, under thirty."
   },
   {
    "number": 18,
@@ -740,7 +744,9 @@
      "isCorrect": true,
      "rationale": "The report states that because the soul is removed and re-housed in a new infant across the planet within minutes of death, physical cloning or mediumistic attempts to summon specific deceased individuals are fundamentally impossible."
     }
-   ]
+   ],
+   "correctAnswer": "B",
+   "hint": "The sol is already elsewhere."
   },
   {
    "number": 25,

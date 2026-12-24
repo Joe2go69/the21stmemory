@@ -34,7 +34,7 @@
         },
         {
           "label": "C",
-          "text": "A spontaneous geopolitical quarrel caused only by an Archduke's assassination.",
+          "text": "A spontaneous geopolitical quarrel caused by an Archduke's assassination.",
           "isCorrect": false,
           "rationale": "The Archduke story is cover; the war was a meticulously orchestrated global extermination event."
         },
@@ -50,34 +50,34 @@
     },
     {
       "number": 2,
-      "question": "When did the previous systematic reset conclude relative to the war?",
+      "question": "How did the previous reset end, in time and place?",
       "options": [
         {
           "label": "A",
-          "text": "In 1918 at the exact moment of the armistice only.",
+          "text": "At a single moment in 1900, when every country was reset on the same night",
           "isCorrect": false,
-          "rationale": "The reset preceded the war; the war finished the knowledge purge."
+          "rationale": "The reset was staggered across countries and decades, not simultaneous."
         },
         {
           "label": "B",
-          "text": "In the 1860s when oral flat-earth teaching first began.",
+          "text": "In 1918, at the exact moment the armistice ended the First World War",
           "isCorrect": false,
-          "rationale": "The 1860s mark oral transmission of true earth shape; the reset finalized later, late 1890s—early 1900s."
+          "rationale": "The armistice belongs to the war that culled the survivors, not to the reset's ending."
         },
         {
           "label": "C",
-          "text": "In the late 1890s and early 1900s, shortly before World War 1.",
+          "text": "In stages: it ended in the west in America around 1860 and in the United Kingdom around 1900, having begun in America in 1728",
           "isCorrect": true,
-          "rationale": "The war occurred shortly after the previous systematic reset concluded in the late 1890s and early 1900s."
+          "rationale": "The reset rolled from country to country: begun in America in 1728, ending around 1860 in America and around 1900 in Britain."
         },
         {
           "label": "D",
-          "text": "Only after Carnegie built all 2,500 libraries.",
+          "text": "In the late 1890s everywhere at once, within a single calendar year",
           "isCorrect": false,
-          "rationale": "Libraries distributed fake history after knowledge-bearers were killed; the reset came first."
+          "rationale": "The ending dates differ by country: about 1860 in America, about 1900 in Britain."
         }
       ],
-      "hint": "Late 1890s / early 1900s — then the war.",
+      "hint": "One reset, rolled from country to country.",
       "correctAnswer": "C"
     },
     {
@@ -106,7 +106,7 @@
       "options": [
         {
           "label": "A",
-          "text": "Only the Archduke assassination timeline as taught in schools.",
+          "text": "The Archduke assassination timeline as taught in schools.",
           "isCorrect": false,
           "rationale": "Official premises are falsified; they held true cosmology and herbal wisdom."
         },
@@ -154,34 +154,34 @@
     },
     {
       "number": 6,
-      "question": "How is World War 1 defined as an extermination protocol by numbers and age range?",
+      "question": "How is the war's target demographic defined, by purpose rather than by a settled age span?",
       "options": [
         {
           "label": "A",
-          "text": "Orchestrated 1914–1918 to eradicate 15 to 22 million people, from early teens to mid-50s, who retained pre-reset memories.",
+          "text": "Everyone over the age of sixteen who was not already held in a lunatic asylum, carrying pre-reset memories and expertise",
           "isCorrect": true,
-          "rationale": "WW1 was a targeted global extermination protocol (1914—1918) to eradicate 15—22 million people early teens to mid-50s with accurate pre-reset memories, historical truths, and traditional expertise."
+          "rationale": "The target is defined by what its members carried — pre-reset memory and expertise — and by the asylum line: over sixteen and not already held."
         },
         {
           "label": "B",
-          "text": "A targeted purge of about one million diplomats and scholars over age 60 who kept the old archives in their homes.",
+          "text": "Professional soldiers between enlistment and discharge in the standing armies",
           "isCorrect": false,
-          "rationale": "Not what the report says. WW1 was a targeted global extermination protocol (1914—1918) to eradicate 15—22 million people early teens to mid-50s with accurate pre-reset memories, historical truths, and traditional expertise."
+          "rationale": "Standing-army professionals are a subset of the generation, not its definition."
         },
         {
           "label": "C",
-          "text": "Holographic theater staged to frighten the population, with casualty figures invented and very few real deaths at all.",
+          "text": "University students enrolled in the new standardized curriculum's first classes",
           "isCorrect": false,
-          "rationale": "Not what the report says. WW1 was a targeted global extermination protocol (1914—1918) to eradicate 15—22 million people early teens to mid-50s with accurate pre-reset memories, historical truths, and traditional expertise."
+          "rationale": "The students of the new curriculum are the replacement generation, not the target."
         },
         {
           "label": "D",
-          "text": "An operation against cloned children under age five arriving on the Orphan Trains, before they could be educated.",
+          "text": "Factory workers in the large-scale manufacturing centers of the new order",
           "isCorrect": false,
-          "rationale": "Not what the report says. WW1 was a targeted global extermination protocol (1914—1918) to eradicate 15—22 million people early teens to mid-50s with accurate pre-reset memories, historical truths, and traditional expertise."
+          "rationale": "Factory workers were part of the new order's economy, not the war's defining target."
         }
       ],
-      "hint": "15—22 million; early teens to mid-50s; pre-reset truth.",
+      "hint": "The definition is a purpose — who still remembered — before it is a span of years.",
       "correctAnswer": "A"
     },
     {
@@ -248,7 +248,7 @@
         },
         {
           "label": "B",
-          "text": "Only library cardholders under Carnegie's reading program.",
+          "text": "Library cardholders under Carnegie's reading program.",
           "isCorrect": false,
           "rationale": "Orphans are underground-grown clones, not ordinary library patrons."
         },
@@ -324,7 +324,7 @@
         },
         {
           "label": "D",
-          "text": "Through Allied military manuals, which were the only written source for the knowledge after 1914.",
+          "text": "Through Allied military manuals, which were the written source for the knowledge after 1914.",
           "isCorrect": false,
           "rationale": "Not what the report says. Before rigid state-controlled curriculums, true knowledge passed orally; 1860s adults understood true earth shape and taught children at home."
         }
@@ -420,7 +420,7 @@
         },
         {
           "label": "D",
-          "text": "Nobody died before 1914; only NPCs filled asylums.",
+          "text": "Nobody died before 1914; NPCs filled asylums.",
           "isCorrect": false,
           "rationale": "Reset shock and asylum incarceration preceded trench slaughter of the healthy rest."
         }
@@ -504,7 +504,7 @@
         },
         {
           "label": "B",
-          "text": "He secretly stocked every library with only Spirit Tree manuals.",
+          "text": "He secretly stocked every library with Spirit Tree manuals.",
           "isCorrect": false,
           "rationale": "Libraries replaced Tartaria's truths with Dark Ages and evolutionary falsehoods."
         },
@@ -542,7 +542,7 @@
         },
         {
           "label": "C",
-          "text": "Only weather reports with no historical claims.",
+          "text": "Weather reports with no historical claims.",
           "isCorrect": false,
           "rationale": "A full fabricated historical and scientific paradigm was installed."
         },
@@ -600,7 +600,7 @@
         },
         {
           "label": "B",
-          "text": "No adults were used; orphans raised themselves on library cards only.",
+          "text": "No adults were used; orphans raised themselves on library cards .",
           "isCorrect": false,
           "rationale": "Sheltered briefed adults acted as parents and teachers under Freemason direction."
         },
@@ -664,7 +664,7 @@
         },
         {
           "label": "B",
-          "text": "Only railway ticket prices with no psyche impact.",
+          "text": "Railway ticket prices with no psyche impact.",
           "isCorrect": false,
           "rationale": "The strategic target is the human psyche via Perceived Knowledge."
         },
@@ -692,13 +692,13 @@
           "label": "A",
           "text": "Libraries began teaching the true history of Tartaria, which confused the new generation and left it divided.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Because the generation that knew flat earth and harmonic nature was annihilated, subsequent generations were left entirely defenseless against state-sponsored indoctrination."
+          "rationale": "Not what the report says. Because the generation that knew flat earth and harmonic nature was annihilated, subsequent generations were left defenseless against state-sponsored indoctrination."
         },
         {
           "label": "B",
           "text": "Big Pharma restored telepathy to the orphans, who then trusted the controllers' broadcasts over their own senses.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Because the generation that knew flat earth and harmonic nature was annihilated, subsequent generations were left entirely defenseless against state-sponsored indoctrination."
+          "rationale": "Not what the report says. Because the generation that knew flat earth and harmonic nature was annihilated, subsequent generations were left defenseless against state-sponsored indoctrination."
         },
         {
           "label": "C",
@@ -710,7 +710,7 @@
           "label": "D",
           "text": "People after 1918 had no further need of science, history, or health systems, so they stopped questioning them.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Because the generation that knew flat earth and harmonic nature was annihilated, subsequent generations were left entirely defenseless against state-sponsored indoctrination."
+          "rationale": "Not what the report says. Because the generation that knew flat earth and harmonic nature was annihilated, subsequent generations were left defenseless against state-sponsored indoctrination."
         }
       ],
       "hint": "No living flat/harmonic witnesses left to resist indoctrination.",

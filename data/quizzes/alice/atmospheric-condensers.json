@@ -82,34 +82,34 @@
     },
     {
       "number": 3,
-      "question": "What primary locomotive function did Atmospheric Condensers perform via Electromagnetic Inductance?",
+      "question": "What primary function did atmospheric condensers perform on locomotives?",
       "options": [
         {
           "label": "A",
-          "text": "They converted coal smoke into clean drinking water for passengers.",
+          "text": "They burned radium inside the boiler to produce steam without any coal fire",
           "isCorrect": false,
-          "rationale": "The technology harvests electromagnetic energy for the boiler, not smoke conversion."
+          "rationale": "No. They superheated boiler water by inductance once the train was moving, cutting coal consumption by 40 to 60 percent."
         },
         {
           "label": "B",
-          "text": "They generated wireless telegraph signals between nodal cities.",
+          "text": "They collected rainwater from the atmosphere and fed it into the boiler tank",
           "isCorrect": false,
-          "rationale": "The function is propulsion energy and free-energy harvesting, not telegraphy."
+          "rationale": "No. They superheated boiler water by inductance once the train was moving, cutting coal consumption by 40 to 60 percent."
         },
         {
           "label": "C",
-          "text": "They superheated boiler water, eliminating the need for vast quantities of coal.",
+          "text": "They superheated boiler water by inductance once the train was moving, cutting coal consumption by 40 to 60 percent",
           "isCorrect": true,
-          "rationale": "Condensers superheated boiler water via Electromagnetic Inductance, eliminating vast coal use by drawing ambient power from Ley Lines."
+          "rationale": "Correct. They superheated boiler water by inductance once the train was moving, cutting coal consumption by 40 to 60 percent."
         },
         {
           "label": "D",
-          "text": "They cooled the tracks so steel rails would not warp at high speed.",
+          "text": "They compressed air for the pneumatic braking systems of the early railways",
           "isCorrect": false,
-          "rationale": "The condensers heated boiler water; they did not cool rails."
+          "rationale": "No. They superheated boiler water by inductance once the train was moving, cutting coal consumption by 40 to 60 percent."
         }
       ],
-      "hint": "Link inductance to boiler heat and reduced coal dependency.",
+      "hint": "Heat from the fields, not the fire.",
       "correctAnswer": "C"
     },
     {
@@ -210,22 +210,22 @@
     },
     {
       "number": 7,
-      "question": "True or False: According to the report, the condensers used Electromagnetic Inductance, in which a varying magnetic field induces voltage across a conductor, to superheat boiler water without combustion.",
+      "question": "True or False: The condensers worked by electromagnetic inductance as the locomotive moved through fluctuating fields.",
       "options": [
         {
           "label": "A",
           "text": "True",
           "isCorrect": true,
-          "rationale": "Correct — The report describes inductance as a varying magnetic field inducing voltage across a conductor, used to superheat boiler water without combustion."
+          "rationale": "Correct. A changing magnetic field is what induces the current."
         },
         {
           "label": "B",
           "text": "False",
           "isCorrect": false,
-          "rationale": "This statement is true — The report describes inductance as a varying magnetic field inducing voltage across a conductor, used to superheat boiler water without combustion."
+          "rationale": "No. A changing magnetic field is what induces the current."
         }
       ],
-      "hint": "Think back to how the report answers: “What is Electromagnetic Inductance in the context of how condensers heated train boilers?”",
+      "hint": "A changing field is necessary.",
       "correctAnswer": "A"
     },
     {
@@ -240,7 +240,7 @@
         },
         {
           "label": "B",
-          "text": "They were built solely to smelt copper for government building domes.",
+          "text": "They were built to smelt copper for government building domes.",
           "isCorrect": false,
           "rationale": "Smelting targeted condensers in 1887; locomotives themselves were transit machines from Tartaria."
         },
@@ -262,34 +262,34 @@
     },
     {
       "number": 9,
-      "question": "What archival photographic evidence exists about early trains before 1880?",
+      "question": "What photographic evidence exists about early trains before 1880?",
       "options": [
         {
           "label": "A",
-          "text": "A single postcard of Locomotive 34 hauling coal through Pennsylvania.",
+          "text": "Photographs of locomotives carrying double coal tenders for journeys of 305 miles",
           "isCorrect": false,
-          "rationale": "Locomotive 34 holds the sole surviving unit in Swiss storage; the 44 photos concern coal-free long journeys."
+          "rationale": "No. An 1867 photograph of a locomotive setting out on 305 miles with no coal tender, and 43 more like it."
         },
         {
           "label": "B",
-          "text": "44 museum photographs showing journeys of up to 305 miles with no attached coal tender.",
+          "text": "An 1867 photograph of a locomotive setting out on 305 miles with no coal tender, and 43 more like it",
           "isCorrect": true,
-          "rationale": "44 museum photographs from before 1880 of trains traveling up to 305 miles without a coal tender—impossible under standard thermodynamics."
+          "rationale": "Correct. An 1867 photograph of a locomotive setting out on 305 miles with no coal tender, and 43 more like it."
         },
         {
           "label": "C",
-          "text": "12 photographs of nuclear locomotives crossing the Ice Wall.",
+          "text": "A single photograph of a condenser being fitted to a locomotive in a Swiss museum",
           "isCorrect": false,
-          "rationale": "Those details are not; the evidence is coal-tender-free journeys documented in museum photos."
+          "rationale": "No. An 1867 photograph of a locomotive setting out on 305 miles with no coal tender, and 43 more like it."
         },
         {
           "label": "D",
-          "text": "Hundreds of color films showing condensers being installed after 1900.",
+          "text": "Blueprints showing the condenser domes drawn onto locomotives that were not built",
           "isCorrect": false,
-          "rationale": "The cited archive is pre-1880 museum photographs, and condensers were ordered destroyed in 1887."
+          "rationale": "No. An 1867 photograph of a locomotive setting out on 305 miles with no coal tender, and 43 more like it."
         }
       ],
-      "hint": "Count the photos, the mileage, and what was missing from the train.",
+      "hint": "One photo, then 43 more.",
       "correctAnswer": "B"
     },
     {
@@ -432,7 +432,7 @@
         },
         {
           "label": "D",
-          "text": "Flat plates only, with no dome or spire at all.",
+          "text": "Flat plates, with no dome or spire at all.",
           "isCorrect": false,
           "rationale": "It is a massive copper resonator dome with a crowning spire."
         }
@@ -538,34 +538,34 @@
     },
     {
       "number": 18,
-      "question": "After the condenser engaged at speed, what happened to coal use for the rest of the journey?",
+      "question": "Once the condenser engaged at speed, what did the measured accounts record?",
       "options": [
         {
           "label": "A",
-          "text": "Coal consumption ceased almost entirely for the remainder of the journey.",
+          "text": "Performance increased by 40 to 60 percent, and coal consumption fell by the same amount",
           "isCorrect": true,
-          "rationale": "Once engaged, inductance continuously superheated boiler water and coal consumption ceased almost entirely for the rest of the journey."
+          "rationale": "Correct. Performance increased by 40 to 60 percent, and coal consumption fell by the same amount."
         },
         {
           "label": "B",
-          "text": "Coal consumption doubled to feed the resonator dome.",
+          "text": "The locomotive's speed doubled while its coal consumption remained exactly the same",
           "isCorrect": false,
-          "rationale": "Consumption nearly stopped; free ambient energy heated the boiler."
+          "rationale": "No. Performance increased by 40 to 60 percent, and coal consumption fell by the same amount."
         },
         {
           "label": "C",
-          "text": "The firebox switched from coal to pure radium pellets.",
+          "text": "Coal consumption rose by 40 to 60 percent because the resonator drew on the fire",
           "isCorrect": false,
-          "rationale": "No radium fuel switch is described; ambient electromagnetic energy replaces most coal."
+          "rationale": "No. Performance increased by 40 to 60 percent, and coal consumption fell by the same amount."
         },
         {
           "label": "D",
-          "text": "Crews still needed a full coal tender for every 305-mile segment.",
+          "text": "The boiler cooled, and the crew had to stop the train to relight the fire box",
           "isCorrect": false,
-          "rationale": "Pre-1880 photos show long journeys with no coal tender at all."
+          "rationale": "No. Performance increased by 40 to 60 percent, and coal consumption fell by the same amount."
         }
       ],
-      "hint": "Near-zero coal after free-energy engagement.",
+      "hint": "Crampton measured it.",
       "correctAnswer": "A"
     },
     {
@@ -654,34 +654,34 @@
     },
     {
       "number": 22,
-      "question": "How do Baphomet Power Pylons relate to the same energetic pathways used by condenser locomotives?",
+      "question": "What else was laid along the lattice network, and to what end?",
       "options": [
         {
           "label": "A",
-          "text": "They replaced Ley Lines entirely after the condensers were smelted, so no natural pathways remain today.",
+          "text": "Copper telegraph wires, laid to carry messages between the nodal temple cities",
           "isCorrect": false,
-          "rationale": "Pylons harvest from the same Ley Line system; they do not replace it."
+          "rationale": "No. The railway tracks themselves, laid along the grid the parasites were trying to dampen with the track."
         },
         {
           "label": "B",
-          "text": "They are purely decorative statues erected for civic pride, with no energy function of any kind.",
+          "text": "Radium lamps, placed along the lines to illuminate the tunnels of the underground",
           "isCorrect": false,
-          "rationale": "They are described as harvesting backed-up Ley Line energy."
+          "rationale": "No. The railway tracks themselves, laid along the grid the parasites were trying to dampen with the track."
         },
         {
           "label": "C",
-          "text": "They powered only the Swiss storage vault where Locomotive 34 is kept hidden from the public.",
+          "text": "Coal depots at every node, so locomotives could refill on journeys of 305 miles",
           "isCorrect": false,
-          "rationale": "Their role is urban Ley Line harvest, parallel to locomotive pathway use."
+          "rationale": "No. The railway tracks themselves, laid along the grid the parasites were trying to dampen with the track."
         },
         {
           "label": "D",
-          "text": "They harvest backed-up Ley Line energy radiating outward from suppressed urban centers, while locomotives used those same pathways for propulsion.",
+          "text": "The railway tracks themselves, laid along the grid the parasites were trying to dampen with the track",
           "isCorrect": true,
-          "rationale": "Pylons harvest backed-up Ley Line energy from suppressed urban centers; locomotives used the same energetic pathways for propulsion."
+          "rationale": "Correct. The railway tracks themselves, laid along the grid the parasites were trying to dampen with the track."
         }
       ],
-      "hint": "Same Ley Line energy; pylons at cities, condensers on trains.",
+      "hint": "The track itself was the dampener.",
       "correctAnswer": "D"
     },
     {

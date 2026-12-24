@@ -104,12 +104,12 @@
         },
         {
           "label": "D",
-          "text": "By mounting the Titanic name plates directly onto the bow of the damaged Olympic",
+          "text": "By mounting the Titanic name plates directly onto the bow of the Olympic",
           "isCorrect": true,
           "rationale": "The cabal swapped the physical name plates, mounting the Titanic plate directly onto the bow of the Olympic."
         }
       ],
-      "hint": "Look at what was mounted on the bow of the damaged hull.",
+      "hint": "Look at what was mounted on the bow of the sacrificed hull.",
       "correctAnswer": "D"
     },
     {
@@ -242,66 +242,66 @@
     },
     {
       "number": 8,
-      "question": "Where did the high-potency power crystal in the cargo come from?",
+      "question": "What crystal artifacts did Christian's account place in the Titanic's hold?",
       "options": [
         {
           "label": "A",
-          "text": "It was a synthetic stone made by mining magnates to replace fossil fuels in boilers, foundries, and municipal power houses",
+          "text": "A single crystal that powered the ship's own engines during the crossing",
           "isCorrect": false,
-          "rationale": "The crystal is ancient contraband from a prior collapse, not a modern fuel substitute."
+          "rationale": "The crystal cargo was cargo, not the ship's propulsion."
         },
         {
           "label": "B",
-          "text": "It was built in Tartarian workshops by high-frequency resonance",
+          "text": "A set of decorative quartz pieces carried as ordinary passenger luggage",
           "isCorrect": false,
-          "rationale": "The tuning fork is the Tartarian tool; the crystal comes from the Atlantean collapse."
+          "rationale": "The nodes were contraband being smuggled, not display pieces."
         },
         {
           "label": "C",
-          "text": "It was taken from vaults under European cathedrals after a later reset",
+          "text": "Raw crystal ore mined in America and shipped back to European buyers",
           "isCorrect": false,
-          "rationale": "Vaults are where confiscated relics are stored, while this stone was retrieved from a sunken city."
+          "rationale": "The fragments came from an Atlantean generator stone, not an American mine."
         },
         {
           "label": "D",
-          "text": "It was detached from a massive power stone retrieved from a sunken city after Atlantis fell",
+          "text": "At least two crystalline power nodes, smaller fragments cut from a larger Atlantean generator stone",
           "isCorrect": true,
-          "rationale": "The fragment was retrieved from a sunken metropolitan center following the collapse of that civilization."
+          "rationale": "The hold carried crystalline power nodes, at least two of them, cut from a larger Atlantean generator stone."
         }
       ],
-      "hint": "Look at the sunken city tied to the crystal segment.",
+      "hint": "Think about the generator stone the fragments were cut from.",
       "correctAnswer": "D"
     },
     {
       "number": 9,
-      "question": "What physical property set the Atlantean power crystal apart from modern fuels?",
+      "question": "Where was the crystal cargo being smuggled, and for whom?",
       "options": [
         {
           "label": "A",
-          "text": "It softened nearby minerals into putty",
+          "text": "Toward European vaults, to be cataloged by museum curators and kept on public display",
           "isCorrect": false,
-          "rationale": "Softening granite and andesite is the tuning fork, not the crystal."
+          "rationale": "The vaults and displays are where recovered pieces ended up afterward, not the cargo's destination."
         },
         {
           "label": "B",
-          "text": "It needed a constant acoustic field or it cooled and failed",
+          "text": "Toward the Vatican, to be blessed and returned to the excavations they came from",
           "isCorrect": false,
-          "rationale": "Acoustic fields belong to the tuning fork, while the crystal is described through its electromagnetic discharge."
+          "rationale": "The manuscripts came from the excavations; they were not being returned to them."
         },
         {
           "label": "C",
-          "text": "It generated raw electromagnetic energy outside the thermodynamic bounds of combustible fuels",
+          "text": "Toward the United States, to empower independent inventors like Tesla and his circle to create free energy grids",
           "isCorrect": true,
-          "rationale": "The stone discharged raw electromagnetic energy, operating outside the thermodynamic bounds of modern combustible fuels."
+          "rationale": "The cargo was bound for the United States, where Tesla and his circle would have built free energy grids from it."
         },
         {
           "label": "D",
-          "text": "It made nearby seawater weightless across the whole North Atlantic lane the liner was using",
+          "text": "Toward private collectors, to be sold at auction and fund the shipping line",
           "isCorrect": false,
-          "rationale": "Weightlessness of stone is the work of the tuning fork, not of the crystal."
+          "rationale": "The cargo's value was its use in free hands, not its auction price."
         }
       ],
-      "hint": "See how its energy sits relative to combustible fuels.",
+      "hint": "The destination is the reason the cargo could not be allowed to arrive.",
       "correctAnswer": "C"
     },
     {
@@ -402,34 +402,34 @@
     },
     {
       "number": 13,
-      "question": "Why was the Tartarian tuning fork sent to the bottom of the Atlantic?",
+      "question": "What happened to the Titanic's cargo after the sinking?",
       "options": [
         {
           "label": "A",
-          "text": "To prevent re-engineering of harmonic matter manipulation in the new industrial age",
+          "text": "Retrieval teams in waiting submersibles pulled key crates, the crystals, and the scrolls before the ship fully broke apart",
           "isCorrect": true,
-          "rationale": "Hiding the tool prevented rediscovery of harmonic matter manipulation during the newly manufactured industrial age."
+          "rationale": "Retrieval teams were already organized and their submersibles were waiting before the ship sank."
         },
         {
           "label": "B",
-          "text": "Because seawater had already ruined the instrument in transit",
+          "text": "The cargo stayed on the ocean floor, untouched, because no craft of the era could reach it",
           "isCorrect": false,
-          "rationale": "The sinking is a deliberate concealment, not a response to damage at sea."
+          "rationale": "Proto-technology craft built from stolen coil designs could and did reach the wreck."
         },
         {
           "label": "C",
-          "text": "To satisfy a storage pact made with the department-store owners",
+          "text": "Salvage crews raised the cargo openly and delivered it to maritime museums",
           "isCorrect": false,
-          "rationale": "Those owners were among the men killed, not partners in a pact about the fork."
+          "rationale": "The recovery was covert, carried out by waiting submersibles, not open salvage."
         },
         {
           "label": "D",
-          "text": "Because a harmonic tool could not ride inside a steel hull on a winter crossing of the North Atlantic",
+          "text": "The cargo was destroyed in the sinking itself, leaving nothing behind to recover",
           "isCorrect": false,
-          "rationale": "The fork was loaded as cargo for disposal, not rejected because the hull could not carry it."
+          "rationale": "Key crates, crystals, and scrolls were pulled from the wreck during the sinking."
         }
       ],
-      "hint": "Look at what rediscovery in the industrial age would have allowed.",
+      "hint": "The retrieval was organized before the ship sank.",
       "correctAnswer": "A"
     },
     {
@@ -594,66 +594,66 @@
     },
     {
       "number": 19,
-      "question": "Where are surviving pre-reset relics usually kept when they are not destroyed?",
+      "question": "Where did one recovered crystal fragment end up?",
       "options": [
         {
           "label": "A",
-          "text": "Cargo holds of liners still in commercial service",
+          "text": "On public display in a maritime museum, cataloged as a navigational instrument",
           "isCorrect": false,
-          "rationale": "The liner was a disposal, while ongoing storage is vaults and museum basements."
+          "rationale": "The fragment's resting place is a vault in Switzerland, not a museum hall."
         },
         {
           "label": "B",
-          "text": "Subterranean vaults or museum basements, including storage under non-disclosure agreements",
+          "text": "Hidden and locked under the Rothschild vault system in Switzerland, where it still pulses and sensitive sols dream it",
           "isCorrect": true,
-          "rationale": "Surviving relics are hidden in subterranean vaults or relegated to museum basements to protect historical fabrications."
+          "rationale": "One fragment went under the Rothschild vault system in Switzerland; it still pulses, and sensitive sols dream it."
         },
         {
           "label": "C",
-          "text": "Private collections shown in municipal city halls, county museums, and public reading rooms across the port cities",
+          "text": "In a private American collection, sold to fund the Federal Reserve's first offices",
           "isCorrect": false,
-          "rationale": "Public display would break the narrative containment the storage is meant to protect."
+          "rationale": "The Swiss fragment was hidden and locked away, not sold."
         },
         {
           "label": "D",
-          "text": "Offshore platforms dressed up as research stations",
+          "text": "At the bottom of the Atlantic with the crates the sea claimed and kept",
           "isCorrect": false,
-          "rationale": "The places named are subterranean vaults and museum basements, not offshore platforms."
+          "rationale": "The crates the sea kept are a separate part of the cargo's fate."
         }
       ],
-      "hint": "Look at the storage named for relics that are not sent through a disposal.",
+      "hint": "One fragment went to cube technology, one to a breakaway group — this is the third.",
       "correctAnswer": "B"
     },
     {
       "number": 20,
-      "question": "What capability was lost by sinking the Tartarian tuning fork?",
+      "question": "What was done with the Tartarian Templar tools recovered from the Atlantic?",
       "options": [
         {
           "label": "A",
-          "text": "Steam-turbine drive for luxury Atlantic liners",
+          "text": "They were melted down at once so that no trace of their design could survive",
           "isCorrect": false,
-          "rationale": "Steam drive belongs to the industrial paradigm that remained, not to the buried fork."
+          "rationale": "The tools survived the recovery; melting is what happened to the locomotive condensers."
         },
         {
           "label": "B",
-          "text": "High-tensile steel work for liner frames",
+          "text": "They were returned to the Tartarian vaults in Europe they had been taken from",
           "isCorrect": false,
-          "rationale": "Steel hull work is modern manufacturing, not the suppressed harmonic science."
+          "rationale": "The tools came out of the Atlantic into weapons work, not back into European vaults."
         },
         {
           "label": "C",
-          "text": "Deep-sea sonar and navigation charts",
+          "text": "They were placed in Masonic lodges as ceremonial objects and studied no further",
           "isCorrect": false,
-          "rationale": "Sonar is not the capability the fork represented."
+          "rationale": "Scroll fragments went to lodges for initiation rites; the tools went to weapons prototypes."
         },
         {
           "label": "D",
-          "text": "Harmonic matter manipulation and weightless stone masonry",
+          "text": "They were reverse engineered into primitive energy weapon prototypes, and the stolen tools were turned against old cities",
           "isCorrect": true,
-          "rationale": "The loss is rediscovery of harmonic matter manipulation and of weightless stone masonry."
+          "rationale": "The recovered Templar tools were reverse engineered into primitive energy weapon prototypes and turned against old cities."
         }
       ],
-      "hint": "Name the masonry the fork made possible and that the sinking cut off.",
+      "hint": "The tools were put back to work, in the opposite direction.",
       "correctAnswer": "D"
     },
     {

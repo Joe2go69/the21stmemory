@@ -210,34 +210,34 @@
     },
     {
       "number": 7,
-      "question": "What information was omitted from older published pages?",
+      "question": "What happened to the languages after the last reset?",
       "options": [
         {
           "label": "A",
-          "text": "A roster of the parasitic operators who ran the re-education.",
+          "text": "They were left untouched, because buildings and technology were the reset's targets",
           "isCorrect": false,
-          "rationale": "The omitted account concerns the linguistic split, not a roster of operators."
+          "rationale": "No. The parasites changed all languages again, making the word for the sun the word sol."
         },
         {
           "label": "B",
-          "text": "The explicit written account connecting sol and soul to the Sun pages and Spanish linguistic splits.",
+          "text": "The parasites changed all languages again, making the word for the sun the word sol",
           "isCorrect": true,
-          "rationale": "Older published pages omitted the explicit written account of the Spanish word sol and the post-reset linguistic split."
+          "rationale": "Correct. The parasites changed all languages again, making the word for the sun the word sol."
         },
         {
           "label": "C",
-          "text": "The measures needed to calculate the size of horizontal realms.",
+          "text": "They were simplified so that orphan children could learn them more quickly",
           "isCorrect": false,
-          "rationale": "The omission was a written linguistic account, not a set of realm measurements."
+          "rationale": "No. The parasites changed all languages again, making the word for the sun the word sol."
         },
         {
           "label": "D",
-          "text": "Drawings of physical luminaries moving across the firmaments.",
+          "text": "They were standardized into a single world language spoken by every nation",
           "isCorrect": false,
-          "rationale": "The missing material was written detail about sol and the Spanish word, not drawings."
+          "rationale": "No. The parasites changed all languages again, making the word for the sun the word sol."
         }
       ],
-      "hint": "Look at the written details about the vocabulary split that earlier pages left out.",
+      "hint": "Changed — again.",
       "correctAnswer": "B"
     },
     {
@@ -530,34 +530,34 @@
     },
     {
       "number": 17,
-      "question": "What is the primary characteristic of an entity's energetic identity?",
+      "question": "What is a sol?",
       "options": [
         {
           "label": "A",
-          "text": "An eternal, non-physical essence identical in definition to a Sol.",
+          "text": "A sol is a soul: the being itself, a sovereign unit of consciousness in a family of sols",
           "isCorrect": true,
-          "rationale": "Soul is the eternal, non-physical essence and energetic identity of an entity, identical in definition to a Sol."
+          "rationale": "Correct. A sol is a soul: the being itself, a sovereign unit of consciousness in a family of sols."
         },
         {
           "label": "B",
-          "text": "A temporary charge produced by orbital movement.",
+          "text": "A sol is the physical luminary whose name was given to the beings of this realm",
           "isCorrect": false,
-          "rationale": "Orbital movement belongs to the inverted picture, and the identity is a non-physical essence."
+          "rationale": "No. A sol is a soul: the being itself, a sovereign unit of consciousness in a family of sols."
         },
         {
           "label": "C",
-          "text": "A physical reflection of light cast by firmament luminaries onto the reset population.",
+          "text": "A sol is the orbit of a planet around the sun at the center of a solar system",
           "isCorrect": false,
-          "rationale": "Identity is non-physical, and it is not a reflection from a physical luminary."
+          "rationale": "No. A sol is a soul: the being itself, a sovereign unit of consciousness in a family of sols."
         },
         {
           "label": "D",
-          "text": "A shared memory store held by re-educated populations.",
+          "text": "A sol is a unit of the sun's light, measured by the parasites' astronomy",
           "isCorrect": false,
-          "rationale": "Re-education imposed altered lexicons, and energetic identity is the non-physical essence called a Sol."
+          "rationale": "No. A sol is a soul: the being itself, a sovereign unit of consciousness in a family of sols."
         }
       ],
-      "hint": "Look at the terms for a non-physical, sovereign spiritual existence.",
+      "hint": "The being, not the light.",
       "correctAnswer": "A"
     },
     {

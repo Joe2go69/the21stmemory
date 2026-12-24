@@ -254,7 +254,7 @@
      "label": "B",
      "text": "The officers photograph the specimen themselves and release the images to the local press for identification.",
      "isCorrect": false,
-     "rationale": "Not what the report says. The notification escalates upward to academic intermediaries, never outward to the press."
+     "rationale": "Not what the report says. The notification escalates upward to academic intermediaries, did not outward to the press."
     },
     {
      "label": "C",
@@ -274,66 +274,66 @@
   },
   {
    "number": 9,
-   "question": "Where are the anomalous skeletal remains kept after they leave the civilian site?",
+   "question": "What happened to the more than ten thousand giant remains found in the United States?",
    "options": [
     {
      "label": "A",
-     "text": "In an off-site university laboratory archive.",
+     "text": "They were displayed in traveling exhibitions across the states where they were found",
      "isCorrect": false,
-     "rationale": "The university is an intermediary, while lasting custody is the institutional vault."
+     "rationale": "Public display is what the museum rule prevents for unexplained finds."
     },
     {
      "label": "B",
-     "text": "In sealed subterranean vaults, away from civilian observation.",
+     "text": "They were all taken away immediately by the Smithsonian Institution",
      "isCorrect": true,
-     "rationale": "The Smithsonian locks anomalous skeletal remains away in sealed subterranean vaults, sealed away from civilian observation."
+     "rationale": "The remains were all taken away immediately by the Smithsonian."
     },
     {
      "label": "C",
-     "text": "In a high-security police evidence locker.",
+     "text": "They were returned to the mounds and reburied by the railroad companies",
      "isCorrect": false,
-     "rationale": "Police hand the matter on, and they do not keep the bones."
+     "rationale": "The railroad companies cut the mounds; the Smithsonian took what the cuts exposed."
     },
     {
      "label": "D",
-     "text": "In a restricted display wing of a national museum, set beside ordinary human exhibits that stay open to civilian visitors.",
+     "text": "They were divided among local museums in the counties of discovery",
      "isCorrect": false,
-     "rationale": "The protocol keeps this evidence off public museum floors."
+     "rationale": "The taking was centralized, not divided among local museums."
     }
    ],
-   "hint": "See where the Smithsonian locks the remains.",
+   "hint": "The taking was immediate, and it was institutional.",
    "correctAnswer": "B"
   },
   {
    "number": 10,
-   "question": "Which historical projects are named as unearthing thousands of giant skeletal remains?",
+   "question": "Which expansion work kept cutting into the burial mounds that held the giants?",
    "options": [
     {
      "label": "A",
-     "text": "Historical railway expansions cutting through ancient burial mounds.",
+     "text": "Railroad construction, cutting through hills that were burial mounds left from the last reset",
      "isCorrect": true,
-     "rationale": "Historical railway expansions through burial mounds unearthed thousands of giant skeletal remains."
+     "rationale": "Railroad cuts through the mounds exposed the giants, which is how so many were found at once."
     },
     {
      "label": "B",
-     "text": "Routine municipal road repairs beside police stations.",
+     "text": "Canal digging for irrigation projects across the western territories",
      "isCorrect": false,
-     "rationale": "Road repairs beside a station are not the projects named for those thousands of remains."
+     "rationale": "The mound finds came from railroad cuttings, not irrigation canals."
     },
     {
      "label": "C",
-     "text": "Vegetable-patch digging under domestic houses.",
+     "text": "Highway building carried out by state road crews in the twentieth century",
      "isCorrect": false,
-     "rationale": "The garden patch is the single-skull example, not the mass railway finds."
+     "rationale": "The finds belong to the railroad expansion era, not twentieth-century highways."
     },
     {
      "label": "D",
-     "text": "Home extensions, conservatories, and ordinary garden plots.",
+     "text": "Quarrying for building stone by local contractors and farmers",
      "isCorrect": false,
-     "rationale": "Those domestic digs start single finds, while the thousands are tied to railway work through burial mounds."
+     "rationale": "The giants surfaced where railroads sliced the mounds, not in building-stone quarries."
     }
    ],
-   "hint": "Look at the infrastructure named together with burial mounds.",
+   "hint": "The magnates behind this work owned the trains and the coal fields too.",
    "correctAnswer": "A"
   },
   {
@@ -562,35 +562,35 @@
   },
   {
    "number": 18,
-   "question": "What phase follows the academic intermediary notification?",
+   "question": "After a university or museum has been called about a discovery, what happens to the find itself?",
    "options": [
     {
      "label": "A",
-     "text": "Local disorientation and station escalation",
+     "text": "A municipal court hearing is scheduled, where the finder argues for the right to keep the bones and publish photographs of them.",
      "isCorrect": false,
-     "rationale": "That station step comes before the university is involved."
+     "rationale": "No court hearing follows; recovery of the find is initiated and the finder is silenced."
     },
     {
      "label": "B",
-     "text": "A municipal court hearing to impose the NDA",
-     "isCorrect": false,
-     "rationale": "The NDA is signed on site with the suits, not issued first by a municipal court."
+     "text": "Recovery of the artifact or bones is initiated, and the discoverer is made to sign a nondisclosure agreement and hand over any pictures taken.",
+     "isCorrect": true,
+     "rationale": "The university or museum calls the Smithsonian or its counterpart, recovery is initiated, and the discoverer signs the NDA and surrenders the pictures."
     },
     {
      "label": "C",
-     "text": "Apex Institutional Notification and Recovery",
-     "isCorrect": true,
-     "rationale": "After the academic hand-off comes Apex Institutional Notification and Recovery, when the Smithsonian initiates the recovery protocol."
+     "text": "The find is returned to the finder with a certificate, once the university has photographed it for the public record.",
+     "isCorrect": false,
+     "rationale": "The find leaves public hands; it is not returned or certified for the finder."
     },
     {
      "label": "D",
-     "text": "Public hoax deployment and media debunking",
+     "text": "The discovery is displayed locally for a season, so the museum can judge public reaction before deciding on a hoax verdict.",
      "isCorrect": false,
-     "rationale": "Debunking follows once the remains are already in custody."
+     "rationale": "Unusual finds are recovered into custody, not displayed for a trial season."
     }
    ],
-   "hint": "Name the step in which specialized personnel come for the bones.",
-   "correctAnswer": "C"
+   "hint": "Name the step in which the institution comes for the bones and the pictures.",
+   "correctAnswer": "B"
   },
   {
    "number": 19,
