@@ -126,7 +126,7 @@ function verifyInstall({ source, id, kind = 'all' }) {
       'immersive on listen hub',
       listenHub.includes(audio.embed_url) && listenHub.includes(audio.title || '')
     );
-    if (audio.blurb) add('immersive blurb on listen hub', listenHub.includes(audio.blurb));
+    if (audio.blurb) add('immersive blurb on dive', dive.includes(audio.blurb));
     if (audio.cover_image) {
       add('immersive cover file', exists(audio.cover_image), audio.cover_image);
     }
@@ -146,7 +146,7 @@ function verifyInstall({ source, id, kind = 'all' }) {
       'radio on hub',
       radioHub.includes(radio.embed_url) && radioHub.includes(radio.title || '')
     );
-    if (radio.blurb) add('radio blurb on hub', radioHub.includes(radio.blurb));
+    if (radio.blurb) add('radio blurb on dive', dive.includes(radio.blurb));
     if (radio.cover_image) {
       add('radio cover file', exists(radio.cover_image), radio.cover_image);
     }
@@ -167,7 +167,7 @@ function verifyInstall({ source, id, kind = 'all' }) {
       'news on hub',
       newsHub.includes(news.embed_url) && newsHub.includes(news.title || '')
     );
-    if (news.blurb) add('news blurb on hub', newsHub.includes(news.blurb));
+    if (news.blurb) add('news blurb on dive', dive.includes(news.blurb));
     if (news.cover_image) {
       add('news cover file', exists(news.cover_image), news.cover_image);
     }

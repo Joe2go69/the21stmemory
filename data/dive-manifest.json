@@ -526,7 +526,7 @@
       "path": "/dive/alice/mud-floods.html",
       "live": true,
       "title": "Mud-floods",
-      "added": "2026-07-19"
+      "added": "2026-12-23T15:20:28-07:00"
     },
     {
       "sourceId": "alice",
@@ -1668,9 +1668,9 @@
       "sourceId": "breakdown",
       "topicId": "spray-craft",
       "path": "/dive/breakdown/spray-craft.html",
-      "live": false,
+      "live": true,
       "title": "Spray Craft",
-      "added": "2026-10-14"
+      "added": "2026-12-23T10:51:51-07:00"
     },
     {
       "sourceId": "breakdown",
@@ -1748,9 +1748,9 @@
       "sourceId": "breakdown",
       "topicId": "fracture-of-tara",
       "path": "/dive/breakdown/fracture-of-tara.html",
-      "live": false,
+      "live": true,
       "title": "Fracture of Tara",
-      "added": "2026-10-14"
+      "added": "2026-12-23T18:49:11-07:00"
     },
     {
       "sourceId": "breakdown",

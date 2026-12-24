@@ -822,10 +822,10 @@
             {
               "id": "spray-craft",
               "title": "Spray Craft",
-              "description": "Spray Craft",
-              "topic_image": "images/breakdown/placeholder.webp",
-              "is_placeholder": true,
-              "added": "2026-10-14"
+              "description": "Spray Craft is a mixed fleet of ordinary airliners and cloaked benevolent craft, repairing the atmosphere while disguised as familiar aviation.",
+              "topic_image": "images/breakdown/spray-craft.webp",
+              "is_placeholder": false,
+              "added": "2026-12-23T10:51:51-07:00"
             }
           ]
         }
@@ -908,10 +908,10 @@
             {
               "id": "fracture-of-tara",
               "title": "Fracture of Tara",
-              "description": "Fracture of Tara",
-              "topic_image": "images/breakdown/placeholder.webp",
-              "is_placeholder": true,
-              "added": "2026-10-14"
+              "description": "The Fracture of Tara is the shattering of an ancient high-frequency living world, the original Earth template, into the lowered-density fragments called the Known Lands.",
+              "topic_image": "images/breakdown/fracture-of-tara.webp",
+              "is_placeholder": false,
+              "added": "2026-12-23T18:49:11-07:00"
             },
             {
               "id": "pleiadian-line",
