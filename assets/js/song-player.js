@@ -15,9 +15,10 @@
   var pauseBtn = mini.querySelector('[data-mini-pause]');
   var nextBtn = mini.querySelector('[data-mini-next]');
   var closeBtn = mini.querySelector('[data-mini-close]');
-  var expandBtn = mini.querySelector('[data-mini-expand]');
-  if (expandBtn) expandBtn.addEventListener('click', function () {
-    mini.classList.toggle('mini-player--expanded');
+  mini.querySelectorAll('[data-mini-expand]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      mini.classList.toggle('mini-player--expanded');
+    });
   });
   var posterEl = mini.querySelector('[data-mini-poster]');
   function setSong(s) {

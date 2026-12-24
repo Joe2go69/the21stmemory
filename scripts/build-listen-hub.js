@@ -173,10 +173,10 @@ const html = `<!DOCTYPE html>
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=43" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=44" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=43">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=44">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -216,7 +216,7 @@ const html = `<!DOCTYPE html>
     <script src="${ASSET_BASE}assets/js/listen-marks.js?v=2" defer></script>
     <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=3" defer></script>
     <script src="${ASSET_BASE}assets/js/hub-random.js?v=1" defer></script>
-    <script src="${ASSET_BASE}assets/js/song-player.js?v=5" defer></script>
+    <script src="${ASSET_BASE}assets/js/song-player.js?v=6" defer></script>
 </body>
 </html>
 `;

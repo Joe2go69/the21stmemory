@@ -65,6 +65,7 @@ function miniPlayerHTML() {
         <div class="mini-player__now"><span>Now playing</span><strong data-mini-now></strong></div>
         <button type="button" class="mini-player__ctl" data-mini-pause aria-label="Pause or resume">⏸</button>
         <button type="button" class="mini-player__next" data-mini-next>Another one</button>
+        <button type="button" class="mini-player__ctl mini-player__expandbtn" data-mini-expand aria-label="Show or hide the video"></button>
         <button type="button" class="mini-player__ctl" data-mini-close aria-label="Close player">✕</button>
       </div>
     </div>`;

@@ -25310,7 +25310,7 @@ main h2.text-xl,main h2.text-2xl{letter-spacing:-.01em}
 .mini-player__bar{display:flex;align-items:center;gap:8px;padding:9px 10px;flex:1 1 auto;min-width:0}
 .mini-player--expanded{flex-direction:column;width:348px}
 .mini-player--expanded .mini-player__frame{width:100%;height:auto;padding-top:56.25%}
-.mini-player--expanded .mini-player__tilebtn{display:none}
+.mini-player--expanded .mini-player__tilebtn{inset:auto;top:6px;right:6px;width:28px;height:28px}
 .mini-player__now{flex:1 1 auto;min-width:0;font-size:.8rem;line-height:1.25}
 .mini-player__now span{display:block;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-gold);font-weight:700}
 .mini-player__now strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fff;font-weight:600}
@@ -25330,7 +25330,7 @@ main h2.text-xl,main h2.text-2xl{letter-spacing:-.01em}
 .mini-player--expanded .mini-player__now span{display:block}
 .mini-player--expanded .mini-player__next{font-size:.8rem;padding:9px 13px}
 .mini-player--expanded .mini-player__next::before{content:""}
-.mini-player--expanded .mini-player__tilebtn{display:none}
+.mini-player--expanded .mini-player__tilebtn{inset:auto;top:6px;right:6px;width:28px;height:28px}
 }
 .mini-player__tilebtn{position:absolute;inset:0;background:transparent;border:0;cursor:pointer;z-index:2}
 .mini-player__tilebtn::after{content:"\2922";position:absolute;right:3px;bottom:3px;width:16px;height:16px;border-radius:50%;background:rgba(21,12,44,.85);color:#fff;font-size:10px;line-height:16px;text-align:center}
@@ -25386,3 +25386,10 @@ body.mini-open #back-to-top{opacity:0;pointer-events:none}
 .mini-player__tilebtn{z-index:2}
 .mini-player--expanded .mini-player__poster{display:none}
 .mini-player__ctl svg{display:block}
+
+/* Expand/collapse must work both ways (Joe, 2026-12-23): the tile
+   button stays as a corner button over the video, and the bar gets
+   its own expand button; both flip their arrow when expanded. */
+.mini-player--expanded .mini-player__tilebtn::after{content:"\2921";right:0;bottom:0;width:28px;height:28px;font-size:14px;line-height:28px;border-radius:8px}
+.mini-player__expandbtn::after{content:"\2922";font-size:13px}
+.mini-player--expanded .mini-player__expandbtn::after{content:"\2921"}
