@@ -25378,3 +25378,11 @@ body.mini-open #back-to-top{opacity:0;pointer-events:none}
 .support-story--page p{margin-bottom:1em;line-height:1.65}
 .support-story-section{margin-top:8px}
 @media(max-width:760px){.support-give-card--gofundme .support-give-main{flex-direction:column}.sup-btn{min-width:0;width:100%}}
+
+/* Song player: the slim tile shows the song's still cover, not the
+   live video (Joe, 2026-12-23) — YouTube's big pause overlay never
+   shows; expanding the tile reveals the real video. */
+.mini-player__poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;z-index:1}
+.mini-player__tilebtn{z-index:2}
+.mini-player--expanded .mini-player__poster{display:none}
+.mini-player__ctl svg{display:block}

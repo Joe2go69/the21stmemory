@@ -60,10 +60,11 @@ function songCardHTML(listUrl) {
 }
 function miniPlayerHTML() {
   return `<div class="mini-player" data-mini hidden>
-      <div class="mini-player__frame"><div data-mini-frame></div><button type="button" class="mini-player__tilebtn" data-mini-expand aria-label="Show or hide the video"></button></div>
+      <div class="mini-player__frame"><div data-mini-frame></div><img class="mini-player__poster" data-mini-poster alt="" aria-hidden="true"><button type="button" class="mini-player__tilebtn" data-mini-expand aria-label="Show or hide the video"></button></div>
       <div class="mini-player__bar">
         <div class="mini-player__now"><span>Now playing</span><strong data-mini-now></strong></div>
         <button type="button" class="mini-player__ctl" data-mini-pause aria-label="Pause or resume">⏸</button>
+        <button type="button" class="mini-player__ctl" data-mini-like aria-label="Like this song on YouTube" title="Like on YouTube"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3Z"/><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg></button>
         <button type="button" class="mini-player__next" data-mini-next>Another one</button>
         <button type="button" class="mini-player__ctl" data-mini-close aria-label="Close player">✕</button>
       </div>
