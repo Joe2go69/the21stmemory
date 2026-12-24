@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "breakdown",
+      "topicId": "fracture-of-tara",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Fracture of Tara",
+      "description": "The Fracture of Tara is the shattering of an ancient high-frequency living world, the original Earth template, into the lowered-density fragments called the Known Lands.",
+      "topic_image": "images/breakdown/fracture-of-tara.webp",
+      "path": "dive/breakdown/fracture-of-tara.html",
+      "added": "2026-12-23T18:49:11-07:00"
+    },
+    {
       "sourceId": "alice",
       "topicId": "mud-floods",
       "series": "Following Alice in the Rabbit Hole",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/solar-pulses.webp",
       "path": "dive/breakdown/solar-pulses.html",
       "added": "2026-12-20T07:07:08-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "loosh-harvesting",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Loosh Harvesting",
-      "description": "Loosh was the negative energy of pain and suffering, collected as food and fuel, and that harvest has now ended.",
-      "topic_image": "images/alice/loosh-harvesting.webp",
-      "path": "dive/alice/loosh-harvesting.html",
-      "added": "2026-12-20T05:06:00-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "fracture-of-tara",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Fracture of Tara",
+      "description": "The Fracture of Tara is the shattering of an ancient high-frequency living world, the original Earth template, into the lowered-density fragments called the Known Lands.",
+      "topic_image": "images/breakdown/fracture-of-tara.webp",
+      "path": "dive/breakdown/fracture-of-tara.html",
+      "added": "2026-12-23T18:49:11-07:00"
+    },
     {
       "sourceId": "alice",
       "topicId": "mud-floods",
@@ -171,16 +181,6 @@
       "topic_image": "images/alice/free-energy-architecture.webp",
       "path": "dive/alice/free-energy-architecture.html",
       "added": "2026-12-22T08:54:09-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "resets-hidden-history",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Resets and Hidden History",
-      "description": "A reset is a planned harvest that ends a civilization, wipes its memory, and repopulates its emptied cities, and the eighth and final reset was stopped.",
-      "topic_image": "images/alice/resets-hidden-history.webp",
-      "path": "dive/alice/resets-hidden-history.html",
-      "added": "2026-12-21T14:47:38-07:00"
     }
   ],
   "featured": [

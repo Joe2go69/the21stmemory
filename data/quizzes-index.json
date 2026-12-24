@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T22:27:11.288Z",
-  "total": 407,
+  "generatedAt": "2026-12-24T01:55:27.411Z",
+  "total": 408,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "Final-stage Great Awakening notes",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 135
+      "count": 136
     },
     {
       "id": "ascension",
@@ -2776,6 +2776,21 @@
       "key": "breakdown/et-sols",
       "topicImage": "images/breakdown/et-sols.webp",
       "order": 107
+    },
+    {
+      "id": "fracture-of-tara",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "Final-stage Great Awakening notes",
+      "title": "Fracture of Tara",
+      "subtitle": "Test your understanding of Fracture of Tara — the shattering of the original template, the New Human vessels, and the Taran sols who carry the Song back online.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/fracture-of-tara.html",
+      "diveHref": "dive/breakdown/fracture-of-tara.html",
+      "key": "breakdown/fracture-of-tara",
+      "topicImage": "images/breakdown/fracture-of-tara.webp",
+      "order": 105
     },
     {
       "id": "frequency-fracture",
