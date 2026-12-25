@@ -40,6 +40,38 @@ function randomCardHTML({ mode, sub, btn }) {
 }
 module.exports.randomCardHTML = randomCardHTML;
 
+// Most-recent card (Joe, 2026-12-25): sits beside the random card in a
+// .hub-spotlights pair on the hub pages and points at the hub's newest
+// item (highest order in the hub's data). Audio hubs play it in place
+// via hub-random.js (data-recent-embed matches the row's play button);
+// the comics hub links straight to the reader.
+function recentCardHTML({ title, sub, img, embed, href, btn }) {
+  const thumb = img ? `<div class="recent-card__thumb"><img src="${esc(img)}" alt="" loading="lazy" decoding="async"></div>` : '';
+  const action = href
+    ? `<a class="recent-card__btn" href="${esc(href)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>${esc(btn)}</a>`
+    : `<button type="button" class="recent-card__btn" data-recent-go data-recent-embed="${esc(embed)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>${esc(btn)}</button>`;
+  return `<div class="recent-card" data-recent-card>
+      ${thumb}
+      <div class="recent-card__text">
+        <p class="recent-card__eyebrow">Most recent</p>
+        <p class="recent-card__title">${esc(title)}</p>
+        <p class="recent-card__sub">${esc(sub)}</p>
+      </div>
+      ${action}
+    </div>
+    `;
+}
+module.exports.recentCardHTML = recentCardHTML;
+
+// Spotlight pair wrapper: random card + most-recent card side by side
+// (stacked on phones). Both cards live inside one grid so they share a row.
+function spotlightsHTML(random, recent) {
+  return `<div class="hub-spotlights">
+      ${random}      ${recent}    </div>`;
+}
+module.exports.spotlightsHTML = spotlightsHTML;
+
+
 // Random song card + corner mini player (Joe, 2026-12-23): Listen hub
 // only. The player draws from data/soundtrack.json at runtime, so new
 // songs join the draw by updating that file alone — no rebuild needed.

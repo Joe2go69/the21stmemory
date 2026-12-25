@@ -33,10 +33,10 @@
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="../assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="../assets/css/main.min.css?v=42" as="style">
+    <link rel="preload" href="../assets/css/main.min.css?v=43" as="style">
     <link rel="stylesheet" href="../assets/css/fonts.css">
     <link rel="stylesheet" href="../assets/css/tailwind.css">
-    <link rel="stylesheet" href="../assets/css/main.min.css?v=42">
+    <link rel="stylesheet" href="../assets/css/main.min.css?v=43">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -98,6 +98,7 @@
             <span style="display:block;color:#CFC3F2;font-size:13px;margin-top:2px;line-height:1.4">Test what you remember →</span>
           </span></a>
       </div>
+      <div class="hub-spotlights">
       <div class="random-card" data-random-card data-random-mode="comic">
       <div class="random-card__emblem" aria-hidden="true"><img src="../assets/images/random-die.svg" alt="" width="32" height="32" decoding="async"></div>
       <div class="random-card__text">
@@ -106,6 +107,16 @@
         <p class="random-card__sub">Opens a random comic from this page. Wherever it lands is where you were meant to start.</p>
       </div>
       <button type="button" class="random-card__btn" data-random-go><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Open random comic</button>
+    </div>
+      <div class="recent-card" data-recent-card>
+      <div class="recent-card__thumb"><img src="../images/comics/vessels-for-a-fallen-song-cover.webp" alt="" loading="lazy" decoding="async"></div>
+      <div class="recent-card__text">
+        <p class="recent-card__eyebrow">Most recent</p>
+        <p class="recent-card__title">Vessels for a Fallen Song</p>
+        <p class="recent-card__sub">Mega Breakdown · Comic · 12 pages</p>
+      </div>
+      <a class="recent-card__btn" href="../comics/vessels-for-a-fallen-song.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Read</a>
+    </div>
     </div>
     
       <div class="comics-grid" data-hub-list>
@@ -461,6 +472,6 @@
     <script src="../assets/js/shared.js?v=15" defer></script>
     <script src="../assets/js/hub-filter.js?v=1" defer></script>
     <script src="../assets/js/comics-read.js" defer></script>
-    <script src="../assets/js/hub-random.js?v=1" defer></script>
+    <script src="../assets/js/hub-random.js?v=2" defer></script>
 </body>
 </html>

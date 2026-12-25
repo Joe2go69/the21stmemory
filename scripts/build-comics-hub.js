@@ -15,7 +15,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const BASE_URL = 'https://21stmemory.com';
 const { renderNavbar, renderFooter } = require('./chrome-renderer');
-const { esc, filterHTML, groupHTML, randomCardHTML } = require('./lib/hub-list');
+const { esc, filterHTML, groupHTML, randomCardHTML, recentCardHTML, spotlightsHTML } = require('./lib/hub-list');
 
 const SERIES_SHORT = {
   alice: 'Alice',
@@ -52,6 +52,7 @@ comics.sort((a, b) =>
 // Number within series (story order via comic.order in the topic JSON).
 const perSeries = {};
 for (const c of comics) { perSeries[c.sourceId] = (perSeries[c.sourceId] || 0) + 1; c.number = perSeries[c.sourceId]; }
+const recent = comics.reduce((a, b) => ((b.order || 0) > (a.order || 0) ? b : a), comics[0]);
 
 const ASSET_BASE = '../';
 const navbarData = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/navbar.json'), 'utf8'));
@@ -163,10 +164,10 @@ const html = `<!DOCTYPE html>
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=42" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=43" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=42">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=43">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -183,7 +184,7 @@ const html = `<!DOCTYPE html>
         { img: 'books-banner', eyebrow: '📚 Books', title: '21st Memory Books', line: 'Free PDF & EPUB — paperbacks too →', href: '../books.html' },
         { img: 'quizzes-banner', eyebrow: '🧠 Quizzes', title: '21st Memory Quizzes', line: 'Test what you remember →', href: '../quizzes.html' },
       ])}
-      ${randomCardHTML({ mode: 'comic', sub: 'Opens a random comic from this page. Wherever it lands is where you were meant to start.', btn: 'Open random comic' })}
+      ${spotlightsHTML(randomCardHTML({ mode: 'comic', sub: 'Opens a random comic from this page. Wherever it lands is where you were meant to start.', btn: 'Open random comic' }), recentCardHTML({ title: recent.title, sub: recent.series + ' \u00b7 Comic' + (recent.pages ? ' \u00b7 ' + recent.pages + ' pages' : ''), img: recent.cover ? ASSET_BASE + recent.cover : '', href: ASSET_BASE + recent.readerHref, btn: 'Read' }))}
       <div class="comics-grid" data-hub-list>
       ${comics.length > 2 ? filterHTML('Filter comics…') : ''}
       ${sections || `<p class="text-mem-dim mb-12">No comics yet — the first one is on its way.</p>`}
@@ -196,7 +197,7 @@ const html = `<!DOCTYPE html>
     <script src="${ASSET_BASE}assets/js/shared.js?v=15" defer></script>
     <script src="${ASSET_BASE}assets/js/hub-filter.js?v=1" defer></script>
     <script src="${ASSET_BASE}assets/js/comics-read.js" defer></script>
-    <script src="${ASSET_BASE}assets/js/hub-random.js?v=1" defer></script>
+    <script src="${ASSET_BASE}assets/js/hub-random.js?v=2" defer></script>
 </body>
 </html>
 `;

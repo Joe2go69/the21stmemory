@@ -42,4 +42,20 @@
     setTimeout(function () { target.click(); }, 650);
     setTimeout(function () { host.classList.remove('hub-picked'); }, 4000);
   });
+
+  var recentBtn = document.querySelector('[data-recent-go]');
+  if (recentBtn) {
+    recentBtn.addEventListener('click', function () {
+      var embed = recentBtn.getAttribute('data-recent-embed');
+      var target = document.querySelector('[data-immersive-play][data-embed="' + embed + '"]');
+      if (!target) return;
+      var group = target.closest('details');
+      if (group) group.open = true;
+      var host = target.closest('.hub-row, .hub-featured') || target;
+      host.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      host.classList.add('hub-picked');
+      setTimeout(function () { target.click(); }, 650);
+      setTimeout(function () { host.classList.remove('hub-picked'); }, 4000);
+    });
+  }
 })();

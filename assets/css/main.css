@@ -25659,3 +25659,17 @@ html.js .codex-topic-index { display: none !important; }
     min-height: calc(100svh - 5rem - 6.5rem - env(safe-area-inset-top, 0px)) !important;
   }
 }
+
+/* Most-recent card + spotlight pair (Joe, 2026-12-25) */
+.hub-spotlights{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 1.25rem}
+.hub-spotlights .random-card{margin:0}
+.recent-card{display:flex;align-items:center;gap:14px;padding:16px 20px;border-radius:16px;background:linear-gradient(135deg,#241445,#170D2E);border:1px solid rgba(167,139,250,.55);box-shadow:0 0 22px rgba(139,61,255,.28)}
+.recent-card__thumb{flex:0 0 auto;width:64px;height:64px;border-radius:12px;overflow:hidden;border:1px solid rgba(167,139,250,.5)}
+.recent-card__thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.recent-card__text{flex:1 1 auto;min-width:0}
+.recent-card__eyebrow{margin:0;color:#B7A6E8;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.recent-card__title{margin:2px 0 0;color:#F3EFFF;font-size:17px;font-weight:700;line-height:1.25}
+.recent-card__sub{margin:3px 0 0;color:#CFC3F2;font-size:13px;line-height:1.4}
+.recent-card__btn{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;padding:10px 14px;border-radius:999px;border:1px solid rgba(167,139,250,.8);background:rgba(139,61,255,.18);color:#F3EFFF;font-weight:600;font-size:14px;cursor:pointer;text-decoration:none}
+.recent-card__btn svg{width:14px;height:14px;fill:currentColor}
+@media (max-width:760px){.hub-spotlights{grid-template-columns:1fr}.recent-card{flex-wrap:wrap}.recent-card__btn{flex:1 1 100%;justify-content:center;margin-top:4px}}

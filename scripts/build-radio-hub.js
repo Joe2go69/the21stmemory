@@ -9,11 +9,12 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const BASE_URL = 'https://21stmemory.com';
 const { renderNavbar, renderFooter } = require('./chrome-renderer');
-const { filterHTML, groupHTML, randomCardHTML } = require('./lib/hub-list');
+const { filterHTML, groupHTML, randomCardHTML, recentCardHTML, spotlightsHTML } = require('./lib/hub-list');
 
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/radio.json'), 'utf8'));
 const playlists = data.playlists || {};
 const episodes = (data.episodes || []).slice().sort((a, b) => (a.order || 999) - (b.order || 999));
+const recent = episodes[episodes.length - 1];
 
 const ASSET_BASE = '../';
 const navbarData = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/navbar.json'), 'utf8'));
@@ -126,10 +127,10 @@ const html = `<!DOCTYPE html>
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}</style>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="${ASSET_BASE}assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=42" as="style">
+    <link rel="preload" href="${ASSET_BASE}assets/css/main.min.css?v=43" as="style">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/fonts.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
-    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=42">
+    <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=43">
 </head>
 <body class="cosmic-bg page-interior">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -152,7 +153,7 @@ const html = `<!DOCTYPE html>
         { img: 'radio-banner', eyebrow: '📻 Old-time radio', title: 'Turn the lights down and listen', line: `${episodes.length} episode${episodes.length === 1 ? '' : 's'} so far — new ones land here first`, current: true },
         { img: 'immersion-banner', eyebrow: '🌊 Immersive audio', title: '21st Memory Immersion', line: 'Each topic heard from inside →', href: '../listen/' },
       ])}
-      ${randomCardHTML({ mode: 'audio', sub: 'Plays a random radio show from this page. No choosing \u2014 just press it and listen.', btn: 'Play random' })}
+      ${spotlightsHTML(randomCardHTML({ mode: 'audio', sub: 'Plays a random radio show from this page. No choosing \u2014 just press it and listen.', btn: 'Play random' }), recentCardHTML({ title: recent.title, sub: (recent.series ? recent.series + ' \u00b7 ' : '') + 'Radio' + (recent.duration ? ' \u00b7 ' + recent.duration : ''), img: recent.cover_image ? ASSET_BASE + recent.cover_image : '', embed: recent.embed_url, btn: 'Play' }))}
       <div data-hub-list>
       ${episodes.length > 2 ? filterHTML('Filter episodes…') : ''}
       ${episodes.length ? groupHTML('Episodes', episodes.length + ' episode' + (episodes.length === 1 ? '' : 's') + ', in order', true, episodes.map((ep, i) => rowHTML(ep, i)).join('\n')) : ''}
@@ -166,7 +167,7 @@ const html = `<!DOCTYPE html>
     <script src="${ASSET_BASE}assets/js/hub-filter.js?v=1" defer></script>
     <script src="${ASSET_BASE}assets/js/listen-marks.js?v=2" defer></script>
     <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=3" defer></script>
-    <script src="${ASSET_BASE}assets/js/hub-random.js?v=1" defer></script>
+    <script src="${ASSET_BASE}assets/js/hub-random.js?v=2" defer></script>
 </body>
 </html>
 `;
