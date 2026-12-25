@@ -96,7 +96,7 @@ function rowHTML(c) {
   const search = `${c.series} ${c.title}`.toLowerCase();
   return `<div class="immersive-hub-card hub-row" data-immersive-title="${esc(c.title)}" data-hub-search="${esc(search)}">
           <div class="hub-row__main">
-            <button type="button" class="hub-row__thumb immersive-card__cover-wrap" data-immersive-play data-embed="${esc(c.embed)}" data-title="${esc(c.title)}" aria-label="Play Immersion episode: ${esc(c.title)}">${cover}<span class="hub-row__thumb-play" aria-hidden="true">▶</span></button>
+            <button type="button" class="hub-row__thumb immersive-card__cover-wrap" data-immersive-play data-embed="${esc(c.embed)}" data-title="${esc(c.title)}" aria-label="${c.number} Play Immersion episode: ${esc(c.title)}">${cover}<span class="hub-row__thumb-play" aria-hidden="true">▶</span></button>
             <div class="hub-row__body">
               <h3 class="hub-row__title"><span class="hub-row__num">${c.series} #${c.number}</span> — ${esc(c.title)}</h3>
               <span class="hub-row__meta">${c.duration ? esc(c.duration) + ' · ' : ''}captioned<span class="immersive-listened-mark" style="display:none;align-items:center;gap:4px;margin-left:8px;color:#7ee2a8;font-weight:600">✓ Listened</span></span>

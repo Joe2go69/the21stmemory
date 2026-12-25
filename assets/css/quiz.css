@@ -1416,3 +1416,12 @@ html.js .quiz-static { display: none !important; }
 .quiz-static__correct { color: #9BE7B4; font-weight: 600; font-size: .85em; }
 .quiz-static__why { display: block; color: #A99BCB; font-size: .9rem; margin: .15rem 0 0 1.4rem; }
 .quiz-static__section { margin: 0; padding: 0 1rem .8rem; font-size: .9rem; }
+
+/* Phase 3.10 — 12px type floor */
+.quiz-question-num,
+.quiz-feedback__answer-label,
+.quiz-feedback__why-label,
+.quiz-score-ring__label,
+.quiz-meta-chip {
+  font-size: 0.75rem;
+}
