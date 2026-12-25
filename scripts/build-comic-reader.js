@@ -8,6 +8,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const BASE_URL = 'https://21stmemory.com';
 const { renderNavbar, renderFooter } = require('./chrome-renderer');
+const { renderComicChain } = require('./lib/comic-order');
 
 const [sourceId, topicId] = (process.argv[2] || '').split('/');
 if (!sourceId || !topicId) {
@@ -99,6 +100,7 @@ const html = `<!DOCTYPE html>
         <a href="${downloadUrl}" target="_blank" rel="noopener noreferrer" class="btn-primary">Download PDF</a>
         <p class="text-xs text-mem-dim tracking-wide mt-4">Free archive · No religion · No finance · No gatekeeping</p>
       </div>
+      ${renderComicChain(comic.reader_href, ASSET_BASE)}
     </div>
     </main>
 

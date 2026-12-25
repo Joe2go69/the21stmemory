@@ -23,5 +23,14 @@
     "title": "NPC Population",
     "totalQuestions": 25,
     "description": "Test your understanding of NPC Population — replica sols, inserts, the Mind Camp, the three strings, and what dissolves with the overlay."
+  },
+  "comic": {
+    "title": "Lights of the Mind Camp",
+    "reader_href": "comics/lights-of-the-mind-camp.html",
+    "cover_image": "images/comics/lights-of-the-mind-camp-cover.webp",
+    "drive_file_id": "1qdaDQdtuvaEvGPBILs9feTQ_SaK4_MnL",
+    "pages": 12,
+    "blurb": "Lira and Tavi look down from a roof at a street where everyone walks the same path. Tavi asks why, and Lira tells him ninety-seven percent move as one.",
+    "order": 3
   }
 }

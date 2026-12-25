@@ -29,5 +29,41 @@
     "title": "Mud-floods",
     "totalQuestions": 25,
     "description": "Test your understanding of Mud-floods — soil liquefaction as reset technology, the end of Tartaria, and the suppression that followed."
+  },
+  "comic": {
+    "title": "When Solid Ground Turned Liquid",
+    "reader_href": "comics/when-solid-ground-turned-liquid.html",
+    "cover_image": "images/comics/when-solid-ground-turned-liquid-cover.webp",
+    "drive_file_id": "1Eh1wS5VS41puzVUQpr27kElevuJVBpGB",
+    "pages": 12,
+    "blurb": "Lira, Tavi, and Pip find cathedral windows buried halfway under the street and follow the seam to the truth: the ground itself was liquefied, the cities swapped, and the bells silenced — the old world was not lost by accident.",
+    "order": 1002
+  },
+  "immersive_audio": {
+    "title": "Resonant Stone and the Rolling Reset",
+    "embed_url": "https://rumble.com/embed/v7i8xuo/?pub=4p0ieu",
+    "blurb": "Step inside a cathedral in Resonant Stone and the Rolling Reset — Tartarian stone built to ring with the grid's frequency, and the rolling reset that silenced it century by century.",
+    "cover_image": "images/immersive/resonant-stone-and-the-rolling-reset-cover.webp",
+    "watch_url": "https://rumble.com/v7kfas6-resonant-stone-and-the-rolling-reset.html",
+    "duration": "18:09",
+    "order": 1002
+  },
+  "old_time_radio": {
+    "title": "The Buried Conduit",
+    "embed_url": "https://rumble.com/embed/v7i8wh2/?pub=4p0ieu",
+    "blurb": "The Twenty-First Memory Radio Theatre presents The Buried Conduit — a repairman follows the Tartarian grid's hum down into the conduit the reset crews buried beneath the rebuilt streets.",
+    "cover_image": "images/radio/the-buried-conduit-cover.webp",
+    "watch_url": "https://rumble.com/v7kf9ek-the-buried-conduit.html",
+    "duration": "27:18",
+    "order": 1001
+  },
+  "news": {
+    "title": "Liquefied Ground and the Seventh Reset",
+    "embed_url": "https://rumble.com/embed/v7i8yvc/?pub=4p0ieu",
+    "blurb": "Twenty-First Memory News reports Liquefied Ground and the Seventh Reset — how the seventh reset turned the ground to liquid beneath the old cities, and why the eighth never came.",
+    "cover_image": "images/news/liquefied-ground-and-the-seventh-reset-cover.webp",
+    "watch_url": "https://rumble.com/v7kfbsu-liquefied-ground-and-the-seventh-reset.html",
+    "duration": "26:01",
+    "order": 1001
   }
 }

@@ -29,5 +29,41 @@
     "title": "Oopa Artifacts",
     "totalQuestions": 25,
     "description": "Test your grasp of Oopa Artifacts — Out Of Place Artefacts, Energy Weapons, giants, Tuning Forks, Atmospheric Condensers, and the suppression of pre-reset proof."
+  },
+  "comic": {
+    "title": "How Trains Ran Without Coal",
+    "reader_href": "comics/how-trains-ran-without-coal.html",
+    "cover_image": "images/comics/how-trains-ran-without-coal-cover.webp",
+    "drive_file_id": "1al7KzBHnAosOmUefI7l2i6v8tWUxyRg7",
+    "pages": 11,
+    "blurb": "Lira, Tavi and Pip find an 1867 photograph of a train that ran 305 miles with no coal car — and one surviving copper dome explains how: an Atmospheric Condenser drinking power from the ley-line grid beneath the rails, ripped off and smelted in 1887 so every mile could be metered.",
+    "order": 1003
+  },
+  "immersive_audio": {
+    "title": "Seams Beneath the Seventh Reset",
+    "embed_url": "https://rumble.com/embed/v7i9vlw/?pub=4p0ieu",
+    "blurb": "Step inside the seams of the seventh reset: an 1867 locomotive photographed with no coal tender, giants printed in the newspapers then carried away, and the tuning forks and atmospheric condensers melted under the 1887 Smelting Order — the buried layers of the world that came before, still testifying beneath our feet.",
+    "cover_image": "images/immersive/seams-beneath-the-seventh-reset-cover.webp",
+    "watch_url": "https://rumble.com/v7kg8je-seams-beneath-the-seventh-reset.html",
+    "duration": "27:25",
+    "order": 1003
+  },
+  "old_time_radio": {
+    "title": "The Basement Below the Story",
+    "embed_url": "https://rumble.com/embed/v7i9ua2/?pub=4p0ieu",
+    "blurb": "The 21st Memory Radio Theatre presents The Basement Below the Story — after closing time, two investigators slip into a museum's basement vaults, where the out-of-place artifacts of an earlier high-tech world are kept locked away from the story told upstairs.",
+    "cover_image": "images/radio/the-basement-below-the-story-cover.webp",
+    "watch_url": "https://rumble.com/v7kg77k-the-basement-below-the-story.html",
+    "duration": "30:08",
+    "order": 1003
+  },
+  "news": {
+    "title": "Buried Relics, Smelted Condensers, and Planted History",
+    "embed_url": "https://rumble.com/embed/v7i9uyy/?pub=4p0ieu",
+    "blurb": "21st Memory News reports on the buried evidence: a petrified hat and a stone-hard book locked in museum basements, giant skeletons and smelted train condensers vanished from public view — the out-of-place artifacts of earlier high-tech worlds, buried by every reset, with a tidier history planted on top.",
+    "cover_image": "images/news/buried-relics,-smelted-condensers,-and-planted-history-cover.webp",
+    "watch_url": "https://rumble.com/v7kg7wg-buried-relics-smelted-condensers-and-planted-history.html",
+    "duration": "28:55",
+    "order": 1003
   }
 }

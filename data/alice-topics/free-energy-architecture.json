@@ -29,5 +29,23 @@
     "title": "Free Energy Architecture",
     "totalQuestions": 25,
     "description": "Test your understanding of Free Energy Architecture — nodes and ley lines, temples sung into form, daily resonance, and the capped grid."
+  },
+  "comic": {
+    "title": "Stone Circuits Beneath the City",
+    "reader_href": "comics/stone-circuits-beneath-the-city.html",
+    "cover_image": "images/comics/stone-circuits-beneath-the-city-cover.webp",
+    "drive_file_id": "1EuC8vmgW6QdwhMge9WDWBWwRNi7DTtQx",
+    "pages": 13,
+    "blurb": "Lira, Tavi and Pip follow the hum under the city stones — cathedrals on energy nodes, altars capping crystals, and a current that was metered, never switched off.",
+    "order": 1000
+  },
+  "immersive_audio": {
+    "title": "The Grid Beneath the Stone",
+    "embed_url": "https://rumble.com/embed/v7i66o0/?pub=4p0ieu",
+    "blurb": "Stand in a cathedral, then walk two streets over into a columned bank — same stone, same geometry, same circuit. Beneath both runs the grid: resonant architecture drawing free energy from the sky and grounding it through the earth.",
+    "cover_image": "images/immersive/the-grid-beneath-the-stone-cover.webp",
+    "watch_url": "https://rumble.com/v7kcjli-the-grid-beneath-the-stone.html",
+    "duration": "34:19",
+    "order": 1000
   }
 }

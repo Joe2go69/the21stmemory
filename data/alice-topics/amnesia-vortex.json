@@ -29,5 +29,23 @@
     "title": "Amnesia Vortex",
     "totalQuestions": 25,
     "description": "Test your understanding of Amnesia Vortex — the memory wipe laid over the sun, the library of lives, and the memory now returning."
+  },
+  "comic": {
+    "title": "The Sun's Hidden Memory Trap",
+    "reader_href": "comics/the-suns-hidden-memory-trap.html",
+    "cover_image": "images/comics/the-suns-hidden-memory-trap-cover.webp",
+    "drive_file_id": "1wpJ8e3U4hmT0RLpv6fvntjWRHAyfyClY",
+    "pages": 12,
+    "blurb": "Lira, Tavi and Pip follow a returning sol through the sun's hidden trap — false bands, a decoy grandma, and fifteen minutes to forget.",
+    "order": 7
+  },
+  "immersive_audio": {
+    "title": "The Crystalline Gate and Returning Memory",
+    "embed_url": "https://rumble.com/embed/v7htxv6/?pub=4p0ieu",
+    "blurb": "Step inside the crystalline gate in sound and music — the sun as a living stargate, the memory wipe dismantled, and the withheld memory returning.",
+    "cover_image": "images/immersive/the-crystalline-gate-and-returning-memory-cover.webp",
+    "watch_url": "https://rumble.com/v7k0aso-the-crystalline-gate-and-returning-memory.html",
+    "duration": "26:33",
+    "order": 1
   }
 }

@@ -23,5 +23,14 @@
     "title": "EMF White Flash",
     "totalQuestions": 25,
     "description": "Test your understanding of EMF White Flash — the charging light, the three flashes, and who stays or goes home."
+  },
+  "comic": {
+    "title": "Thirty Seconds of White Light",
+    "reader_href": "comics/thirty-seconds-of-white-light.html",
+    "cover_image": "images/comics/thirty-seconds-of-white-light-cover.webp",
+    "drive_file_id": "1czYRUcC6Vsg8xXvFVQzybNmA3k9VJqk1",
+    "pages": 12,
+    "blurb": "Lira and Tavi stand among the crystals and look up at a beam from the sky ships. Tavi asks if the light is a weapon, and Lira tells him to stay steady and watch.",
+    "order": 4
   }
 }

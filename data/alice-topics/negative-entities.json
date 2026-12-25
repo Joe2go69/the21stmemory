@@ -29,5 +29,14 @@
     "title": "Negative Entities",
     "totalQuestions": 25,
     "description": "Test your understanding of Negative Entities — the parasitic cartel that farmed the Known Lands, and the machinery left running after the operators were removed."
+  },
+  "comic": {
+    "title": "When the Spirit Tree Fell",
+    "reader_href": "comics/when-the-spirit-tree-fell.html",
+    "cover_image": "images/comics/when-the-spirit-tree-fell-cover.webp",
+    "drive_file_id": "1EJ8kFE8Oll3YicsA67w9uzicdz1EcewP",
+    "pages": 12,
+    "blurb": "Tavi, Lira, and Pip stand on the stump of the fallen Spirit Tree and notice gold pulsing under the dead stone. Something huge still sleeps underneath.",
+    "order": 2
   }
 }
