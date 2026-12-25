@@ -25660,3 +25660,101 @@ html.js .codex-topic-index { display: none !important; }
 .recent-card__btn{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;padding:10px 14px;border-radius:999px;border:1px solid rgba(167,139,250,.8);background:rgba(139,61,255,.18);color:#F3EFFF;font-weight:600;font-size:14px;cursor:pointer;text-decoration:none}
 .recent-card__btn svg{width:14px;height:14px;fill:currentColor}
 @media (max-width:760px){.hub-spotlights{grid-template-columns:1fr}.recent-card{flex-wrap:wrap}.recent-card__btn{flex:1 1 100%;justify-content:center;margin-top:4px}}
+
+/* ---- Phase 2 PR 2: end-of-topic quiz invitation (2.8), Oracle links, comic chaining, coming-soon next steps (2.10) ---- */
+.dive-quiz-invite {
+  display: flex;
+  flex-direction: row !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+  margin-top: 2rem;
+  padding: 1.5rem 1.75rem;
+  border-radius: var(--radius-card, 18px);
+  border: 1px solid rgba(217, 164, 65, 0.38) !important;
+  background:
+    radial-gradient(ellipse 70% 90% at 0% 0%, rgba(217, 164, 65, 0.12) 0%, transparent 60%),
+    linear-gradient(165deg, rgba(255, 255, 255, 0.05) 0%, transparent 45%),
+    #1A1433 !important;
+  box-shadow: var(--surface-tier-elevated);
+}
+.dive-quiz-invite__copy { min-width: 0; }
+.dive-quiz-invite__kicker {
+  margin: 0 0 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #E3B75A;
+}
+.dive-quiz-invite__title {
+  margin: 0 0 0.4rem;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.2rem, 1.05rem + 0.6vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--text-primary, #F3EFFF);
+}
+.dive-quiz-invite__lead {
+  margin: 0;
+  color: var(--text-prose, #CFC3F2);
+  line-height: 1.6;
+  font-size: var(--fs-ui, 1rem);
+}
+.dive-quiz-invite__btn {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 3.05rem;
+  white-space: nowrap;
+  text-decoration: none;
+}
+@media (max-width: 720px) {
+  .dive-quiz-invite {
+    flex-direction: column !important;
+    align-items: stretch;
+    padding: 1.35rem 1.25rem;
+    text-align: left;
+  }
+  .dive-quiz-invite__btn { width: 100%; white-space: normal; text-align: center; }
+}
+
+.dive-continue__oracle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  margin: 1.1rem 0 0;
+  padding-top: 0.95rem;
+  border-top: 1px solid rgba(124, 58, 237, 0.22);
+  font-size: 0.95rem;
+}
+.dive-continue__oracle-note,
+.quiz-results-oracle__note {
+  color: var(--text-muted, #B7A6E8);
+  font-size: 0.88rem;
+}
+.quiz-results-oracle {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  margin: 1.25rem 0 0;
+  font-size: 0.95rem;
+}
+
+.comic-chain { margin: 0 0 3rem; }
+@media (max-width: 640px) {
+  .comic-chain { grid-template-columns: 1fr; }
+  .comic-chain .topic-prev-next__link--next { justify-content: flex-start; text-align: left; }
+}
+.comic-chain .topic-prev-next__link--prev { justify-content: flex-start; text-align: left; }
+
+.topics-main-root-ready {
+  margin: 0.6rem 0 0;
+  font-size: 0.98rem;
+}

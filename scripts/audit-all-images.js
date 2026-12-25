@@ -92,6 +92,11 @@ function auditBuiltPages() {
   const pages = [];
   for (const name of fs.readdirSync(ROOT)) if (name.endsWith('.html')) pages.push(path.join(ROOT, name));
   for (const dir of ['dive', 'quiz']) listFiles(path.join(ROOT, dir)).forEach(f => { if (f.endsWith('.html')) pages.push(f); });
+  // decodeURI leaves reserved characters such as commas (%2C) encoded, but some
+  // cover files have commas in their names, so decode the full path.
+  const decodeLocalPath = (value) => {
+    try { return decodeURIComponent(value); } catch (_) { return decodeURI(value); }
+  };
   const issues = [];
   const META = /<meta\s+(?:property|name)=["'](og:image|twitter:image)["']\s+content=["']([^"']+)["']/gi;
   const IMG = /<img\b[^>]*?\ssrc=["']([^"']+)["']/gi;
@@ -106,8 +111,8 @@ function auditBuiltPages() {
       else if (/^(https?:)?\/\//i.test(ref)) return; // third-party host
       else local = ref.split(/[?#]/)[0];
       const target = local.startsWith('/')
-        ? path.join(ROOT, decodeURI(local))
-        : path.join(path.dirname(page), decodeURI(local));
+        ? path.join(ROOT, decodeLocalPath(local))
+        : path.join(path.dirname(page), decodeLocalPath(local));
       if (!fs.existsSync(target) || !fs.statSync(target).isFile()) issues.push({ file: rel(page), ref, kind });
     };
     let m;

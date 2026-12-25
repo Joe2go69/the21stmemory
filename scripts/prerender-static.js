@@ -136,7 +136,8 @@ function renderTopicIndexList(sourceId, items) {
     const dive = `dive/${sourceId}/${t.id}.html`;
     const hasPage = fs.existsSync(path.join(ROOT, dive));
     const label = esc(t.title) + (soon ? ' <span class="codex-topic-index__soon">(coming soon)</span>' : '');
-    const name = hasPage && !soon ? `<a href="${dive}">${label}</a>` : `<span>${label}</span>`;
+    // Coming-soon topics that have a stub page link to it (the page offers next steps); titles-only nodes stay plain.
+    const name = hasPage ? `<a href="${dive}">${label}</a>` : `<span>${label}</span>`;
     const kids = t.subtopics?.length ? renderTopicIndexList(sourceId, t.subtopics) : '';
     return `<li>${name}${kids}</li>`;
   }).join('\n');

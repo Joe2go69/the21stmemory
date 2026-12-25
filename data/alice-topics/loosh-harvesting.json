@@ -29,5 +29,23 @@
     "title": "Loosh Harvesting",
     "totalQuestions": 25,
     "description": "Test your understanding of Loosh Harvesting — how pain was farmed as food and fuel, and why that harvest has ended."
+  },
+  "comic": {
+    "title": "The Black Sun's Siphon",
+    "reader_href": "comics/the-black-suns-siphon.html",
+    "cover_image": "images/comics/the-black-suns-siphon-cover.webp",
+    "drive_file_id": "1O1uAWIV1VHjJNLN93m5wH8pnGlLAZ7d-",
+    "pages": 12,
+    "blurb": "Lira, Tavi and Pip trace the old northern lights back to a hidden harvest: city grids gathered loosh, underground banks stored it, and the Black Sun beneath Mt. Meru vented it to a station behind the moon. Now the siphon is over and the Spirit Tree stands restored.",
+    "order": 8
+  },
+  "immersive_audio": {
+    "title": "Cities, Grids, and the Vanished Harvest",
+    "embed_url": "https://rumble.com/embed/v7i1sgo/?pub=4p0ieu",
+    "blurb": "An immersive audio journey through the loosh economy — grid cities as circuit boards gathering daily friction, storage banks beneath the streets, the Black Sun battery at the centre, and the harvest that has now vanished.",
+    "cover_image": "images/immersive/cities,-grids,-and-the-vanished-harvest-cover.webp",
+    "watch_url": "https://rumble.com/v7k85e6-cities-grids-and-the-vanished-harvest.html",
+    "duration": "32:19",
+    "order": 2
   }
 }

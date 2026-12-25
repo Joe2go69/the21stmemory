@@ -26,7 +26,7 @@ const CODEX_SERIES_RANK = ['alice', 'revelations', 'ascension', 'breakdown', 'sp
 
 const CHOOSER_HEADER = `
       <header class="page-hero page-hero--interior max-w-3xl mx-auto text-center">
-        <h1 class="page-hero-title page-hero-title--hub font-semibold tracking-tighter leading-none mb-4">Choose a transmission</h1>
+        <h1 class="page-hero-title page-hero-title--hub font-semibold tracking-tighter leading-none mb-4">Choose a series</h1>
         <p class="page-hero-lead max-w-xl mx-auto text-base md:text-lg text-mem-muted font-normal mb-3">Each Codex shelf is one source series. Open one to browse its topics.</p>
         <p class="mb-0"><a href="codex.html" class="text-link">← Back to Codex</a></p>
       </header>

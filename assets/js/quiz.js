@@ -1152,6 +1152,10 @@
           <a href="${escapeHtml(resolveQuizzesHubHref())}" class="btn-secondary"><span>Back to Quizzes</span></a>
           <a href="${escapeHtml(resolveTopicHref(d, el.root))}" class="btn-secondary"><span>Back to topic</span></a>
         </div>
+        <p class="quiz-results-oracle">
+          <a href="https://notebooklm.google.com/notebook/53f2bdde-0bf2-4399-b713-87e3656ca981" target="_blank" rel="noopener noreferrer" class="text-link">Ask the 21st Oracle <span aria-hidden="true">→</span></a>
+          <span class="quiz-results-oracle__note">Questions answered from this archive. Google account required.</span>
+        </p>
         <p class="quiz-score-card-note sr-only" id="quiz-score-card-note">Makes a picture of your score to share or save. Nothing is uploaded.</p>
         ${renderNextQuiz()}
         ${renderReview()}

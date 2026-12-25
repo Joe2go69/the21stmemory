@@ -152,6 +152,11 @@ function topicOrDescendantMatches(item, statusFilter) {
   return (item.subtopics || []).some((child) => topicOrDescendantMatches(child, statusFilter));
 }
 
+/** Master Mind Map nodes are titles only (no stub pages yet); every other coming-soon topic has a stub page. */
+function soonTopicHasPage(sourceId) {
+  return sourceId !== 'mind-map';
+}
+
 function renderTopicLeaf(sourceId, leaf, extraClass = '', staggerIndex = 0, parentSoon = false) {
   if (!shouldShowTopic(leaf, topicsPageState.filters.status)) return '';
   const leafPh = leaf.is_placeholder;
@@ -164,6 +169,10 @@ function renderTopicLeaf(sourceId, leaf, extraClass = '', staggerIndex = 0, pare
   const topicAttrs = `data-topic-id="${TopicUtils.escapeAttr(leaf.id)}" id="topic-${TopicUtils.escapeAttr(leaf.id)}" style="--leaf-i:${staggerIndex}"`;
   const label = `<span class="topic-leaf-btn__label">${TopicUtils.escapeHtml(leaf.title)}</span>${leafBadge}`;
   if (leafPh) {
+    // Coming-soon topics in a series with stub pages open their own page, which offers next steps.
+    if (soonTopicHasPage(sourceId)) {
+      return `<a href="${TopicUtils.escapeAttr(TopicUtils.topicHref(sourceId, leaf.id, true))}" class="${leafClasses}" ${topicAttrs} title="Coming soon — in preparation">${label}</a>`;
+    }
     return `<span class="${leafClasses}" ${topicAttrs} aria-disabled="true" title="Coming soon">${label}</span>`;
   }
   return `
@@ -202,7 +211,9 @@ function renderSubtopic(sourceId, sub, options = {}) {
         : `Show nested topics in ${sub.title}`;
       const nameInner = `<span class="category-toggle-btn__label flex-1 min-w-0">${TopicUtils.escapeHtml(sub.title)}</span>${subBadge}<span class="topic-control-count flex-shrink-0" aria-hidden="true">${visibleLeaves.length}</span>`;
       const name = subPh
-        ? `<span class="topic-section-name topic-section-name--static">${nameInner}</span>`
+        ? (soonTopicHasPage(sourceId)
+          ? `<a href="${TopicUtils.escapeAttr(TopicUtils.topicHref(sourceId, sub.id, true))}" class="topic-section-name" title="Coming soon — in preparation">${nameInner}</a>`
+          : `<span class="topic-section-name topic-section-name--static">${nameInner}</span>`)
         : `<a href="${TopicUtils.escapeAttr(TopicUtils.topicHref(sourceId, sub.id, false))}" class="topic-section-name">${nameInner}</a>`;
 
       return `
@@ -231,7 +242,10 @@ function renderSubtopic(sourceId, sub, options = {}) {
   const topicAttrs = `data-topic-id="${TopicUtils.escapeAttr(sub.id)}" id="topic-${TopicUtils.escapeAttr(sub.id)}"`;
   const label = `<span class="category-toggle-btn__label flex-1 min-w-0">${TopicUtils.escapeHtml(sub.title)}</span>${subBadge}`;
   const row = subPh
-    ? `<div class="category-toggle-btn category-toggle-btn--static" aria-disabled="true" title="Coming soon">${label}</div>`
+    ? (soonTopicHasPage(sourceId)
+      ? `<a href="${TopicUtils.escapeAttr(TopicUtils.topicHref(sourceId, sub.id, true))}" class="category-toggle-btn category-toggle-btn--soon" ${topicAttrs} title="Coming soon — in preparation">${label}</a>`
+      : `<div class="category-toggle-btn category-toggle-btn--static" aria-disabled="true" title="Coming soon">${label}</div>`)
+
     : `<a href="${TopicUtils.escapeAttr(TopicUtils.topicHref(sourceId, sub.id, false))}" class="category-toggle-btn" ${topicAttrs}>${label}</a>`;
   return `
     <div class="topic-section-group"${spanAttr}${subPh ? ` ${topicAttrs}` : ''}>
@@ -260,7 +274,7 @@ function renderMainRootBlock(sourceId, root) {
           <p class="topic-main-root-desc">${TopicUtils.escapeHtml(root.description || '')}</p>
           <div class="topic-main-root-footer">
             <span class="topic-main-root-explore">
-              ${isPh ? 'Coming soon' : 'Begin the transmission <span aria-hidden="true">→</span>'}
+              ${isPh ? 'Coming soon' : 'Start with the Essence <span aria-hidden="true">→</span>'}
             </span>
           </div>
         </div>`;
@@ -526,7 +540,8 @@ function renderMainRootSection() {
     <div class="topics-main-root-section" data-source="${TopicUtils.escapeAttr(sourceId)}">
       <div class="topics-main-root-header">
         <h2 class="topics-main-root-heading">Where to Begin</h2>
-        <p class="topics-main-root-subheading">Start with the Essence of the Series — a complete overview before exploring each category below.</p>
+        <p class="topics-main-root-subheading">Start with the Essence of the Series — a complete overview before exploring each category below.</p>${sourceId === 'mind-map' ? `
+        <p class="topics-main-root-ready"><a href="codex.html" class="text-link">While the map is being built, read the ready topics in the Codex <span aria-hidden="true">→</span></a></p>` : ''}
       </div>
       ${visibleRoots.map(root => renderMainRootBlock(sourceId, root)).join('')}
     </div>
@@ -1027,7 +1042,7 @@ async function renderTransmissionChooser(ids) {
   const sourceIds = Array.isArray(ids) ? ids.filter(Boolean) : [];
 
   topicsPageState.sourceId = '';
-  document.title = 'Choose a transmission | 21st Memory';
+  document.title = 'Choose a series | 21st Memory';
 
   if (exploreEl) exploreEl.hidden = true;
 
@@ -1039,7 +1054,7 @@ async function renderTransmissionChooser(ids) {
   if (headerEl && !headerEl.querySelector('h1')) {
     headerEl.innerHTML = `
       <header class="page-hero page-hero--interior max-w-3xl mx-auto text-center">
-        <h1 class="page-hero-title page-hero-title--hub font-semibold tracking-tighter leading-none mb-4">Choose a transmission</h1>
+        <h1 class="page-hero-title page-hero-title--hub font-semibold tracking-tighter leading-none mb-4">Choose a series</h1>
         <p class="page-hero-lead max-w-xl mx-auto text-base md:text-lg text-mem-muted font-normal mb-3">Each Codex shelf is one source series. Open one to browse its topics.</p>
         <p class="mb-0"><a href="codex.html" class="text-link">← Back to Codex</a></p>
       </header>

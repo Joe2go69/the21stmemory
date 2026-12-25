@@ -29,5 +29,14 @@
     "title": "Spiritual Awakening",
     "totalQuestions": 25,
     "description": "Test your understanding of Spiritual Awakening — the first stepping-stone, twigging, the uninstallation, the scare-event sequence, and the remembering."
+  },
+  "comic": {
+    "title": "When the Dome Comes Off",
+    "reader_href": "comics/when-the-dome-comes-off.html",
+    "cover_image": "images/comics/when-the-dome-comes-off-cover.webp",
+    "drive_file_id": "1tbJCDKzMOmacR1wwwb5uXfUhi2qVb1ns",
+    "pages": 12,
+    "blurb": "Lira and Tavi stand on the 178,000-year track and look up at the dome. Every sol has walked that loop — and they are ready to see how it ends.",
+    "order": 6
   }
 }

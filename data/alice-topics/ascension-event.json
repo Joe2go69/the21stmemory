@@ -29,5 +29,14 @@
     "title": "Ascension Event",
     "totalQuestions": 25,
     "description": "Test your understanding of Ascension Event — the charging light, the three flashes, the portal, and who stays to heal."
+  },
+  "comic": {
+    "title": "Thirty Seconds Beyond the Dome",
+    "reader_href": "comics/thirty-seconds-beyond-the-dome.html",
+    "cover_image": "images/comics/thirty-seconds-beyond-the-dome-cover.webp",
+    "drive_file_id": "1zN8wPy4wtM8IsRJgOFTofSuxO7D-1B7V",
+    "pages": 11,
+    "blurb": "Lira and Tavi stand among the crystals and look up past the dome. Ships are coming in above it.",
+    "order": 5
   }
 }

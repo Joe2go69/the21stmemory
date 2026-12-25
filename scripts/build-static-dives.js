@@ -875,6 +875,10 @@ function renderContinueLearning({ sourceId, quiz, lastUpdated, assetBase = ASSET
       <a href="${assetBase}source.html" class="btn-secondary dive-continue__btn">Sit with the Source</a>
       <a href="${assetBase}series-${encodeURIComponent(sourceId)}.html#explore-topics" class="text-link dive-continue__link">More topics in this series →</a>
     </div>
+    <p class="dive-continue__oracle">
+      <a href="${ORACLE_URL}" target="_blank" rel="noopener noreferrer" class="text-link">Ask the 21st Oracle →</a>
+      <span class="dive-continue__oracle-note">Questions answered from this archive. Google account required.</span>
+    </p>
     <p class="dive-continue__disclaimer">
       AI may miss higher-dimensional nuance. Prefer the raw transmissions when anything feels incomplete.
       ${lastUpdated ? `<span class="dive-continue__updated"> · Updated ${escapeHtml(formatHeroDate(lastUpdated))}</span>` : ''}
@@ -884,12 +888,44 @@ function renderContinueLearning({ sourceId, quiz, lastUpdated, assetBase = ASSET
   <p class="dive-support-note">This topic is free to share. <a href="${assetBase}support.html" class="text-link">Support the archive →</a></p>`;
 }
 
+const ORACLE_URL = 'https://notebooklm.google.com/notebook/53f2bdde-0bf2-4399-b713-87e3656ca981';
+
+/**
+ * 2.8 — End-of-topic quiz invitation (Lumen P1-3 · Verity P1-9).
+ * The quiz button sits at the top of the dive; long reports end many screens later,
+ * so every ready topic that has a quiz closes the read → recall loop here.
+ */
+function renderQuizInvite({ quiz, title }) {
+  const quizHref = quiz?.href ? withAsset(String(quiz.href).replace(/^\//, '')) : '';
+  if (!quizHref) return '';
+  return `
+  <aside class="dive-quiz-invite content-card static-card" aria-labelledby="dive-quiz-invite-title">
+    <div class="dive-quiz-invite__copy">
+      <p class="dive-quiz-invite__kicker">Check your memory</p>
+      <h2 class="dive-quiz-invite__title" id="dive-quiz-invite-title">How much of ${escapeHtml(title)} stayed with you?</h2>
+      <p class="dive-quiz-invite__lead">Answer the Living Truth quiz for this topic and see what you remember.</p>
+    </div>
+    <a href="${escapeAttr(quizHref)}" class="btn-primary dive-quiz-invite__btn">${escapeHtml(quizCtaLabel(quiz.title || title || 'Living Truth'))} <span aria-hidden="true">→</span></a>
+  </aside>`;
+}
+
+/** Coming-soon deck: never repeat the title; say plainly what is on the way. */
+function stubDeck(title, description) {
+  const d = String(description || '').trim();
+  if (!d || d.toLowerCase() === String(title || '').trim().toLowerCase()) {
+    return `In preparation: the report, infographics, slide deck and videos for ${title}.`;
+  }
+  return d;
+}
+
 function renderStubActions({ sourceId, assetBase = ASSET_BASE }) {
   return `
   <div class="dive-stub-actions">
     <a href="${assetBase}series-${encodeURIComponent(sourceId)}.html#explore-topics" class="btn-primary dive-continue__btn">Browse ready topics</a>
-    <a href="${assetBase}quizzes.html" class="btn-secondary dive-continue__btn">Living Truth Quizzes</a>
-    <a href="${assetBase}network.html" class="btn-secondary dive-continue__btn">Thalon Thor Network</a>
+    <a href="#random" class="btn-secondary dive-continue__btn js-random-topic">Random Topic</a>
+    <a href="${assetBase}codex.html" class="btn-secondary dive-continue__btn">Explore the Codex</a>
+    <a href="${assetBase}quizzes.html" class="btn-secondary dive-continue__btn">Quizzes</a>
+    <a href="${assetBase}network.html" class="btn-secondary dive-continue__btn">Network</a>
   </div>
   ${telegramAside()}`;
 }
@@ -1103,7 +1139,7 @@ ${heroBanner}
             <p class="page-hero-eyebrow">${escapeHtml(sourceTitle)} · Coming soon</p>
             <h1 class="page-hero-title--dive">${escapeHtml(title)}</h1>
             <div class="deep-dive-hero-accent" aria-hidden="true"></div>
-            <p class="text-[17px] text-mem-secondary max-w-[52ch] leading-relaxed mt-4">${escapeHtml(description)}</p>
+            <p class="text-[17px] text-mem-secondary max-w-[52ch] leading-relaxed mt-4">${escapeHtml(stubDeck(title, description))}</p>
             <div class="mt-8 flex flex-wrap gap-3">
               <a href="${ASSET_BASE}codex.html" class="btn-secondary btn-secondary--sm">← Back to Codex</a>
               <a href="${ASSET_BASE}series-${encodeURIComponent(sourceId)}.html#explore-topics" class="btn-secondary btn-secondary--sm">← Back to Topics</a>
@@ -1112,13 +1148,13 @@ ${heroBanner}
         </div>
       </div>
       <div class="max-w-2xl mx-auto text-center py-16 px-6">
-        <h2 class="text-3xl font-semibold tracking-tighter mb-4">This topic continues to unfold</h2>
+        <h2 class="text-3xl font-semibold tracking-tighter mb-4">This topic is being prepared</h2>
         <p class="text-mem-soft text-lg leading-relaxed mb-8">
-          The complete Codex experience for this topic is being prepared — infographics, slide decks, videos, and a deep-dive report. Ready entries are already available in the archive.
+          More on ${escapeHtml(title)} is being added to the archive. Everything marked ready is open now — keep reading with a ready topic in this series, let Random Topic choose, or explore the Codex.
         </p>
         ${flags.hasComic ? `<div class="mt-8 mb-8 text-left">${renderComicCard(topic.comic)}</div>` : ''}
         ${renderStubActions({ sourceId })}
-        <div class="text-xs text-mem-dim tracking-wide mt-8">Not indexed yet · Content in preparation</div>
+        <div class="text-xs text-mem-dim tracking-wide mt-8">In preparation</div>
       </div>
     </div>`;
   } else {
@@ -1272,10 +1308,11 @@ ${heroBanner}
           </div>
         </div>
         ${renderStarterPath(sourceId, topic.id, 'end')}${renderPrevNext({ prev, next, sourceId })}
+        ${renderQuizInvite({ quiz, title })}
         ${continueBlock}
       </div>
     </div>`
-        : `<div class="max-w-6xl mx-auto px-6 mb-12">${renderStarterPath(sourceId, topic.id, 'end')}${renderPrevNext({ prev, next, sourceId })}${continueBlock}</div>`
+        : `<div class="max-w-6xl mx-auto px-6 mb-12">${renderStarterPath(sourceId, topic.id, 'end')}${renderPrevNext({ prev, next, sourceId })}${renderQuizInvite({ quiz, title })}${continueBlock}</div>`
     }`;
   }
 
