@@ -492,7 +492,7 @@ function paintHomeResume() {
   el.innerHTML = '<div class="home-welcome__inner">'
     + '<p class="home-welcome__label"><span class="home-welcome__dot" aria-hidden="true"></span>Welcome back</p>'
     + '<ul class="home-welcome__list">' + shown.map((c) =>
-      `<li><a class="home-welcome__item" href="${escapeHtml(c.href)}"><small>${escapeHtml(c.eyebrow)}</small><strong>${escapeHtml(c.title)}</strong><span class="home-welcome__go" aria-hidden="true">→</span></a></li>`
+      `<li><a class="home-welcome__item" href="${escapeHtml(c.href)}"><span class="home-welcome__text"><small>${escapeHtml(c.eyebrow)}</small><strong>${escapeHtml(c.title)}</strong>${c.sub ? `<span class="home-welcome__sub">${escapeHtml(c.sub)}</span>` : ''}</span><span class="home-welcome__go" aria-hidden="true">→</span></a></li>`
     ).join('') + '</ul></div>';
   el.hidden = false;
   document.body.classList.add('home-returning');

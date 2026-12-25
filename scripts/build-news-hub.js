@@ -153,7 +153,7 @@ const html = `<!DOCTYPE html>
         { img: 'radio-banner', eyebrow: '📻 Old-time radio', title: '21st Memory Radio', line: 'Radio dramas — turn the lights down and listen →', href: '../radio/' },
         { img: 'immersion-banner', eyebrow: '🌊 Immersive audio', title: '21st Memory Immersion', line: 'Each topic heard from inside →', href: '../listen/' },
       ])}
-      ${spotlightsHTML(randomCardHTML({ mode: 'audio', sub: 'Plays a random bulletin from this page. No choosing \u2014 just press it and listen.', btn: 'Play random' }), recentCardHTML({ title: recent.title, sub: (recent.series ? recent.series + ' \u00b7 ' : '') + 'News' + (recent.duration ? ' \u00b7 ' + recent.duration : ''), img: recent.cover_image ? ASSET_BASE + recent.cover_image : '', embed: recent.embed_url, btn: 'Play' }))}
+      ${spotlightsHTML(randomCardHTML({ mode: 'audio', sub: 'Plays a random bulletin from this page. No choosing \u2014 just press it and listen.', btn: 'Play random' }), recentCardHTML({ title: recent.title, sub: (recent.series ? recent.series + ' \u00b7 ' : '') + 'News' + (recent.duration ? ' \u00b7 ' + recent.duration : ''), img: ASSET_BASE + 'images/news-banner-800.webp', embed: recent.embed_url, btn: 'Play' }))}
       <div data-hub-list>
       ${episodes.length > 2 ? filterHTML('Filter episodes…') : ''}
       ${episodes.length ? groupHTML('Episodes', episodes.length + ' episode' + (episodes.length === 1 ? '' : 's') + ', in order', true, episodes.map((ep, i) => rowHTML(ep, i)).join('\n')) : ''}
