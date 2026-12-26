@@ -1345,6 +1345,55 @@ function initSectionScrollSpy() {
     }
     if ((ev.metaKey || ev.ctrlKey) && ev.key.toLowerCase() === 'k') { ev.preventDefault(); openSearch(); }
   });
+  // Phase 3 item 3.3: swipe-row cues. Horizontal rows get edge fades on the
+  // side(s) where more cards wait off-screen, plus a small "Swipe for more" hint.
+  (function () {
+    var ROW_SELECTOR = '.series-card-row, .home-shelf__grid, .home-readings, .listen-cards';
+    var rows = [];
+    function isSwipeable(el) {
+      return el.scrollWidth - el.clientWidth > 8 && el.clientWidth > 0;
+    }
+    function update(el) {
+      var max = el.scrollWidth - el.clientWidth;
+      var swipe = isSwipeable(el);
+      el.classList.toggle('swipe-row', swipe);
+      el.classList.toggle('swipe-row--more-left', swipe && el.scrollLeft > 6);
+      el.classList.toggle('swipe-row--more-right', swipe && el.scrollLeft < max - 6);
+      var hint = el.__swipeHint;
+      if (hint) hint.hidden = !(swipe && el.scrollLeft < max - 6);
+    }
+    function ensureHint(el) {
+      if (el.__swipeHint || el.hasAttribute('data-no-swipe-hint')) return;
+      var hint = document.createElement('p');
+      hint.className = 'swipe-row-hint';
+      hint.setAttribute('aria-hidden', 'true');
+      hint.innerHTML = 'Swipe for more <span aria-hidden="true">→</span>';
+      el.insertAdjacentElement('afterend', hint);
+      el.__swipeHint = hint;
+    }
+    function refresh() {
+      document.querySelectorAll(ROW_SELECTOR).forEach(function (el) {
+        if (rows.indexOf(el) === -1) {
+          rows.push(el);
+          el.addEventListener('scroll', function () { update(el); }, { passive: true });
+          ensureHint(el);
+        }
+        update(el);
+      });
+    }
+    refresh();
+    window.addEventListener('resize', refresh);
+    window.addEventListener('load', refresh);
+    // Rows painted later by page scripts (Codex cards, shelves) get the cue too.
+    if (window.MutationObserver) {
+      var pending = false;
+      new MutationObserver(function () {
+        if (pending) return;
+        pending = true;
+        setTimeout(function () { pending = false; refresh(); }, 120);
+      }).observe(document.body, { childList: true, subtree: true });
+    }
+  })();
   // Bottom nav active section
   (function () {
     var p = location.pathname;

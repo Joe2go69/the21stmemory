@@ -17,6 +17,31 @@ const { compareAddedDesc } = require('./lib/topic-added');
 const { topicSrcset, infographicDisplay } = require('./lib/image-variants');
 
 const ROOT = path.join(__dirname, '..');
+
+// Portrait and square hero art (ratio under 1.2) gets the split / whole-art hero
+// instead of the 21:9 banner crop (Phase 3 item 3.14).
+function webpSize(file) {
+  try {
+    const b = fs.readFileSync(file);
+    if (b.toString('ascii', 0, 4) !== 'RIFF' || b.toString('ascii', 8, 12) !== 'WEBP') return null;
+    const chunk = b.toString('ascii', 12, 16);
+    if (chunk === 'VP8X') return [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
+    if (chunk === 'VP8 ') return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+    if (chunk === 'VP8L') {
+      const bits = b.readUInt32LE(21);
+      return [(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1];
+    }
+  } catch (_) {
+    /* missing file: fall back to the banner */
+  }
+  return null;
+}
+function heroArtSize(rel) {
+  const clean = String(rel || '').split('?')[0].replace(/^\.?\//, '');
+  if (!clean || /^https?:/i.test(clean)) return null;
+  return webpSize(path.join(ROOT, clean));
+}
+
 const BASE_URL = 'https://21stmemory.com';
 const ASSET_BASE = '../../';
 const OUT_ROOT = path.join(ROOT, 'dive');
@@ -1105,8 +1130,10 @@ function buildPage({
   // to avoid CLS; CSS aspect-ratio + object-fit: cover set the real crop per breakpoint.
   // Essence (main root) topics use a split hero: copy left, portrait art right (desktop).
   const isEssence = Boolean(topic.is_main_root) || topic.id === 'essence-of-the-transmission';
+  const heroDims = heroImage ? heroArtSize(heroImageRel) : null;
+  const isPortraitArt = Boolean(heroDims && heroDims[0] / heroDims[1] < 1.2);
   const heroClass = heroImage
-    ? ` deep-dive-hero--banner${isEssence ? ' deep-dive-hero--split' : ''}`
+    ? ` deep-dive-hero--banner${isEssence ? ' deep-dive-hero--split' : ''}${isPortraitArt ? ' deep-dive-hero--portrait' : ''}`
     : '';
   const heroZoom = `<button type="button" class="hero-zoom-btn" data-hero-zoom aria-label="View full image"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></button>`;
   // Phones load a smaller copy of the topic art; desktop + the zoom lightbox keep the full file.
@@ -1117,7 +1144,7 @@ function buildPage({
     ? ` srcset="${escapeAttr(heroSrcset)}" sizes="(max-width: 719px) calc(100vw - 48px), (max-width: 1199px) calc(100vw - 64px), 1104px" data-full-src="${escapeAttr(heroImage)}"`
     : '';
   const heroBanner = heroImage
-    ? `<figure class="deep-dive-hero-banner"><img class="deep-dive-hero-banner__img" src="${escapeAttr(heroImage)}"${heroSrcsetAttrs} alt="" width="1600" height="900" fetchpriority="high" decoding="async">${heroZoom}</figure>`
+    ? `<figure class="deep-dive-hero-banner"${isPortraitArt ? ` style="--hero-art:url('${escapeAttr(heroImage)}')"` : ''}><img class="deep-dive-hero-banner__img" src="${escapeAttr(heroImage)}"${heroSrcsetAttrs} alt="" width="1600" height="900" fetchpriority="high" decoding="async">${heroZoom}</figure>`
     : '';
   const robots = isStubTopic ? '    <meta name="robots" content="noindex,follow">\n' : '';
   const quiz = resolveQuiz(topic, sourceId);
@@ -1139,7 +1166,8 @@ function buildPage({
         ${breadcrumbs}${renderStarterPath(sourceId, topic.id, 'top')}
         <div class="deep-dive-hero${heroClass}">
 ${heroBanner}
-          <div class="deep-dive-hero-content">
+          <div class="deep-dive-hero-content deep-dive-hero-content--stub">
+            <div class="deep-dive-hero-copy">
             <p class="page-hero-eyebrow">${escapeHtml(sourceTitle)} · Coming soon</p>
             <h1 class="page-hero-title--dive">${escapeHtml(title)}</h1>
             <div class="deep-dive-hero-accent" aria-hidden="true"></div>
@@ -1147,6 +1175,7 @@ ${heroBanner}
             <div class="mt-8 flex flex-wrap gap-3">
               <a href="${ASSET_BASE}codex.html" class="btn-secondary btn-secondary--sm">← Back to Codex</a>
               <a href="${ASSET_BASE}series-${encodeURIComponent(sourceId)}.html#explore-topics" class="btn-secondary btn-secondary--sm">← Back to Topics</a>
+            </div>
             </div>
           </div>
         </div>
