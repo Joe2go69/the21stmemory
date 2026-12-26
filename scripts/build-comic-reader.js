@@ -82,7 +82,7 @@ const html = `<!DOCTYPE html>
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/tailwind.css">
     <link rel="stylesheet" href="${ASSET_BASE}assets/css/main.min.css?v=37">
 </head>
-<body class="cosmic-bg page-interior">
+<body class="cosmic-bg page-interior page-comic-reader">
     <a href="#main" class="skip-link">Skip to content</a>
     ${navbarHTML}
     <main id="main">

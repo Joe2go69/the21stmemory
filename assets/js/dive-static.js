@@ -182,6 +182,7 @@ function initDiveStatic() {
     initReadingProgress();
   }
   initReportToc();
+  placeSectionJumpsInToc();
   initTerminologyCards();
   initSectionNavSticky();
   initShareMenu();
@@ -845,6 +846,46 @@ function initReadingProgress() {
   window.addEventListener('resize', update);
 }
 
+
+// PR 2: on desktop the floating section bar moves into the "On this page" sidebar,
+// so it never covers report text. Mobile keeps the bar (solid background via CSS).
+function placeSectionJumpsInToc() {
+  const toc = document.getElementById('report-toc');
+  const heroPills = document.getElementById('jump-to-pills');
+  if (!toc || !heroPills) return;
+  let inner = toc.querySelector('.report-toc-inner');
+  if (!inner && toc.hidden) {
+    toc.hidden = false;
+    toc.innerHTML = '<div class="report-toc-inner static-card"></div>';
+    inner = toc.querySelector('.report-toc-inner');
+  }
+  if (!inner || inner.querySelector('.report-toc-jumps')) return;
+  const ids = [...heroPills.querySelectorAll('[data-jump-section]')]
+    .map((b) => b.getAttribute('data-jump-section'))
+    .filter((id) => id && document.getElementById(id));
+  if (!ids.length) return;
+  const jumps = document.createElement('div');
+  jumps.className = 'report-toc-jumps';
+  jumps.innerHTML = '<div class="report-toc-label">Jump to</div><div class="report-toc-jumps__row" role="navigation" aria-label="Topic sections">'
+    + ids.map((id) => {
+      const label = heroPills.querySelector(`[data-jump-section="${id}"]`)?.textContent.trim() || id;
+      return `<button type="button" data-jump-section="${id}" class="report-toc-jump">${label}</button>`;
+    }).join('')
+    + '</div>';
+  inner.insertBefore(jumps, inner.firstChild);
+  jumps.querySelectorAll('[data-jump-section]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.getAttribute('data-jump-section');
+      if (typeof setJumpPillsActive === 'function') setJumpPillsActive(id);
+      if (typeof TopicUtils !== 'undefined' && TopicUtils.scrollToSection) {
+        TopicUtils.scrollToSection(id);
+      } else {
+        document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+}
+
 function initReportToc() {
   const reportContainer = document.getElementById('report-container');
   const tocContainer = document.getElementById('report-toc');
@@ -925,7 +966,8 @@ function initSectionNavSticky() {
     // Stay under the navbar; hide until hero jump pills leave the nav zone
     const pastHero = rect.bottom < 72;
     const stickyBottom = sticky.getBoundingClientRect().bottom || 150;
-    const pastReport = endCards ? endCards.getBoundingClientRect().top < stickyBottom + 12 : false;
+    // Hide once the end-of-topic quiz area enters the screen, so the bar never sits over the closing lines.
+    const pastReport = endCards ? endCards.getBoundingClientRect().top < Math.min(window.innerHeight - 8, Math.max(stickyBottom + 12, window.innerHeight * 0.92)) : false;
     sticky.classList.toggle('is-visible', pastHero && !pastReport);
     // Re-run spy after sticky appears so active section recalculates offset
     if (typeof TopicUtils !== 'undefined' && TopicUtils.bindSectionPillSpy) {

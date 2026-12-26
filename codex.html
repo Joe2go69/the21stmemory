@@ -97,10 +97,10 @@
     <style>html,body{background-color:#0F0A1F;color-scheme:dark}body{padding-top:calc(5rem + env(safe-area-inset-top,0px))}#sources-grid .skeleton-source-card,.source-card-media{background-color:#0F0A1F}</style>
     <link rel="preload" href="assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="assets/css/main.min.css?v=38" as="style">
+    <link rel="preload" href="assets/css/main.min.css?v=39" as="style">
     <link rel="stylesheet" href="assets/css/tailwind.css">
     <link rel="stylesheet" href="assets/css/fonts.css">
-    <link rel="stylesheet" href="assets/css/main.min.css?v=38">
+    <link rel="stylesheet" href="assets/css/main.min.css?v=39">
         <style>
     .codex-start{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:#17102E;border:1px solid #3B2A6E;border-radius:14px;padding:16px 20px;margin-bottom:18px;text-decoration:none}
     .codex-start strong{color:#F3EFFF;font-size:17px}
@@ -198,7 +198,7 @@
         <p class="page-hero-eyebrow">The main library</p>
         <h1 class="page-hero-title page-hero-title--page font-semibold tracking-tighter leading-none mb-5">Codex</h1>
         <p class="page-hero-lead max-w-xl mx-auto text-base md:text-lg text-mem-muted font-normal mb-3">
-            Every topic from the Thalon Thor / Christian21 transmissions, decoded and illustrated — video, infographic, report and quiz for each. Pick a series, or search all topics. AI helps organize the material; <a href="source.html" class="text-link">original transmissions remain the source</a>.
+            Every topic from the Thalon Thor / Christian21 transmissions, decoded and illustrated. Pick a series, or search all topics.
         </p>
         <p class="page-hero-pillars max-w-md mx-auto text-mem-dim text-sm font-medium mb-8">
             <span>No religion</span>
@@ -213,14 +213,6 @@
         <a class="codex-start" href="series-alice.html">
             <span><strong>New here?</strong><small>Start with Alice — the foundational series, in reading order.</small></span>
             <span class="codex-start__go">Start with Alice →</span>
-        </a>
-        <a href="quizzes.html" style="display:block;position:relative;border:1px solid #2C2150;border-radius:16px;overflow:hidden;text-decoration:none;margin-top:16px">
-          <img src="images/quizzes-banner-1280.webp" srcset="images/quizzes-banner-800.webp 800w, images/quizzes-banner-1280.webp 1280w" sizes="(max-width: 800px) 100vw, 1152px" alt="" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;max-height:190px;object-fit:cover">
-          <span style="position:absolute;left:0;right:0;bottom:0;display:block;padding:3rem 1.5rem 1.25rem;background:linear-gradient(transparent,rgba(15,10,31,.94) 60%)">
-            <span style="display:block;color:#B7A6E8;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">Check your memory</span>
-            <strong style="display:block;color:#F3EFFF;font-size:clamp(22px,3.5vw,32px);letter-spacing:-.01em">Take a quiz →</strong>
-            <span style="display:block;color:#CFC3F2;font-size:15px;margin-top:2px">Every topic has one — question by question, answers explained from the report. Optional, free, no account.</span>
-          </span>
         </a>
         <div id="codex-archive-stats" class="mb-4" aria-live="polite" aria-busy="false"><!-- prerender:codex-stats:start -->
     <div class="codex-stats-bar codex-hub-panel">
@@ -377,6 +369,15 @@
       </a>
 <!-- codex-series-cards:end -->
         </div>
+        <!-- Quiz banner moved below the series so the series cards appear sooner (PR 2) -->
+        <a href="quizzes.html" style="display:block;position:relative;border:1px solid #2C2150;border-radius:16px;overflow:hidden;text-decoration:none;margin-top:16px">
+          <img src="images/quizzes-banner-1280.webp" srcset="images/quizzes-banner-800.webp 800w, images/quizzes-banner-1280.webp 1280w" sizes="(max-width: 800px) 100vw, 1152px" alt="" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;max-height:190px;object-fit:cover">
+          <span style="position:absolute;left:0;right:0;bottom:0;display:block;padding:3rem 1.5rem 1.25rem;background:linear-gradient(transparent,rgba(15,10,31,.94) 60%)">
+            <span style="display:block;color:#B7A6E8;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">Check your memory</span>
+            <strong style="display:block;color:#F3EFFF;font-size:clamp(22px,3.5vw,32px);letter-spacing:-.01em">Take a quiz →</strong>
+            <span style="display:block;color:#CFC3F2;font-size:15px;margin-top:2px">Every topic has one — question by question, answers explained from the report. Optional, free, no account.</span>
+          </span>
+        </a>
 
 <!-- prerender:codex-index:start -->
 <nav class="codex-topic-index" aria-label="All topics">
@@ -1762,7 +1763,7 @@
     <script src="assets/js/icons.js" defer></script>
     <script src="assets/js/topics-utils.js?v=2" defer></script>
     <script src="assets/js/render-utils.js" defer></script>
-    <script src="assets/js/shared.js?v=15" defer></script>
+    <script src="assets/js/shared.js?v=16" defer></script>
     <script src="assets/js/codex.js?v=4" defer></script>
 </body>
 </html>
