@@ -797,6 +797,15 @@
             "title": "Cosmology",
             "totalQuestions": 25,
             "description": "Test your understanding of Cosmology — Sector-21, the Cube, 178 worlds, three firmaments, the projected sky, and sung creation."
+          },
+          "comic": {
+            "title": "Behind the Curtain of Stars",
+            "reader_href": "comics/behind-the-curtain-of-stars.html",
+            "cover_image": "images/comics/behind-the-curtain-of-stars-cover.webp",
+            "drive_file_id": "1Jmyrzv6LXc70TfMfS-mFMjZ3q2qkNNhf",
+            "pages": 12,
+            "blurb": "Lira and Tavi look up at the stars and notice something wrong — the clouds stop flat, like something is holding them down. The black sky is not empty space. It is a curtain.",
+            "order": 1
           }
         },
         {
@@ -1549,6 +1558,15 @@
             "title": "Negative Entities",
             "totalQuestions": 25,
             "description": "Test your understanding of Negative Entities — the parasitic cartel that farmed the Known Lands, and the machinery left running after the operators were removed."
+          },
+          "comic": {
+            "title": "When the Spirit Tree Fell",
+            "reader_href": "comics/when-the-spirit-tree-fell.html",
+            "cover_image": "images/comics/when-the-spirit-tree-fell-cover.webp",
+            "drive_file_id": "1EJ8kFE8Oll3YicsA67w9uzicdz1EcewP",
+            "pages": 12,
+            "blurb": "Tavi, Lira, and Pip stand on the stump of the fallen Spirit Tree and notice gold pulsing under the dead stone. Something huge still sleeps underneath.",
+            "order": 2
           }
         },
         {
@@ -1591,6 +1609,24 @@
                 "title": "Amnesia Vortex",
                 "totalQuestions": 25,
                 "description": "Test your understanding of Amnesia Vortex — the memory wipe laid over the sun, the library of lives, and the memory now returning."
+              },
+              "comic": {
+                "title": "The Sun's Hidden Memory Trap",
+                "reader_href": "comics/the-suns-hidden-memory-trap.html",
+                "cover_image": "images/comics/the-suns-hidden-memory-trap-cover.webp",
+                "drive_file_id": "1wpJ8e3U4hmT0RLpv6fvntjWRHAyfyClY",
+                "pages": 12,
+                "blurb": "Lira, Tavi and Pip follow a returning sol through the sun's hidden trap — false bands, a decoy grandma, and fifteen minutes to forget.",
+                "order": 7
+              },
+              "immersive_audio": {
+                "title": "The Crystalline Gate and Returning Memory",
+                "embed_url": "https://rumble.com/embed/v7htxv6/?pub=4p0ieu",
+                "blurb": "Step inside the crystalline gate in sound and music — the sun as a living stargate, the memory wipe dismantled, and the withheld memory returning.",
+                "cover_image": "images/immersive/the-crystalline-gate-and-returning-memory-cover.webp",
+                "watch_url": "https://rumble.com/v7k0aso-the-crystalline-gate-and-returning-memory.html",
+                "duration": "26:33",
+                "order": 1
               }
             },
             {
@@ -1660,6 +1696,24 @@
                 "title": "Loosh Harvesting",
                 "totalQuestions": 25,
                 "description": "Test your understanding of Loosh Harvesting — how pain was farmed as food and fuel, and why that harvest has ended."
+              },
+              "comic": {
+                "title": "The Black Sun's Siphon",
+                "reader_href": "comics/the-black-suns-siphon.html",
+                "cover_image": "images/comics/the-black-suns-siphon-cover.webp",
+                "drive_file_id": "1O1uAWIV1VHjJNLN93m5wH8pnGlLAZ7d-",
+                "pages": 12,
+                "blurb": "Lira, Tavi and Pip trace the old northern lights back to a hidden harvest: city grids gathered loosh, underground banks stored it, and the Black Sun beneath Mt. Meru vented it to a station behind the moon. Now the siphon is over and the Spirit Tree stands restored.",
+                "order": 8
+              },
+              "immersive_audio": {
+                "title": "Cities, Grids, and the Vanished Harvest",
+                "embed_url": "https://rumble.com/embed/v7i1sgo/?pub=4p0ieu",
+                "blurb": "An immersive audio journey through the loosh economy — grid cities as circuit boards gathering daily friction, storage banks beneath the streets, the Black Sun battery at the centre, and the harvest that has now vanished.",
+                "cover_image": "images/immersive/cities,-grids,-and-the-vanished-harvest-cover.webp",
+                "watch_url": "https://rumble.com/v7k85e6-cities-grids-and-the-vanished-harvest.html",
+                "duration": "32:19",
+                "order": 2
               }
             },
             {
@@ -2047,6 +2101,22 @@
             "title": "Inversion Tactics",
             "totalQuestions": 25,
             "description": "Test your understanding of Inversion Tactics — the consciousness the parasites lacked, the kernel inside every lie, loosh and the valve, mockery in plain sight, and the reversal now turning back."
+          },
+          "comic": {
+            "title": "The Glove Turned Inside Out",
+            "reader_href": "comics/the-glove-turned-inside-out.html",
+            "cover_image": "images/comics/the-glove-turned-inside-out-cover.webp",
+            "drive_file_id": "1_KBKMZcgKBwPr0al22JN5C3kI58iw6SO",
+            "pages": 12,
+            "blurb": "Lira, Tavi and Pip enter a freezing crystal temple and learn the master tactic: the parasites could not create, so they stole every kernel of truth and inverted it like a glove — same shell, opposite job — until the gateways flipped back."
+          },
+          "immersive_audio": {
+            "title": "The Inverted Architecture Turning Back",
+            "embed_url": "https://rumble.com/embed/v7i41di/?pub=4p0ieu",
+            "blurb": "Stand inside an old stone church and feel what it was before the turning — a healing temple open to the grid, inverted into a church of control. This immersive audio walks how the architecture was stolen, and how it is peeling back toward organic light.",
+            "cover_image": "images/immersive/the-inverted-architecture-turning-back-cover.webp",
+            "watch_url": "https://rumble.com/v7kaeb0-the-inverted-architecture-turning-back.html",
+            "duration": "29:54"
           }
         }
       ],
@@ -2152,6 +2222,24 @@
                 "title": "Free Energy Architecture",
                 "totalQuestions": 25,
                 "description": "Test your understanding of Free Energy Architecture — nodes and ley lines, temples sung into form, daily resonance, and the capped grid."
+              },
+              "comic": {
+                "title": "Stone Circuits Beneath the City",
+                "reader_href": "comics/stone-circuits-beneath-the-city.html",
+                "cover_image": "images/comics/stone-circuits-beneath-the-city-cover.webp",
+                "drive_file_id": "1EuC8vmgW6QdwhMge9WDWBWwRNi7DTtQx",
+                "pages": 13,
+                "blurb": "Lira, Tavi and Pip follow the hum under the city stones — cathedrals on energy nodes, altars capping crystals, and a current that was metered, never switched off.",
+                "order": 1000
+              },
+              "immersive_audio": {
+                "title": "The Grid Beneath the Stone",
+                "embed_url": "https://rumble.com/embed/v7i66o0/?pub=4p0ieu",
+                "blurb": "Stand in a cathedral, then walk two streets over into a columned bank — same stone, same geometry, same circuit. Beneath both runs the grid: resonant architecture drawing free energy from the sky and grounding it through the earth.",
+                "cover_image": "images/immersive/the-grid-beneath-the-stone-cover.webp",
+                "watch_url": "https://rumble.com/v7kcjli-the-grid-beneath-the-stone.html",
+                "duration": "34:19",
+                "order": 1000
               }
             },
             {
@@ -2443,6 +2531,42 @@
                 "title": "Mud-floods",
                 "totalQuestions": 25,
                 "description": "Test your understanding of Mud-floods — soil liquefaction as reset technology, the end of Tartaria, and the suppression that followed."
+              },
+              "comic": {
+                "title": "When Solid Ground Turned Liquid",
+                "reader_href": "comics/when-solid-ground-turned-liquid.html",
+                "cover_image": "images/comics/when-solid-ground-turned-liquid-cover.webp",
+                "drive_file_id": "1Eh1wS5VS41puzVUQpr27kElevuJVBpGB",
+                "pages": 12,
+                "blurb": "Lira, Tavi, and Pip find cathedral windows buried halfway under the street and follow the seam to the truth: the ground itself was liquefied, the cities swapped, and the bells silenced — the old world was not lost by accident.",
+                "order": 1002
+              },
+              "immersive_audio": {
+                "title": "Resonant Stone and the Rolling Reset",
+                "embed_url": "https://rumble.com/embed/v7i8xuo/?pub=4p0ieu",
+                "blurb": "Step inside a cathedral in Resonant Stone and the Rolling Reset — Tartarian stone built to ring with the grid's frequency, and the rolling reset that silenced it century by century.",
+                "cover_image": "images/immersive/resonant-stone-and-the-rolling-reset-cover.webp",
+                "watch_url": "https://rumble.com/v7kfas6-resonant-stone-and-the-rolling-reset.html",
+                "duration": "18:09",
+                "order": 1002
+              },
+              "old_time_radio": {
+                "title": "The Buried Conduit",
+                "embed_url": "https://rumble.com/embed/v7i8wh2/?pub=4p0ieu",
+                "blurb": "The Twenty-First Memory Radio Theatre presents The Buried Conduit — a repairman follows the Tartarian grid's hum down into the conduit the reset crews buried beneath the rebuilt streets.",
+                "cover_image": "images/radio/the-buried-conduit-cover.webp",
+                "watch_url": "https://rumble.com/v7kf9ek-the-buried-conduit.html",
+                "duration": "27:18",
+                "order": 1001
+              },
+              "news": {
+                "title": "Liquefied Ground and the Seventh Reset",
+                "embed_url": "https://rumble.com/embed/v7i8yvc/?pub=4p0ieu",
+                "blurb": "Twenty-First Memory News reports Liquefied Ground and the Seventh Reset — how the seventh reset turned the ground to liquid beneath the old cities, and why the eighth never came.",
+                "cover_image": "images/news/liquefied-ground-and-the-seventh-reset-cover.webp",
+                "watch_url": "https://rumble.com/v7kfbsu-liquefied-ground-and-the-seventh-reset.html",
+                "duration": "26:01",
+                "order": 1001
               }
             },
             {
@@ -2611,6 +2735,42 @@
                 "title": "Oopa Artifacts",
                 "totalQuestions": 25,
                 "description": "Test your grasp of Oopa Artifacts — Out Of Place Artefacts, Energy Weapons, giants, Tuning Forks, Atmospheric Condensers, and the suppression of pre-reset proof."
+              },
+              "comic": {
+                "title": "How Trains Ran Without Coal",
+                "reader_href": "comics/how-trains-ran-without-coal.html",
+                "cover_image": "images/comics/how-trains-ran-without-coal-cover.webp",
+                "drive_file_id": "1al7KzBHnAosOmUefI7l2i6v8tWUxyRg7",
+                "pages": 11,
+                "blurb": "Lira, Tavi and Pip find an 1867 photograph of a train that ran 305 miles with no coal car — and one surviving copper dome explains how: an Atmospheric Condenser drinking power from the ley-line grid beneath the rails, ripped off and smelted in 1887 so every mile could be metered.",
+                "order": 1003
+              },
+              "immersive_audio": {
+                "title": "Seams Beneath the Seventh Reset",
+                "embed_url": "https://rumble.com/embed/v7i9vlw/?pub=4p0ieu",
+                "blurb": "Step inside the seams of the seventh reset: an 1867 locomotive photographed with no coal tender, giants printed in the newspapers then carried away, and the tuning forks and atmospheric condensers melted under the 1887 Smelting Order — the buried layers of the world that came before, still testifying beneath our feet.",
+                "cover_image": "images/immersive/seams-beneath-the-seventh-reset-cover.webp",
+                "watch_url": "https://rumble.com/v7kg8je-seams-beneath-the-seventh-reset.html",
+                "duration": "27:25",
+                "order": 1003
+              },
+              "old_time_radio": {
+                "title": "The Basement Below the Story",
+                "embed_url": "https://rumble.com/embed/v7i9ua2/?pub=4p0ieu",
+                "blurb": "The 21st Memory Radio Theatre presents The Basement Below the Story — after closing time, two investigators slip into a museum's basement vaults, where the out-of-place artifacts of an earlier high-tech world are kept locked away from the story told upstairs.",
+                "cover_image": "images/radio/the-basement-below-the-story-cover.webp",
+                "watch_url": "https://rumble.com/v7kg77k-the-basement-below-the-story.html",
+                "duration": "30:08",
+                "order": 1003
+              },
+              "news": {
+                "title": "Buried Relics, Smelted Condensers, and Planted History",
+                "embed_url": "https://rumble.com/embed/v7i9uyy/?pub=4p0ieu",
+                "blurb": "21st Memory News reports on the buried evidence: a petrified hat and a stone-hard book locked in museum basements, giant skeletons and smelted train condensers vanished from public view — the out-of-place artifacts of earlier high-tech worlds, buried by every reset, with a tidier history planted on top.",
+                "cover_image": "images/news/buried-relics,-smelted-condensers,-and-planted-history-cover.webp",
+                "watch_url": "https://rumble.com/v7kg7wg-buried-relics-smelted-condensers-and-planted-history.html",
+                "duration": "28:55",
+                "order": 1003
               }
             },
             {
@@ -2747,6 +2907,42 @@
             "title": "Evidence of Resets",
             "totalQuestions": 25,
             "description": "Test your understanding of Evidence of Resets — the seams a planned cull left in the ground, the buildings, the machines, and the people placed in emptied cities."
+          },
+          "comic": {
+            "title": "Seams in the Borrowed City",
+            "reader_href": "comics/seams-in-the-borrowed-city.html",
+            "cover_image": "images/comics/seams-in-the-borrowed-city-cover.webp",
+            "drive_file_id": "1N4mDJUzmzl1ChKPSo-bJWGX5kBbgikFv",
+            "pages": 13,
+            "blurb": "Lira, Tavi and Pip follow the seams through the borrowed city — doorways built for giants, trains with no coal car, and Tartaria erased from the maps.",
+            "order": 1001
+          },
+          "immersive_audio": {
+            "title": "Seams of Stone and the Averted Eighth",
+            "embed_url": "https://rumble.com/embed/v7i71pc/?pub=4p0ieu",
+            "blurb": "Inside the stone seams of the inherited cities — seven resets, the eighth averted, heard from inside with headphones on.",
+            "cover_image": "images/immersive/stone-seams-and-the-averted-eighth-cover.webp",
+            "watch_url": "https://rumble.com/v7kdemu-seams-of-stone-and-the-averted-eighth.html",
+            "duration": "25:12",
+            "order": 1
+          },
+          "old_time_radio": {
+            "title": "Seams Beneath the Reset",
+            "embed_url": "https://rumble.com/embed/v7i70r4/?pub=4p0ieu",
+            "blurb": "Two voices walk the seams beneath the reset — cheap red brick in crystal halls, told as an old-time radio drama, headphones recommended.",
+            "cover_image": "images/radio/seams-beneath-the-reset-cover.webp",
+            "watch_url": "https://rumble.com/v7kddom-seams-beneath-the-reset.html",
+            "duration": "19:41",
+            "order": 2
+          },
+          "news": {
+            "title": "Stone Seams, Silenced Bells, and the Stopped Reset",
+            "embed_url": "https://rumble.com/embed/v7i7510/?pub=4p0ieu",
+            "blurb": "Tonight's report: civic halls, silenced bells, and the reset that was stopped — the news they buried.",
+            "cover_image": "images/news/stone-seams-silenced-bells-cover.webp",
+            "watch_url": "https://rumble.com/v7kdhyi-stone-seams-silenced-bells-and-the-stopped-reset.html",
+            "duration": "27:55",
+            "order": 1
           }
         },
         {
@@ -2882,6 +3078,22 @@
         "title": "Resets and Hidden History",
         "totalQuestions": 25,
         "description": "Test your understanding of Resets and Hidden History — planned culls, Tartaria, orphan repopulation, and the eighth reset that was stopped."
+      },
+      "comic": {
+        "title": "Cities Without Their Builders",
+        "reader_href": "comics/cities-without-their-builders.html",
+        "cover_image": "images/comics/cities-without-their-builders-cover.webp",
+        "drive_file_id": "1bQ0fZ8fsV489lWtn86WEvg0rElbnp59t",
+        "pages": 12,
+        "blurb": "Cities Without Their Builders — Lira, Tavi and Pip ask why the oldest buildings outshine the newest: Great Tartary, the planned resets, orphan trains, melted bells, scrubbed maps, and the eighth reset that failed."
+      },
+      "immersive_audio": {
+        "title": "Stone Seams and the Averted Eighth",
+        "embed_url": "https://rumble.com/embed/v7i4r8i/?pub=4p0ieu",
+        "blurb": "Stone Seams and the Averted Eighth — read the past by its seams: emptied cities, silenced bells, scrubbed maps, seven resets on schedule, and the eighth that broke after 1947.",
+        "cover_image": "images/immersive/stone-seams-and-the-averted-eighth-cover.webp",
+        "watch_url": "https://rumble.com/v7kb460-stone-seams-and-the-averted-eighth.html",
+        "duration": "17:57"
       }
     },
     {
@@ -3592,6 +3804,15 @@
                 "title": "EMF White Flash",
                 "totalQuestions": 25,
                 "description": "Test your understanding of EMF White Flash — the charging light, the three flashes, and who stays or goes home."
+              },
+              "comic": {
+                "title": "Thirty Seconds of White Light",
+                "reader_href": "comics/thirty-seconds-of-white-light.html",
+                "cover_image": "images/comics/thirty-seconds-of-white-light-cover.webp",
+                "drive_file_id": "1czYRUcC6Vsg8xXvFVQzybNmA3k9VJqk1",
+                "pages": 12,
+                "blurb": "Lira and Tavi stand among the crystals and look up at a beam from the sky ships. Tavi asks if the light is a weapon, and Lira tells him to stay steady and watch.",
+                "order": 4
               }
             },
             {
@@ -3766,6 +3987,15 @@
             "title": "Ascension Event",
             "totalQuestions": 25,
             "description": "Test your understanding of Ascension Event — the charging light, the three flashes, the portal, and who stays to heal."
+          },
+          "comic": {
+            "title": "Thirty Seconds Beyond the Dome",
+            "reader_href": "comics/thirty-seconds-beyond-the-dome.html",
+            "cover_image": "images/comics/thirty-seconds-beyond-the-dome-cover.webp",
+            "drive_file_id": "1zN8wPy4wtM8IsRJgOFTofSuxO7D-1B7V",
+            "pages": 11,
+            "blurb": "Lira and Tavi stand among the crystals and look up past the dome. Ships are coming in above it.",
+            "order": 5
           }
         },
         {
@@ -3991,6 +4221,15 @@
             "title": "NPC Population",
             "totalQuestions": 25,
             "description": "Test your understanding of NPC Population — replica sols, inserts, the Mind Camp, the three strings, and what dissolves with the overlay."
+          },
+          "comic": {
+            "title": "Lights of the Mind Camp",
+            "reader_href": "comics/lights-of-the-mind-camp.html",
+            "cover_image": "images/comics/lights-of-the-mind-camp-cover.webp",
+            "drive_file_id": "1qdaDQdtuvaEvGPBILs9feTQ_SaK4_MnL",
+            "pages": 12,
+            "blurb": "Lira and Tavi look down from a roof at a street where everyone walks the same path. Tavi asks why, and Lira tells him ninety-seven percent move as one.",
+            "order": 3
           }
         }
       ],
@@ -3999,6 +4238,15 @@
         "title": "Spiritual Awakening",
         "totalQuestions": 25,
         "description": "Test your understanding of Spiritual Awakening — the first stepping-stone, twigging, the uninstallation, the scare-event sequence, and the remembering."
+      },
+      "comic": {
+        "title": "When the Dome Comes Off",
+        "reader_href": "comics/when-the-dome-comes-off.html",
+        "cover_image": "images/comics/when-the-dome-comes-off-cover.webp",
+        "drive_file_id": "1tbJCDKzMOmacR1wwwb5uXfUhi2qVb1ns",
+        "pages": 12,
+        "blurb": "Lira and Tavi stand on the 178,000-year track and look up at the dome. Every sol has walked that loop — and they are ready to see how it ends.",
+        "order": 6
       }
     }
   ],
