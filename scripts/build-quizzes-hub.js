@@ -157,13 +157,13 @@ function collectQuizzes() {
 
 function renderPathCards(quizzes) {
   const cards = sourcesInOrder()
-    .map((meta) => {
+    .map((meta, cardIndex) => {
       const count = quizzes.filter((q) => q.sourceId === meta.id).length;
       const src960 = meta.image || '';
       const src640 = src960.replace(/-960\.webp$/, '-640.webp');
       const img = src960
         ? `<span class="source-card-media" style="background-color:#0F0A1F">
-    <img src="${escapeAttr(src960)}" srcset="${escapeAttr(src640)} 640w, ${escapeAttr(src960)} 960w" sizes="(max-width: 720px) 100vw, 360px" alt="" class="source-card-img" width="960" height="523" loading="lazy" decoding="async" />
+    <img src="${escapeAttr(src960)}" srcset="${escapeAttr(src640)} 640w, ${escapeAttr(src960)} 960w" sizes="(max-width: 720px) 100vw, 360px" alt="" class="source-card-img" width="960" height="523" ${cardIndex === 0 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async" />
     <span class="source-card-media-fade" aria-hidden="true"></span>
   </span>`
         : '';

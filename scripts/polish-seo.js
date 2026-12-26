@@ -185,3 +185,6 @@ if (exists('404.html')) {
 }
 
 console.log('polish-seo: ' + changed + ' file(s) updated');
+
+// PR 3: shorter search descriptions and distinct titles for dive pages that share a title.
+console.log(`polish-search-meta: ${require('./polish-search-meta').run()} file(s) updated`);

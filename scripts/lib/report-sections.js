@@ -23,8 +23,28 @@ function tokens(text) {
     .map((w) => w.replace(/(ing|ed|es|s)$/, '').slice(0, 9));
 }
 
+// Headings are stored as HTML, so decode entities to plain text here.
+// Otherwise the quiz page escapes them a second time and shows raw codes.
+const NAMED = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+function decodeEntities(text) {
+  let out = String(text || '');
+  for (let i = 0; i < 3; i += 1) {
+    const next = out.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (all, body) => {
+      if (body[0] === '#') {
+        const code = body[1] === 'x' || body[1] === 'X' ? parseInt(body.slice(2), 16) : parseInt(body.slice(1), 10);
+        return Number.isFinite(code) ? String.fromCodePoint(code) : all;
+      }
+      const hit = NAMED[body.toLowerCase()];
+      return hit === undefined ? all : hit;
+    });
+    if (next === out) break;
+    out = next;
+  }
+  return out;
+}
+
 function plain(html) {
-  return String(html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  return decodeEntities(String(html || '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 }
 
 /** Sections in document order from the built dive HTML report container. */
@@ -67,4 +87,4 @@ function bestSection(question, sections) {
   return best && best.score >= 3 ? { id: best.id, title: best.title } : null;
 }
 
-module.exports = { reportSections, bestSection, tokens };
+module.exports = { reportSections, bestSection, tokens, decodeEntities };

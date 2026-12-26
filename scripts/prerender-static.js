@@ -27,6 +27,7 @@
  * topic or quiz install.
  */
 const fs = require('fs');
+const { decodeEntities } = require('./lib/report-sections');
 const path = require('path');
 const { renderSeriesPage } = require('./lib/topics-page-renderer');
 const { topicSrcset } = require('./lib/image-variants');
@@ -153,6 +154,14 @@ function prerenderCodex() {
   // Archive stats (same numbers codex.js paints from data/archive-stats.json).
   const stats = readJson('data/archive-stats.json');
   stats.soon = Math.max(0, stats.total - stats.live);
+  let statsNote = '';
+  try {
+    const mm = readJson('data/mind-map-stats.json');
+    const mapSoon = Math.max(0, (mm.total || 0) - (mm.live || 0));
+    if (mapSoon > 0 && stats.soon > mapSoon) {
+      statsNote = `\n      <p class="codex-stats-note">${stats.soon} on the way across the archive, including ${mapSoon} on the Master Mind Map.</p>`;
+    }
+  } catch (e) { statsNote = ''; }
   const statsHtml = `
     <div class="codex-stats-bar codex-hub-panel">
       <div class="codex-stats-grid">
@@ -168,7 +177,7 @@ function prerenderCodex() {
           <div class="codex-stat-value">${stats.soon}</div>
           <div class="codex-stat-label">On the way</div>
         </div>
-      </div>
+      </div>${statsNote}
     </div>
   `;
   html = html.replace(/(<div id="codex-archive-stats"[^>]*>)([\s\S]*?)(\n        <\/div>\n        <div id="codex-toolbar")/, (m, open, inner, tail) => {
@@ -357,7 +366,7 @@ function prerenderQuizPages() {
           return `<li class="quiz-static__option${correct ? ' quiz-static__option--correct' : ''}"><span class="quiz-static__label">${esc(o.label)}.</span> ${esc(o.text)}${correct ? ' <strong class="quiz-static__correct">(correct answer)</strong>' : ''}${o.rationale ? `<span class="quiz-static__why">${esc(o.rationale)}</span>` : ''}</li>`;
         }).join('\n');
         const sec = q.reportSection && q.reportSection.id && hasDive
-          ? `<p class="quiz-static__section">From the report: <a href="${dive}#${esc(q.reportSection.id)}">${esc(q.reportSection.title || 'Read this section')}</a></p>` : '';
+          ? `<p class="quiz-static__section">From the report: <a href="${dive}#${esc(q.reportSection.id)}">${esc(decodeEntities(q.reportSection.title || 'Read this section'))}</a></p>` : '';
         return `<li class="quiz-static__q">
 <details>
 <summary><span class="quiz-static__num">Question ${qi + 1}.</span> ${esc(q.question)}</summary>

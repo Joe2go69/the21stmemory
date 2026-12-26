@@ -181,6 +181,10 @@ function renderArchiveStats() {
   const soon = Math.max(0, total - live);
   const pct = total ? Math.round((live / total) * 100) : 0;
   el.setAttribute('aria-busy', 'false');
+  const mapSoon = Number(codexState.archiveStats.mapSoon);
+  const note = Number.isFinite(mapSoon) && mapSoon > 0 && soon > mapSoon
+    ? `<p class="codex-stats-note">${soon} on the way across the archive, including ${mapSoon} on the Master Mind Map.</p>`
+    : '';
 
   el.innerHTML = `
     <div class="codex-stats-bar codex-hub-panel">
@@ -197,7 +201,7 @@ function renderArchiveStats() {
           <div class="codex-stat-value">${soon}</div>
           <div class="codex-stat-label">On the way</div>
         </div>
-      </div>
+      </div>${note}
     </div>
   `;
 }
@@ -571,6 +575,11 @@ async function loadSources() {
         total: quickStats.total
       };
       renderArchiveStats();
+      fetch('data/mind-map-stats.json').then((r) => (r.ok ? r.json() : null)).then((mm) => {
+        if (!mm || !Number.isFinite(mm.total)) return;
+        codexState.archiveStats.mapSoon = Math.max(0, mm.total - (mm.live || 0));
+        renderArchiveStats();
+      }).catch(() => {});
     }
 
     if (gridEl && !gridEl.querySelector('.source-card')) {

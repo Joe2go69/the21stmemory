@@ -164,6 +164,12 @@ function soonTopicHasPage(sourceId) {
 function hubTilesEnabled(sourceId) {
   return sourceId !== 'mind-map';
 }
+/** Small display copy for a blurred backdrop (images/thumbs/...), or the original when none exists. */
+function backdropThumbUrl(url) {
+  const m = /^\/images\/(?:(alice|breakdown|ascension|revelations|special-requests)\/)?([^/]+)\.webp$/i.exec(String(url || ''));
+  if (!m) return url;
+  return m[1] ? `/images/thumbs/${m[1]}/${m[2]}-320.webp` : `/images/thumbs/${m[2]}-320.webp`;
+}
 function renderHubTileArt(topic) {
   const img = topic && topic.topic_image;
   const isPh = !img || TopicUtils.isPlaceholderImage(img);
@@ -176,7 +182,9 @@ function renderHubTileArt(topic) {
     : '';
   // url() inside a custom property resolves against the stylesheet (assets/css/),
   // so make it root-absolute.
-  const artUrl = /^(https?:)?\//.test(src) ? src : `/${src.replace(/^\.?\//, '')}`;
+  const fullArtUrl = /^(https?:)?\//.test(src) ? src : `/${src.replace(/^\.?\//, '')}`;
+  // The blurred backdrop only needs a small copy; the tile <img> keeps its srcset.
+  const artUrl = backdropThumbUrl(fullArtUrl);
   return `<span class="topic-leaf-tile__media" aria-hidden="true" style="--tile-art:url('${artUrl}')"><img src="${src}"${srcsetAttrs} alt="" class="topic-leaf-tile__img" loading="lazy" decoding="async"></span>`;
 }
 
@@ -565,8 +573,9 @@ function renderMainRootSection() {
     <div class="topics-main-root-section" data-source="${TopicUtils.escapeAttr(sourceId)}">
       <div class="topics-main-root-header">
         <h2 class="topics-main-root-heading">Where to Begin</h2>
-        <p class="topics-main-root-subheading">Start with the Essence of the Series — a complete overview before exploring each category below.</p>${sourceId === 'mind-map' ? `
-        <p class="topics-main-root-ready"><a href="codex.html" class="text-link">While the map is being built, read the ready topics in the Codex <span aria-hidden="true">→</span></a></p>` : ''}
+        <p class="topics-main-root-subheading">${sourceId === 'mind-map'
+          ? 'The Essence of the Transmission is coming soon. Until then, open any limb below, or <a href="codex.html" class="text-link">read the ready topics in the Codex <span aria-hidden="true">→</span></a>.'
+          : 'Start with the Essence of the Series — a complete overview before exploring each category below.'}</p>
       </div>
       ${visibleRoots.map(root => renderMainRootBlock(sourceId, root)).join('')}
     </div>

@@ -16,7 +16,7 @@
 const fs = require('fs');
 const path = require('path');
 const { ROOT, embedQuizJson } = require('./lib/quiz-pipeline');
-const { reportSections, bestSection } = require('./lib/report-sections');
+const { reportSections, bestSection, decodeEntities } = require('./lib/report-sections');
 
 const esc = (v) =>
   String(v ?? '')
@@ -94,7 +94,7 @@ function main() {
           if (sameQuestion(prev, q)) {
             if (prev.reportSection && anchorExists(prev.reportSection.id)) {
               linked += 1;
-              return { ...q, reportSection: prev.reportSection };
+              return { ...q, reportSection: { ...prev.reportSection, title: decodeEntities(prev.reportSection.title) } };
             }
             if (!prev.reportSection && previousQuestions.length) {
               // The committed page deliberately has no link for this question

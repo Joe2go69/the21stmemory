@@ -22641,3 +22641,63 @@ a.is-read-topic { position: relative; }
     top: calc(56px + env(safe-area-inset-top, 0px)) !important;
   }
 }
+
+/* ===== PR 3: finishing details ===== */
+/* Home "Recently added" cards: full-bleed art, same frame as the Codex series cards */
+.home-shelf-card {
+  padding: 0 !important;
+}
+.home-shelf-card__media {
+  border-radius: 0;
+}
+
+/* Contrast: 404 label, report folio kicker, homepage step numbers, filter counts */
+.error-page-eyebrow {
+  color: #EDE4FF;
+}
+.report-folio-kicker {
+  color: #F0B34A;
+}
+.topic-control-count {
+  color: #C4B5FD;
+}
+
+/* Codex: explain the archive-wide "on the way" count next to the Master Mind Map count */
+.codex-stats-note {
+  margin: 0.55rem 0 0;
+  text-align: center;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: #C4B5FD;
+}
+
+/* Codex on phones: series cards come first; New here, counts and search follow */
+@media (max-width: 767px) {
+  .codex-shell {
+    display: flex;
+    flex-direction: column;
+  }
+  .codex-shell > * {
+    order: 7;
+  }
+  .codex-shell > #codex-series-heading {
+    order: 1;
+    margin-top: 0.25rem;
+  }
+  .codex-shell > #sources-grid {
+    order: 2;
+  }
+  .codex-shell > .codex-start {
+    order: 3;
+    margin-top: 1.5rem;
+  }
+  .codex-shell > #codex-archive-stats {
+    order: 4;
+  }
+  .codex-shell > #codex-toolbar {
+    order: 5;
+  }
+  .codex-shell > #codex-topic-results {
+    order: 6;
+  }
+}
