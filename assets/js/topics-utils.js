@@ -447,7 +447,12 @@ const TopicUtils = {
       entry.sourceId,
       ...(entry.pathTitles || [])
     ].join(' '));
-    return haystack.includes(q);
+    if (haystack.includes(q)) return true;
+    // Typo-tolerant fallback on names only (not long descriptions).
+    if (typeof window !== 'undefined' && window.SiteFuzzy) {
+      return window.SiteFuzzy.score(q, [entry.title, entry.id, entry.sourceTitle, ...(entry.pathTitles || [])].join(' ')) === 1;
+    }
+    return false;
   },
 
   getAdjacentTopics(topics, currentId, meta = {}) {

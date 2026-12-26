@@ -41,12 +41,58 @@ function hasTopicVariants(rel) {
   });
 }
 
+/**
+ * Real pixel width of a local .webp (read from its header, no decode), or null.
+ * srcset width descriptors must match the file, or browsers pick the wrong
+ * candidate (Vela P2: originals labelled 1400w were really 960-2752px wide).
+ */
+const widthCache = new Map();
+function imageWidth(rel) {
+  const clean = String(rel || '').replace(/\\/g, '/').replace(/^\.?\//, '').replace(/[?#].*$/, '');
+  if (widthCache.has(clean)) return widthCache.get(clean);
+  let w = null;
+  try {
+    const fd = fs.openSync(path.join(ROOT, clean), 'r');
+    const b = Buffer.alloc(32);
+    fs.readSync(fd, b, 0, 32, 0);
+    fs.closeSync(fd);
+    if (b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+      const kind = b.toString('ascii', 12, 16);
+      if (kind === 'VP8X') w = 1 + b.readUIntLE(24, 3);
+      else if (kind === 'VP8 ') w = b.readUInt16LE(26) & 0x3fff;
+      else if (kind === 'VP8L') w = (b.readUInt32LE(21) & 0x3fff) + 1;
+    }
+  } catch (_) {
+    w = null;
+  }
+  widthCache.set(clean, w);
+  return w;
+}
+
+/**
+ * Build a srcset from [{ rel, width }] candidates, labelling each with its real
+ * width. When two candidates share a width, the later one (the original) wins.
+ */
+function srcsetFromCandidates(candidates, encode = (p) => p) {
+  const byWidth = new Map();
+  for (const c of candidates) {
+    const w = imageWidth(c.rel) || c.width;
+    if (!w) continue;
+    byWidth.delete(w);
+    byWidth.set(w, c.rel);
+  }
+  return [...byWidth.entries()]
+    .sort((a, b) => a[0] - b[0])
+    .map(([w, rel]) => `${encode(rel)} ${w}w`)
+    .join(', ');
+}
+
 /** srcset for a topic image (variants + original), or '' if variants are missing. */
 function topicSrcset(rel, encode = (p) => p, originalWidth = 1400) {
   if (!hasTopicVariants(rel)) return '';
-  const parts = TOPIC_WIDTHS.map((w) => `${encode(topicVariantRel(rel, w))} ${w}w`);
-  parts.push(`${encode(rel)} ${originalWidth}w`);
-  return parts.join(', ');
+  const candidates = TOPIC_WIDTHS.map((w) => ({ rel: topicVariantRel(rel, w), width: w }));
+  candidates.push({ rel, width: originalWidth });
+  return srcsetFromCandidates(candidates, encode);
 }
 
 async function writeVariant(input, outRel, width, force) {
@@ -230,6 +276,8 @@ module.exports = {
   seriesVariantRel,
   hasTopicVariants,
   topicSrcset,
+  imageWidth,
+  srcsetFromCandidates,
   ensureTopicVariants,
   ensureSeriesVariants,
   collectTopicImages

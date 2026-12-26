@@ -75,6 +75,8 @@ function scoreTopicMatch(entry, q, tokens) {
   if (tokens.length > 1 && tokens.every(t => title.includes(t) || desc.includes(t))) return 6;
   if (all.includes(q)) return 7;
   if (tokens.length > 1 && tokens.every(t => all.includes(t))) return 8;
+  // Typo-tolerant fallback, always ranked after every exact match.
+  if (window.SiteFuzzy && window.SiteFuzzy.score(q, `${title} ${rest}`) === 1) return 9;
   return Infinity;
 }
 

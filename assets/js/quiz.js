@@ -82,8 +82,8 @@
       };
     }
     return {
-      name: 'Amnesiac',
-      message: 'Every miss is a map. Study the rationales, then return to the deep-dive and try again.'
+      name: 'Memory Seeker',
+      message: 'Every memory starts somewhere. Study the rationales, then return to the deep-dive and try again.'
     };
   }
 

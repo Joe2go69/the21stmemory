@@ -29,6 +29,7 @@
 const fs = require('fs');
 const path = require('path');
 const { renderSeriesPage } = require('./lib/topics-page-renderer');
+const { topicSrcset } = require('./lib/image-variants');
 
 const ROOT = path.join(__dirname, '..');
 const CHECK = process.argv.includes('--check');
@@ -262,7 +263,8 @@ async function prerenderSeries() {
 function quizThumb(rel) {
   if (!rel) return '';
   const m = /^images\/([\w-]+)\/(.+)\.webp$/i.exec(rel);
-  const srcset = m ? `images/thumbs/${m[1]}/${m[2]}-320.webp 320w, images/thumbs/${m[1]}/${m[2]}-640.webp 640w, images/thumbs/${m[1]}/${m[2]}-960.webp 960w, ${rel} 1400w` : '';
+  // Real width descriptors, and only when every display copy exists on disk.
+  const srcset = m ? topicSrcset(rel) : '';
   return `<span class="quiz-hub-card__thumb"><img src="${esc(rel)}"${srcset ? ` srcset="${esc(srcset)}" sizes="88px"` : ''} alt="" width="160" height="160" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('quiz-hub-card__thumb--fallback');this.remove();"></span>`;
 }
 
