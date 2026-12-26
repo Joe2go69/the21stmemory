@@ -16,6 +16,7 @@ const ROOT = path.join(__dirname, '..');
 const BASE_URL = 'https://21stmemory.com';
 const { renderNavbar, renderFooter } = require('./chrome-renderer');
 const { esc, filterHTML, groupHTML, randomCardHTML, recentCardHTML, spotlightsHTML } = require('./lib/hub-list');
+const { imageWidth, srcsetFromCandidates } = require('./lib/image-variants');
 
 const SERIES_SHORT = {
   alice: 'Alice',

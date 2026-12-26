@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T22:00:59.050Z",
-  "total": 408,
+  "generatedAt": "2026-12-26T07:06:09.711Z",
+  "total": 409,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "The final stages",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 136
+      "count": 137
     },
     {
       "id": "ascension",
@@ -3527,6 +3527,20 @@
       "key": "breakdown/plasma-membranes",
       "topicImage": "images/breakdown/plasma-membranes.webp",
       "order": 150
+    },
+    {
+      "id": "pleiadian-line",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "The final stages",
+      "title": "Pleiadian Line",
+      "subtitle": "Test your understanding of Pleiadian Line — Taran sols who carried their codes into the Lands of Pleiades, the New Humans drafted near Asgard, and the crystalline grid they still help restore.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/pleiadian-line.html",
+      "diveHref": "dive/breakdown/pleiadian-line.html",
+      "key": "breakdown/pleiadian-line",
+      "order": 106
     },
     {
       "id": "population-types",

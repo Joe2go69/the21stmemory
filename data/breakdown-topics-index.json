@@ -916,10 +916,10 @@
             {
               "id": "pleiadian-line",
               "title": "Pleiadian Line",
-              "description": "Pleiadian Line",
-              "topic_image": "images/breakdown/placeholder.webp",
-              "is_placeholder": true,
-              "added": "2026-10-14"
+              "description": "The Pleiadian Line is a refined humanoid lineage descended from the sols of Tara who carried their codes into the Lands of Pleiades and helped design the New Humans.",
+              "topic_image": "images/breakdown/pleiadian-line-title.webp",
+              "is_placeholder": false,
+              "added": "2026-12-25T23:57:26-07:00"
             }
           ]
         },

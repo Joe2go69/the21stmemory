@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "breakdown",
+      "topicId": "pleiadian-line",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Pleiadian Line",
+      "description": "The Pleiadian Line is a refined humanoid lineage descended from the sols of Tara who carried their codes into the Lands of Pleiades and helped design the New Humans.",
+      "topic_image": "images/breakdown/pleiadian-line-title.webp",
+      "path": "dive/breakdown/pleiadian-line.html",
+      "added": "2026-12-25T23:57:26-07:00"
+    },
+    {
       "sourceId": "alice",
       "topicId": "oopa-artifacts",
       "series": "Following Alice in the Rabbit Hole",
@@ -109,19 +119,19 @@
       "topic_image": "images/alice/inversion-tactics.webp",
       "path": "dive/alice/inversion-tactics.html",
       "added": "2026-12-21T07:39:26-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "sun-and-moon",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Sun and Moon",
-      "description": "The sun is a living crystalline stargate and the moon was a dream sanctuary, and both were inverted into a closed memory trap.",
-      "topic_image": "images/breakdown/sun-and-moon.webp",
-      "path": "dive/breakdown/sun-and-moon.html",
-      "added": "2026-12-20T09:26:06-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "pleiadian-line",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Pleiadian Line",
+      "description": "The Pleiadian Line is a refined humanoid lineage descended from the sols of Tara who carried their codes into the Lands of Pleiades and helped design the New Humans.",
+      "topic_image": "images/breakdown/pleiadian-line-title.webp",
+      "path": "dive/breakdown/pleiadian-line.html",
+      "added": "2026-12-25T23:57:26-07:00"
+    },
     {
       "sourceId": "alice",
       "topicId": "oopa-artifacts",
@@ -171,16 +181,6 @@
       "topic_image": "images/alice/evidence-of-resets.webp",
       "path": "dive/alice/evidence-of-resets.html",
       "added": "2026-12-22T18:21:37-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "monatomic-gold",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Monatomic Gold",
-      "description": "Monatomic Gold is high-spin O.R.M.E.s, a superconductive consciousness technology that upgrades neural conductivity, strengthens the auric field, and aligns the pineal with higher cosmic frequencies.",
-      "topic_image": "images/breakdown/monatomic-gold.webp",
-      "path": "dive/breakdown/monatomic-gold.html",
-      "added": "2026-12-22T12:27:54-07:00"
     }
   ],
   "featured": [
