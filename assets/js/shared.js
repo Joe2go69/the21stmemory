@@ -420,6 +420,7 @@ function initSharedComponents() {
   initSectionScrollSpy();
   initSkipToContent();
   initMobileMenu();
+  initNavDropdowns();
   initNavbarScrollState();
   initBackToTop();
   initFooterSupportCopy();
@@ -826,6 +827,9 @@ function initBackToTop() {
   sync();
 }
 
+// Below this width the header shows the menu button and the grouped panel (phones and tablets).
+const NAV_DESKTOP_MIN = 1100;
+
 function getMobileMenuFocusables(mobileMenu) {
   return Array.from(
     mobileMenu.querySelectorAll(
@@ -918,6 +922,74 @@ function openMobileMenu(mobileBtn, mobileMenu, overlay) {
   }
 }
 
+
+// Desktop grouped dropdowns (Explore, Watch & Listen, Read, About the archive).
+function initNavDropdowns() {
+  const groups = Array.from(document.querySelectorAll('.nav-links .nav-group'));
+  if (!groups.length) return;
+  const closeAll = (except) => {
+    groups.forEach((g) => {
+      if (g === except) return;
+      g.classList.remove('is-open');
+      const b = g.querySelector('.nav-group-btn');
+      if (b) b.setAttribute('aria-expanded', 'false');
+    });
+  };
+  const setOpen = (g, open) => {
+    g.classList.toggle('is-open', open);
+    g.querySelector('.nav-group-btn').setAttribute('aria-expanded', open ? 'true' : 'false');
+  };
+  groups.forEach((g) => {
+    const btn = g.querySelector('.nav-group-btn');
+    const panel = g.querySelector('.nav-drop');
+    if (!btn || !panel) return;
+    btn.addEventListener('click', () => {
+      const open = !g.classList.contains('is-open');
+      closeAll(g);
+      setOpen(g, open);
+    });
+    btn.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        closeAll(g);
+        setOpen(g, true);
+        const first = panel.querySelector('a[href]');
+        if (first) first.focus();
+      }
+    });
+    g.addEventListener('keydown', (e) => {
+      if (!g.classList.contains('is-open')) return;
+      const items = Array.from(panel.querySelectorAll('a[href]'));
+      const i = items.indexOf(document.activeElement);
+      if (e.key === 'ArrowDown' && i >= 0) {
+        e.preventDefault();
+        items[(i + 1) % items.length].focus();
+      } else if (e.key === 'ArrowUp' && i >= 0) {
+        e.preventDefault();
+        if (i === 0) btn.focus();
+        else items[i - 1].focus();
+      }
+    });
+    g.addEventListener('focusout', (e) => {
+      if (!g.contains(e.relatedTarget)) setOpen(g, false);
+    });
+  });
+  document.addEventListener('pointerdown', (e) => {
+    if (!e.target.closest('.nav-links .nav-group')) closeAll();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const open = groups.find((g) => g.classList.contains('is-open'));
+    if (!open) return;
+    setOpen(open, false);
+    const btn = open.querySelector('.nav-group-btn');
+    if (open.contains(document.activeElement) || document.activeElement === document.body) btn.focus();
+  });
+  window.addEventListener('resize', () => {
+    if (window.innerWidth < NAV_DESKTOP_MIN) closeAll();
+  });
+}
+
 function initMobileMenu() {
   const mobileBtn = document.getElementById('mobile-menu-btn');
   const mobileMenu = document.getElementById('mobile-menu');
@@ -926,7 +998,7 @@ function initMobileMenu() {
   const overlay = ensureMobileMenuOverlay();
 
   const syncMobileMenuState = () => {
-    if (window.innerWidth >= 768) {
+    if (window.innerWidth >= NAV_DESKTOP_MIN) {
       closeMobileMenu(mobileBtn, mobileMenu, overlay);
     }
   };
@@ -934,7 +1006,7 @@ function initMobileMenu() {
   window.addEventListener('resize', syncMobileMenuState);
 
   mobileBtn.addEventListener('click', () => {
-    if (window.innerWidth >= 768) return;
+    if (window.innerWidth >= NAV_DESKTOP_MIN) return;
     if (mobileMenu.classList.contains('open')) {
       closeMobileMenu(mobileBtn, mobileMenu, overlay);
     } else {
@@ -942,12 +1014,18 @@ function initMobileMenu() {
     }
   });
 
+  document.addEventListener('pointerdown', (e) => {
+    if (!mobileMenu.classList.contains('open')) return;
+    if (mobileMenu.contains(e.target) || mobileBtn.contains(e.target)) return;
+    closeMobileMenu(mobileBtn, mobileMenu, overlay);
+  }, true);
+
   overlay.addEventListener('click', () => {
     closeMobileMenu(mobileBtn, mobileMenu, overlay);
     mobileBtn.focus();
   });
 
-  mobileMenu.querySelectorAll('.nav-link, .nav-cta-mobile').forEach((link) => {
+  mobileMenu.querySelectorAll('a[href]').forEach((link) => {
     link.addEventListener('click', () => closeMobileMenu(mobileBtn, mobileMenu, overlay));
   });
 
