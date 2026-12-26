@@ -359,6 +359,14 @@
     .home-tg-strip small{display:block;color:#A99BCB;font-size:14px;margin-top:3px}
     .home-tg-strip__go{flex:none;color:#CDBFFF;font-weight:700;font-size:15px}
     @media (max-width:640px){.home-tg-strip{flex-direction:column;align-items:flex-start}}
+    .home-phase-strip{position:relative;display:block;margin-top:16px;border:1px solid #2C2150;border-radius:16px;overflow:hidden;text-decoration:none;transition:border-color .2s}
+    .home-phase-strip:hover{border-color:rgba(167,139,250,.65)}
+    .home-phase-strip__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .home-phase-strip__body{position:relative;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 24px;background:linear-gradient(90deg,rgba(13,8,28,.88) 30%,rgba(13,8,28,.45) 62%,rgba(13,8,28,.12))}
+    .home-phase-strip strong{display:block;color:#F3EFFF;font-size:19px}
+    .home-phase-strip small{display:block;color:#CFC4EE;font-size:14px;margin-top:3px}
+    .home-phase-strip__go{flex:none;color:#E4DBFF;font-weight:700;font-size:15px}
+    @media (max-width:640px){.home-phase-strip__body{flex-direction:column;align-items:flex-start;background:linear-gradient(180deg,rgba(13,8,28,.88) 40%,rgba(13,8,28,.55))}}
 
     .home-shelf__grid{align-items:start !important;grid-auto-rows:auto !important}
     .home-shelf-card{height:auto !important;align-self:start !important;min-height:0 !important}
@@ -400,7 +408,7 @@
         </div>
       </div>
       <div id="mobile-menu" class="mobile-menu">
-        <a href="codex.html" class="nav-link nav-link--primary" data-nav="codex">Codex</a><a href="listen/" class="nav-link" data-nav="listen-">Listen</a><a href="comics/" class="nav-link" data-nav="comics-">Comics</a><a href="books.html" class="nav-link" data-nav="books">Books</a><a href="quizzes.html" class="nav-link" data-nav="quizzes">Quizzes</a><a href="radio/" class="nav-link" data-nav="radio-">Radio</a><a href="news/" class="nav-link" data-nav="news-">News</a><a href="source.html" class="nav-link" data-nav="source">Source</a><a href="network.html" class="nav-link" data-nav="network">Network</a><a href="support.html" class="nav-link" data-nav="support">Support</a><a href="https://notebooklm.google.com/notebook/53f2bdde-0bf2-4399-b713-87e3656ca981" class="nav-link" target="_blank" rel="noopener noreferrer">The 21st Oracle</a><a href="#random" class="nav-link js-random-topic" data-nav="-random" title="Random topic" aria-label="Random topic"><img src="assets/images/random-die.svg" alt="" class="nav-die" width="21" height="21" decoding="async"><span class="nav-die-label">Random topic</span></a><a href="index.html#start" class="nav-link nav-cta-mobile" data-nav="start">Start here</a>
+        <a href="codex.html" class="nav-link nav-link--primary" data-nav="codex">Codex</a><a href="#random" class="nav-link js-random-topic" data-nav="-random" title="Let the grid choose" aria-label="Let the grid choose"><img src="assets/images/random-die.svg" alt="" class="nav-die" width="21" height="21" decoding="async"><span class="nav-die-label">Let the grid choose</span></a><a href="listen/" class="nav-link" data-nav="listen-">Listen</a><a href="comics/" class="nav-link" data-nav="comics-">Comics</a><a href="books.html" class="nav-link" data-nav="books">Books</a><a href="quizzes.html" class="nav-link" data-nav="quizzes">Quizzes</a><a href="radio/" class="nav-link" data-nav="radio-">Radio</a><a href="news/" class="nav-link" data-nav="news-">News</a><a href="source.html" class="nav-link" data-nav="source">Source</a><a href="network.html" class="nav-link" data-nav="network">Network</a><a href="support.html" class="nav-link" data-nav="support">Support</a><a href="https://notebooklm.google.com/notebook/53f2bdde-0bf2-4399-b713-87e3656ca981" class="nav-link" target="_blank" rel="noopener noreferrer">The 21st Oracle</a><a href="index.html#start" class="nav-link nav-cta-mobile" data-nav="start">Start here</a>
       </div>
     </nav>
     <main id="main">
@@ -534,9 +542,12 @@
                     <span class="home-door__go" aria-hidden="true">▶</span>
                 </a>
             </div>
-            <a class="home-tg-strip" href="books.html#phase-transitions" style="margin-top:16px">
-                <span><strong>New — Phase / Transitions</strong><small>From the mind of Joseph Wimberly — decades in the making. His flip book of poems, now on the Books page.</small></span>
-                <span class="home-tg-strip__go">See the book →</span>
+            <a class="home-phase-strip" href="books.html#phase-transitions">
+                <img class="home-phase-strip__img" src="images/phase-transitions-banner-1280.webp" alt="" width="1280" height="600" loading="lazy" decoding="async">
+                <span class="home-phase-strip__body">
+                    <span><strong>New — Phase / Transitions</strong><small>From the mind of Joseph Wimberly — decades in the making. His flip book of poems, now on the Books page.</small></span>
+                    <span class="home-phase-strip__go">See the book →</span>
+                </span>
             </a>
         </div>
     </section>

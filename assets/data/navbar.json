@@ -49,6 +49,13 @@
       "primary": true
     },
     {
+      "text": "🎲",
+      "href": "#random",
+      "title": "Let the grid choose",
+      "class": "js-random-topic",
+      "mobileLabel": "Let the grid choose"
+    },
+    {
       "text": "Listen",
       "href": "listen/"
     },
@@ -88,13 +95,6 @@
       "text": "The 21st Oracle",
       "href": "https://notebooklm.google.com/notebook/53f2bdde-0bf2-4399-b713-87e3656ca981",
       "external": true
-    },
-    {
-      "text": "🎲",
-      "href": "#random",
-      "title": "Random topic",
-      "class": "js-random-topic",
-      "mobileLabel": "Random topic"
     }
   ]
 }
