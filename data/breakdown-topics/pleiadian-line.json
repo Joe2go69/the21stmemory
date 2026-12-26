@@ -10,7 +10,8 @@
     "cover_image": "images/comics/older-siblings-of-living-light-cover.webp",
     "drive_file_id": "1s6LJGV1a75Or3GhQbkvHNz_pOfaBBWxY",
     "pages": 12,
-    "blurb": "Lira, Tavi and Pip meet the older siblings of living light — the first humanoids, born of Tara before the split, who carried the Taran essence to the Lands of Pleiades, sat with the Five Solar Masters in the Hyperborean Halls, and helped draft the New Humans."
+    "blurb": "Lira, Tavi and Pip meet the older siblings of living light — the first humanoids, born of Tara before the split, who carried the Taran essence to the Lands of Pleiades, sat with the Five Solar Masters in the Hyperborean Halls, and helped draft the New Humans.",
+    "order": 1004
   },
   "immersive_audio": {
     "title": "Architecture of the Pleiadian Line",
@@ -18,7 +19,8 @@
     "blurb": "Step inside the fracture of Tara: the guardian sols who crossed into the Lands of Pleiades carried their codes intact, helped build humanity's vessels and the buried architecture below — and when the overlay tapped the crystal codes to track sols, the living layer underneath never surrendered its design.",
     "cover_image": "images/immersive/architecture-of-the-pleiadian-line-cover.webp",
     "watch_url": "https://rumble.com/v7kjzze-architecture-of-the-pleiadian-line.html",
-    "duration": "15:16"
+    "duration": "15:16",
+    "order": 1004
   },
   "old_time_radio": {
     "title": "The Crystal Beneath the Vault",
@@ -27,7 +29,7 @@
     "cover_image": "images/radio/the-crystal-beneath-the-vault-cover.webp",
     "watch_url": "https://rumble.com/v7kjyuq-the-crystal-beneath-the-vault.html",
     "duration": "21:03",
-    "order": 1000
+    "order": 1004
   },
   "news": {
     "title": "Pleiadian Lineage and the Waking Grid",
@@ -36,7 +38,7 @@
     "cover_image": "images/news/pleiadian-lineage-and-the-waking-grid-cover.webp",
     "watch_url": "https://rumble.com/v7kjze8-pleiadian-lineage-and-the-waking-grid.html",
     "duration": "19:56",
-    "order": 1000
+    "order": 1004
   },
   "rumble_videos": [
     {
