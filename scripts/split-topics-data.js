@@ -35,6 +35,8 @@ const HEAVY_KEYS = [
   'quiz'
 ];
 
+const MEDIA_KEYS = ['comic', 'immersive_audio', 'old_time_radio', 'news'];
+
 function isPlaceholder(item) {
   if (item.is_placeholder != null) return !!item.is_placeholder;
   return !item.report ||
@@ -55,6 +57,15 @@ function stripTopic(node, outDir, written) {
 
   if (hasHeavy) {
     const filePath = path.join(outDir, `${node.id}.json`);
+    // Comic / Listen / Radio / News fields live only in the per-topic file
+    // (the installer writes them there). Keep them, so a full build never
+    // drops a topic's comic or audio cards.
+    let existing = {};
+    try { existing = JSON.parse(fs.readFileSync(filePath, 'utf8')); } catch (_) {}
+    for (const key of MEDIA_KEYS) {
+      const value = node[key] != null ? node[key] : existing[key];
+      if (value != null) heavy[key] = value;
+    }
     fs.writeFileSync(filePath, JSON.stringify(heavy, null, 2) + '\n', 'utf8');
     written.push(node.id);
   }

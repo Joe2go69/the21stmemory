@@ -341,7 +341,11 @@ function prerenderQuizPages() {
       let html = ensureJsFlag(before);
       const topicId = d.topicId || d.id || name.replace(/\.html$/, '');
       const title = d.title || d.topicTitle || topicId;
-      const quizTitle = /quiz$/i.test(title) ? title : `${title} Quiz`;
+      const baseQuizTitle = /quiz$/i.test(title) ? title : `${title} Quiz`;
+      // sync-quiz-chrome adds the series ("… Quiz · Alice") when two series share a topic title.
+      const pageTitle = /<title>([^<]*?) \| 21st Memory<\/title>/.exec(before);
+      const pageQuizTitle = pageTitle ? pageTitle[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'") : '';
+      const quizTitle = pageQuizTitle.startsWith(`${baseQuizTitle} · `) ? pageQuizTitle : baseQuizTitle;
       const n = d.questions.length;
       const dive = `../../dive/${source}/${topicId}.html`;
       const hasDive = fs.existsSync(path.join(ROOT, 'dive', source, `${topicId}.html`));
