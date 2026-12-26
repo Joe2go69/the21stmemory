@@ -200,7 +200,7 @@ const html = `<!DOCTYPE html>
         { img: 'radio-banner', eyebrow: '📻 Old-time radio', title: '21st Memory Radio', line: 'Radio dramas — turn the lights down →', href: '../radio/' },
         { img: 'news-banner', eyebrow: '📰 News report', title: '21st Memory News', line: 'The news they buried →', href: '../news/' },
       ])}
-      ${spotlightsHTML(randomCardHTML({ mode: 'audio', sub: 'Plays a random immersion from this page. No choosing \u2014 just press it and listen.', btn: 'Play random' }), recentCardHTML({ title: recent.title, sub: recent.series + ' \u00b7 Immersion' + (recent.duration ? ' \u00b7 ' + recent.duration : ''), img: recent.cover ? ASSET_BASE + recent.cover : '', embed: recent.embed, btn: 'Play' }))}
+      ${spotlightsHTML(randomCardHTML({ mode: 'audio', sub: 'Plays a random immersion from this page. No choosing \u2014 just press it and listen.', btn: 'Play random' }), recentCardHTML({ title: recent.title, sub: recent.series + ' \u00b7 Immersion' + (recent.duration ? ' \u00b7 ' + recent.duration : ''), img: ASSET_BASE + 'images/immersion-banner-800.webp', embed: recent.embed, btn: 'Play' }))}
       ${songCardHTML(ASSET_BASE + 'data/soundtrack.json')}
       <div data-hub-list>
       ${items.length > 2 ? filterHTML('Filter episodes…') : ''}
