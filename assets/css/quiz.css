@@ -486,10 +486,11 @@ body.quiz-is-playing .page-shell {
 }
 
 .quiz-option {
+  font-family: inherit;
   display: grid;
+  align-items: center;
   grid-template-columns: auto 1fr auto;
   gap: 0.9rem;
-  align-items: start;
   width: 100%;
   text-align: left;
   padding: 0.95rem 1.05rem;
@@ -835,6 +836,7 @@ body.quiz-is-playing .page-shell {
 
 .quiz-score-ring__inner {
   text-align: center;
+  max-width: 68%;
 }
 
 .quiz-score-ring__value {
@@ -851,10 +853,12 @@ body.quiz-is-playing .page-shell {
   display: block;
   margin-top: 0.25rem;
   font-size: 0.68rem;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
   text-transform: uppercase;
   color: var(--text-muted);
   font-weight: 600;
+  overflow-wrap: anywhere;
 }
 
 .quiz-score-summary {
@@ -1449,4 +1453,13 @@ html.js .quiz-static { display: none !important; }
   0% { opacity: 0; transform: scale(0.85); }
   35% { opacity: 1; }
   100% { opacity: 0; transform: scale(1.12); }
+}
+
+/* PR 3: answer text uses the site font (buttons default to Arial) and sits centred beside its letter */
+.quiz-option__text,
+.quiz-option__label {
+  font-family: inherit;
+}
+.quiz-option__label {
+  align-self: center;
 }

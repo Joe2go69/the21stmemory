@@ -18,6 +18,16 @@ const { topicSrcset, infographicDisplay } = require('./lib/image-variants');
 
 const ROOT = path.join(__dirname, '..');
 
+// Blurred portrait-hero backdrop: use the 320px display copy when it exists.
+// The hero <img>, data-full-src and the zoom view keep the full original.
+function backdropThumb(heroImage) {
+  const raw = String(heroImage || '');
+  const m = /^((?:\.\.\/)*)images\/(?:(alice|breakdown|ascension|revelations|special-requests)\/)?([^/]+)\.webp$/i.exec(raw);
+  if (!m) return raw;
+  const rel = m[2] ? `images/thumbs/${m[2]}/${m[3]}-320.webp` : `images/thumbs/${m[3]}-320.webp`;
+  return fs.existsSync(path.join(ROOT, rel)) ? `${m[1]}${rel}` : raw;
+}
+
 // Portrait and square hero art (ratio under 1.2) gets the split / whole-art hero
 // instead of the 21:9 banner crop (Phase 3 item 3.14).
 function webpSize(file) {
@@ -1127,7 +1137,7 @@ function buildPage({
     ? ` srcset="${escapeAttr(heroSrcset)}" sizes="(max-width: 719px) calc(100vw - 48px), (max-width: 1199px) calc(100vw - 64px), 1104px" data-full-src="${escapeAttr(heroImage)}"`
     : '';
   const heroBanner = heroImage
-    ? `<figure class="deep-dive-hero-banner"${isPortraitArt ? ` style="--hero-art:url('${escapeAttr(heroImage)}')"` : ''}><img class="deep-dive-hero-banner__img" src="${escapeAttr(heroImage)}"${heroSrcsetAttrs} alt="" width="1600" height="900" fetchpriority="high" decoding="async">${heroZoom}</figure>`
+    ? `<figure class="deep-dive-hero-banner"${isPortraitArt ? ` style="--hero-art:url('${escapeAttr(backdropThumb(heroImage))}')"` : ''}><img class="deep-dive-hero-banner__img" src="${escapeAttr(heroImage)}"${heroSrcsetAttrs} alt="" width="1600" height="900" fetchpriority="high" decoding="async">${heroZoom}</figure>`
     : '';
   const robots = isStubTopic ? '    <meta name="robots" content="noindex,follow">\n' : '';
   const quiz = resolveQuiz(topic, sourceId);

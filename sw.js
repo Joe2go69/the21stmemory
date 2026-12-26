@@ -1,6 +1,6 @@
 // 21st Memory service worker — offline for visited pages, fast static assets.
 // Pages and JSON are network-first so new topics show up. Images, CSS, and JS stay cached.
-const CACHE = '21m-v13';
+const CACHE = '21m-v15';
 
 function store(request, response) {
   if (response && response.ok) {
