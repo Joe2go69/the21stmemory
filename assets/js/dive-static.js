@@ -966,7 +966,8 @@ function initSectionNavSticky() {
     // Stay under the navbar; hide until hero jump pills leave the nav zone
     const pastHero = rect.bottom < 72;
     const stickyBottom = sticky.getBoundingClientRect().bottom || 150;
-    const pastReport = endCards ? endCards.getBoundingClientRect().top < stickyBottom + 12 : false;
+    // Hide once the end-of-topic quiz area enters the screen, so the bar never sits over the closing lines.
+    const pastReport = endCards ? endCards.getBoundingClientRect().top < Math.min(window.innerHeight - 8, Math.max(stickyBottom + 12, window.innerHeight * 0.92)) : false;
     sticky.classList.toggle('is-visible', pastHero && !pastReport);
     // Re-run spy after sticky appears so active section recalculates offset
     if (typeof TopicUtils !== 'undefined' && TopicUtils.bindSectionPillSpy) {
