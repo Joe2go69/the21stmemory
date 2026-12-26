@@ -96,5 +96,38 @@
       "href": "https://notebooklm.google.com/notebook/53f2bdde-0bf2-4399-b713-87e3656ca981",
       "external": true
     }
+  ],
+  "menuGroups": [
+    {
+      "label": "Explore",
+      "items": [
+        "codex.html",
+        "quizzes.html"
+      ]
+    },
+    {
+      "label": "Watch & Listen",
+      "items": [
+        "listen/",
+        "radio/",
+        "news/"
+      ]
+    },
+    {
+      "label": "Read",
+      "items": [
+        "comics/",
+        "books.html"
+      ]
+    },
+    {
+      "label": "About the archive",
+      "items": [
+        "source.html",
+        "network.html",
+        "support.html",
+        "https://notebooklm.google.com/notebook/53f2bdde-0bf2-4399-b713-87e3656ca981"
+      ]
+    }
   ]
 }

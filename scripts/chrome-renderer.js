@@ -141,22 +141,128 @@ function renderBrandMark(basePath, options = {}) {
   return `<img src="${src}" alt="" class="${className}" width="${width}" height="${height}" decoding="async"${loading} />`;
 }
 
+// Grouped navigation (Dec 26 PR 1). Icons match the bottom tab bar stroke set.
+const NAV_ICON_PATHS = {
+  codex: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/>',
+  quizzes: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5V3h6v1.5"/><path d="m9 13 2 2 4-4"/>',
+  listen: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="7" rx="2"/><rect x="17" y="14" width="4" height="7" rx="2"/>',
+  radio: '<circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49M7.76 16.24a6 6 0 0 1 0-8.49"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 19.07a10 10 0 0 1 0-14.14"/>',
+  news: '<path d="M4 5h13v14H6a2 2 0 0 1-2-2V5Z"/><path d="M17 8h2a1 1 0 0 1 1 1v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7M7 17h4"/>',
+  comics: '<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/>',
+  books: '<path d="M12 6c-1.5-1.5-4-2-8-2v14c4 0 6.5.5 8 2 1.5-1.5 4-2 8-2V4c-4 0-6.5.5-8 2Z"/><path d="M12 6v14"/>',
+  source: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+  network: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/>',
+  support: '<path d="M12 20.5s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.8a4.2 4.2 0 0 1 7.5 2.7c0 5.4-7.5 10-7.5 10Z"/>',
+  oracle: '<path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1.2"/>',
+};
+
+function navIconSvg(key) {
+  const paths = NAV_ICON_PATHS[key];
+  if (!paths) return '';
+  return `<svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${paths}</svg>`;
+}
+
+function navIconKey(link) {
+  const href = resolveHref(link) || '';
+  if (link.external || /^https?:/i.test(href)) return 'oracle';
+  return dataNavValue(href).replace(/-+$/, '');
+}
+
+const NAV_CHEVRON = '<svg class="nav-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>';
+const NAV_EXT = '<span class="nav-ext" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span>';
+
+function escapeAttr(str) {
+  return String(str).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+}
+
+/** Grouped link used by the phone/tablet panel and the desktop dropdowns. */
+function renderGroupedNavLink(link, className, basePath, options = {}) {
+  const isExternal = link.external || link.newTab || link.target === '_blank' || /^(https?:|mailto:)/i.test(resolveHref(link) || '');
+  const rawHref = resolveHref(link);
+  const href = withBasePath(rawHref, basePath);
+  const attrs = isExternal ? ' target="_blank" rel="noopener noreferrer"' : '';
+  const navKey = !isExternal ? dataNavValue(rawHref) : '';
+  const dataNav = navKey ? ` data-nav="${navKey}"` : '';
+  const title = isExternal ? ' title="Opens in a new tab"' : '';
+  const icon = navIconSvg(navIconKey(link));
+  const text = options.shortOracle && isExternal ? 'Oracle' : link.text;
+  return `<a href="${href}" class="${navLinkClasses(link, className)}"${dataNav}${attrs}${title}>${icon}<span class="nav-label">${text}</span>${isExternal ? NAV_EXT : ''}</a>`;
+}
+
 function renderNavbar(navbarData, options = {}) {
   const basePath = options.basePath || '';
-  const desktopLinksHTML = navbarData.links.map(link => renderNavItem(link, 'nav-link', basePath)).join('');
-  const ctaHTML = navbarData.cta ? renderNavItem(navbarData.cta, 'nav-cta', basePath) : '';
-  // Phone menu (Phase 3.2): its own list so it can reach every key route
-  // (Quizzes, Radio, News, Source, the Oracle) while the desktop bar stays slim.
   const mobileSource = Array.isArray(navbarData.mobileLinks) && navbarData.mobileLinks.length
     ? navbarData.mobileLinks
     : navbarData.links;
-  const allNavItems = navbarData.cta
-    ? [...mobileSource, navbarData.cta]
-    : mobileSource;
-  const mobileLinksHTML = allNavItems.map(link => {
-    const isCta = navbarData.cta && link.href === navbarData.cta.href;
-    return renderNavItem(link, isCta ? 'nav-link nav-cta-mobile' : 'nav-link', basePath, { mobileLabel: true });
-  }).join('');
+  const groups = Array.isArray(navbarData.menuGroups) ? navbarData.menuGroups : [];
+  const byHref = new Map();
+  for (const link of [...navbarData.links, ...mobileSource]) {
+    const key = resolveHref(link);
+    if (!byHref.has(key) || link.mobileLabel) byHref.set(key, { ...(byHref.get(key) || {}), ...link });
+  }
+  const dieLink = mobileSource.find(l => l.class && l.class.includes('js-random-topic'))
+    || navbarData.links.find(l => l.class && l.class.includes('js-random-topic'));
+  const grouped = new Set(groups.flatMap(g => g.items));
+
+  // Desktop: one compact dropdown per group, then the die and Start here.
+  let desktopLinksHTML;
+  if (groups.length) {
+    desktopLinksHTML = groups.map((group, i) => {
+      const id = `nav-group-${i + 1}`;
+      const items = group.items.map(h => byHref.get(h)).filter(Boolean)
+        .map(link => renderGroupedNavLink(link, 'nav-link nav-drop-link', basePath)).join('');
+      return `<div class="nav-group">
+              <button type="button" class="nav-link nav-group-btn" aria-expanded="false" aria-controls="${id}">${escapeAttr(group.label)}${NAV_CHEVRON}</button>
+              <div class="nav-drop" id="${id}">${items}</div>
+            </div>`;
+    }).join('');
+    // Any desktop link not placed in a group stays in the bar (nothing is dropped).
+    desktopLinksHTML += navbarData.links
+      .filter(l => !grouped.has(resolveHref(l)) && l !== dieLink && !(l.class && l.class.includes('js-random-topic')))
+      .map(link => renderNavItem(link, 'nav-link', basePath)).join('');
+    if (dieLink) {
+      const d = navbarData.links.find(l => l.class && l.class.includes('js-random-topic')) || dieLink;
+      desktopLinksHTML += renderNavItem(d, 'nav-link', basePath);
+    }
+  } else {
+    desktopLinksHTML = navbarData.links.map(link => renderNavItem(link, 'nav-link', basePath)).join('');
+  }
+  const ctaHTML = navbarData.cta ? renderNavItem(navbarData.cta, 'nav-cta', basePath) : '';
+
+  // Phone + tablet panel: Start here + Let the grid choose on top, then groups.
+  let mobileLinksHTML;
+  if (groups.length) {
+    const dieHTML = dieLink
+      ? `<a href="${withBasePath(resolveHref(dieLink), basePath)}" class="nav-link menu-pill menu-pill--die js-random-topic" data-nav="-random" title="${escapeAttr(dieLink.mobileLabel || dieLink.title || 'Let the grid choose')}" aria-label="${escapeAttr(dieLink.mobileLabel || dieLink.title || 'Let the grid choose')}"><img src="${withBasePath('assets/images/random-die.svg', basePath)}" alt="" class="nav-die" width="21" height="21" decoding="async"><span class="nav-die-label">${dieLink.mobileLabel || 'Let the grid choose'}</span></a>`
+      : '';
+    const ctaMobile = navbarData.cta
+      ? `<a href="${withBasePath(navbarData.cta.href, basePath)}" class="nav-link nav-cta-mobile menu-pill menu-pill--start" data-nav="${dataNavValue(navbarData.cta.href)}">${navbarData.cta.text}<span class="menu-pill-arrow" aria-hidden="true">&rarr;</span></a>`
+      : '';
+    const placed = new Set();
+    const groupsHTML = groups.map((group, i) => {
+      const links = group.items.map(h => byHref.get(h)).filter(Boolean);
+      links.forEach(l => placed.add(resolveHref(l)));
+      const quiet = i === groups.length - 1;
+      const cls = quiet ? 'menu-list menu-list--quiet' : (links.length === 3 ? 'menu-list menu-list--tiles menu-list--three' : links.length === 2 && i > 0 ? 'menu-list menu-list--tiles' : 'menu-list');
+      const items = links.map(link => renderGroupedNavLink(link, quiet ? 'nav-link menu-quiet-link' : 'nav-link menu-item', basePath, { shortOracle: quiet })).join('');
+      return `<div class="menu-group" role="group" aria-labelledby="menu-group-${i + 1}">
+          <p class="menu-group-label" id="menu-group-${i + 1}">${escapeAttr(group.label)}</p>
+          <div class="${cls}">${items}</div>
+        </div>`;
+    }).join('');
+    // Anything in the old phone list that no group covers is kept at the end.
+    const leftovers = mobileSource.filter(l => l !== dieLink && !(l.class && l.class.includes('js-random-topic')) && !placed.has(resolveHref(l)));
+    const leftoverHTML = leftovers.length
+      ? `<div class="menu-group"><div class="menu-list">${leftovers.map(l => renderGroupedNavLink(l, 'nav-link menu-item', basePath)).join('')}</div></div>`
+      : '';
+    mobileLinksHTML = `<div class="menu-lead">${dieHTML}${ctaMobile}</div>${groupsHTML}${leftoverHTML}`;
+  } else {
+    const allNavItems = navbarData.cta ? [...mobileSource, navbarData.cta] : mobileSource;
+    mobileLinksHTML = allNavItems.map(link => {
+      const isCta = navbarData.cta && link.href === navbarData.cta.href;
+      return renderNavItem(link, isCta ? 'nav-link nav-cta-mobile' : 'nav-link', basePath, { mobileLabel: true });
+    }).join('');
+  }
   const logoHref = withBasePath(navbarData.logo.href, basePath);
   const markHTML = renderBrandMark(basePath, {
     className: 'nav-logo-mark-img',
