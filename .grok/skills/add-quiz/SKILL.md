@@ -27,7 +27,7 @@ The installer lints the quiz before writing anything. If lint fails, it exits no
 1. Source is `breakdown`, `alice`, `revelations`, `ascension`, or `special-requests`. `id` is the topic id.
 2. Read this topic's `report` fully. It is the only source of truth.
 3. Fidelity: every correct answer and rationale must be supported by the report. Fix or drop unsupported claims. Never invent claims or add extra details the report doesn't state.
-4. Treat NotebookLM questions as a draft. Keep the stem and the correct answer when the report supports them. Rewrite a wrong answer when it is much shorter than the correct one, uses a banned absolute, is not actually false, or is a different grammatical shape. If the draft has fewer than 25 questions, or fewer than 3 True/False items, add or convert report-grounded items until the mix below is met. Do not rebuild every option to hit a character grid.
+4. Treat NotebookLM questions as a draft. Keep the stem and the correct answer when the report supports them. If an option already matches the others in length, shape, and truth value, leave it. Fix length first when the correct answer is the long, detailed one and the wrong answers are thin. Write all four at the same depth. With four options and no length bias, the correct one is longest on about a quarter of the multiple-choice items and shortest on about a quarter. That is the result of writing them alike. Do not count words or pad and trim to hit that split. Then rewrite a wrong answer that uses a banned absolute, is not actually false, or has a different grammatical shape. If the draft has fewer than 25 questions, or fewer than 3 True/False items, add or convert report-grounded items until the mix below is met. Do not rebuild every option to hit a character grid. The installer shuffles A–D, so do not rearrange letters for balance. A Notebook prompt that calls True/False rare does not change the mix below.
 5. Write data only to `scripts/payloads/{id}.quiz.js` (schema below). Do not run a length checker or a rewrite pass before install. Do not re-read the payload after writing it.
 6. Run `node scripts/install.js quiz {source} {id}`.
    - If a matching `{id}.topic.js` was also written in this turn, run `node scripts/install.js all {source} {id}` instead.
@@ -81,7 +81,7 @@ Exactly 25 questions, numbered 1–25.
 
 ## Answer rules (most important)
 
-- **Length:** Do not count characters. Write each wrong answer about as long as the correct one. The correct answer must not run much longer than the longest wrong one: the checker warns above 1.6× that wrong answer and fails above 2×. On most multiple-choice questions, do not make the correct answer the longest. Make it the longest on about a quarter of them, and the shortest on a few. A quiz warns if the correct answer is never the longest, or is the shortest on more than half. True/False options stay exactly `True` and `False` and are not part of that. If install or lint names a length problem, fix that question only.
+- **Length:** Do not count characters or words, and do not run a length script. Write the four options at the same depth, so the correct one is not systematically the long one. With no length bias it is longest on about a quarter of the multiple-choice items and shortest on about a quarter. Do not pad or trim to force that split. The checker warns above 1.6× the longest wrong answer and fails above 2×. It fails when the correct answer is uniquely longest on more than half the multiple-choice items, and it warns when the correct answer is never the longest or is the shortest on more than half. True/False options stay exactly `True` and `False` and are not part of that. If install or lint names a length problem, fix that question only.
 - **Same shape:** all options use the same grammar and structure. If the correct answer is "A [thing] that [does X]", every wrong answer is also "A [thing] that [does Y]".
 - **Believable wrong answers:** build them from real names, terms, places, and numbers in the same report, attached to the wrong thing (for example, the job of a different group, the wrong phase, or the wrong location). A reader who skimmed should find them tempting.
 - **Wrong answers must really be wrong.** Check each one against the report. If the report supports it, even partly, replace it.
@@ -107,6 +107,6 @@ Do this as you draft. Do not re-read the payload afterward.
 1. The correct answer is supported by the report, and the rationale contains an exact report phrase.
 2. Every wrong answer is false according to the report.
 3. A skim could not pick the correct option because it is much longer, much more detailed, the only one without an absolute, or the one that echoes the question.
-4. Options in a question share a shape, and none is cut off, duplicated, or padded.
+4. Options in a question share a shape and a similar depth, and none is cut off, duplicated, or padded.
 5. The hint does not give away the answer.
 6. There are 25 questions, including 3–5 True/False.

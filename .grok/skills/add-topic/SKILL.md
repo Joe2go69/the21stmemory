@@ -24,7 +24,7 @@ Joe also publishes this site with Muse, to the same `origin/main`. This checkout
 ## Steps
 
 1. Source is `breakdown`, `alice`, `revelations`, `ascension`, or `special-requests`. `id` is kebab-case of the title (`Mind Weapons` → `mind-weapons`). Special Requests topics are top-level categories already listed in `data/special-requests-topics.json`. There is no essence root.
-2. Write **data only** to `scripts/payloads/{id}.topic.js` (see schema). Keep the pasted report wording; only normalize required `##` headings and Key Terminology bullets. When the paste includes a comic image and a comic PDF, set `comic` with `pages` and `blurb`. Count the pages from that PDF. Do not guess the count. Use the paste's comic description as the blurb when it is given; otherwise write one or two sentences in the same shape as the other comic cards: who is in the scene and what they notice, taken from the comic. The dive card shows "A 21st Memory Comic — N pages" plus that blurb. The comics hub shows "Series · N pages". Keep an existing title, blurb, page count, and reader path when the paste does not replace them. When the paste includes immersive audio, set `immersive_audio` with `title`, `embed_url`, and `blurb` (the paste description). Do not listen to the audio to write the blurb. The installer fills duration, the watch URL, and the cover from Rumble when the paste omits them, writes the Listen card on the dive, and rebuilds the Listen hub. Omit `immersive_audio` to keep an existing one.
+2. Write **data only** to `scripts/payloads/{id}.topic.js` (see schema). Keep the pasted report wording; only normalize required `##` headings and Key Terminology bullets. When the paste includes a comic image and a comic PDF, set `comic` with `pages` and `blurb`. Count the pages from that PDF. Do not guess the count. Use the paste's comic description as the blurb when it is given; otherwise write one or two sentences in the same shape as the other comic cards: who is in the scene and what they notice, taken from the comic. The dive card shows "A 21st Memory Comic — N pages" plus that blurb. The comics hub shows "Series · N pages". Keep an existing title, blurb, page count, and reader path when the paste does not replace them. When the paste includes immersive audio, set `immersive_audio` with `title`, `embed_url`, and `blurb` (the paste description). Do not listen to the audio to write the blurb. The installer fills duration, the watch URL, and the cover from Rumble when the paste omits them, writes the Listen card on the dive, and rebuilds the Listen hub. Omit `immersive_audio` to keep an existing one. When the paste includes Old Time Radio, set `old_time_radio` with `title`, `embed_url`, and `blurb` (the paste description). Do not listen to the episode to write the blurb. The installer fills duration, the watch URL, and the cover from Rumble when the paste omits them, writes the Radio card on the dive, and rebuilds the Radio hub. An episode already on the hub with the same embed is updated and linked to this topic, not copied. Omit `old_time_radio` to keep an existing one. When the paste includes 21st Memory News, set `news` with `title`, `embed_url`, and `blurb` (the paste description). Do not listen to the report to write the blurb. The installer fills duration, the watch URL, and the cover from Rumble when the paste omits them, writes the News card on the dive, and rebuilds the News hub. A report already on the hub with the same embed is updated and linked to this topic, not copied. Omit `news` to keep an existing one. Set `restamp_added: true` only when the user asks a replacement to show on Recently added.
 3. `node scripts/install.js topic {source} {id}`
    - If a matching `{id}.quiz.js` payload is also ready in this turn, run `node scripts/install.js all {source} {id}` instead (one rebuild).
 4. If verify fails, fix the payload and rerun install. Do not rebuild the whole site.
@@ -71,6 +71,24 @@ module.exports = {
     blurb: 'One or two sentences from the paste, for the Listen card.',
     order: 1
   },
+  // Set when the paste includes an Old Time Radio embed.
+  // blurb is the paste description. duration, watch_url, and the cover
+  // are filled from Rumble when omitted. An existing hub episode with the
+  // same embed is linked to this topic instead of copied.
+  old_time_radio: {
+    title: 'Old Time Radio title',
+    embed_url: 'https://rumble.com/embed/...',
+    blurb: 'One or two sentences from the paste, for the Radio card.'
+  },
+  // Set when the paste includes a 21st Memory News embed.
+  // blurb is the paste description. duration, watch_url, and the cover
+  // are filled from Rumble when omitted. An existing hub report with the
+  // same embed is linked to this topic instead of copied.
+  news: {
+    title: '21st Memory News title',
+    embed_url: 'https://rumble.com/embed/...',
+    blurb: 'One or two sentences from the paste, for the News card.'
+  },
   report: `# Exact Title
 
 ## Overview
@@ -104,5 +122,7 @@ Image `source` is the filename as dropped in `images/{source}/`. `target` is keb
 - Existing subtopics and `quiz` preserved. An existing `comic` is kept when the payload omits `comic`
 - A payload `comic` writes the cover to `images/comics/{slug}-cover.webp`, saves `topic.comic` (including `order` when set), rebuilds that reader page and the comics hub, and the dive renders the comic card from that field
 - A payload `immersive_audio` saves `topic.immersive_audio`, takes the cover from a pasted image or the Rumble thumbnail at `images/immersive/{slug}-cover.webp`, and rebuilds the Listen hub. The dive shows it under the Listen pill. Missing thumbnail fails install — rerun once Rumble's thumbnail is ready
+- A payload `old_time_radio` saves `topic.old_time_radio`, takes the cover from a pasted image, an existing Radio-hub episode with the same embed, or the Rumble thumbnail at `images/radio/{slug}-cover.webp`, and rebuilds the Radio hub. The dive shows it under the Radio pill. The same embed updates that episode and links it to this topic. Missing thumbnail fails install — rerun once Rumble's thumbnail is ready
+- A payload `news` saves `topic.news`, takes the cover from a pasted image, an existing News-hub report with the same embed, or the Rumble thumbnail at `images/news/{slug}-cover.webp`, and rebuilds the News hub. The dive shows it under the News pill. The same embed updates that report and links it to this topic. Missing thumbnail fails install — rerun once Rumble's thumbnail is ready
 - At least one Rumble video; every video must have a Rumble poster (missing posters fail install — rerun once Rumble's thumbnail is ready)
 - PDF URL required
