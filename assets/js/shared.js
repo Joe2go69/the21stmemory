@@ -834,6 +834,38 @@ function ensureMobileMenuOverlay() {
   return overlay;
 }
 
+// Background scroll lock while the phone menu is open. Fixing <body> in place
+// (rather than overflow:hidden alone) also holds on iOS Safari.
+let mobileMenuScrollY = null;
+
+function lockMobileMenuScroll() {
+  if (mobileMenuScrollY !== null) return;
+  mobileMenuScrollY = window.scrollY || window.pageYOffset || 0;
+  const body = document.body;
+  body.style.position = 'fixed';
+  body.style.top = `-${mobileMenuScrollY}px`;
+  body.style.left = '0';
+  body.style.right = '0';
+  body.style.width = '100%';
+}
+
+function unlockMobileMenuScroll() {
+  if (mobileMenuScrollY === null) return;
+  const y = mobileMenuScrollY;
+  mobileMenuScrollY = null;
+  const body = document.body;
+  body.style.position = '';
+  body.style.top = '';
+  body.style.left = '';
+  body.style.right = '';
+  body.style.width = '';
+  const html = document.documentElement;
+  const prev = html.style.scrollBehavior;
+  html.style.scrollBehavior = 'auto';
+  window.scrollTo(0, y);
+  html.style.scrollBehavior = prev;
+}
+
 function closeMobileMenu(mobileBtn, mobileMenu, overlay) {
   if (!mobileMenu.classList.contains('open') && !document.body.classList.contains('menu-open')) {
     return;
@@ -841,6 +873,7 @@ function closeMobileMenu(mobileBtn, mobileMenu, overlay) {
   mobileMenu.classList.remove('open');
   mobileBtn.setAttribute('aria-expanded', 'false');
   document.body.classList.remove('menu-open');
+  unlockMobileMenuScroll();
   if (overlay) {
     overlay.classList.remove('is-visible');
     overlay.setAttribute('aria-hidden', 'true');
@@ -856,6 +889,7 @@ function openMobileMenu(mobileBtn, mobileMenu, overlay) {
   mobileMenu.classList.add('open');
   mobileBtn.setAttribute('aria-expanded', 'true');
   document.body.classList.add('menu-open');
+  lockMobileMenuScroll();
   if (overlay) {
     overlay.classList.add('is-visible');
     overlay.setAttribute('aria-hidden', 'false');
@@ -1245,6 +1279,7 @@ function initSectionScrollSpy() {
     lastFocus = document.activeElement;
     overlay.hidden = false;
     document.body.style.overflow = 'hidden';
+    setSearchBackgroundInert(true);
     render([], '');
     if (!index) {
       fetch(base + 'data/dive-manifest.json').then(function (r) { return r.json(); }).then(function (d) {
@@ -1258,7 +1293,30 @@ function initSectionScrollSpy() {
     if (!overlay) return;
     overlay.hidden = true;
     document.body.style.overflow = '';
-    if (lastFocus && lastFocus.focus) lastFocus.focus();
+    setSearchBackgroundInert(false);
+    var target = lastFocus && lastFocus.focus && document.contains(lastFocus) ? lastFocus : document.querySelector('[data-site-search]');
+    if (target && target.focus) target.focus();
+  }
+  // Keep the page behind the dialog out of the tab order and away from screen readers.
+  function setSearchBackgroundInert(on) {
+    Array.prototype.forEach.call(document.body.children, function (el) {
+      if (el === overlay || el.tagName === 'SCRIPT') return;
+      if (on) {
+        if (!el.hasAttribute('data-search-inert')) {
+          el.setAttribute('data-search-inert', el.inert ? 'was-inert' : '1');
+          el.inert = true;
+        }
+      } else if (el.hasAttribute('data-search-inert')) {
+        if (el.getAttribute('data-search-inert') !== 'was-inert') el.inert = false;
+        el.removeAttribute('data-search-inert');
+      }
+    });
+  }
+  function searchFocusables() {
+    return Array.prototype.filter.call(
+      overlay.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])'),
+      function (el) { return el.offsetParent !== null || el === document.activeElement; }
+    );
   }
   document.addEventListener('click', function (ev) {
     if (ev.target.closest && ev.target.closest('[data-site-search]')) openSearch();
@@ -1268,6 +1326,23 @@ function initSectionScrollSpy() {
   if (input) input.addEventListener('input', doSearch);
   document.addEventListener('keydown', function (ev) {
     if (ev.key === 'Escape' && overlay && !overlay.hidden) closeSearch();
+    if (ev.key === 'Tab' && overlay && !overlay.hidden) {
+      var items = searchFocusables();
+      if (!items.length) { ev.preventDefault(); return; }
+      var first = items[0];
+      var last = items[items.length - 1];
+      var active = document.activeElement;
+      if (!overlay.contains(active)) {
+        ev.preventDefault();
+        (ev.shiftKey ? last : first).focus();
+      } else if (ev.shiftKey && active === first) {
+        ev.preventDefault();
+        last.focus();
+      } else if (!ev.shiftKey && active === last) {
+        ev.preventDefault();
+        first.focus();
+      }
+    }
     if ((ev.metaKey || ev.ctrlKey) && ev.key.toLowerCase() === 'k') { ev.preventDefault(); openSearch(); }
   });
   // Bottom nav active section
@@ -1279,7 +1354,9 @@ function initSectionScrollSpy() {
     else if (/\/comics\//.test(p)) key = 'comics';
     else if (/books\.html/.test(p)) key = 'books';
     else if (/network\.html/.test(p)) key = 'network';
-    else if (/codex|series-|\/dive\/|\/quiz\/|quizzes/.test(p)) key = 'codex';
+    // Quizzes has its own hub, so it no longer lights up Codex in the tab bar.
+    else if (/quizzes\.html|\/quiz\//.test(p)) key = 'quizzes';
+    else if (/codex|series-|\/dive\//.test(p)) key = 'codex';
     if (key) document.querySelectorAll('.mobile-bottom-nav a[data-nav-key]').forEach(function (a) {
       if (a.getAttribute('data-nav-key') === key) { a.classList.add('is-active'); a.setAttribute('aria-current', 'page'); }
     });

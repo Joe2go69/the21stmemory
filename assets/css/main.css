@@ -205,8 +205,8 @@
   --shadow-ambient: var(--depth-ambient);
 
   /* Type scale (Nov 2026). Use these instead of one-off sizes. */
-  --fs-micro: 0.625rem;
-  --fs-kicker: 0.7rem;
+  --fs-micro: 0.75rem; /* 12px floor (Phase 3.10; was 0.625rem) */
+  --fs-kicker: 0.75rem; /* 12px floor (Phase 3.10; was 0.7rem) */
   --fs-xs: 0.78rem;
   --fs-sm: 0.875rem;
   --fs-ui: 0.95rem;
@@ -2121,7 +2121,6 @@ button.btn-secondary:disabled,
   color: #fff;
   transform: translateX(3px);
   border-color: rgba(124, 58, 237, 0.25);
-  outline: none;
 }
 
 .mobile-menu .nav-link.active {
@@ -25757,4 +25756,172 @@ html.js .codex-topic-index { display: none !important; }
 .topics-main-root-ready {
   margin: 0.6rem 0 0;
   font-size: 0.98rem;
+}
+
+/* ==========================================================================
+   PHASE 3 PR 1 — tablet header, phone menu, tap targets, focus, contrast, type floor
+   ========================================================================== */
+
+/* 3.1 Tablet header (768–959px): keep the full desktop bar, tighten spacing so
+   "Start here" and Search stay fully on screen. */
+@media (min-width: 768px) and (max-width: 959px) {
+  .nav-container {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+  .nav-content {
+    gap: 0.5rem !important;
+  }
+  .nav-links {
+    gap: 0.05rem !important;
+  }
+  .nav-links .nav-link {
+    padding-left: 0.38rem !important;
+    padding-right: 0.38rem !important;
+  }
+  .nav-cta {
+    padding-left: 0.85rem !important;
+    padding-right: 0.85rem !important;
+    margin-left: 0.25rem !important;
+  }
+}
+
+/* 3.2 Phone menu: labeled Random topic row; menu scrolls inside itself when long */
+.mobile-menu .js-random-topic .nav-die-label {
+  margin-left: 0.6rem;
+}
+.mobile-menu .js-random-topic .nav-die {
+  width: 21px;
+  height: 21px;
+  flex: none;
+}
+@media (max-width: 767px) {
+  .mobile-menu,
+  .mobile-menu.open {
+    max-height: calc(100dvh - 5.5rem - 60px - env(safe-area-inset-bottom, 0px)) !important;
+    overflow-y: auto !important;
+    overscroll-behavior: contain;
+  }
+  /* Lock the page behind the open menu (body is position:fixed via shared.js) */
+  body.menu-open {
+    overflow: hidden;
+    touch-action: none;
+  }
+  body.menu-open .mobile-menu {
+    touch-action: pan-y;
+  }
+}
+
+/* 3.7 Mobile menu keyboard focus ring */
+.mobile-menu .nav-link:focus-visible,
+.mobile-menu .nav-cta-mobile:focus-visible {
+  outline: 2px solid #C4B5FD !important;
+  outline-offset: -2px !important;
+  box-shadow: 0 0 0 4px rgba(196, 181, 253, 0.22) !important;
+}
+
+/* 3.4 Tap targets: at least 44px on phones and small tablets */
+@media (max-width: 767px) {
+  #mobile-menu-btn,
+  .mobile-menu-btn {
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+  .breadcrumb-link,
+  .breadcrumb-phone .breadcrumb-link {
+    min-height: 44px !important; /* beat .breadcrumb-link { min-height: 1.85rem !important } */
+    display: inline-flex;
+    align-items: center;
+  }
+  .breadcrumb-phone {
+    align-items: center;
+    row-gap: 0;
+  }
+  .dive-hero-link,
+  .dive-hero-links .share-menu__toggle,
+  a.dive-hero-link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding-top: 0.35rem;
+    padding-bottom: 0.35rem;
+  }
+  .text-link,
+  .quiz-back-link,
+  .footer-support-cta__link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .footer-social--icon,
+  .footer-social.footer-social--icon {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+  .mobile-menu .nav-link {
+    min-height: 44px !important;
+  }
+  .report-study-btn,
+  .report-study-btn--size {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+/* Home "Where to go next" links and the dive "Original transmissions" link: 24px minimum (Verity P2-12) */
+.home-next a,
+.home-where-next a {
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* 3.9 AA contrast for small labels */
+.report-folio-kicker {
+  color: var(--accent-gold); /* #D97706 */
+}
+.song-card__eyebrow {
+  color: var(--text-muted); /* #A78BFA */
+}
+
+/* Clara #4: footer principles line just under AA because of opacity */
+.footer-bottom-principles {
+  opacity: 1 !important;
+}
+
+/* 3.10 12px type floor for literal sub-12px sizes */
+.btn-jump-pill,
+.section-nav-sticky .btn-jump-pill,
+.jump-to-pills .btn-jump-pill,
+.dive-section-seg .btn-jump-pill {
+  font-size: 0.75rem !important;
+}
+.mobile-bottom-nav a {
+  font-size: 12px;
+}
+.home-continue__card small,
+.home-welcome__item small,
+.recent-card__eyebrow,
+.random-card__eyebrow,
+.song-card__eyebrow,
+.mini-player__now span {
+  font-size: 0.75rem !important;
+}
+[style*="font-size:11px"],
+[style*="font-size: 11px"],
+[style*="font-size:10px"],
+[style*="font-size: 10px"] {
+  font-size: 12px !important;
+}
+.net-feature__eyebrow,
+.net-badge {
+  font-size: 12px !important;
+}
+@media (max-width: 760px) {
+  body.header-shrunk .mobile-menu-btn {
+    width: 44px !important;
+    height: 44px !important;
+    min-height: 44px !important;
+  }
 }

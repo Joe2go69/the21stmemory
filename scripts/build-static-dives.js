@@ -537,7 +537,11 @@ function renderBreadcrumbs({ sourceId, sourceTitle, topicPath, currentTitle }) {
   const backLink = `<a href="${escapeAttr(parent.href)}" class="breadcrumb-link breadcrumb-back" aria-label="Back to ${escapeAttr(parent.label)}"><span aria-hidden="true">‹</span> ${escapeHtml(parent.label)}</a>`;
   const seriesHref = `${ASSET_BASE}series-${encodeURIComponent(sourceId)}.html`;
   const shortSeries = SERIES_SHORT[sourceId] || sourceTitle;
-  const phone = `<p class="breadcrumb-phone"><a href="${escapeAttr(seriesHref)}" class="breadcrumb-link">${escapeHtml(shortSeries)}</a><span class="breadcrumb-sep text-mem-dim" aria-hidden="true">›</span><span class="text-white font-medium" aria-current="page">${escapeHtml(currentTitle)}</span></p>`;
+  // Phones keep the way back up: Codex › series › (parent topic) › this topic.
+  const phoneParent = parent && parent.href && parent.href.includes('/dive/')
+    ? `<a href="${escapeAttr(parent.href)}" class="breadcrumb-link">${escapeHtml(parent.label)}</a><span class="breadcrumb-sep text-mem-dim" aria-hidden="true">›</span>`
+    : '';
+  const phone = `<p class="breadcrumb-phone"><a href="${escapeAttr(crumbs[0].href)}" class="breadcrumb-link">Codex</a><span class="breadcrumb-sep text-mem-dim" aria-hidden="true">›</span><a href="${escapeAttr(seriesHref)}" class="breadcrumb-link">${escapeHtml(shortSeries)}</a><span class="breadcrumb-sep text-mem-dim" aria-hidden="true">›</span>${phoneParent}<span class="breadcrumb-phone__current text-white font-medium" aria-current="page">${escapeHtml(currentTitle)}</span></p>`;
   return `<nav aria-label="Breadcrumb" class="mb-5 dive-breadcrumb">
     ${backLink}
     ${phone}
@@ -636,7 +640,7 @@ function renderComicCard(comic) {
   const cover = comic.cover_image ? withAsset(comic.cover_image) : '';
   const pages = comic.pages ? ` — ${comic.pages} pages` : '';
   const blurb = comic.blurb ? `<p class="comic-card__blurb mt-3">${escapeHtml(comic.blurb)}</p>` : '';
-  return `<a href="${escapeAttr(href)}" class="comic-card block mt-8" aria-label="Read the comic: ${escapeAttr(comic.title || 'Behind the Curtain of Stars')}">
+  return `<a href="${escapeAttr(href)}" class="comic-card block mt-8">
         <div class="content-card comic-card__inner p-6 md:p-8 flex flex-row gap-6 items-start" style="border:1px solid var(--accent-gold)">
           ${
             cover
@@ -673,10 +677,10 @@ function renderListenCard(item, label, meta, buttonText, ariaVerb) {
   const blurb = item.blurb ? `<p class="immersive-card__blurb mt-2" style="font-size:14px">${escapeHtml(item.blurb)}</p>` : '';
   const facts = [duration, 'captioned', 'headphones recommended'].filter(Boolean).join(' · ');
   return `<div class="immersive-card content-card p-4 flex flex-row gap-4 items-start" style="border:1px solid var(--accent-violet-bright)">
-          <button type="button" class="immersive-card__cover-wrap shrink-0" data-immersive-play data-embed="${escapeAttr(item.embed_url)}" data-title="${escapeAttr(item.title || label)}" aria-label="${ariaVerb}: ${escapeAttr(item.title || '')}">
-            ${cover ? `<img src="${escapeAttr(cover)}" alt="Cover of ${escapeHtml(item.title || label)}" class="immersive-card__cover rounded-md" style="width:110px;height:110px" loading="lazy" decoding="async">` : ''}
+          <button type="button" class="immersive-card__cover-wrap shrink-0" data-immersive-play data-embed="${escapeAttr(item.embed_url)}" data-title="${escapeAttr(item.title || label)}" aria-label="${ariaVerb}: ${escapeAttr(item.title || '')}${duration ? ' ' + duration : ''}">
+            ${cover ? `<img src="${escapeAttr(cover)}" alt="" class="immersive-card__cover rounded-md" style="width:110px;height:110px" loading="lazy" decoding="async">` : ''}
             <span class="immersive-card__play" aria-hidden="true">▶</span>
-            ${duration ? `<span class="immersive-card__duration">${duration}</span>` : ''}
+            ${duration ? `<span class="immersive-card__duration" aria-hidden="true">${duration}</span>` : ''}
           </button>
           <div class="immersive-card__body min-w-0">
             <p style="color:#B7A6E8;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:0">${label}</p>

@@ -66,7 +66,7 @@ function cardHTML(c) {
   const cover = c.cover
     ? `<img src="${ASSET_BASE}${c.cover}" alt="Cover of ${c.title}" class="shrink-0 w-16 md:w-20 rounded-md" loading="lazy" decoding="async">`
     : '';
-  return `<a href="${ASSET_BASE}${c.readerHref}" class="block" data-comic-slug="${slug}" aria-label="Read the comic: ${c.title}">
+  return `<a href="${ASSET_BASE}${c.readerHref}" class="block" data-comic-slug="${slug}">
         <div class="flex flex-row gap-4 items-center p-4 rounded-md" style="background:var(--surface-fill-elevated);border:1px solid var(--accent-gold-muted)">
           ${cover}
           <div class="min-w-0">
@@ -83,7 +83,7 @@ function rowHTML(c) {
     ? `<span class="hub-row__thumb"><img src="${ASSET_BASE}${c.cover}" alt="" loading="lazy" decoding="async"></span>`
     : '<span class="hub-row__thumb"></span>';
   const search = `${c.series} ${c.title}`.toLowerCase();
-  return `<a href="${ASSET_BASE}${c.readerHref}" class="hub-row" data-comic-slug="${slug}" data-hub-search="${esc(search)}" aria-label="Read the comic: ${esc(c.title)}" style="display:block">
+  return `<a href="${ASSET_BASE}${c.readerHref}" class="hub-row" data-comic-slug="${slug}" data-hub-search="${esc(search)}" style="display:block">
           <span class="hub-row__main">
             ${cover}
             <span class="hub-row__body">

@@ -32,7 +32,7 @@
       "href": "support.html"
     },
     {
-      "text": "\ud83c\udfb2",
+      "text": "🎲",
       "href": "#random",
       "title": "Random topic",
       "class": "js-random-topic"
@@ -41,5 +41,60 @@
   "cta": {
     "text": "Start here",
     "href": "index.html#start"
-  }
+  },
+  "mobileLinks": [
+    {
+      "text": "Codex",
+      "href": "codex.html",
+      "primary": true
+    },
+    {
+      "text": "Listen",
+      "href": "listen/"
+    },
+    {
+      "text": "Comics",
+      "href": "comics/"
+    },
+    {
+      "text": "Books",
+      "href": "books.html"
+    },
+    {
+      "text": "Quizzes",
+      "href": "quizzes.html"
+    },
+    {
+      "text": "Radio",
+      "href": "radio/"
+    },
+    {
+      "text": "News",
+      "href": "news/"
+    },
+    {
+      "text": "Source",
+      "href": "source.html"
+    },
+    {
+      "text": "Network",
+      "href": "network.html"
+    },
+    {
+      "text": "Support",
+      "href": "support.html"
+    },
+    {
+      "text": "The 21st Oracle",
+      "href": "https://notebooklm.google.com/notebook/53f2bdde-0bf2-4399-b713-87e3656ca981",
+      "external": true
+    },
+    {
+      "text": "🎲",
+      "href": "#random",
+      "title": "Random topic",
+      "class": "js-random-topic",
+      "mobileLabel": "Random topic"
+    }
+  ]
 }

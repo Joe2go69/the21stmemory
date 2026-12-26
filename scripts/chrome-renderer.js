@@ -113,7 +113,7 @@ function dataNavValue(href) {
   return href.replace(/\.html.*$/i, '').replace(/[^a-z0-9-]/gi, '-');
 }
 
-function renderNavItem(link, className, basePath = '') {
+function renderNavItem(link, className, basePath = '', options = {}) {
   const isExternal = link.external || link.newTab || link.target === '_blank';
   const rawHref = resolveHref(link);
   const href = withBasePath(rawHref, basePath);
@@ -121,8 +121,10 @@ function renderNavItem(link, className, basePath = '') {
   const navKey = !isExternal ? dataNavValue(rawHref) : '';
   const dataNav = navKey ? ` data-nav="${navKey}"` : '';
   const title = link.title ? ` title="${link.title}" aria-label="${link.title}"` : '';
-  const label = link.class && link.class.includes('js-random-topic')
+  const isDie = Boolean(link.class && link.class.includes('js-random-topic'));
+  const label = isDie
     ? `<img src="${withBasePath('assets/images/random-die.svg', basePath)}" alt="" class="nav-die" width="21" height="21" decoding="async">`
+      + (options.mobileLabel && link.mobileLabel ? `<span class="nav-die-label">${link.mobileLabel}</span>` : '')
     : link.text;
   return `<a href="${href}" class="${navLinkClasses(link, className)}"${dataNav}${attrs}${title}>${label}</a>`;
 }
@@ -143,12 +145,17 @@ function renderNavbar(navbarData, options = {}) {
   const basePath = options.basePath || '';
   const desktopLinksHTML = navbarData.links.map(link => renderNavItem(link, 'nav-link', basePath)).join('');
   const ctaHTML = navbarData.cta ? renderNavItem(navbarData.cta, 'nav-cta', basePath) : '';
-  const allNavItems = navbarData.cta
-    ? [...navbarData.links, navbarData.cta]
+  // Phone menu (Phase 3.2): its own list so it can reach every key route
+  // (Quizzes, Radio, News, Source, the Oracle) while the desktop bar stays slim.
+  const mobileSource = Array.isArray(navbarData.mobileLinks) && navbarData.mobileLinks.length
+    ? navbarData.mobileLinks
     : navbarData.links;
+  const allNavItems = navbarData.cta
+    ? [...mobileSource, navbarData.cta]
+    : mobileSource;
   const mobileLinksHTML = allNavItems.map(link => {
     const isCta = navbarData.cta && link.href === navbarData.cta.href;
-    return renderNavItem(link, isCta ? 'nav-link nav-cta-mobile' : 'nav-link', basePath);
+    return renderNavItem(link, isCta ? 'nav-link nav-cta-mobile' : 'nav-link', basePath, { mobileLabel: true });
   }).join('');
   const logoHref = withBasePath(navbarData.logo.href, basePath);
   const markHTML = renderBrandMark(basePath, {
