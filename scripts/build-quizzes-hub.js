@@ -310,8 +310,18 @@ function main() {
     count: quizzes.filter((q) => q.sourceId === meta.id).length,
   }));
 
+  // Keep the previous generatedAt when nothing else in the index changed,
+  // so a rebuild with no quiz changes leaves data/quizzes-index.json untouched.
+  let generatedAt = new Date().toISOString();
+  try {
+    const previous = JSON.parse(fs.readFileSync(INDEX_OUT, 'utf8'));
+    const strip = (o) => JSON.stringify({ ...o, generatedAt: undefined });
+    if (previous.generatedAt && strip(previous) === strip({ ...previous, total: quizzes.length, sources, quizzes })) {
+      generatedAt = previous.generatedAt;
+    }
+  } catch (_) {}
   const index = {
-    generatedAt: new Date().toISOString(),
+    generatedAt,
     total: quizzes.length,
     sources,
     quizzes,

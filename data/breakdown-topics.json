@@ -2701,6 +2701,15 @@
                 "title": "Thuban and Polaris",
                 "totalQuestions": 25,
                 "description": "Test your understanding of Thuban and Polaris — Aru-el-nai, the original vertical axis, and the dome rotation that masked it with Polaris."
+              },
+              "comic": {
+                "title": "Why the North Star Moved",
+                "reader_href": "comics/why-the-north-star-moved.html",
+                "cover_image": "images/comics/why-the-north-star-moved-cover.webp",
+                "drive_file_id": "1IV6B9lI_rYzX4g9j3MDQediHYY4JjxLe",
+                "pages": 12,
+                "blurb": "Tavi notices the temple beam misses the North Star — and the stones never moved. Thuban held true north all along. The dome was turned, and Polaris slid into its place.",
+                "order": 1
               }
             },
             {
@@ -2733,6 +2742,15 @@
                 "title": "Axis Laburnum",
                 "totalQuestions": 25,
                 "description": "Test your understanding of Axis Laburnum — the living harmonic bridge, Aru-el-nai, and the mask of Polaris."
+              },
+              "comic": {
+                "title": "Behind the Rotated Sky",
+                "reader_href": "comics/behind-the-rotated-sky.html",
+                "cover_image": "images/comics/behind-the-rotated-sky-cover.webp",
+                "drive_file_id": "1kcBf-ahaSgTxCZynNgRNI05NqhhdPXU_",
+                "pages": 12,
+                "blurb": "Lira and Tavi stand by the stone pillar and look up at the bright star. Their true vertical line missed it, and the north star looks crooked.",
+                "order": 2
               }
             }
           ],
@@ -2779,6 +2797,24 @@
             "title": "Colour as Frequency",
             "totalQuestions": 25,
             "description": "Test your understanding of Colour as Frequency — tone in Light Sound, the four colour codes, and how auroras and rainbows show conscious sound made visible."
+          },
+          "comic": {
+            "title": "When Sound Becomes Colour",
+            "reader_href": "comics/when-sound-becomes-colour.html",
+            "cover_image": "images/comics/when-sound-becomes-colour-cover.webp",
+            "drive_file_id": "1HbQx5Yc43OlbzpKxgVMSZzn0qVqnhpox",
+            "pages": 13,
+            "blurb": "Tavi points up and tells Lira the sky is catching fire. Lira says it is not fire, and Pip calls the lights sky sparkles.",
+            "order": 3
+          },
+          "immersive_audio": {
+            "title": "Colour as Conscious Light Sound",
+            "embed_url": "https://rumble.com/embed/v7htrfw/?pub=4p0ieu",
+            "watch_url": "https://rumble.com/v7k04de-colour-as-conscious-light-sound.html",
+            "duration": "31:07",
+            "blurb": "Colour heard before it is seen. Voices, music and tone inside the photonic song — the aurora singing to the crystalline grid, and sight itself as active tuning.",
+            "cover_image": "images/immersive/colour-as-conscious-light-sound-cover.webp",
+            "order": 1
           }
         },
         {
@@ -2817,6 +2853,24 @@
             "title": "Council of 12 Suns",
             "totalQuestions": 25,
             "description": "Test your understanding of Council of 12 Suns — twelve living suns, the zero-point tone, the Ground Healers, and the return through frequency."
+          },
+          "comic": {
+            "title": "The Note That Resets Reality",
+            "reader_href": "comics/the-note-that-resets-reality.html",
+            "cover_image": "images/comics/the-note-that-resets-reality-cover.webp",
+            "drive_file_id": "1Psuzq-a1KpVz2QtS_wreOGzYtq6ZltQb",
+            "pages": 12,
+            "blurb": "Lira, Tavi and Pip follow the unjammable opening note through jammed grids — Thalon's carrier wave closing the cycle on the exact tone that opened it.",
+            "order": 4
+          },
+          "immersive_audio": {
+            "title": "The Song of the Twelve Suns",
+            "embed_url": "https://rumble.com/embed/v7hu7dq/?pub=4p0ieu",
+            "blurb": "Twelve currents, twelve tones, one song — sit inside the council's resonance and hear why distortion cannot survive the first note.",
+            "cover_image": "images/immersive/the-song-of-the-twelve-suns-cover.webp",
+            "watch_url": "https://rumble.com/v7k0kb8-the-song-of-the-twelve-suns.html",
+            "duration": "18:22",
+            "order": 2
           }
         },
         {
@@ -2887,6 +2941,24 @@
                 "title": "Solar Pulses",
                 "totalQuestions": 25,
                 "description": "Test your understanding of Solar Pulses — conscious realignment flashes, the four-flash sequence, and the song of return that restores the Sun as a living gate."
+              },
+              "comic": {
+                "title": "Four Flashes to Unlock the Sun",
+                "reader_href": "comics/four-flashes-to-unlock-the-sun.html",
+                "cover_image": "images/comics/four-flashes-to-unlock-the-sun-cover.webp",
+                "drive_file_id": "1MTj4SAWRG-12EDH7_WDixmTE-PMwuNMq",
+                "pages": 12,
+                "blurb": "Lira, Tavi and Pip count four flashes unlocking the Sun — shake, sync, split, and the Seal Breaker linking the Spirit Tree to every Dome as the true gate stands open.",
+                "order": 5
+              },
+              "immersive_audio": {
+                "title": "Solar Pulses and the Reopened Gate",
+                "embed_url": "https://rumble.com/embed/v7i1xu8/?pub=4p0ieu",
+                "blurb": "Immersive audio journey through the solar pulses — Parent Lens and Sun in alignment, hearts synchronized, and the Fourth Flash reopening the gate for resonating Sols.",
+                "cover_image": "images/immersive/solar-pulses-and-the-reopened-gate-cover.webp",
+                "watch_url": "https://rumble.com/v7k8arq-solar-pulses-and-the-reopened-gate.html",
+                "duration": "17:12",
+                "order": 3
               }
             }
           ],
@@ -2895,6 +2967,24 @@
             "title": "Sun and Moon",
             "totalQuestions": 25,
             "description": "Test your understanding of Sun and Moon — the crystalline stargate, the lunar sanctuary, and the memory trap those two gates became."
+          },
+          "comic": {
+            "title": "The Sun and Moon Memory Trap",
+            "reader_href": "comics/the-sun-and-moon-memory-trap.html",
+            "cover_image": "images/comics/the-sun-and-moon-memory-trap-cover.webp",
+            "drive_file_id": "13MA4qje8Rlm6cNTRFGmyaoFhxSgV-YDd",
+            "pages": 12,
+            "blurb": "Lira, Tavi and Pip uncover the two gates above the Dome — the Sun and Moon memory trap that binds Sols in forget cycles.",
+            "order": 6
+          },
+          "immersive_audio": {
+            "title": "The Solar Gate and Lunar Sanctuary",
+            "embed_url": "https://rumble.com/embed/v7i2658/?pub=4p0ieu",
+            "blurb": "The Solar Gate and Lunar Sanctuary — immersive audio on the sun as crystalline doorway and the moon as its sanctuary counterpart, one crystalline architecture inverted into the memory trap.",
+            "cover_image": "images/immersive/the-solar-gate-and-lunar-sanctuary-cover.webp",
+            "watch_url": "https://rumble.com/v7k8j2q-the-solar-gate-and-lunar-sanctuary.html",
+            "duration": "27:48",
+            "order": 4
           }
         }
       ],
@@ -3375,6 +3465,22 @@
             "title": "Ground Healers",
             "totalQuestions": 25,
             "description": "Test your understanding of Ground Healers — Saferons from the Council of 12 Suns, the field of no fear, and the chambers that mend heart, mind, and soul."
+          },
+          "comic": {
+            "title": "Sanctuary Without Fear",
+            "reader_href": "comics/sanctuary-without-fear.html",
+            "cover_image": "images/comics/sanctuary-without-fear-cover.webp",
+            "drive_file_id": "1MXXa4lWp-R4fhEsY8XZS7lR6jBXlx8u0",
+            "pages": 12,
+            "blurb": "A fractured soul expects cages and guards — and finds the Ground Healers instead. Lira, Tavi and Pip watch heart, mind and soul mended whole. No locks, no bosses, just home."
+          },
+          "immersive_audio": {
+            "title": "Sanctuaries of the Ground Healers",
+            "embed_url": "https://rumble.com/embed/v7i4g1o/?pub=4p0ieu",
+            "blurb": "Sanctuaries of the Ground Healers — eighteen minutes inside the Great Dome sanctuaries: a field of no fear, mirror family recognition, water domes, crystal halls and starlight pods mending heart, mind and soul.",
+            "cover_image": "images/immersive/sanctuaries-of-the-ground-healers-cover.webp",
+            "watch_url": "https://rumble.com/v7kasz6-sanctuaries-of-the-ground-healers.html",
+            "duration": "17:36"
           }
         },
         {
@@ -3445,6 +3551,33 @@
                 "title": "Monatomic Gold",
                 "totalQuestions": 25,
                 "description": "Test your understanding of Monatomic Gold — high-spin ORME, the pineal bridge, DNA unfolding, and the post-2016 repair of the air."
+              },
+              "comic": {
+                "title": "How Floating Gold Awakens the Mind",
+                "reader_href": "comics/how-floating-gold-awakens-the-mind.html",
+                "cover_image": "images/comics/how-floating-gold-awakens-the-mind-cover.webp",
+                "drive_file_id": "1oXD64wFENrCgBnPDQXqaj9expi4-_gYw",
+                "pages": 12,
+                "blurb": "Lira, Tavi and Pip follow one golden speck through three layers — aura shielded, DNA loosened, pineal ringing like a crystal bell.",
+                "order": 1000
+              },
+              "immersive_audio": {
+                "title": "High-Spin Gold and the Living Sky",
+                "embed_url": "https://rumble.com/embed/v7i6ika/?pub=4p0ieu",
+                "blurb": "High-spin gold in the living sky — electrons in a higher orbital spin, and the body tuning to the air above it. An immersive listen, headphones recommended.",
+                "cover_image": "images/immersive/high-spin-gold-and-the-living-sky-cover.webp",
+                "watch_url": "https://rumble.com/v7kcvhs-high-spin-gold-and-the-living-sky.html",
+                "duration": "36:28",
+                "order": 1000
+              },
+              "old_time_radio": {
+                "title": "Night Run at the Gold Relay",
+                "embed_url": "https://rumble.com/embed/v7i6jo8/?pub=4p0ieu",
+                "blurb": "A night run to the gold relay, told as an old-time radio drama — voices in the dark, headphones recommended.",
+                "cover_image": "images/radio/night-run-at-the-gold-relay-cover.webp",
+                "watch_url": "https://rumble.com/v7kcwlq-night-run-at-the-gold-relay.html",
+                "duration": "18:08",
+                "order": 1
               }
             },
             {
@@ -3483,6 +3616,42 @@
                 "title": "Spray Craft",
                 "totalQuestions": 25,
                 "description": "Test your understanding of Spray Craft — the mixed fleet repairing the sky under airliner camouflage, plasma sheaths, and the post-2016 shift."
+              },
+              "comic": {
+                "title": "Sky Healers in Jet Disguise",
+                "reader_href": "comics/sky-healers-in-jet-disguise.html",
+                "cover_image": "images/comics/sky-healers-in-jet-disguise-cover.webp",
+                "drive_file_id": "1DQPMtrjJ0Y21T1s3-dwJu9QT6Ulwl6TF",
+                "pages": 12,
+                "blurb": "Lira, Tavi and Pip watch a jet ripple with silver light — a cloaked healer craft in airliner disguise, laying frequencies and healing the sky while the world below stays calm.",
+                "order": 1001
+              },
+              "immersive_audio": {
+                "title": "Beneath the Shimmering Sky",
+                "embed_url": "https://rumble.com/embed/v7i8i8k/?pub=4p0ieu",
+                "blurb": "Sink beneath the shimmering sky — an immersive drift under the surface of the day, where camouflaged fleets repair the realm and the shimmer overhead is the signature of their work.",
+                "cover_image": "images/immersive/beneath-the-shimmering-sky-cover.webp",
+                "watch_url": "https://rumble.com/v7kev62-beneath-the-shimmering-sky.html",
+                "duration": "16:35",
+                "order": 1001
+              },
+              "old_time_radio": {
+                "title": "The Night Watch Over the Silver Lanes",
+                "embed_url": "https://rumble.com/embed/v7i8fm6/?pub=4p0ieu",
+                "blurb": "The Twenty-First Memory Radio Theatre presents a night watch over the silver lanes, where cloaked craft run their routes in the dark and the watch desk starts asking what is really up there.",
+                "cover_image": "images/radio/the-night-watch-over-the-silver-lanes-cover.webp",
+                "watch_url": "https://rumble.com/v7kesjo-the-night-watch-over-the-silver-lanes.html",
+                "duration": "17:35",
+                "order": 1000
+              },
+              "news": {
+                "title": "Camouflaged Fleets Repairing the Daily Sky",
+                "embed_url": "https://rumble.com/embed/v7i8h3k/?pub=4p0ieu",
+                "blurb": "Twenty-First Memory News reports on the camouflaged fleets repairing the daily sky in plain sight — cloaked craft in airliner shapes, plasma sheaths bending light, and the white grid crossing overhead.",
+                "cover_image": "images/news/camouflaged-fleets-repairing-the-daily-sky-cover.webp",
+                "watch_url": "https://rumble.com/v7keu12-camouflaged-fleets-repairing-the-daily-sky.html",
+                "duration": "21:23",
+                "order": 1000
               }
             }
           ],
@@ -3491,6 +3660,22 @@
             "title": "Atmospheric Repair",
             "totalQuestions": 25,
             "description": "Test your understanding of Atmospheric Repair — the post-2016 White Hat takeover of the aerial spray programs, monatomic gold, frequency buffers, and the craft that lay them."
+          },
+          "comic": {
+            "title": "Gold Shields in the Sky",
+            "reader_href": "comics/gold-shields-in-the-sky.html",
+            "cover_image": "images/comics/gold-shields-in-the-sky-cover.webp",
+            "drive_file_id": "12lp02zZbaoRbH_BKQ7Hzzrnz1BIONYNb",
+            "pages": 12,
+            "blurb": "Tavi fears the glowing sky trails — until Lira shows him they changed sides. Water cushions the surge, monatomic gold armors the auric field, silica tunes the pineal receiver. The trails were guarding us the whole time."
+          },
+          "immersive_audio": {
+            "title": "Atmospheric Repair and the Sky Grid",
+            "embed_url": "https://rumble.com/embed/v7i47ra/?pub=4p0ieu",
+            "blurb": "Stand under the sky grid while the repair runs overhead — monatomic gold, morphing fleets, and DNA loosening toward dormant codes. 34 minutes.",
+            "cover_image": "images/immersive/atmospheric-repair-and-the-sky-grid-cover.webp",
+            "watch_url": "https://rumble.com/v7kakos-atmospheric-repair-and-the-sky-grid.html",
+            "duration": "33:56"
           }
         }
       ],
@@ -3839,6 +4024,42 @@
                 "title": "Fracture of Tara",
                 "totalQuestions": 25,
                 "description": "Test your understanding of Fracture of Tara — the shattering of the original template, the New Human vessels, and the Taran sols who carry the Song back online."
+              },
+              "comic": {
+                "title": "Vessels for a Fallen Song",
+                "reader_href": "comics/vessels-for-a-fallen-song.html",
+                "cover_image": "images/comics/vessels-for-a-fallen-song-cover.webp",
+                "drive_file_id": "1fCiQFy_6bnbBBu5E5JF6R-XwpTGg_elt",
+                "pages": 12,
+                "blurb": "Lira, Tavi and Pip follow Tara's fallen Song in Vessels for a Fallen Song — the grid shattered by siphoning parasites, and the engineered New Human vessels built so Taran sols could return and heal the split from inside the rock.",
+                "order": 1002
+              },
+              "immersive_audio": {
+                "title": "Tara's Fracture and the Living Vessels",
+                "embed_url": "https://rumble.com/embed/v7i9bn4/?pub=4p0ieu",
+                "blurb": "Step inside the moment the grid broke. Tara was a world of pure sound until the fracture scattered the Song — and the answer was living vessels, engineered to hold the fractured frequencies and let the grid remember itself from within. A 15-minute immersion into the quiet wholeness that was never lost, only waiting to be recognised.",
+                "cover_image": "images/immersive/taras-fracture-and-the-living-vessels-cover.webp",
+                "watch_url": "https://rumble.com/v7kfokm-taras-fracture-and-the-living-vessels.html",
+                "duration": "15:30",
+                "order": 1002
+              },
+              "old_time_radio": {
+                "title": "The Conduit Beneath the Stone",
+                "embed_url": "https://rumble.com/embed/v7i9cgw/?pub=4p0ieu",
+                "blurb": "Tonight on the Twenty-First Memory Radio Theatre: beneath the great stone halls of old Tartaria, a living conduit of quartz and crystal still carries the Song under the streets — humming through the foundations, silenced above ground but never stopped below. A 20-minute radio drama that follows the sound down to where it never died.",
+                "cover_image": "images/radio/the-conduit-beneath-the-stone-cover.webp",
+                "watch_url": "https://rumble.com/v7kfpee-the-conduit-beneath-the-stone.html",
+                "duration": "20:28",
+                "order": 1002
+              },
+              "news": {
+                "title": "New Human Vessels and Tara's Original Song",
+                "embed_url": "https://rumble.com/embed/v7i9d2o/?pub=4p0ieu",
+                "blurb": "This is Twenty-First Memory News: Tara's sols were pure sound, and when the fracture scattered the original Song, the New Humans were engineered — five stellar lineages woven into living DNA, each vessel carrying a strand of the first music ever sung here. The headline the overlay never printed: you are a carrier of that Song, and it is tuning up again.",
+                "cover_image": "images/news/new-human-vessels-and-taras-original-song-cover.webp",
+                "watch_url": "https://rumble.com/v7kfq06-new-human-vessels-and-taras-original-song.html",
+                "duration": "16:49",
+                "order": 1002
               }
             },
             {
@@ -3877,6 +4098,42 @@
                 "title": "Pleiadian Line",
                 "totalQuestions": 25,
                 "description": "Test your understanding of Pleiadian Line — Taran sols who carried their codes into the Lands of Pleiades, the New Humans drafted near Asgard, and the crystalline grid they still help restore."
+              },
+              "comic": {
+                "title": "Older Siblings of Living Light",
+                "reader_href": "comics/older-siblings-of-living-light.html",
+                "cover_image": "images/comics/older-siblings-of-living-light-cover.webp",
+                "drive_file_id": "1s6LJGV1a75Or3GhQbkvHNz_pOfaBBWxY",
+                "pages": 12,
+                "blurb": "Lira, Tavi and Pip meet the older siblings of living light — the first humanoids, born of Tara before the split, who carried the Taran essence to the Lands of Pleiades, sat with the Five Solar Masters in the Hyperborean Halls, and helped draft the New Humans.",
+                "order": 1004
+              },
+              "immersive_audio": {
+                "title": "Architecture of the Pleiadian Line",
+                "embed_url": "https://rumble.com/embed/v7idn1w/?pub=4p0ieu",
+                "blurb": "Step inside the fracture of Tara: the guardian sols who crossed into the Lands of Pleiades carried their codes intact, helped build humanity's vessels and the buried architecture below — and when the overlay tapped the crystal codes to track sols, the living layer underneath never surrendered its design.",
+                "cover_image": "images/immersive/architecture-of-the-pleiadian-line-cover.webp",
+                "watch_url": "https://rumble.com/v7kjzze-architecture-of-the-pleiadian-line.html",
+                "duration": "15:16",
+                "order": 1004
+              },
+              "old_time_radio": {
+                "title": "The Crystal Beneath the Vault",
+                "embed_url": "https://rumble.com/embed/v7idlx8/?pub=4p0ieu",
+                "blurb": "Lantern low, glass off the mortar — two investigators slip beneath ancient stonework and find a parasitic rig bolted into the bedrock, still drawing current from crystal-stored memory. Tracing the soul-tracking line leads them back to the Hyperborean Halls, where five lineages drafted the New Human vessel.",
+                "cover_image": "images/radio/the-crystal-beneath-the-vault-cover.webp",
+                "watch_url": "https://rumble.com/v7kjyuq-the-crystal-beneath-the-vault.html",
+                "duration": "21:03",
+                "order": 1004
+              },
+              "news": {
+                "title": "Pleiadian Lineage and the Waking Grid",
+                "embed_url": "https://rumble.com/embed/v7idmgq/?pub=4p0ieu",
+                "blurb": "Tonight: an ancient crystalline layer beneath the Known Lands is waking and the lattice is pulsing. The Pleiadian solar builders who raised the living grid are restoring it from behind the scenes — and their lineage runs through the very vessels humanity now sits in.",
+                "cover_image": "images/news/pleiadian-lineage-and-the-waking-grid-cover.webp",
+                "watch_url": "https://rumble.com/v7kjze8-pleiadian-lineage-and-the-waking-grid.html",
+                "duration": "19:56",
+                "order": 1004
               }
             }
           ],

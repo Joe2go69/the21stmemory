@@ -71,13 +71,41 @@ function main() {
         .replace(/__TOPIC_ID__/g, () => topicId);
       let after = before.replace(NOSCRIPT_RE, () => noscript);
       const divePath = path.join(ROOT, 'dive', source, `${topicId}.html`);
-      const sections = fs.existsSync(divePath) ? reportSections(fs.readFileSync(divePath, 'utf8')) : [];
+      const diveHtml = fs.existsSync(divePath) ? fs.readFileSync(divePath, 'utf8') : '';
+      const sections = diveHtml ? reportSections(diveHtml) : [];
+      // Section links already committed on the quiz page stay as they are while
+      // they still point at a section that exists on the dive page and the
+      // question itself has not changed. Only missing or broken links (and
+      // questions whose text changed) get a freshly matched section, so a full
+      // build never swaps a working "From the report" link for a different one.
+      let previousQuestions = [];
+      const prevMatch = before.match(/<script type="application\/json" id="quiz-data">([\s\S]*?)<\/script>/);
+      if (prevMatch) {
+        try { previousQuestions = JSON.parse(prevMatch[1]).questions || []; } catch (_) {}
+      }
+      const sameQuestion = (a, b) => !!a && !!b && a.question === b.question &&
+        JSON.stringify(a.options || []) === JSON.stringify(b.options || []);
+      const anchorExists = (id) => !!id && diveHtml.includes('id="' + id + '"');
       const embedded = {
         ...quiz,
-        questions: (quiz.questions || []).map((q) => {
+        questions: (quiz.questions || []).map((q, qi) => {
+          total += 1;
+          const prev = previousQuestions[qi];
+          if (sameQuestion(prev, q)) {
+            if (prev.reportSection && anchorExists(prev.reportSection.id)) {
+              linked += 1;
+              return { ...q, reportSection: prev.reportSection };
+            }
+            if (!prev.reportSection && previousQuestions.length) {
+              // The committed page deliberately has no link for this question
+              // only if the page carries no section links at all; otherwise a
+              // missing link is filled in below.
+              const pageHasLinks = previousQuestions.some((pq) => pq && pq.reportSection);
+              if (!pageHasLinks) return q;
+            }
+          }
           const hit = bestSection(q, sections);
           if (hit) linked += 1;
-          total += 1;
           return hit ? { ...q, reportSection: hit } : q;
         }),
       };

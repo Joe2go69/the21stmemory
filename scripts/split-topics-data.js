@@ -66,7 +66,17 @@ function stripTopic(node, outDir, written) {
       const value = node[key] != null ? node[key] : existing[key];
       if (value != null) heavy[key] = value;
     }
-    fs.writeFileSync(filePath, JSON.stringify(heavy, null, 2) + '\n', 'utf8');
+    // Keep the key order the per-topic file already uses (comic / Listen /
+    // Radio / News sit in different spots on different topics), so a full
+    // build rewrites byte-identical files instead of reshuffling keys.
+    const out = {};
+    for (const key of Object.keys(existing)) {
+      if (Object.prototype.hasOwnProperty.call(heavy, key)) out[key] = heavy[key];
+    }
+    for (const key of Object.keys(heavy)) {
+      if (!Object.prototype.hasOwnProperty.call(out, key)) out[key] = heavy[key];
+    }
+    fs.writeFileSync(filePath, JSON.stringify(out, null, 2) + '\n', 'utf8');
     written.push(node.id);
   }
 
