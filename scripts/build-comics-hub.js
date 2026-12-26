@@ -111,7 +111,7 @@ const sections = SERIES_ORDER
 // Books links to Comics with a banner card; this links back.
 function formatCard(c) {
   const border = c.current ? 'border:2px solid var(--accent-violet-bright)' : 'border:1px solid #2C2150';
-  const inner = `<img src="../images/${c.img}-800.webp" srcset="../images/${c.img}-800.webp 800w, ../images/${c.img}-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 380px" alt="" width="800" height="450" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+  const inner = `<img src="../images/${c.img}-800.webp" srcset="../images/${c.img}-800.webp 800w, ../images/${c.img}-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 380px" alt="" width="800" height="450" ${c.current ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
           <span style="position:absolute;left:0;right:0;bottom:0;display:block;padding:1.6rem 1rem .8rem;background:linear-gradient(transparent,rgba(15,10,31,.94) 60%)">
             <span style="display:block;color:#B7A6E8;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">${c.eyebrow}${c.current ? ' · You\'re here' : ''}</span>
             <strong style="display:block;color:#F3EFFF;font-size:18px;letter-spacing:-.01em;line-height:1.25">${c.title}</strong>

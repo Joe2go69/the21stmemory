@@ -108,30 +108,41 @@ if (typeof window !== 'undefined') {
 }
 
 function initDeferredAnalytics() {
-  if (window.__gtagLoaded) return;
+  if (window.__gtagInit) return;
+  window.__gtagInit = true;
+  // Queue the page view right away — gtag.js replays dataLayer when it
+  // arrives, so nothing is lost while the 180 KB library waits.
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  window.gtag = window.gtag || gtag;
+  gtag('js', new Date());
+  gtag('config', 'G-45Z17E0XTZ');
+
+  const EVENTS = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
+  let timer = 0;
   const load = () => {
     if (window.__gtagLoaded) return;
     window.__gtagLoaded = true;
+    clearTimeout(timer);
+    EVENTS.forEach((type) => window.removeEventListener(type, load, { passive: true }));
     const script = document.createElement('script');
     script.async = true;
     script.src = 'https://www.googletagmanager.com/gtag/js?id=G-45Z17E0XTZ';
     document.head.appendChild(script);
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { window.dataLayer.push(arguments); }
-    window.gtag = gtag;
-    gtag('js', new Date());
-    gtag('config', 'G-45Z17E0XTZ');
   };
 
-  // Wait for the page to finish loading (images included), then for an idle
-  // moment, so analytics never competes with first paint. The page view is
-  // still recorded (gtag 'config' sends it) — just a moment later.
+  // Load gtag.js on the first interaction, or once the page has finished
+  // loading and the main thread is idle (2.5 s fallback) — never during
+  // first paint, so it stays off the mobile critical path.
+  EVENTS.forEach((type) => window.addEventListener(type, load, { once: true, passive: true }));
   const schedule = () => {
-    if ('requestIdleCallback' in window) {
-      requestIdleCallback(load, { timeout: 3000 });
-    } else {
-      setTimeout(load, 1500);
-    }
+    timer = setTimeout(() => {
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(load, { timeout: 2500 });
+      } else {
+        load();
+      }
+    }, 2500);
   };
   if (document.readyState === 'complete') {
     schedule();

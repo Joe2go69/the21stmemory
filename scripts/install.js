@@ -107,6 +107,10 @@ async function run(kind, source, id) {
     if (news && news.embed_url) {
       runScript('build-news-hub.js', []);
     }
+    if ((comic && comic.reader_href) || (immersive && immersive.embed_url) || (radio && radio.embed_url) || (news && news.embed_url)) {
+      // og:url, share cards, JSON-LD and LCP priority for the pages just built.
+      runScript('polish-seo.js', []);
+    }
   }
 
   buildDives({ only: [{ source, id }] });

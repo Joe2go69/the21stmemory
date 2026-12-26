@@ -160,7 +160,7 @@ const html = `<!DOCTYPE html>
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta property="og:type" content="website">
-    <meta property="og:url" href="${BASE_URL}/listen/">
+    <meta property="og:url" content="${BASE_URL}/listen/">
     <meta property="og:site_name" content="21st Memory">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="Listen — 21st Memory Immersion | 21st Memory">

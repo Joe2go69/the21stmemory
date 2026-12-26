@@ -46,7 +46,7 @@ const html = `<!DOCTYPE html>
     <meta charset="UTF-8">
     <meta name="color-scheme" content="dark">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>${title} — A 21st Memory Comic | 21st Memory</title>
+    <title>${title} | 21st Memory</title>
     <meta name="description" content="${description}">
     <meta name="application-name" content="21st Memory">
     <meta name="theme-color" content="#0F0A1F">
@@ -63,13 +63,13 @@ const html = `<!DOCTYPE html>
     <meta property="og:url" content="${canonical}">
     <meta property="og:site_name" content="21st Memory">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="${title} — A 21st Memory Comic | 21st Memory">
+    <meta property="og:title" content="${title} | 21st Memory">
     <meta property="og:description" content="${description}">
     <meta property="og:image" content="${cover}">
     <meta property="og:image:alt" content="${title} — 21st Memory">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@The21stMemory">
-    <meta name="twitter:title" content="${title} — A 21st Memory Comic | 21st Memory">
+    <meta name="twitter:title" content="${title} | 21st Memory">
     <meta name="twitter:description" content="${description}">
     <meta name="twitter:image" content="${cover}">
     <meta name="twitter:image:alt" content="${title} — 21st Memory">

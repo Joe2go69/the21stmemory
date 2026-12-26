@@ -166,6 +166,47 @@ function ensurePageInterior(html) {
 }
 
 const quizFiles = walk(path.join(ROOT, 'quiz'));
+
+/**
+ * Some topics share a title across series (e.g. Amnesia Vortex in Alice and
+ * in the Mega Breakdown). Their quizzes get the series name in the title and
+ * heading — "Amnesia Vortex Quiz · Alice | 21st Memory" — so every quiz page
+ * has its own title in search results. Unique titles stay as they are.
+ */
+const SERIES_SHORT = {
+  alice: 'Alice',
+  breakdown: 'Breakdown',
+  ascension: 'Ascension',
+  revelations: 'Revelations',
+  'special-requests': 'Special Requests',
+  'mind-map': 'Mind Map'
+};
+const QUIZ_TITLE_RE = /<title>([\s\S]*?) Quiz(?: · [^|<]+)? \| 21st Memory<\/title>/;
+const quizTitleGroups = new Map();
+for (const file of quizFiles) {
+  const rel = path.relative(path.join(ROOT, 'quiz'), file).replace(/\\/g, '/');
+  if (!/^[^/_][^/]*\/[^/]+\.html$/.test(rel)) continue;
+  const m = fs.readFileSync(file, 'utf8').match(QUIZ_TITLE_RE);
+  if (!m) continue;
+  const key = m[1].trim().toLowerCase();
+  quizTitleGroups.set(key, (quizTitleGroups.get(key) || 0) + 1);
+}
+
+function ensureUniqueQuizTitle(html, file) {
+  const rel = path.relative(path.join(ROOT, 'quiz'), file).replace(/\\/g, '/');
+  const sm = rel.match(/^([^/_][^/]*)\/[^/]+\.html$/);
+  const m = html.match(QUIZ_TITLE_RE);
+  if (!sm || !m) return html;
+  const base = m[1].trim();
+  if ((quizTitleGroups.get(base.toLowerCase()) || 0) < 2) return html;
+  const label = base + ' Quiz · ' + (SERIES_SHORT[sm[1]] || sm[1]);
+  const esc = base.replace(/[.*+?^$(){}|[\]\\]/g, (c) => '\\' + c);
+  const full = new RegExp(esc + ' Quiz(?: · [^|<"]+)? \\| 21st Memory', 'g');
+  const h1 = new RegExp('(<h1 id="quiz-(?:static|noscript)-title"[^>]*>)' + esc + ' Quiz(?: · [^<]+)?(</h1>)', 'g');
+  return html
+    .replace(full, () => label + ' | 21st Memory')
+    .replace(h1, (all, open, close) => open + label + close);
+}
 let updated = 0;
 let skipped = 0;
 
@@ -190,6 +231,7 @@ for (const file of quizFiles) {
   html = ensurePageInterior(html);
   html = ensureAppleTouchIcon(html);
   html = ensureShareCard(html, file);
+  html = ensureUniqueQuizTitle(html, file);
   {
     // Topic art pre-rendered in #quiz-root (LCP image in the first HTML).
     const rel = path.relative(path.join(ROOT, 'quiz'), file).replace(/\\/g, '/');

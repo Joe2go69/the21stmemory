@@ -1061,6 +1061,13 @@ function buildJsonLd({ title, description, url, image, sourceTitle, sourceId, da
       logo: seoBrand.logo,
     },
     {
+      '@type': 'WebSite',
+      '@id': `${BASE_URL}/#website`,
+      name: seoBrand.name,
+      url: `${BASE_URL}/`,
+      publisher: { '@id': `${BASE_URL}/#organization` },
+    },
+    {
       '@type': 'Person',
       '@id': `${BASE_URL}/#joe-wimberly`,
       name: 'Joe Wimberly',
@@ -1111,7 +1118,8 @@ function buildPage({
   const metaDescription = /21st Memory/i.test(description)
     ? description
     : `${description.replace(/\s+$/, '')} — from the 21st Memory archive.`;
-  const pageTitle = `${title} | ${sourceTitle} | 21st Memory`;
+  // Short search title: the series is already in the breadcrumb, JSON-LD and page.
+  const pageTitle = `${title} | 21st Memory`;
   const canonical = diveUrl(sourceId, topic.id);
   // 1200x630 share card from scripts/generate-share-cards.py; falls back to the topic art.
   const shareCardRel = `images/og/${sourceId}/${topic.id}.jpg`;
