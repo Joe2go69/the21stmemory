@@ -91,7 +91,11 @@ async function main() {
     }
     if (f.startsWith('dive/')) {
       for (const m of html.matchAll(/data-infographic-src="([^"]+)"[^>]*>\s*<img src="([^"]+)"/g)) {
-        if (!m[2].includes('/thumbs/')) res.inlineFullInfographics.push(f + ' -> ' + m[2]);
+        if (m[2].includes('/thumbs/')) continue;
+        // Originals at or under 1100 px wide are already light: no preview needed.
+        const orig = path.join(ROOT, path.dirname(f), m[2]);
+        if (!dimCache.has(orig)) { try { dimCache.set(orig, (await sharp(orig).metadata()).width); } catch { dimCache.set(orig, 0); } }
+        if (dimCache.get(orig) > 1100) res.inlineFullInfographics.push(f + ' -> ' + m[2]);
       }
     }
   }
