@@ -157,17 +157,41 @@ function soonTopicHasPage(sourceId) {
   return sourceId !== 'mind-map';
 }
 
+
+// Phase 3 item 3.14: series hub leaves become small image tiles showing the
+// topic's own art whole (contained, never cropped), with the title beneath.
+// The Master Mind Map keeps its title-only nodes (Phase 3 item 3.13).
+function hubTilesEnabled(sourceId) {
+  return sourceId !== 'mind-map';
+}
+function renderHubTileArt(topic) {
+  const img = topic && topic.topic_image;
+  const isPh = !img || TopicUtils.isPlaceholderImage(img);
+  if (isPh) {
+    return `<span class="topic-leaf-tile__media topic-leaf-tile__media--soon" aria-hidden="true">${topicImageComingSoonHtml({ compact: true })}</span>`;
+  }
+  const src = TopicUtils.encodeAssetPath(img);
+  const srcsetAttrs = typeof topicImageSrcsetAttrs === 'function'
+    ? topicImageSrcsetAttrs(img, '(max-width: 639px) 44vw, 220px')
+    : '';
+  // url() inside a custom property resolves against the stylesheet (assets/css/),
+  // so make it root-absolute.
+  const artUrl = /^(https?:)?\//.test(src) ? src : `/${src.replace(/^\.?\//, '')}`;
+  return `<span class="topic-leaf-tile__media" aria-hidden="true" style="--tile-art:url('${artUrl}')"><img src="${src}"${srcsetAttrs} alt="" class="topic-leaf-tile__img" loading="lazy" decoding="async"></span>`;
+}
+
 function renderTopicLeaf(sourceId, leaf, extraClass = '', staggerIndex = 0, parentSoon = false) {
   if (!shouldShowTopic(leaf, topicsPageState.filters.status)) return '';
   const leafPh = leaf.is_placeholder;
-  const leafClasses = `topic-leaf-btn topic-leaf-enter ${extraClass}${leafPh ? ' topic-leaf-btn--soon opacity-50 grayscale-[0.5]' : ''}`.trim();
+  const tile = hubTilesEnabled(sourceId);
+  const leafClasses = `topic-leaf-btn topic-leaf-enter ${extraClass}${tile ? ' topic-leaf-tile' : ''}${leafPh ? ' topic-leaf-btn--soon opacity-50 grayscale-[0.5]' : ''}`.trim();
   // When the parent group is itself coming soon, its header carries the one "Soon" badge;
   // each leaf stays visible (dimmed, titled "Coming soon") with screen-reader text instead of its own pill.
   const leafBadge = leafPh
     ? (parentSoon ? '<span class="sr-only"> (coming soon)</span>' : '<span class="topic-badge topic-badge--inline">Soon</span>')
     : '';
   const topicAttrs = `data-topic-id="${TopicUtils.escapeAttr(leaf.id)}" id="topic-${TopicUtils.escapeAttr(leaf.id)}" style="--leaf-i:${staggerIndex}"`;
-  const label = `<span class="topic-leaf-btn__label">${TopicUtils.escapeHtml(leaf.title)}</span>${leafBadge}`;
+  const label = `${tile ? renderHubTileArt(leaf) : ''}<span class="topic-leaf-btn__label">${TopicUtils.escapeHtml(leaf.title)}</span>${leafBadge}`;
   if (leafPh) {
     // Coming-soon topics in a series with stub pages open their own page, which offers next steps.
     if (soonTopicHasPage(sourceId)) {
@@ -240,13 +264,14 @@ function renderSubtopic(sourceId, sub, options = {}) {
     ? (parentSoon ? '<span class="sr-only"> (coming soon)</span>' : '<span class="topic-badge topic-badge--section">Soon</span>')
     : '';
   const topicAttrs = `data-topic-id="${TopicUtils.escapeAttr(sub.id)}" id="topic-${TopicUtils.escapeAttr(sub.id)}"`;
-  const label = `<span class="category-toggle-btn__label flex-1 min-w-0">${TopicUtils.escapeHtml(sub.title)}</span>${subBadge}`;
+  const tile = hubTilesEnabled(sourceId);
+  const label = `${tile ? renderHubTileArt(sub) : ''}<span class="category-toggle-btn__label flex-1 min-w-0">${TopicUtils.escapeHtml(sub.title)}</span>${subBadge}`;
   const row = subPh
     ? (soonTopicHasPage(sourceId)
-      ? `<a href="${TopicUtils.escapeAttr(TopicUtils.topicHref(sourceId, sub.id, true))}" class="category-toggle-btn category-toggle-btn--soon" ${topicAttrs} title="Coming soon — in preparation">${label}</a>`
-      : `<div class="category-toggle-btn category-toggle-btn--static" aria-disabled="true" title="Coming soon">${label}</div>`)
+      ? `<a href="${TopicUtils.escapeAttr(TopicUtils.topicHref(sourceId, sub.id, true))}" class="category-toggle-btn category-toggle-btn--soon${tile ? ' topic-leaf-tile topic-leaf-tile--row' : ''}" ${topicAttrs} title="Coming soon — in preparation">${label}</a>`
+      : `<div class="category-toggle-btn category-toggle-btn--static${tile ? ' topic-leaf-tile topic-leaf-tile--row' : ''}" aria-disabled="true" title="Coming soon">${label}</div>`)
 
-    : `<a href="${TopicUtils.escapeAttr(TopicUtils.topicHref(sourceId, sub.id, false))}" class="category-toggle-btn" ${topicAttrs}>${label}</a>`;
+    : `<a href="${TopicUtils.escapeAttr(TopicUtils.topicHref(sourceId, sub.id, false))}" class="category-toggle-btn${tile ? ' topic-leaf-tile topic-leaf-tile--row' : ''}" ${topicAttrs}>${label}</a>`;
   return `
     <div class="topic-section-group"${spanAttr}${subPh ? ` ${topicAttrs}` : ''}>
       <div class="topic-section-header">${row}</div>

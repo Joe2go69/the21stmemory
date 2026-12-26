@@ -917,11 +917,16 @@ function initSectionNavSticky() {
     TopicUtils.bindSectionPillSpy(sectionIds, setActive);
   }
 
+  // Phase 3 item 3.11: once the report ends, the sticky bar steps aside so it
+  // never sits on top of the Check your memory / Continue / Take it with you cards.
+  const endCards = document.querySelector('.dive-quiz-invite, .dive-continue');
   const updateStickyVisibility = () => {
     const rect = heroPills.getBoundingClientRect();
     // Stay under the navbar; hide until hero jump pills leave the nav zone
     const pastHero = rect.bottom < 72;
-    sticky.classList.toggle('is-visible', pastHero);
+    const stickyBottom = sticky.getBoundingClientRect().bottom || 150;
+    const pastReport = endCards ? endCards.getBoundingClientRect().top < stickyBottom + 12 : false;
+    sticky.classList.toggle('is-visible', pastHero && !pastReport);
     // Re-run spy after sticky appears so active section recalculates offset
     if (typeof TopicUtils !== 'undefined' && TopicUtils.bindSectionPillSpy) {
       /* spy already listening to scroll */
