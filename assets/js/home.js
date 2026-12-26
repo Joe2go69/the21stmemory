@@ -55,7 +55,7 @@ function renderLiveArchiveBadge(live, total, sources) {
   badge.setAttribute('aria-busy', 'false');
 
   badge.innerHTML = `
-    <p class="home-proof-explainer">${sourceCount} series · ${live} topics ready to read · ${soon} on the way.</p>
+    <p class="home-proof-explainer home-counts-line__text"><span><strong>${sourceCount}</strong> series</span><span class="home-counts-line__dot" aria-hidden="true">·</span><span><strong>${live}</strong> topics ready to read</span><span class="home-counts-line__dot" aria-hidden="true">·</span><span><strong>${soon}</strong> coming soon</span></p>
     <div class="codex-home-metrics-grid">
       <div class="codex-home-metric">
         <div class="codex-home-metric-value" data-count-to="${sourceCount}">${sourceCount}</div>

@@ -1425,3 +1425,28 @@ html.js .quiz-static { display: none !important; }
 .quiz-meta-chip {
   font-size: 0.75rem;
 }
+
+/* PR 2: one-time score reveal — soft light motes for scores of 80% and up */
+.quiz-score-ring--motes { position: relative; }
+.quiz-score-ring--motes::after {
+  content: "";
+  position: absolute;
+  inset: -14px;
+  border-radius: 50%;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 18% 30%, rgba(255, 226, 168, 0.95) 0 2px, transparent 3px),
+    radial-gradient(circle at 82% 22%, rgba(196, 181, 253, 0.95) 0 2px, transparent 3px),
+    radial-gradient(circle at 90% 70%, rgba(255, 226, 168, 0.9) 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 10% 74%, rgba(196, 181, 253, 0.9) 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 50% 4%, rgba(255, 241, 210, 0.95) 0 2px, transparent 3px),
+    radial-gradient(circle at 52% 98%, rgba(196, 181, 253, 0.85) 0 1.5px, transparent 2.5px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .quiz-score-ring--motes::after { animation: quiz-motes 1.4s ease-out 0.5s both; }
+}
+@keyframes quiz-motes {
+  0% { opacity: 0; transform: scale(0.85); }
+  35% { opacity: 1; }
+  100% { opacity: 0; transform: scale(1.12); }
+}

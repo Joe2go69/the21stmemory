@@ -1578,3 +1578,74 @@ window.SiteFuzzy = window.SiteFuzzy || (function () {
     });
   }
 })();
+
+// PR 2 — one amber "Let the grid choose" die: brief roll on tap (skipped for reduced motion),
+// and subtle marks on topics the reader has already opened (saved on this device only).
+(function () {
+  var READ_KEY = '21m-topics-read';
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function topicKey(href) {
+    try {
+      var u = new URL(href, window.location.href);
+      var m = u.pathname.match(/\/dive\/([^/]+)\/([^/]+)\.html$/i);
+      return m ? (m[1] + '/' + m[2]).toLowerCase() : null;
+    } catch (_) { return null; }
+  }
+  function loadRead() {
+    try { return JSON.parse(localStorage.getItem(READ_KEY) || '[]'); } catch (_) { return []; }
+  }
+  var here = topicKey(window.location.href);
+  if (here) {
+    var list = loadRead();
+    if (list.indexOf(here) === -1) {
+      list.push(here);
+      if (list.length > 600) list = list.slice(-600);
+      try { localStorage.setItem(READ_KEY, JSON.stringify(list)); } catch (_) {}
+    }
+  }
+
+  function markRead(root) {
+    var read = loadRead();
+    if (!read.length) return;
+    var set = {};
+    read.forEach(function (k) { set[k] = true; });
+    (root || document).querySelectorAll('a[href*="dive/"]').forEach(function (a) {
+      if (a.closest('.topic-prev-next, .navbar, .mobile-menu, .site-footer, .breadcrumb, nav[aria-label="Breadcrumb"], .starter-path')) return;
+      var k = topicKey(a.getAttribute('href'));
+      if (!k || k === here) return;
+      a.classList.toggle('is-read-topic', !!set[k]);
+    });
+  }
+  var pending = null;
+  function scheduleMark() {
+    if (pending) return;
+    pending = setTimeout(function () { pending = null; markRead(document); }, 120);
+  }
+  function startMarks() {
+    markRead(document);
+    if (window.MutationObserver) {
+      new MutationObserver(scheduleMark).observe(document.body, { childList: true, subtree: true });
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', startMarks);
+  else startMarks();
+
+  document.addEventListener('click', function (ev) {
+    var el = ev.target.closest && ev.target.closest('.js-random-topic');
+    if (!el || reduce) return;
+    el.classList.remove('is-rolling');
+    void el.offsetWidth;
+    el.classList.add('is-rolling');
+  }, true);
+  // Let the roll be seen before the next topic loads.
+  document.addEventListener('click', function (ev) {
+    var el = ev.target.closest && ev.target.closest('.js-random-topic');
+    if (!el || reduce || ev.button) return;
+    if (el.dataset.rolled === '1') { el.dataset.rolled = ''; return; }
+    ev.preventDefault();
+    ev.stopImmediatePropagation();
+    el.dataset.rolled = '1';
+    setTimeout(function () { el.click(); }, 300);
+  }, true);
+})();

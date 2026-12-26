@@ -1106,7 +1106,7 @@
       : saved && saved.bestPct === pct
         ? `<p class="quiz-score-best">New personal best on this device.</p>`
         : '';
-    const ringClass = pct >= 90 ? 'quiz-score-ring quiz-score-ring--high' : 'quiz-score-ring';
+    const ringClass = (pct >= 90 ? 'quiz-score-ring quiz-score-ring--high' : 'quiz-score-ring') + ' quiz-score-ring--reveal';
     const missed = missedQuestions();
     const runNote =
       state.runKind === 'sprint'
@@ -1271,7 +1271,33 @@
         ${body}
       </div>
     `;
+    if (state.phase === 'results') animateScoreOnce();
   }
+
+  // PR 2: one-time score reveal — the ring fills and the number counts up once.
+  function animateScoreOnce() {
+    const ring = el.root.querySelector('.quiz-score-ring--reveal');
+    if (!ring) return;
+    ring.classList.remove('quiz-score-ring--reveal');
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const target = Number(ring.style.getPropertyValue('--score-pct')) || 0;
+    if (pctHighMotes(target)) ring.classList.add('quiz-score-ring--motes');
+    if (reduce || !window.requestAnimationFrame) return;
+    const valueEl = ring.querySelector('.quiz-score-ring__value');
+    const duration = 900;
+    const start = performance.now();
+    ring.style.setProperty('--score-pct', '0');
+    if (valueEl) valueEl.textContent = '0%';
+    const step = (now) => {
+      const t = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      ring.style.setProperty('--score-pct', String(Math.round(target * eased)));
+      if (valueEl) valueEl.textContent = `${Math.round(target * eased)}%`;
+      if (t < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+  function pctHighMotes(pct) { return pct >= 80; }
 
   /** Root-relative paths work from /quiz/{source}/*.html and root pages. */
   function resolveQuizzesHubHref() {

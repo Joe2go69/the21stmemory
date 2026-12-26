@@ -844,8 +844,8 @@ function renderPrevNext({ prev, next, sourceId }) {
       <span class="topic-prev-next__text"><span class="topic-prev-next__label">${label}</span><span class="topic-prev-next__title">${title}</span></span>
     </a>`;
   };
-  return `<nav class="topic-prev-next" aria-label="Topic navigation">${slot(prev, 'prev')}${slot(next, 'next')}</nav>
-  <p style="text-align:center;margin:1.25rem 0 0"><span style="color:#B7A6E8;font-size:15px;margin-right:.6rem">Another fragment?</span><a href="#random" class="js-random-topic" style="display:inline-block;border:1px solid #4A3577;border-radius:999px;padding:8px 20px;color:#F3EFFF;text-decoration:none;font-weight:700;background:rgba(74,53,119,.35)"><img src="${ASSET_BASE}assets/images/random-die.svg" alt="" width="16" height="16" style="vertical-align:-3px" decoding="async"> Random Topic</a></p>`;
+  const random = `<a href="#random" class="topic-prev-next__random js-random-topic" aria-label="Let the grid choose a topic"><img src="${ASSET_BASE}assets/images/random-die.svg" alt="" class="grid-die" width="20" height="20" decoding="async"><span>Let the grid choose</span></a>`;
+  return `<nav class="topic-prev-next topic-prev-next--keep" aria-label="Keep going">${slot(prev, 'prev')}${random}${slot(next, 'next')}</nav>`;
 }
 
 function resolveQuiz(topic, sourceId) {
@@ -882,39 +882,14 @@ function telegramAside() {
 }
 
 function renderContinueLearning({ sourceId, quiz, lastUpdated, assetBase = ASSET_BASE, hideQuizCta = false }) {
-  const quizHref = quiz?.href ? withAsset(String(quiz.href).replace(/^\//, '')) : '';
-  let quizBlock = '';
-  if (!hideQuizCta) {
-    quizBlock = quizHref
-      ? `<a href="${escapeAttr(quizHref)}" class="btn-primary dive-continue__btn">
-        <span>${escapeHtml(quizCtaLabel(quiz.title || 'Living Truth'))}</span>
-      </a>
-      ${quiz.description ? `<p class="dive-continue__hint">${escapeHtml(quiz.description)}</p>` : ''}`
-      : `<a href="${assetBase}quizzes.html" class="btn-secondary dive-continue__btn">Browse Living Truth Quizzes</a>`;
-  }
-
-  return `
-  <aside class="dive-continue content-card static-card p-6 md:p-8 mt-8" aria-label="Continue learning">
-    <h2 class="dive-continue__title">Continue learning</h2>
-    <p class="dive-continue__lead">
-      This archive is an AI-assisted bridge. For the source material, sit with the original transmissions.
-    </p>
-    <div class="dive-continue__actions">
-      ${quizBlock}
-      <a href="${assetBase}source.html" class="btn-secondary dive-continue__btn">Sit with the Source</a>
-      <a href="${assetBase}series-${encodeURIComponent(sourceId)}.html#explore-topics" class="text-link dive-continue__link">More topics in this series →</a>
-    </div>
-    <p class="dive-continue__oracle">
-      <a href="${ORACLE_URL}" target="_blank" rel="noopener noreferrer" class="text-link">Ask the 21st Oracle →</a>
-      <span class="dive-continue__oracle-note">Questions answered from this archive. Google account required.</span>
-    </p>
-    <p class="dive-continue__disclaimer">
-      AI may miss higher-dimensional nuance. Prefer the raw transmissions when anything feels incomplete.
-      ${lastUpdated ? `<span class="dive-continue__updated"> · Updated ${escapeHtml(formatHeroDate(lastUpdated))}</span>` : ''}
-    </p>
-  </aside>
-  ${telegramAside()}
-  <p class="dive-support-note">This topic is free to share. <a href="${assetBase}support.html" class="text-link">Support the archive →</a></p>`;
+  // PR 2: one quiet line of links replaces the Continue learning, Telegram and support blocks.
+  const links = [
+    `<a href="${assetBase}source.html" class="text-link">Sit with the Source</a>`,
+    `<a href="${assetBase}series-${encodeURIComponent(sourceId)}.html#explore-topics" class="text-link">More topics in this series</a>`,
+    `<a href="${ORACLE_URL}" target="_blank" rel="noopener noreferrer" class="text-link">Ask the 21st Oracle</a>`,
+    `<a href="https://t.me/The_21st_Memory" target="_blank" rel="noopener noreferrer" class="text-link">Get it on Telegram</a>`,
+  ];
+  return `<p class="dive-end-links">${links.join('<span class="dive-end-links__dot" aria-hidden="true">·</span>')}</p>`;
 }
 
 const ORACLE_URL = 'https://notebooklm.google.com/notebook/53f2bdde-0bf2-4399-b713-87e3656ca981';
@@ -1348,12 +1323,12 @@ ${heroBanner}
             </div>
           </div>
         </div>
-        ${renderStarterPath(sourceId, topic.id, 'end')}${renderPrevNext({ prev, next, sourceId })}
-        ${renderQuizInvite({ quiz, title })}
+        ${renderStarterPath(sourceId, topic.id, 'end')}${renderQuizInvite({ quiz, title })}
+        ${renderPrevNext({ prev, next, sourceId })}
         ${continueBlock}
       </div>
     </div>`
-        : `<div class="max-w-6xl mx-auto px-6 mb-12">${renderStarterPath(sourceId, topic.id, 'end')}${renderPrevNext({ prev, next, sourceId })}${renderQuizInvite({ quiz, title })}${continueBlock}</div>`
+        : `<div class="max-w-6xl mx-auto px-6 mb-12">${renderStarterPath(sourceId, topic.id, 'end')}${renderQuizInvite({ quiz, title })}${renderPrevNext({ prev, next, sourceId })}${continueBlock}</div>`
     }`;
   }
 

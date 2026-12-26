@@ -57,6 +57,24 @@ function initQuizzesHub() {
   let catalogLoaded = cards.length > 0;
   // Catalog pre-rendered by scripts/prerender-static.js: wire its section toggles.
   if (catalogLoaded) bindSectionHeads();
+  // PR 2: long quiz lists start calm — only the first series group is open.
+  function collapseQuizSectionsByDefault() {
+    const secs = Array.from(root.querySelectorAll('.quiz-hub-section'));
+    secs.forEach((sec, i) => {
+      const collapsed = i > 0;
+      sec.classList.toggle('is-collapsed', collapsed);
+      const head = sec.querySelector('.quiz-hub-section__head');
+      if (head) head.setAttribute('aria-expanded', String(!collapsed));
+    });
+  }
+  function expandQuizSections() {
+    root.querySelectorAll('.quiz-hub-section.is-collapsed').forEach((sec) => {
+      sec.classList.remove('is-collapsed');
+      const head = sec.querySelector('.quiz-hub-section__head');
+      if (head) head.setAttribute('aria-expanded', 'true');
+    });
+  }
+  if (catalogLoaded) collapseQuizSectionsByDefault();
   let catalogLoading = false;
   let quizIndex = null;
 
@@ -530,6 +548,7 @@ ${rows}
 
     root.innerHTML = html;
     bindSectionHeads();
+    collapseQuizSectionsByDefault();
 
     catalogLoaded = true;
     refreshCardLists();
@@ -760,6 +779,8 @@ ${rows}
     }
 
     if (empty) empty.hidden = mode !== 'catalog' || totalMatch > 0;
+    // Searching or narrowing by progress should reveal every match.
+    if (mode === 'catalog' && (query || activeStatus !== 'all')) expandQuizSections();
     persistHubState();
   }
 
