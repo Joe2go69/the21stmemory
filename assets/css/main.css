@@ -22687,6 +22687,11 @@ a.is-read-topic { position: relative; }
   .codex-shell > #sources-grid {
     order: 2;
   }
+  /* The series row's "Swipe for more" hint is inserted right after the grid;
+     keep it with the cards instead of falling to the default order below search */
+  .codex-shell > #sources-grid + .swipe-row-hint {
+    order: 2;
+  }
   .codex-shell > .codex-start {
     order: 3;
     margin-top: 1.5rem;
