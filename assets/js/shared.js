@@ -1234,6 +1234,71 @@ function initSectionScrollSpy() {
   });
 })();
 
+// Typo-tolerant search (Phase 4 polish, Dec 2026). Exact and prefix matches
+// always rank first; this only rescues near-misses such as "anunaki",
+// "tartria", "atlatis" or "lemura". Shared by the header search and Codex.
+window.SiteFuzzy = window.SiteFuzzy || (function () {
+  function norm(s) {
+    return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/[\u2019'`]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  }
+  // Rough phonetic fold: doubled letters collapse, ph/ck/y vowels settle.
+  function fold(w) {
+    return w.replace(/ph/g, 'f').replace(/ck/g, 'k').replace(/(.)\1+/g, '$1');
+  }
+  // Damerau-Levenshtein (optimal string alignment) with an early exit.
+  function dist(a, b, max) {
+    var la = a.length, lb = b.length, i, j;
+    if (Math.abs(la - lb) > max) return max + 1;
+    var prev2 = null, prev = [], cur;
+    for (j = 0; j <= lb; j++) prev[j] = j;
+    for (i = 1; i <= la; i++) {
+      cur = [i];
+      var rowMin = i;
+      for (j = 1; j <= lb; j++) {
+        var v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, prev2[j - 2] + 1);
+        cur[j] = v;
+        if (v < rowMin) rowMin = v;
+      }
+      if (rowMin > max) return max + 1;
+      prev2 = prev;
+      prev = cur;
+    }
+    return prev[lb];
+  }
+  function budget(len) { return len >= 7 ? 2 : len >= 4 ? 1 : 0; }
+  function wordHits(w, tokens) {
+    var max = budget(w.length);
+    if (!max) return false;
+    var fw = fold(w);
+    for (var k = 0; k < tokens.length; k++) {
+      var t = tokens[k];
+      if (t.length < 3 || t[0] !== w[0]) continue;
+      var ft = fold(t);
+      if (ft === fw || ft.indexOf(fw) === 0) return true;
+      if (dist(fw, ft, max) <= max) return true;
+      // Still typing: compare with the start of a longer word.
+      if (ft.length > fw.length + 1 && fw.length >= 5 && dist(fw, ft.slice(0, fw.length), 1) <= 1) return true;
+    }
+    return false;
+  }
+  /** 0 = every word appears as typed, 1 = some words only match with a typo, Infinity = no match. */
+  function score(query, text) {
+    var q = norm(query), t = norm(text);
+    if (!q) return 0;
+    var words = q.split(' '), tokens = null, fuzzy = false;
+    for (var i = 0; i < words.length; i++) {
+      if (t.indexOf(words[i]) !== -1) continue;
+      tokens = tokens || t.split(' ');
+      if (!wordHits(words[i], tokens)) return Infinity;
+      fuzzy = true;
+    }
+    return fuzzy ? 1 : 0;
+  }
+  return { norm: norm, fold: fold, dist: dist, score: score };
+})();
+
 // Modernize (Joe, 2026-12-22): shrinking mobile header, site search,
 // image shimmer-off, PWA registration. Nothing leaves the device.
 (function () {
@@ -1279,11 +1344,18 @@ function initSectionScrollSpy() {
     var q = (input.value || '').trim().toLowerCase();
     if (!index) { render([], q); return; }
     if (!q) { render([], ''); return; }
-    var words = q.split(/\s+/);
-    render(index.filter(function (p) {
-      var t = (p.title + ' ' + p.topicId.replace(/-/g, ' ')).toLowerCase();
-      return words.every(function (w) { return t.indexOf(w) !== -1; });
-    }), q);
+    // Exact matches first (title starts with the query, then every word as
+    // typed), then typo-tolerant matches so "anunaki" still finds Anunnaki.
+    var nq = window.SiteFuzzy.norm(q);
+    var ranked = [];
+    index.forEach(function (p, order) {
+      var title = window.SiteFuzzy.norm(p.title);
+      var s = window.SiteFuzzy.score(q, p.title + ' ' + p.topicId.replace(/-/g, ' '));
+      if (s === Infinity) return;
+      ranked.push({ p: p, order: order, rank: s === 0 ? (title.indexOf(nq) === 0 ? 0 : 1) : 2 });
+    });
+    ranked.sort(function (a, b) { return (a.rank - b.rank) || (a.order - b.order); });
+    render(ranked.map(function (r) { return r.p; }), q);
   }
   function openSearch() {
     if (!overlay) return;

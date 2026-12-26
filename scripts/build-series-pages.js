@@ -14,6 +14,7 @@
  */
 const fs = require('fs');
 const path = require('path');
+const { srcsetFromCandidates } = require('./lib/image-variants');
 
 const ROOT = path.join(__dirname, '..');
 const seo = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/seo.json'), 'utf8'));
@@ -197,9 +198,9 @@ function heroSrcset(id, image) {
   const widths = [480, 800];
   const files = widths.map((w) => `images/thumbs/series/${id}-codex-card-${w}.webp`);
   if (!files.every((f) => fs.existsSync(path.join(ROOT, f)))) return '';
-  const parts = files.map((f, i) => `${f} ${widths[i]}w`);
-  parts.push(`${image} 1152w`);
-  return ` srcset="${parts.join(', ')}" sizes="${SERIES_HERO_SIZES}" data-srcset-fallback`;
+  const candidates = files.map((f, i) => ({ rel: f, width: widths[i] }));
+  candidates.push({ rel: image, width: 1152 });
+  return ` srcset="${srcsetFromCandidates(candidates)}" sizes="${SERIES_HERO_SIZES}" data-srcset-fallback`;
 }
 
 /** Same markup topics.js paints first (paintSourceHeroShell), with the title filled in. */

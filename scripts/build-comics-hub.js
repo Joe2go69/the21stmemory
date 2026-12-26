@@ -77,10 +77,25 @@ function cardHTML(c) {
       </a>`;
 }
 
+// Grid covers load a 320/560px display copy (images/thumbs/comics/, made by
+// sharp from the original, never upscaled); the full cover stays the largest
+// srcset candidate for big retina screens. Real width descriptors + width/height.
+function coverImg(cover, sizes) {
+  const name = String(cover).replace(/^images\/comics\//, '').replace(/\.webp$/, '');
+  const thumbs = [320, 560].map((w) => `images/thumbs/comics/${name}-${w}.webp`);
+  if (!thumbs.every((t) => fs.existsSync(path.join(ROOT, t)))) {
+    return `<img src="${ASSET_BASE}${cover}" alt="" loading="lazy" decoding="async">`;
+  }
+  const w = imageWidth(cover);
+  const h = w ? Math.round(w * 1400 / 788) : null;
+  const set = srcsetFromCandidates([...thumbs.map((rel) => ({ rel })), { rel: cover }], (p) => ASSET_BASE + p);
+  return `<img src="${ASSET_BASE}${thumbs[0]}" srcset="${set}" sizes="${sizes}"${w ? ` width="${w}" height="${h}"` : ''} alt="" loading="lazy" decoding="async">`;
+}
+
 function rowHTML(c) {
   const slug = c.readerHref.split('/').pop().replace(/\.html$/, '');
   const cover = c.cover
-    ? `<span class="hub-row__thumb"><img src="${ASSET_BASE}${c.cover}" alt="" loading="lazy" decoding="async"></span>`
+    ? `<span class="hub-row__thumb">${coverImg(c.cover, '(max-width: 760px) calc(50vw - 46px), 250px')}</span>`
     : '<span class="hub-row__thumb"></span>';
   const search = `${c.series} ${c.title}`.toLowerCase();
   return `<a href="${ASSET_BASE}${c.readerHref}" class="hub-row" data-comic-slug="${slug}" data-hub-search="${esc(search)}" style="display:block">
