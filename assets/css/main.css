@@ -20982,6 +20982,11 @@ a.support-way.has-media .support-way__desc,
 /* Immersive Audio card + player on dive pages (Joe, 2026-12-15) */
 .immersive-section__intro { color: var(--text-secondary); margin: 0 0 1rem; }
 .immersive-section__intro a { color: var(--accent-violet-text); font-weight: 600; }
+/* Listen intro: sentence on its own line, links on a tidy row that never splits an arrow from its label */
+.immersive-section__intro:has(.immersive-section__links) { display: flex; flex-direction: column; align-items: flex-start; gap: .5rem; }
+.immersive-section__links { display: flex; flex-wrap: wrap; gap: .35rem .5rem; }
+.immersive-section__links a { white-space: nowrap; padding: .2rem .7rem; border: 1px solid #2E2456; border-radius: 999px; line-height: 1.4; text-decoration: none; }
+.immersive-section__links a:hover { border-color: #5B4A9A; }
 .immersive-card__cover-wrap { position: relative; display: block; padding: 0; background: none; border: none; cursor: pointer; }
 /* Square like the 360px covers. Taller Rumble thumbs crop from the top so burned-in captions drop off. */
 .immersive-card__cover {
@@ -22793,9 +22798,10 @@ a.is-read-topic { position: relative; }
   line-height: 1.55;
   color: #D9D1F2;
 }
-.listen-cards .immersive-card__facts {
+.listen-cards .immersive-card p.immersive-card__facts {
   margin-top: .75rem;
-  margin-bottom: 1rem;
+  /* The shared card rule zeroes paragraph margins; keep a steady gap above the play button. */
+  margin-bottom: 20px !important;
   font-size: .82rem;
   letter-spacing: .01em;
 }

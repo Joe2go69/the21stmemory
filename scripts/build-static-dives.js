@@ -756,12 +756,12 @@ function renderListenSection(topic, flags) {
     flags.hasImmersive ? `<a href="${ASSET_BASE}listen/">All Immersion episodes →</a>` : '',
     flags.hasRadio ? `<a href="${ASSET_BASE}radio/">All radio episodes →</a>` : '',
     flags.hasNews ? `<a href="${ASSET_BASE}news/">All news reports →</a>` : '',
-  ].filter(Boolean).join(' · ');
+  ].filter(Boolean).join('');
   return `
     <div id="listen-section" class="dive-zone"><span id="immersive-section"></span><span id="radio-section"></span><span id="news-section"></span>
       ${renderSectionHeading('Listen')}
       <div class="max-w-6xl mx-auto px-6">
-        <p class="immersive-section__intro">Hear this topic — inside it, dramatised, or reported. Headphones recommended. ${links}</p>
+        <p class="immersive-section__intro"><span class="immersive-section__lead">Hear this topic — inside it, dramatised, or reported. Headphones recommended.</span><span class="immersive-section__links">${links}</span></p>
         <div class="listen-cards">
         ${cards.join('\n')}
         </div>
