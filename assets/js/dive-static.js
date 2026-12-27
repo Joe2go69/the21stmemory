@@ -163,7 +163,31 @@ function initHeroLightbox() {
   });
 }
 
+/* Desktop topic pages: portrait infographic plates get a larger preview with the
+   label and Expand beside them (assets/css/main.css). Landscape plates stay as they are. */
+function markPortraitInfographics() {
+  document.querySelectorAll('.infographic-artifact').forEach((plate) => {
+    const img = plate.querySelector('img');
+    if (!img) return;
+    const apply = () => {
+      let w = img.naturalWidth;
+      let h = img.naturalHeight;
+      if (!w || !h) {
+        w = Number(img.getAttribute('width'));
+        h = Number(img.getAttribute('height'));
+      }
+      plate.classList.toggle('infographic-artifact--portrait', Boolean(w && h && w / h < 0.95));
+    };
+    if (img.complete && img.naturalWidth) apply();
+    else {
+      apply();
+      img.addEventListener('load', apply, { once: true });
+    }
+  });
+}
+
 function initDiveStatic() {
+  markPortraitInfographics();
   if (!document.body?.dataset?.diveStatic) return;
 
   rememberLastDive();

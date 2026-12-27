@@ -11,6 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const { markPortraitTiles } = require('./portrait-tiles');
 
 const ROOT = path.join(__dirname, '..', '..');
 const VOID = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']);
@@ -287,6 +288,7 @@ function renderSeriesPage(sourceId, { mobile = false } = {}) {
       );
       void cats; void groups; void catOpen;
     }
+    container = markPortraitTiles(container);
     return { header, container };
   });
 }

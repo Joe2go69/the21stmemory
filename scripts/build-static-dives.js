@@ -471,6 +471,8 @@ function renderPlateCard({ kind, src, rel, alt, href, action, solo }) {
           .join(', ')
       )}" sizes="${PLATE_SIZES}" width="${display.width}" height="${display.height}"`
     : `src="${escapeAttr(src)}" width="800" height="600"`;
+  // Portrait infographic plates: larger desktop preview, label beside it (assets/css/main.css).
+  const platePortrait = isPlate && display && display.width && display.height && display.width / display.height < 0.95;
   const media = src
     ? `<img ${imgAttrs} alt="${escapeHtml(alt)}" loading="lazy" decoding="async">`
     : `<div class="dive-plate__void" aria-hidden="true"></div>`;
@@ -478,7 +480,7 @@ function renderPlateCard({ kind, src, rel, alt, href, action, solo }) {
           <div class="dive-media-card media-panel static-card surface-static p-4 sm:p-5 h-full flex flex-col">
             <div class="dive-media-card__frame media-frame surface-media w-full max-w-none flex-1">
               <div class="media-scrim overflow-hidden dive-media-card__scrim flex items-center justify-center">
-                <div class="${artifactClass} dive-plate${src ? '' : ' dive-plate--empty'}" role="button" tabindex="0" ${dataAttr}>
+                <div class="${artifactClass}${platePortrait ? ' infographic-artifact--portrait' : ''} dive-plate${src ? '' : ' dive-plate--empty'}" role="button" tabindex="0" ${dataAttr}>
                   ${media}
                   ${renderPlateCaption(kind, action)}
                 </div>
