@@ -588,15 +588,50 @@ function renderMainRootSection() {
   setupTopicImageFallbacks(section);
 }
 
+/* Series hubs: portrait covers use a horizontal tile (class added to the pre-rendered
+   page by scripts/lib/topics-page-renderer.js). topics.js repaints the tree, so carry
+   the class over by topic id, and classify any other tile from its loaded image. */
+const portraitTileIds = new Set();
+function portraitTileKey(tile) {
+  const img = tile.querySelector('.topic-leaf-tile__img');
+  return tile.getAttribute('data-topic-id') || (img && img.getAttribute('src')) || '';
+}
+function markPortraitTiles(root) {
+  if (!root || typeof root.querySelectorAll !== 'function') return;
+  root.querySelectorAll('.topic-leaf-tile').forEach((tile) => {
+    const key = portraitTileKey(tile);
+    if (tile.classList.contains('topic-leaf-tile--portrait')) {
+      if (key) portraitTileIds.add(key);
+      return;
+    }
+    if (key && portraitTileIds.has(key)) {
+      tile.classList.add('topic-leaf-tile--portrait');
+      return;
+    }
+    const img = tile.querySelector('.topic-leaf-tile__img');
+    if (!img) return;
+    const check = () => {
+      if (img.naturalWidth && img.naturalHeight && img.naturalWidth / img.naturalHeight < 0.95) {
+        tile.classList.add('topic-leaf-tile--portrait');
+        if (key) portraitTileIds.add(key);
+      }
+    };
+    if (img.complete && img.naturalWidth) check();
+    else img.addEventListener('load', check, { once: true });
+  });
+}
+
 function renderTopicsList() {
   const { data, sourceId, filters } = topicsPageState;
   const container = document.getElementById('topics-list');
   if (!container || !data) return;
+  markPortraitTiles(container);
 
   renderMainRootSection();
 
   if (TopicUtils.normalizeSearch(filters.search)) {
     renderTopicsSearchResults();
+    markPortraitTiles(container);
     return;
   }
 
@@ -635,6 +670,7 @@ function renderTopicsList() {
     setupCategoryDisclosures(container);
     setupTopicImageFallbacks(container);
   }
+  markPortraitTiles(container);
   renderTreeToggleAll();
 }
 
@@ -1135,6 +1171,8 @@ async function loadSourceViewer() {
     }
     indexPromise = TopicUtils.fetchSourceIndex(rawSource);
   }
+  // Remember portrait tiles from the pre-rendered tree before it is replaced.
+  markPortraitTiles(container);
   if (container && !container.querySelector('.skeleton, #topics-controls, .source-card')) {
     container.setAttribute('aria-busy', 'true');
     container.innerHTML = TopicUtils.skeleton('topics-list');

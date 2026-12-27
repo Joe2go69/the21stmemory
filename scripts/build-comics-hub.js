@@ -139,7 +139,7 @@ function formatCard(c) {
     : `<a href="${c.href}" style="${style};text-decoration:none">${inner}</a>`;
 }
 function formatRow(cards) {
-  return `<style>.fmt-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:1.5rem}@media(max-width:760px){.fmt-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-left:-24px;margin-right:-24px;padding:2px 24px 6px}.fmt-row::-webkit-scrollbar{display:none}.fmt-row>*{flex:0 0 78vw;scroll-snap-align:start}}</style>
+  return `<style>.fmt-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:1.5rem}@media(max-width:760px){.fmt-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-left:-24px;margin-right:-24px;padding:2px 24px 6px}.fmt-row::-webkit-scrollbar{display:none}.fmt-row>*{flex:0 0 86vw;scroll-snap-align:start}}</style>
       <div class="fmt-row">
         ${cards.map(formatCard).join('\n        ')}
       </div>`;
