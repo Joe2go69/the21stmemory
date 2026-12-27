@@ -705,58 +705,64 @@ function renderComicCard(comic) {
 // player (data-immersive-play). Data per format: topic.immersive_audio /
 // topic.old_time_radio / topic.news {title, embed_url, watch_url,
 // duration, blurb, cover_image, order}.
-function renderListenCard(item, label, meta, buttonText, ariaVerb) {
+// Illustrated square covers (not the dark caption frames) are centred in the banner.
+function isArtCover(src) {
+  return /(night-run-at-the-gold-relay|seams-beneath-the-reset|stone-seams-silenced-bells)-cover\./.test(String(src || ''));
+}
+function renderListenCard(item, label, meta, buttonText, ariaVerb, topicArt) {
   if (!item || !item.embed_url) return '';
-  const cover = item.cover_image ? withAsset(item.cover_image) : '';
+  // Most episode covers are dark vertical caption frames, which read as empty
+  // bands when shown full-width. Use the topic's own illustration for those;
+  // keep the few illustrated square episode covers.
+  const useTopicArt = topicArt && !isArtCover(item.cover_image);
+  const cover = useTopicArt ? withAsset(topicArt) : (item.cover_image ? withAsset(item.cover_image) : '');
   const duration = item.duration ? escapeHtml(item.duration) : '';
   const blurb = item.blurb ? `<p class="immersive-card__blurb mt-2" style="font-size:14px">${escapeHtml(item.blurb)}</p>` : '';
   const facts = [duration, 'captioned', 'headphones recommended'].filter(Boolean).join(' · ');
-  return `<div class="immersive-card content-card p-4 flex flex-row gap-4 items-start" style="border:1px solid var(--accent-violet-bright)">
-          <button type="button" class="immersive-card__cover-wrap shrink-0" data-immersive-play data-embed="${escapeAttr(item.embed_url)}" data-title="${escapeAttr(item.title || label)}" aria-label="${ariaVerb}: ${escapeAttr(item.title || '')}${duration ? ' ' + duration : ''}">
-            ${cover ? `<img src="${escapeAttr(cover)}" alt="" class="immersive-card__cover rounded-md" style="width:110px;height:110px" loading="lazy" decoding="async">` : ''}
-            <span class="immersive-card__play" aria-hidden="true">▶</span>
-            ${duration ? `<span class="immersive-card__duration" aria-hidden="true">${duration}</span>` : ''}
+  return `<div class="immersive-card content-card">
+          <button type="button" class="immersive-card__cover-wrap" data-immersive-play data-embed="${escapeAttr(item.embed_url)}" data-title="${escapeAttr(item.title || label)}" aria-label="${ariaVerb}: ${escapeAttr(item.title || '')}${duration ? ' ' + duration : ''}">
+            ${cover ? `<img src="${escapeAttr(cover)}" alt="" class="immersive-card__cover${isArtCover(item.cover_image) ? ' immersive-card__cover--art' : (useTopicArt ? ' immersive-card__cover--topic' : '')}" loading="lazy" decoding="async">` : ''}
           </button>
-          <div class="immersive-card__body min-w-0">
+          <div class="immersive-card__body">
             <p style="color:#B7A6E8;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:0">${label}</p>
             <h3 class="immersive-card__title text-lg font-semibold mt-1" style="color:var(--accent-violet-text)">${escapeHtml(item.title || label)}</h3>
-            <p class="immersive-card__meta mt-1" style="color:var(--text-muted);font-size:14px">${meta}</p>
             ${blurb}
             <p class="immersive-card__facts mt-2" style="color:var(--text-muted);font-size:13px">${escapeHtml(facts)}</p>
             <button type="button" class="btn-primary immersive-card__cta inline-block mt-3" data-immersive-play data-embed="${escapeAttr(item.embed_url)}" data-title="${escapeAttr(item.title || label)}">${buttonText}</button>
           </div>
         </div>`;
 }
-function renderImmersiveCard(audio) {
-  return renderListenCard(audio, '🌊 Immersion', '21st Memory Immersion', 'Play immersive audio', 'Play Immersion episode');
+function renderImmersiveCard(audio, topicArt) {
+  return renderListenCard(audio, '🌊 Immersion', '21st Memory Immersion', 'Play immersive audio', 'Play Immersion episode', topicArt);
 }
-function renderRadioCard(radio) {
-  return renderListenCard(radio, '📻 Radio', '21st Memory Radio', 'Play radio episode', 'Play radio episode');
+function renderRadioCard(radio, topicArt) {
+  return renderListenCard(radio, '📻 Radio', '21st Memory Radio', 'Play radio episode', 'Play radio episode', topicArt);
 }
-function renderNewsCard(news) {
-  return renderListenCard(news, '📰 News', '21st Memory News', 'Play news report', 'Play news report');
+function renderNewsCard(news, topicArt) {
+  return renderListenCard(news, '📰 News', '21st Memory News', 'Play news report', 'Play news report', topicArt);
 }
 // One Listen section grouping whichever of Immersion / Radio / News the
 // topic carries. Old #immersive-section / #radio-section anchors kept as
 // empty spans so existing links still land here.
 function renderListenSection(topic, flags) {
+  const topicArt = (topic.topic_image || topic.infographic_image || '').replace(/\\/g, '/');
   const cards = [
-    flags.hasImmersive ? renderImmersiveCard(topic.immersive_audio) : '',
-    flags.hasRadio ? renderRadioCard(topic.old_time_radio) : '',
-    flags.hasNews ? renderNewsCard(topic.news) : '',
+    flags.hasImmersive ? renderImmersiveCard(topic.immersive_audio, topicArt) : '',
+    flags.hasRadio ? renderRadioCard(topic.old_time_radio, topicArt) : '',
+    flags.hasNews ? renderNewsCard(topic.news, topicArt) : '',
   ].filter(Boolean);
   if (!cards.length) return '';
   const links = [
     flags.hasImmersive ? `<a href="${ASSET_BASE}listen/">All Immersion episodes →</a>` : '',
     flags.hasRadio ? `<a href="${ASSET_BASE}radio/">All radio episodes →</a>` : '',
     flags.hasNews ? `<a href="${ASSET_BASE}news/">All news reports →</a>` : '',
-  ].filter(Boolean).join(' · ');
+  ].filter(Boolean).join('');
   return `
     <div id="listen-section" class="dive-zone"><span id="immersive-section"></span><span id="radio-section"></span><span id="news-section"></span>
       ${renderSectionHeading('Listen')}
       <div class="max-w-6xl mx-auto px-6">
-        <p class="immersive-section__intro">Hear this topic — inside it, dramatised, or reported. Headphones recommended. ${links}</p>
-        <div class="listen-cards" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:1rem">
+        <p class="immersive-section__intro"><span class="immersive-section__lead">Hear this topic — inside it, dramatised, or reported. Headphones recommended.</span><span class="immersive-section__links">${links}</span></p>
+        <div class="listen-cards">
         ${cards.join('\n')}
         </div>
       </div>
