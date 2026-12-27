@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T07:06:09.711Z",
-  "total": 409,
+  "generatedAt": "2026-12-26T23:56:01.252Z",
+  "total": 410,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "The final stages",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 137
+      "count": 138
     },
     {
       "id": "ascension",
@@ -4351,6 +4351,21 @@
       "key": "breakdown/water-domes",
       "topicImage": "images/breakdown/water-domes.webp",
       "order": 80
+    },
+    {
+      "id": "who-sells-their-sol",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "The final stages",
+      "title": "Who Sells Their Sol",
+      "subtitle": "Test your understanding of Who Sells Their Sol — the trade of a true sol, the traitor bridges, and the background programs that dissolve with the overlay.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/who-sells-their-sol.html",
+      "diveHref": "dive/breakdown/who-sells-their-sol.html",
+      "key": "breakdown/who-sells-their-sol",
+      "topicImage": "images/breakdown/who-sells-their-sol.webp",
+      "order": 115
     },
     {
       "id": "432-hertz",
