@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T04:11:10.434Z",
-  "total": 410,
+  "generatedAt": "2026-12-28T06:01:55.986Z",
+  "total": 411,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "The final stages",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 138
+      "count": 139
     },
     {
       "id": "ascension",
@@ -3796,6 +3796,21 @@
       "key": "breakdown/silence-before-the-snap",
       "topicImage": "images/breakdown/silence-before-the-snap.webp",
       "order": 24
+    },
+    {
+      "id": "sirius-a-and-b",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "The final stages",
+      "title": "Sirius A and B",
+      "subtitle": "Test your understanding of Sirius A and B — crystalline worlds, lion-hearted codes, Pollarian architects, and the lattice under the capitals.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/sirius-a-and-b.html",
+      "diveHref": "dive/breakdown/sirius-a-and-b.html",
+      "key": "breakdown/sirius-a-and-b",
+      "topicImage": "images/breakdown/sirius-a-and-b.webp",
+      "order": 110
     },
     {
       "id": "skull-buzzing",
