@@ -2,286 +2,646 @@ module.exports = {
   source: 'revelations',
   id: 'population-math',
   title: 'Population Math',
-  description: 'Test your understanding of Population Math — the spatial, structural, and demographic calculations that expose official Square Mile population claims as physical impossibilities.',
-  seoDescription: 'Interactive Living Truth Quiz on Population Math: the 1.12-square-mile Square Mile, Manhattan Densities, the Two-Storey Wood Narrative, Tartarian Masonry, and the Demographic Replacement Rate.',
+  description: 'Test your understanding of Population Math — how a claimed population is set against the ground, the buildings, and the birth rate.',
+  seoDescription: 'Interactive Living Truth Quiz on Population Math: the Square Mile, the replacement level, Ashlar masonry, and buildings that ran themselves.',
   reflection: {
     title: 'Reflection',
-    body: 'The Square Mile is a 1.12-square-mile walled footprint. Housing 200,000 people there with governance buildings, markets, and streets requires vertical construction of 12 to 15 storeys, while light wooden structures lack that floor area and structural integrity. Couples averaging 1 to 2 children cannot quadruple a city where deaths exceed births. The standing Ashlar and quartz granite are aetheric hardware later renamed Banks. Population math is the check that shows where official history leaves physical reality.'
+    body: 'If a number cannot survive the ground under it, the streets on it, the height it would take, and the children it would require, what is that number doing in the history?'
   },
   questions: [
     {
       number: 1,
-      question: 'What is the exact physical footprint of the ancient City of London analyzed in Population Math?',
-      hint: 'Think about the iconic historical term used to designate the ancient walled perimeter of London.',
+      question: 'What primary methodology defines Population Math when evaluating historical city narratives?',
+      hint: 'Think about the three checks a claimed headcount has to pass.',
       options: [
-        { text: 'The 127 square miles of the modern borough of Colchester used to house under 200,000 residents.', isCorrect: false, rationale: 'Colchester encompasses 127 square miles to house under 200,000 residents, and that contrast shows how large a modern area is for the same headcount.' },
-        { text: 'The 1.12-square-mile walled geographic footprint of the ancient City of London.', isCorrect: true, rationale: 'The Square Mile is the 1.12-square-mile walled geographic footprint of the ancient City of London and the baseline for the density claims.' },
-        { text: 'The claimed 42 miles of thoroughfares packed into the medieval grid as a surface area.', isCorrect: false, rationale: 'Forty-two miles is the claimed length of thoroughfares packed into the medieval grid, not the walled area of the city.' },
-        { text: 'The more than 600 square miles Greater London requires for nearly 10 million people.', isCorrect: false, rationale: 'Greater London today requires over 600 square miles to accommodate nearly 10 million people, which is a modern sprawl comparison.' }
+        {
+          text: 'Setting the 200,000 against Colchester alone, and treating that modern borough of 127 square miles as if it were the walled City.',
+          isCorrect: false,
+          rationale: 'Colchester is a comparison beside the claim, not the method, which sets the claim against ground, buildings, and births together.'
+        },
+        {
+          text: 'Comparing declared demographic figures against spatial footprints, structural capacities, and biological reproduction rates.',
+          isCorrect: true,
+          rationale: 'That is the method applied to an official population claim: ground, the building that ground can carry, and children per couple.'
+        },
+        {
+          text: 'Following the Strand from Westminster into Southwark and counting the playhouses on the south bank as residents inside the walls.',
+          isCorrect: false,
+          rationale: 'The playhouses sat outside the enclosure, and the method does not turn those districts into the Square Mile headcount.'
+        },
+        {
+          text: 'Reading the currency that now moves through wires and fiber optic cables as the population housed inside the walls in 1616.',
+          isCorrect: false,
+          rationale: 'Currency is the inverted flow the banks handle now, not a headcount for the years 1558 to 1616.'
+        }
       ]
     },
     {
       number: 2,
-      question: 'What structural height across the entire 1.12-square-mile area is required to accommodate 200,000 residents?',
-      hint: 'Consider the vertical elevation necessary to match modern skyscraper concentrations like Manhattan.',
+      question: 'When contrasting the claimed 16th-century population of London\'s Square Mile with a modern equivalent, which comparison highlights the spatial density anomaly?',
+      hint: 'Think about a modern borough that holds a similar headcount on much more ground.',
       options: [
-        { text: 'Mid-rise blocks of 5 to 7 storeys spread across the residential streets.', isCorrect: false, rationale: 'The required height is vertical construction reaching 12 to 15 storeys throughout the entire area, not a lower mid-rise band.' },
-        { text: 'Vertical construction reaching 12 to 15 storeys throughout the entire area.', isCorrect: true, rationale: 'Fitting 200,000 inhabitants inside the walled enclosure requires vertical construction reaching 12 to 15 storeys throughout the entire area.' },
-        { text: 'Official two-storey or three-storey wooden buildings with thatched roofs.', isCorrect: false, rationale: 'Two-storey or three-storey wooden buildings are the official narrative, and that light timber cannot supply the floor area.' },
-        { text: 'Megacity towers of 20 to 25 storeys standing over every marketplace.', isCorrect: false, rationale: 'The spatial requirement is 12 to 15 storeys across the area, matching Manhattan or Manila rather than a taller band.' }
+        {
+          text: 'Colchester held 197,200 people inside 1.12 square miles of timber, whereas official history places 200,000 across 127 square miles of stone.',
+          isCorrect: false,
+          rationale: 'That swaps the two footprints: Colchester is the wide modern borough, and the 1.12 square miles belong to the claimed London.'
+        },
+        {
+          text: 'Colchester held roughly 197,200 people across 127 square miles, whereas official history places 200,000 in just 1.12 square miles.',
+          isCorrect: true,
+          rationale: 'The same headcount is spread across more than a hundred times the ground in the modern borough.'
+        },
+        {
+          text: 'Colchester held nearly 10 million across 600 square miles, whereas official history places 200,000 in the 127 square miles of Greater London.',
+          isCorrect: false,
+          rationale: 'Nearly 10 million and the 600 square miles belong to Greater London today, not to Colchester.'
+        },
+        {
+          text: 'Colchester held 200,000 people in Ashlar masonry along about 25 streets, whereas official history places 197,200 in wooden houses inside the walls.',
+          isCorrect: false,
+          rationale: 'The 197,200 figure is Colchester\'s 2020 count, and the wooden houses are the official story told about the Square Mile.'
+        }
       ]
     },
     {
       number: 3,
-      question: 'What term describes the official historical claim that ancient urban centers consisted primarily of low-rise timber and thatched structures?',
-      hint: 'Look for the specific term that highlights both the structural material and low building height claimed by mainstream history.',
+      question: 'What physical street layout exists in the financial district of the Square Mile compared to drawn cartographic fabrications?',
+      hint: 'Contrast a walk of the district with the web drawn on the old maps.',
       options: [
-        { text: 'The Two-Storey Wood Narrative of two-to-three-storey wooden structures with thatched roofs.', isCorrect: true, rationale: 'The Two-Storey Wood Narrative is the fabricated account that historical cities were built of two-to-three-storey wooden, wattle-and-daub structures with thatched roofs.' },
-        { text: 'The Freemasonic Historical Narrative invented to obscure the true nature of urban centers.', isCorrect: false, rationale: 'The Freemasonic Historical Narrative is the broader invented official history, not the name of the low-rise timber claim.' },
-        { text: 'The Wattle and Daub Paradigm used as the formal name of that historical storyline.', isCorrect: false, rationale: 'Wattle and daub is the building method inside the Two-Storey Wood Narrative, not a separate name for the storyline.' },
-        { text: 'The Tartarian Masonry Framework of piezoelectric quartz granite and Ashlar masonry.', isCorrect: false, rationale: 'Tartarian Masonry names the stone construction engineered for aetheric energy distribution, not the timber claim.' }
+        {
+          text: 'The actual footprint consists of hundreds of lanes lined with thatched wooden houses, whereas maps depict about 25 streets of stone blocks.',
+          isCorrect: false,
+          rationale: 'The walked district is the short street count in stone, and the maps are what add the dense web of lanes.'
+        },
+        {
+          text: 'The actual footprint consists of 42 miles of thoroughfares with the major streets labeled, whereas maps depict about 25 streets and leave the lanes out.',
+          isCorrect: false,
+          rationale: 'Forty-two miles is the map claim, not the streets that can be walked between the buildings.'
+        },
+        {
+          text: 'The actual footprint consists of approximately 25 streets, whereas maps depict 42 miles of thoroughfares and hundreds of lanes.',
+          isCorrect: true,
+          rationale: 'The real street layout is that short walk, and the maps were drawn to make the claimed density look possible.'
+        },
+        {
+          text: 'The actual footprint consists of wooden houses two stories high along hundreds of courts and yards, whereas maps depict the Ashlar masonry and leave the lanes undrawn.',
+          isCorrect: false,
+          rationale: 'The wooden courts belong to the invented city, and the maps are the part that multiplies the lanes.'
+        }
       ]
     },
     {
       number: 4,
-      question: 'What biological replacement threshold is mandatory for a population to maintain numerical stability across generations?',
-      hint: 'Consider the biological replacement rate needed to offset natural mortality and maintain equilibrium.',
+      question: 'What structural height would all buildings in the 1.12-square-mile enclosure need to reach to house 200,000 people alongside workplaces and markets?',
+      hint: 'Divide the floor area that headcount needs by the ground inside the wall.',
       options: [
-        { text: 'A Demographic Replacement Rate of at least 2.1 children per couple.', isCorrect: true, rationale: 'A Demographic Replacement Rate of at least 2.1 children per couple is required to maintain population stability without numerical decline.' },
-        { text: 'A fertility average of 1.8 children per couple treated as enough for parity.', isCorrect: false, rationale: 'Averages between 1.0 and 2.0 children per couple sit below the 2.1 Demographic Replacement Rate and the population contracts.' },
-        { text: 'A fertility average of 3.0 children per couple treated as the minimum for parity.', isCorrect: false, rationale: 'The stated threshold for numerical parity is a Demographic Replacement Rate of at least 2.1 children per couple.' },
-        { text: 'A fertility average of 1.0 child per couple treated as the minimum for parity.', isCorrect: false, rationale: 'A population averaging 1 to 2 children per couple continually shrinks and faces extinction.' }
+        {
+          text: 'Buildings would need to reach approximately 12 to 15 stories tall throughout the entire footprint.',
+          isCorrect: true,
+          rationale: 'Once markets, workplaces, and governance take their share, the residential remainder has to rise until the blocks are stories tall throughout.'
+        },
+        {
+          text: 'Buildings would need to reach approximately 50 to 60 stories tall throughout the entire footprint.',
+          isCorrect: false,
+          rationale: 'The division of floor area by the walled ground comes out far below a 50-story city.'
+        },
+        {
+          text: 'Buildings would need to reach approximately 5 to 7 stories tall throughout the entire footprint.',
+          isCorrect: false,
+          rationale: 'Five to seven stories still falls short of the height the floor area requires inside that wall.'
+        },
+        {
+          text: 'Buildings would need to reach approximately 2 to 3 stories tall throughout the entire footprint.',
+          isCorrect: false,
+          rationale: 'Two or three stories is the wooden city the account describes, and that stock cannot hold the claimed number.'
+        }
       ]
     },
     {
       number: 5,
-      question: "Which modern urban center's population density is compared to the theoretical spatial requirements of historical London?",
-      hint: 'Identify the modern island borough known worldwide for its dense concentration of high-rise blocks.',
+      question: 'What material actually composed the historic buildings of the Square Mile?',
+      hint: 'Think about the heavy dressed blocks still standing on those streets.',
       options: [
-        { text: 'Greater London sprawl covering over 600 square miles for nearly 10 million people.', isCorrect: false, rationale: 'Greater London is the wide modern comparison of over 600 square miles, not the compressed high-rise density.' },
-        { text: 'Modern Manhattan Densities requiring 12-to-15-storey modern tower blocks within a single square mile.', isCorrect: true, rationale: 'Manhattan Densities are the urban concentrations requiring 12-to-15-storey modern tower blocks to hold hundreds of thousands inside a single square mile.' },
-        { text: 'The modern borough of Colchester encompassing 127 square miles for under 200,000 residents.', isCorrect: false, rationale: 'Colchester is the low-density contrast of 127 square miles for under 200,000 residents.' },
-        { text: 'Low-density suburbia spreading households horizontally outside any walled core.', isCorrect: false, rationale: 'The comparison for this compression is Manhattan or Manila, which rely on reinforced skyscraper infrastructure.' }
+        {
+          text: 'Timber housing made of wattle and daub, with thatched roofs standing two stories high, maybe three.',
+          isCorrect: false,
+          rationale: 'Wood, wattle, daub, and thatch are the building stock the official account describes, and that stock was not there in 1616.'
+        },
+        {
+          text: 'Later brick courses made of flint and slate, the materials the cost story says were too costly to bring in at the time.',
+          isCorrect: false,
+          rationale: 'Bricks came much later, and flint and slate belong to the cost excuse told about a wooden city.'
+        },
+        {
+          text: 'Tartarian Ashlar masonry made of piezoelectric quartz granite blocks weighing between 0.25 and 4 tons.',
+          isCorrect: true,
+          rationale: 'The blocks are piezoelectric quartz granite, large stone blocks weighing from a quarter of a ton up to four.'
+        },
+        {
+          text: 'Roman work made of wood and daub, left as the settlement the mainstream account says the Romans built inside the wall.',
+          isCorrect: false,
+          rationale: 'The city was not a wooden settlement left by the Romans, and the stone was already standing on the footprint.'
+        }
       ]
     },
     {
       number: 6,
-      question: 'How many actual physical streets line the financial district footprint?',
-      hint: 'Focus on the true physical road count revealed by examining the standing stone architecture today.',
+      question: 'How did Tartarian stone structures establish their Air-to-Earth energy circuits?',
+      hint: 'Think about how the building met the ground beneath the streets.',
       options: [
-        { text: 'A mapped network of over 100 streets drawn through the walled city.', isCorrect: false, rationale: 'The physical footprint consists of approximately 25 actual streets, not a map network of over 100 streets.' },
-        { text: 'Hundreds of crisscrossing streets packed into the medieval grid.', isCorrect: false, rationale: 'Claims of hundreds of crisscrossing streets packed into the medieval grid are cartographic fabrications.' },
-        { text: 'Approximately 25 physical streets lined with heavy Ashlar Masonry.', isCorrect: true, rationale: 'The area consists of approximately 25 physical streets lined with heavy Ashlar Masonry and Piezoelectric Quartz Granite blocks.' },
-        { text: 'A street count of exactly 42 streets taken from the thoroughfare mileage.', isCorrect: false, rationale: 'The figure 42 belongs to miles of thoroughfares in the official cartography, not to the count of physical streets.' }
+        {
+          text: 'Thatched roofs reached into the air above the labeled avenues, using timber from the wooden houses to close the loop.',
+          isCorrect: false,
+          rationale: 'The loop was closed in the ground, and the wooden roofs belong to a city that was not standing there.'
+        },
+        {
+          text: 'Iron tools were driven through the walls while the house was in building, using hammers, chisels, and saw blades to join the circuit.',
+          isCorrect: false,
+          rationale: 'The blocks were cut and moved without those iron tools, and the circuit was not a run of iron.'
+        },
+        {
+          text: 'Wires and fiber optic cables were run between the banks, using binary code in place of the stone to carry the flow.',
+          isCorrect: false,
+          rationale: 'Wires and fiber are the later currency path, not the footing that completed the old loop.'
+        },
+        {
+          text: 'Footings extended 40 feet deep into the water table on ley lines, using 3 to 4-ton quartz granite blocks.',
+          isCorrect: true,
+          rationale: 'In most of these buildings those heavy blocks went down into the water table and finished the loop along the lines.'
+        }
       ]
     },
     {
       number: 7,
-      question: 'What primary materials compose the surviving ancient architecture in the financial district footprint?',
-      hint: 'Look for the specific stone types noted for their structural mass and piezoelectric energy properties.',
+      question: 'What construction technology was utilized to shape and position the massive granite blocks of Tartarian complexes without iron tools?',
+      hint: 'Think about how blocks weighing several tons were dressed and set in place.',
       options: [
-        { text: 'Reinforced concrete and structural steel from mid-to-late 20th-century high-rise engineering.', isCorrect: false, rationale: 'Steel and concrete high-rise engineering is what modern 12-to-15-storey density requires, not the standing ancient fabric.' },
-        { text: 'Kiln-fired clay bricks and lime mortar from later urban rebuilding.', isCorrect: false, rationale: 'The standing streets are lined with heavy Ashlar Masonry and Piezoelectric Quartz Granite blocks, not clay brick and lime mortar.' },
-        { text: 'Light timber framing and wattle-and-daub under thatched roofs.', isCorrect: false, rationale: 'Light timber framing is the disproved official construction story. No widespread wooden residential housing existed in this footprint.' },
-        { text: 'Heavy Ashlar Masonry and Piezoelectric Quartz Granite blocks.', isCorrect: true, rationale: 'The area consists of approximately 25 physical streets lined with heavy Ashlar Masonry and Piezoelectric Quartz Granite blocks.' }
+        {
+          text: 'Acoustic levitation technology utilizing specific sound frequencies to cut, dress, and move stone.',
+          isCorrect: true,
+          rationale: 'The blocks were maneuvered by levitation technology based on sound, and the Temple account says there was neither hammer nor axe.'
+        },
+        {
+          text: 'Iron handwork utilizing hammers, chisels, and saw blades to cut, dress, and move stone.',
+          isCorrect: false,
+          rationale: 'Those are the iron tools the building account says were not heard in the house while it was in building.'
+        },
+        {
+          text: 'Later brickwork utilizing flint, slate, and mortar to cut, dress, and move stone.',
+          isCorrect: false,
+          rationale: 'Brick came much later, and flint and slate belong to the cost excuse, not to the dressing of the blocks.'
+        },
+        {
+          text: 'Timber framing utilizing wattle, daub, and thatch to cut, dress, and move stone.',
+          isCorrect: false,
+          rationale: 'The wooden city is the cover laid over the stone, not the method that set the blocks.'
+        }
       ]
     },
     {
       number: 8,
-      question: 'How deep are the structural footings anchoring the stone architecture of the financial district into the water table?',
-      hint: 'Recall the specific depth measurement cited for anchoring multi-ton stone blocks directly into sub-surface water.',
+      question: 'What is the demographic replacement level required for a human population to maintain its exact size across generations?',
+      hint: 'Think about the birth figure at which a population holds its size and does not grow.',
       options: [
-        { text: 'Shallow 10-foot footings that stop above the underlying water table.', isCorrect: false, rationale: 'The stone structures feature 40-Foot Footings that anchor directly into the water table, not a 10-foot footing.' },
-        { text: '40-Foot Footings that anchor directly into the water table.', isCorrect: true, rationale: 'These heavy stone structures feature 40-Foot Footings that anchor directly into the water table.' },
-        { text: 'Modern 100-foot caisson footings belonging to steel high-rise engineering.', isCorrect: false, rationale: 'The named anchoring depth is 40-Foot Footings into the water table, not a 100-foot steel caisson.' },
-        { text: 'Light 12-foot footings suited to low-rise wooden residential housing.', isCorrect: false, rationale: 'The standing stone hardware uses 40-Foot Footings, not light footings for wooden housing.' }
+        {
+          text: 'An average of 1.0 child per couple.',
+          isCorrect: false,
+          rationale: 'One child per couple sits below the level at which a population even holds its size, so the line shrinks.'
+        },
+        {
+          text: 'An average of 1.5 children per couple.',
+          isCorrect: false,
+          rationale: 'A rate of 1.5 is still under the level at which a population stays the same size from one generation to the next.'
+        },
+        {
+          text: 'An average of 2.1 children per couple.',
+          isCorrect: true,
+          rationale: 'That average is the level at which a population stays the same size, and anything under it shrinks.'
+        },
+        {
+          text: 'An average of 3.0 children per couple.',
+          isCorrect: false,
+          rationale: 'Three children per couple is above the level at which a population merely holds, and would be growth rather than replacement.'
+        }
       ]
     },
     {
       number: 9,
-      question: 'What was the original functional purpose of the ancient monumental stone complexes before civilization resets?',
-      hint: 'Think about the atmospheric and conductive function associated with piezoelectric quartz architecture.',
+      question: 'Why does the narrative of London\'s population quadrupling in a single century fail demographic scrutiny?',
+      hint: 'Set the claimed growth beside both the birth figure and the record of deaths.',
       options: [
-        { text: 'Military defensive fortifications built to resist sieges against the walled city.', isCorrect: false, rationale: 'The stone structures were arranged as an Air-to-Earth Circuit along Ley Lines, not as siege fortifications.' },
-        { text: 'Managing aetheric Current for public use as an Air-to-Earth Circuit drawing ambient energy from the atmosphere.', isCorrect: true, rationale: 'The buildings functioned as an Air-to-Earth Circuit drawing ambient energy from the atmosphere, managing aetheric Current for public use.' },
-        { text: 'Vaults for physical gold bullion and merchant trade commodities inside the district.', isCorrect: false, rationale: 'Control of economic Currency and debt comes after the structures were renamed Banks, not as their original function.' },
-        { text: 'High-density residential housing built to lodge city workers inside the walls.', isCorrect: false, rationale: 'The footprint was composed of monumental stone hardware designed for clean power distribution, not a spread of wooden residential housing.' }
+        {
+          text: 'Average fertility was 1 to 2 children per couple while annual deaths routinely exceeded annual births.',
+          isCorrect: true,
+          rationale: 'Both point the wrong way for growth: births under replacement, and more people died every year than were born.'
+        },
+        {
+          text: 'Arrivals from outside the walls lowered births under replacement while the new suburbs quadrupled on their own account.',
+          isCorrect: false,
+          rationale: 'The failure is inside the same account: below-replacement births and excess deaths, not a suburb that grew by itself.'
+        },
+        {
+          text: 'The city held each family to one child for 60 years, and that cap is what kept the walled population from multiplying.',
+          isCorrect: false,
+          rationale: 'The one-child span belongs to the China figure, not to the London centuries of excess deaths.'
+        },
+        {
+          text: 'Life lengthened decade by decade while births fell away, and the unsanitary city still added people faster than it buried them.',
+          isCorrect: false,
+          rationale: 'The mortality record runs the other way: more people died every year than were born, which does not add a population.'
+        }
       ]
     },
     {
       number: 10,
-      question: 'Following civilization resets, into what specific institutional structures were the energy-harvesting complexes converted?',
-      hint: "Consider the primary financial institutions occupying the ancient stone buildings in today's financial district.",
+      question: 'What demographic contradiction arises when evaluating China\'s reported growth from 500 million in 1950 to 1.405 billion today?',
+      hint: 'Contrast the children the increase would take with the family size the state permitted.',
       options: [
-        { text: 'Government courthouses kept for public administration inside the walls.', isCorrect: false, rationale: 'The energy-harvesting structures were renamed Banks, not converted into government courthouses.' },
-        { text: 'Public museums kept for displaying artifacts of the old city.', isCorrect: false, rationale: 'The conversion renamed the energy-harvesting structures as Banks and shifted them onto economic Currency and debt.' },
-        { text: 'Municipal hospitals kept for urban medical care in the district.', isCorrect: false, rationale: 'The named institutional conversion is Banks, which took over control of economic Currency and debt.' },
-        { text: 'The energy-harvesting structures were renamed Banks.', isCorrect: true, rationale: 'Following civilization resets, the energy-harvesting structures were renamed Banks and their function moved from aetheric Current to economic Currency and debt.' }
+        {
+          text: 'Reaching that total via births required 5 children per woman, despite a one-child policy lasting 60 years.',
+          isCorrect: true,
+          rationale: 'The arithmetic asks five children of every woman across those years, while the permitted family size was one child.'
+        },
+        {
+          text: 'National records show the deaths stopping for decades, so the 500 million simply remained in place and were recounted as 1.405 billion.',
+          isCorrect: false,
+          rationale: 'The contradiction is births against the permitted family size, not a span with the deaths removed.'
+        },
+        {
+          text: 'Mass migration of foreign nationals accounts for the rise, because the added people were newcomers filling up the country.',
+          isCorrect: false,
+          rationale: 'The added people are Chinese people, and migration does not account for the figure.'
+        },
+        {
+          text: 'Women averaged eight children from 1950 to 2025, and the one-child rule sat under that rate as a floor rather than a cap.',
+          isCorrect: false,
+          rationale: 'The policy permitted one child, which is the opposite of an eight-child average across those years.'
+        }
       ]
     },
     {
       number: 11,
-      question: "How was the concept of Current reinterpreted during the post-reset conversion of atmospheric energy networks?",
-      hint: 'Connect the physical flow of electrical power to its financial namesake in banking systems.',
+      question: 'True or False: Greater London today covers over 600 square miles and houses nearly 10 million people.',
+      hint: 'Think about the modern city the official line claims grew out of the walled 200,000.',
       options: [
-        { text: 'It was converted from atmospheric heat into steam engine mechanics for industrial power.', isCorrect: false, rationale: 'The conversion runs from managing aetheric Current for public use into controlling economic Currency and debt.' },
-        { text: 'It was replaced by population migration tracking inside official census registers.', isCorrect: false, rationale: 'Census records are part of the demographic discrepancy, not the reinterpretation of Current.' },
-        { text: 'It was reassigned from river navigation speed to ocean trade routes for merchants.', isCorrect: false, rationale: 'Current here is aetheric Current for public use, later turned into economic Currency and debt.' },
-        { text: 'It was converted from managing aetheric Current for public use into controlling economic Currency and debt.', isCorrect: true, rationale: 'Their function was converted from managing aetheric Current for public use into controlling economic Currency and debt.' }
+        {
+          text: 'True',
+          isCorrect: true,
+          rationale: 'The official line runs from the 200,000 inside the walls out to a city that covers over 600 square miles.'
+        },
+        {
+          text: 'False',
+          isCorrect: false,
+          rationale: 'Greater London today does cover over 600 square miles and houses nearly 10 million people.'
+        }
       ]
     },
     {
       number: 12,
-      question: 'Along what mathematical pattern and energetic pathways were the ancient stone complexes arranged?',
-      hint: 'Look for the mathematical spiral sequence combined with planetary energy lines.',
+      question: 'How was hot water delivered to occupants within the self-running stone buildings described in turn-of-the-century accounts?',
+      hint: 'Think about the fixture she found set straight into the wall.',
       options: [
-        { text: 'Random organic clusters that followed the local terrain contours.', isCorrect: false, rationale: 'The massive stone structures were arranged in a Fibonacci-Style Layout along Ley Lines, not in random clusters.' },
-        { text: 'They were arranged in a Fibonacci-Style Layout along Ley Lines.', isCorrect: true, rationale: 'The massive stone structures occupying the district were arranged in a Fibonacci-Style Layout along Ley Lines.' },
-        { text: 'A standard orthogonal grid aligned along the cardinal axes.', isCorrect: false, rationale: 'The named arrangement is a Fibonacci-Style Layout along Ley Lines, not an orthogonal street grid.' },
-        { text: 'Concentric circular rings gathered around the central marketplaces.', isCorrect: false, rationale: 'The structures follow a Fibonacci-Style Layout along Ley Lines, not concentric rings around markets.' }
+        {
+          text: 'Taps embedded directly into stone walls provided instant hot water without visible boilers or piping.',
+          isCorrect: true,
+          rationale: 'Turning the tap brought hot water at once, and it simply came out hot, with no boiler in sight.'
+        },
+        {
+          text: 'Wood stoves set under each sink provided hot water after the girls had gathered firewood and lit the fire.',
+          isCorrect: false,
+          rationale: 'The letters record no firewood for the water, and the hot tap did not wait on a stove.'
+        },
+        {
+          text: 'Basement boilers with visible pipework provided hot water after a wait for the heating time to pass.',
+          isCorrect: false,
+          rationale: 'She wrote that she had not seen a boiler or pipework, and the water did not wait.'
+        },
+        {
+          text: 'Roof tanks over the stone provided hot water through copper pipes she described running down to the tap.',
+          isCorrect: false,
+          rationale: 'What she described was a tap in the stone wall, not a roof tank and a run of copper pipe.'
+        }
       ]
     },
     {
       number: 13,
-      question: 'Which major landmark is specifically cited as sitting on a key planetary energy node to maintain control over energetic frequencies?',
-      hint: 'Identify the grand cathedral with a prominent dome located within the central footprint.',
+      question: 'Which of these is NOT something the self-running stone buildings did?',
+      hint: 'Think about what continued with nobody sent for, and what the house itself was doing.',
       options: [
-        { text: 'London Bridge treated as the preserved nodal monument for frequency management.', isCorrect: false, rationale: 'The named nodal structure is St. Paul\'s Cathedral sitting on major planetary energy nodes.' },
-        { text: "St. Paul's Cathedral sitting on major planetary energy nodes.", isCorrect: true, rationale: "St. Paul's Cathedral, sitting on major planetary energy nodes, was preserved and shielded from destruction to maintain control over negative energetic frequencies." },
-        { text: 'Westminster Abbey treated as the preserved nodal cathedral for frequency management.', isCorrect: false, rationale: "The landmark named on major planetary energy nodes is St. Paul's Cathedral, preserved to maintain control over negative energetic frequencies." },
-        { text: 'The Tower of London treated as the preserved nodal cathedral for frequency management.', isCorrect: false, rationale: "St. Paul's Cathedral is the key nodal structure deliberately preserved and shielded from destruction." }
+        {
+          text: 'They warmed themselves without fuel, so a winter morning started with the building already warm.',
+          isCorrect: false,
+          rationale: 'The building was already warm on that winter morning, and the warmth was not supplied by fuel.'
+        },
+        {
+          text: 'They gave hot water instantly at the tap, the water simply coming out hot whenever it was wanted.',
+          isCorrect: false,
+          rationale: 'Hot water came at once from the tap, at any time of day or night, with no heating wait.'
+        },
+        {
+          text: 'They kept milk, bread, and yogurt from spoiling in plain wall recesses that stayed cooler than the room.',
+          isCorrect: false,
+          rationale: 'Those recesses held milk, bread, and yogurt without a door, cooler than the room they opened onto.'
+        },
+        {
+          text: 'They needed a man called in, or a trip out to a power substation, whenever something went wrong.',
+          isCorrect: true,
+          rationale: 'The opposite is what the buildings did: once they were oriented and dimensioned, they ran themselves indefinitely.'
+        }
       ]
     },
     {
       number: 14,
-      question: 'How were the massive stone structures occupying the 25 streets of the 1.12-square-mile district built?',
-      hint: 'Consider the acoustic method used to neutralize gravitational mass during construction.',
+      question: 'What design principles enabled Tartarian buildings to regulate temperature and utilities indefinitely without maintenance?',
+      hint: 'Think about direction, room measure, and the pattern built into the plan.',
       options: [
-        { text: 'They were raised with wooden ramps and pulley systems from mainstream building accounts.', isCorrect: false, rationale: 'The massive stone structures were built using Sound Frequency Levitation, not wooden ramps and pulleys.' },
-        { text: 'They were raised with steam-powered mechanical cranes from industrial building accounts.', isCorrect: false, rationale: 'The named construction method is Sound Frequency Levitation, not steam-powered mechanical cranes.' },
-        { text: 'They were raised with hydraulic slave-labor hoisting rigs from orthodox building accounts.', isCorrect: false, rationale: 'The structures were built using Sound Frequency Levitation, not hydraulic hoisting rigs.' },
-        { text: 'The massive stone structures were built using Sound Frequency Levitation.', isCorrect: true, rationale: 'The massive stone structures occupying the 25 streets were built using Sound Frequency Levitation and arranged in a Fibonacci-Style Layout along Ley Lines.' }
+        {
+          text: 'Regular calls for a repair man, plus trips out to the power substation whenever the warmth or the taps failed.',
+          isCorrect: false,
+          rationale: 'A man called in, and a trip to a substation, is the upkeep these buildings did not require.'
+        },
+        {
+          text: 'Boilers and pipework cut into the stone, with firewood gathered before each winter morning could begin.',
+          isCorrect: false,
+          rationale: 'The letters found no boiler and no pipework, and the morning warmth did not start with firewood.'
+        },
+        {
+          text: 'Municipal crews and subcontractors swapping parts whenever the heat, the water, or the cool recesses dropped off.',
+          isCorrect: false,
+          rationale: 'The heating, the water, and the recesses were properties of the building, not services a crew came back to restore.'
+        },
+        {
+          text: 'Precise structural orientation of the masonry, numerical dimensioning of the rooms, and a Fibonacci pattern built into the schematic plan.',
+          isCorrect: true,
+          rationale: 'Oriented the right way, with room dimensions all held to a numerical standard, the building had virtually no maintenance left to do.'
+        }
       ]
     },
     {
       number: 15,
-      question: 'What was the strategic purpose of producing falsified historical maps depicting thousands of narrow wooden tenements?',
-      hint: 'Think about how fictitious cartography bridges the gap between claimed demographics and physical architectural reality.',
+      question: 'True or False: The technology behind these buildings is spiritual technology, and the technology that replaced it is entropic technology.',
+      hint: 'Think about the contrast the whole calculation finally rests on.',
       options: [
-        { text: 'Establishing legal property boundaries for municipal tax collection inside the walls.', isCorrect: false, rationale: 'The maps were produced to validate the official population numbers and mask monumental stone energy architecture.' },
-        { text: 'Standardizing fire safety routes to prevent urban blazes inside the medieval grid.', isCorrect: false, rationale: 'Falsified historical maps were produced to validate the official population numbers, not to set fire routes.' },
-        { text: 'Falsified historical maps were produced to validate the official population numbers and mask monumental stone energy architecture.', isCorrect: true, rationale: 'Falsified historical maps displaying fictitious narrow alleys and thousands of wooden tenements were produced to validate the official population numbers and mask pre-existing monumental stone energy architecture.' },
-        { text: 'Assisting foreign merchants in navigating dense medieval markets and alleys.', isCorrect: false, rationale: 'The purpose of those maps is to validate the official population numbers and hide the stone energy architecture.' }
+        {
+          text: 'True',
+          isCorrect: true,
+          rationale: 'One side heals the people who use it while they use it, and the replacement is expensive and dangerous.'
+        },
+        {
+          text: 'False',
+          isCorrect: false,
+          rationale: 'The stone buildings are spiritual technology, and what replaced them is entropic technology.'
+        }
       ]
     },
     {
       number: 16,
-      question: 'Why is a quadrupling of urban population within a single century mathematically impossible under historical mortality conditions?',
-      hint: 'Remember what happens when annual urban deaths continuously outnumber births.',
+      question: 'What historical spatial relationship existed between the City of London and Westminster along the River Thames?',
+      hint: 'Think about the road of noble mansions and the open ground just north of it.',
       options: [
-        { text: 'Architectural spatial footprints shrink naturally during rapid population expansions.', isCorrect: false, rationale: 'The walled footprint is a fixed 1.12 square miles. The impossibility is demographic, not a shrinking map.' },
-        { text: 'High urban migration automatically triggers emergency birth suppression laws.', isCorrect: false, rationale: 'The block on quadrupling is negative net natural change, where urban mortality rates exceed birth rates.' },
-        { text: 'Biological replacement thresholds decrease automatically as death rates rise.', isCorrect: false, rationale: 'The Demographic Replacement Rate stays at least 2.1 children per couple. It is not described as falling when deaths rise.' },
-        { text: 'Negative net natural change makes spontaneous organic population quadrupling a mathematical impossibility.', isCorrect: true, rationale: 'Combined with negative net natural change, where urban mortality rates exceed birth rates, spontaneous organic population quadrupling is a mathematical impossibility.' }
+        {
+          text: 'They formed one city inside a single defensive wall that enclosed Westminster with the Square Mile.',
+          isCorrect: false,
+          rationale: 'The wall enclosed the City of London, and Westminster was a separate city outside it.'
+        },
+        {
+          text: 'The Strand was a shipping canal that blocked passage between them, with the mansions standing on the water.',
+          isCorrect: false,
+          rationale: 'The Strand was a road lined with the mansions of wealthy nobles, not a canal.'
+        },
+        {
+          text: 'They were two separate cities connected by the Strand, with open fields and countryside to the north.',
+          isCorrect: true,
+          rationale: 'London and Westminster were two distinct cities, connected by that road, with open fields and countryside just north of it.'
+        },
+        {
+          text: 'Westminster sat inside the Square Mile, behind the wall, as the royal quarter of the same city.',
+          isCorrect: false,
+          rationale: 'Westminster was outside the enclosure, a distinct city rather than a quarter of the walled one.'
+        }
       ]
     },
     {
       number: 17,
-      question: 'What inevitably happens to a population whose couples average between 1.0 and 2.0 children over multiple generations?',
-      hint: 'Consider the long-term mathematical consequence of failing to reach the 2.1 biological replacement baseline.',
+      question: 'True or False: The Globe stood inside the Square Mile walls, because theatrical acting was kept inside the City.',
+      hint: 'Think about the theater district and which side of the river it occupied.',
       options: [
-        { text: 'The total population expands slowly through generational compounding.', isCorrect: false, rationale: 'Expansion is not the result of a 1.0 to 2.0 average. The total population mathematically contracts each generation.' },
-        { text: 'The total population achieves stable numerical parity across generations.', isCorrect: false, rationale: 'Numerical parity requires a Demographic Replacement Rate of at least 2.1 children per couple.' },
-        { text: 'The total population offsets the shortfall by increasing life expectancy.', isCorrect: false, rationale: 'The stated result of a 1.0 to 2.0 average is contraction each generation until complete extinction occurs.' },
-        { text: 'The total population mathematically contracts each generation until complete extinction occurs.', isCorrect: true, rationale: 'If couples average between 1.0 and 2.0 children, the total population mathematically contracts each generation until complete extinction occurs.' }
+        {
+          text: 'True',
+          isCorrect: false,
+          rationale: 'The playhouses, the Globe among them, had to be built on the south bank, outside the walls.'
+        },
+        {
+          text: 'False',
+          isCorrect: true,
+          rationale: 'The City Puritans banned theatrical acting inside the walls, so the theater district sat across the river.'
+        }
       ]
     },
     {
       number: 18,
-      question: 'Which geographic area is highlighted as encompassing 127 square miles to house under 200,000 residents?',
-      hint: 'Look for the modern English borough referenced specifically for its 127-square-mile boundary.',
+      question: 'Why was St. Paul\'s Cathedral preserved during the widespread deletion of ornate Tartarian structures?',
+      hint: 'Think about why a major node would be kept while neighboring ornate buildings went.',
       options: [
-        { text: 'Greater London, which requires over 600 square miles for nearly 10 million people.', isCorrect: false, rationale: 'Greater London today requires over 600 square miles to accommodate nearly 10 million people.' },
-        { text: 'Manila, named with Manhattan as a modern high-density urban center.', isCorrect: false, rationale: 'Manila is a high-density comparison that relies on reinforced skyscraper infrastructure, not the 127-square-mile borough.' },
-        { text: 'Manhattan Densities requiring 12-to-15-storey tower blocks within a single square mile.', isCorrect: false, rationale: 'Manhattan Densities describe vertical compression inside a single square mile, not a 127-square-mile borough.' },
-        { text: 'A modern borough like Colchester encompasses 127 square miles to house under 200,000 residents.', isCorrect: true, rationale: 'A modern borough like Colchester encompasses 127 square miles to house under 200,000 residents.' }
+        {
+          text: 'A royal order kept it as a museum of the early wall, so visitors could read the Roman story on the site.',
+          isCorrect: false,
+          rationale: 'It was kept in use on its node, not set aside as a museum of the wall.'
+        },
+        {
+          text: 'It occupies a major grid node needed to store, move, and contain inverted negative energy fields.',
+          isCorrect: true,
+          rationale: 'The same powers that deleted its neighbors still use it to contain negative energy, inverted from the highly positive energy it first held.'
+        },
+        {
+          text: 'It was raised centuries after the deletion, in the cheap brick that came much later, and so stood outside that clearance.',
+          isCorrect: false,
+          rationale: 'It belongs to the old stone on the node, not to the later brick that postdates the complex.'
+        },
+        {
+          text: 'Its timber frame was too fragile to take down without pulling the neighboring streets out of line.',
+          isCorrect: false,
+          rationale: 'What stands there is stone on a major node, not a timber frame spared for the sake of the streets.'
+        }
       ]
     },
     {
       number: 19,
-      question: "How many miles of thoroughfares do official accounts claim were packed into medieval London's footprint?",
-      hint: 'Recall the precise mileage figure associated with the fabricated cartographic grid.',
+      question: 'How has the original function of Tartarian nodal energy grid buildings been inverted in modern financial terminology?',
+      hint: 'Think about the word for a river edge and what flows between those edges now.',
       options: [
-        { text: 'Claims of 600 miles of thoroughfares matching the area of Greater London.', isCorrect: false, rationale: 'Over 600 square miles is the modern Greater London comparison, not the claimed thoroughfare length.' },
-        { text: 'Claims of 127 miles of thoroughfares matching the area of Colchester.', isCorrect: false, rationale: 'Colchester encompasses 127 square miles. The thoroughfare claim is a different figure.' },
-        { text: 'Claims of 42 miles of thoroughfares packed into the medieval grid are cartographic fabrications.', isCorrect: true, rationale: 'Claims of hundreds of crisscrossing streets and 42 miles of thoroughfares packed into the medieval grid are cartographic fabrications.' },
-        { text: 'Claims of 1.12 miles of thoroughfares matching the area of the walled city.', isCorrect: false, rationale: 'The 1.12-square-mile figure is the walled footprint itself, not the claimed miles of thoroughfares.' }
+        {
+          text: 'Buildings called cathedrals once stored the water table under the streets, but now store fiber optic cables under the dome.',
+          isCorrect: false,
+          rationale: 'The inversion named in the account is the buildings called banks, not the cathedrals retitled as cable stores.'
+        },
+        {
+          text: 'Buildings called the Strand once carried river water between the two cities, but now carry rent from the mansions as currency.',
+          isCorrect: false,
+          rationale: 'The Strand was the mansion road between two cities, not the building type whose current became currency.'
+        },
+        {
+          text: 'Buildings called playhouses once held the positive energy of the city, but now hold the Globe\'s receipts as currency.',
+          isCorrect: false,
+          rationale: 'The playhouses were pushed across the river, and they are not the buildings whose flow was renamed currency.'
+        },
+        {
+          text: 'Buildings called banks once routed positive energy currents, but now route artificial financial currency.',
+          isCorrect: true,
+          rationale: 'The positive flow moved between buildings the way water moves between riverbanks, and those buildings are called banks to this day.'
+        }
       ]
     },
     {
       number: 20,
-      question: 'What term describes the electrical configuration of ancient stone buildings harvesting energy from the atmosphere?',
-      hint: 'Focus on the two primary mediums connected by the architectural energy loop.',
+      question: 'What physical medium carries modern financial currency through the modified architecture of old energy grid centers?',
+      hint: 'Think about what was installed in the buildings in place of the flow they were built to carry.',
       options: [
-        { text: 'An aetheric power grid name used for the whole network rather than each building.', isCorrect: false, rationale: 'The buildings themselves functioned as an Air-to-Earth Circuit drawing ambient energy from the atmosphere.' },
-        { text: 'These buildings functioned as an Air-to-Earth Circuit drawing ambient energy from the atmosphere.', isCorrect: true, rationale: 'These buildings functioned as an Air-to-Earth Circuit drawing ambient energy from the atmosphere.' },
-        { text: 'A piezoelectric resonator array name used for the quartz blocks rather than the circuit.', isCorrect: false, rationale: 'Piezoelectric Quartz Granite is the block material. The configuration is an Air-to-Earth Circuit.' },
-        { text: 'A grounded transformer network taken from modern industrial electrical terminology.', isCorrect: false, rationale: 'The named configuration is an Air-to-Earth Circuit drawing ambient energy from the atmosphere.' }
+        {
+          text: 'Pneumatic tubes carrying paper notes between the banks, the way river water moves between riverbanks.',
+          isCorrect: false,
+          rationale: 'The modern flow is not paper shot through tubes; it is carried on the electrical architecture put into the buildings.'
+        },
+        {
+          text: 'Sound frequencies broadcast through the quartz granite, the old levitation method turned into a payment signal.',
+          isCorrect: false,
+          rationale: 'Sound frequencies dressed and moved the blocks; the currency path is the later wiring, not that levitation.'
+        },
+        {
+          text: 'The deep footings in the water table, reused as warm-water channels running under the streets between the banks.',
+          isCorrect: false,
+          rationale: 'The footings completed the old loop into the water table; currency does not travel as warm water in those footings.'
+        },
+        {
+          text: 'Streams of light and binary code passing through installed electrical wiring and fiber optic cables.',
+          isCorrect: true,
+          rationale: 'Currency now moves as binary code and as rivers of light, through wires and fiber optic cables.'
+        }
       ]
     },
     {
       number: 21,
-      question: 'What is the overarching objective of applying Population Math to historical narratives?',
-      hint: 'Think about the ultimate goal of uncovering truth behind official urban histories.',
+      question: 'True or False: Westminster\'s Houses of Parliament were built between 1840 and 1870.',
+      hint: 'Think about the age given for those buildings beside the Square Mile\'s own stone.',
       options: [
-        { text: 'Designing mid-rise timber housing optimized for density inside the walled footprint.', isCorrect: false, rationale: 'Population math exposes the timber account as a physical absurdity rather than designing wooden housing.' },
-        { text: 'It proves that mainstream historical timelines are fabricated narratives designed to conceal periodic reset operations.', isCorrect: true, rationale: 'The discipline proves that mainstream historical timelines are fabricated narratives designed to conceal previous high-density civilizational infrastructure and periodic reset operations.' },
-        { text: 'Calculating tax assessments for historical restoration projects in the financial district.', isCorrect: false, rationale: 'The objective is to expose fabricated narratives and physical impossibilities, not to set restoration taxes.' },
-        { text: 'Mapping the biological evolution of modern urban demographics from official census records.', isCorrect: false, rationale: 'Official census records are part of what the discrepancies expose, not a biological evolution to be mapped as the goal.' }
+        {
+          text: 'True',
+          isCorrect: false,
+          rationale: 'The 1840 to 1870 span is the official dating, and the structural account puts the buildings far older than that.'
+        },
+        {
+          text: 'False',
+          isCorrect: true,
+          rationale: 'They were not built in those decades; they are at least 700 years old, more like 1,300.'
+        }
       ]
     },
     {
       number: 22,
-      question: 'What structural limitation refutes the claim of housing 200,000 residents in two-storey wooden structures?',
-      hint: 'Consider the physical limits of wood when subjected to extreme vertical stacking and human weight loads.',
+      question: 'What function did drawn historical maps serve within the official narrative of the Square Mile?',
+      hint: 'Think about why a tiny footprint would be drawn full of unnamed narrow gaps.',
       options: [
-        { text: 'Light wooden structures lack both the vertical elevation and the horizontal structural integrity.', isCorrect: true, rationale: 'Light wooden structures of this nature lack both the vertical elevation and the horizontal structural integrity necessary for the living area 200,000 residents demand.' },
-        { text: 'Wood decay rates remove the structures after only two generations of residence.', isCorrect: false, rationale: 'The stated limit is missing vertical elevation and horizontal structural integrity, not a two-generation decay clock.' },
-        { text: 'Wooden beams could not be transported across the claimed medieval thoroughfares.', isCorrect: false, rationale: 'The refutation is structural. Light wooden structures cannot create the floor area and load capacity required.' },
-        { text: 'Timber construction was prohibited over fire risk in dense urban centers.', isCorrect: false, rationale: 'The refutation is that light timber cannot provide the total floor area or structural load capacity, not a fire prohibition.' }
+        {
+          text: 'They recorded the timber houses that burned in the urban fires, street by street, so the losses could be rebuilt in kind.',
+          isCorrect: false,
+          rationale: 'The maps were drawn to make a dense population imaginable, not to log fire losses in a wooden city.'
+        },
+        {
+          text: 'They marked river outposts for trading vessels, so ships could find the mansions along the Strand.',
+          isCorrect: false,
+          rationale: 'Their job was inside the walls, multiplying lanes, not guiding ships to the Strand.'
+        },
+        {
+          text: 'They added visual patina and invented street networks to make impossible population densities plausible.',
+          isCorrect: true,
+          rationale: 'Age was meant to give the sheet patina, and the dense web of lanes makes a dense population imaginable.'
+        },
+        {
+          text: 'They supplied the under-street plan for gas and sewer runs, traced over the footings that go down into the water table.',
+          isCorrect: false,
+          rationale: 'The maps are a cover for the density claim, not a working drawing of the footings.'
+        }
       ]
     },
     {
       number: 23,
-      question: 'What constitutes the Freemasonic Historical Narrative?',
-      hint: 'Identify the broader term used for the mainstream, manufactured historical timeline.',
+      question: 'Why is the official claim that London was built of timber due to high stone costs considered flawed?',
+      hint: 'Ask whether a cost excuse still matters if the stone was already standing.',
       options: [
-        { text: 'A legal framework governing high-density commercial zoning in the financial district.', isCorrect: false, rationale: 'The Freemasonic Historical Narrative was systematically invented to obscure the true nature of urban centers.' },
-        { text: 'A municipal census system introduced during the industrial revolution to count residents.', isCorrect: false, rationale: 'The narrative is official history systematically invented to obscure the true nature of urban centers, not a census method.' },
-        { text: 'The Freemasonic Historical Narrative was systematically invented to obscure the true nature of urban centers.', isCorrect: true, rationale: 'Official history, or the Freemasonic Historical Narrative, was systematically invented to obscure the true nature of urban centers.' },
-        { text: 'An ancient architectural textbook preserved by medieval stonemasons for later builders.', isCorrect: false, rationale: 'The phrase names a systematically invented history, not a stonemason textbook.' }
+        {
+          text: 'Stone Ashlar masonry was already standing on the footprint, so no timber city had to be demolished to make room.',
+          isCorrect: true,
+          rationale: 'Nothing wooden had to come down for the blockwork, because the stone city was already there.'
+        },
+        {
+          text: 'Royal rules kept wooden buildings off every navigable river, so the Square Mile was barred from timber before cost was discussed.',
+          isCorrect: false,
+          rationale: 'The cost story fails because the stone was already there, not because a river rule had banned timber.'
+        },
+        {
+          text: 'Timber cost more than quarried quartz granite, so the city chose stone on price and the wooden story has the prices backward.',
+          isCorrect: false,
+          rationale: 'The flaw is not a reversed price list; the stone complex was already standing, so the cost of starting over does not arise.'
+        },
+        {
+          text: 'Iron tools were already common, which made brick cheaper than local trees and left the timber explanation without a price.',
+          isCorrect: false,
+          rationale: 'Bricks came much later, and the blocks were not cut with iron tools, so brick\'s later price does not explain the footprint.'
+        }
       ]
     },
     {
       number: 24,
-      question: 'What analytical methods are combined in Population Math to dismantle official history?',
-      hint: 'Focus on the three core quantitative pillars: geography, material strength, and biological reproduction.',
+      question: 'What logical conclusion remains when a national population figure cannot be explained by natural births or migration?',
+      hint: 'Think about what is left when births cannot reach the figure and migration cannot either.',
       options: [
-        { text: 'Basic spatial division, structural load analysis, and demographic replacement equations applied to official historical accounts.', isCorrect: true, rationale: 'Researchers apply basic spatial division, structural load analysis, and demographic replacement equations to official historical accounts.' },
-        { text: 'Traditional census auditing, agricultural yield tracking, and climate modeling of official records.', isCorrect: false, rationale: 'The named methods are basic spatial division, structural load analysis, and demographic replacement equations.' },
-        { text: 'Archaeological carbon dating, linguistic analysis, and genealogy mapping of urban populations.', isCorrect: false, rationale: 'Population math uses spatial division, structural load analysis, and demographic replacement equations.' },
-        { text: 'Satellite terrain mapping, economic inflation indices, and metallurgical testing of stone blocks.', isCorrect: false, rationale: 'The empirical set is spatial division, structural load analysis, and demographic replacement equations.' }
+        {
+          text: 'Neighboring countries folded their people in and left the maps unchanged, so the new total looks like one nation.',
+          isCorrect: false,
+          rationale: 'In the China figure the added people are Chinese people, not a merger of foreign nationals.'
+        },
+        {
+          text: 'The population was produced through artificial means, the mass lab-creation of human vessels on the scale the national figure requires.',
+          isCorrect: true,
+          rationale: 'Births cannot account for it and migration cannot either, so the explanation left standing is that the vessels were not reproduced.'
+        },
+        {
+          text: 'Census counters entered livestock as residents, and the inflated total is herd animals carried on the rolls as people.',
+          isCorrect: false,
+          rationale: 'The gap is human vessels appearing at a size reproduction cannot reach, not animals written onto a census.'
+        },
+        {
+          text: 'Residents lived on past 300 years and the deaths were left off the rolls, so the same people were counted again and again.',
+          isCorrect: false,
+          rationale: 'The account does not explain the jump by hidden longevity; reproduction cannot reach the figure at all.'
+        }
       ]
     },
     {
       number: 25,
-      question: 'Discrepancies between physical housing capacity, demographic growth laws, and official census records primarily expose what phenomenon?',
-      hint: 'Consider what hidden historical events are uncovered when physical reality contradicts official census narratives.',
+      question: 'What is the first mathematical step when applying Population Math to test an official historical claim?',
+      hint: 'Start from the headcount and the ground it was given, before height or births.',
       options: [
-        { text: 'The gradual migration of trade hubs from inland rivers to coastal ports.', isCorrect: false, rationale: 'Those discrepancies expose fabricated historical periods covering mass depopulation events and subsequent repopulation programs.' },
-        { text: 'Gradual improvements in urban sanitation and public health across centuries.', isCorrect: false, rationale: 'The exposed phenomenon is periodic civilization resets, not a sanitation progress story.' },
-        { text: 'Natural transitions between feudalism and market capitalism in the official timeline.', isCorrect: false, rationale: 'The discrepancies expose the insertion of fabricated historical periods, not a feudal-to-market transition.' },
-        { text: 'They expose the insertion of fabricated historical periods designed to cover up mass depopulation events and subsequent repopulation programs.', isCorrect: true, rationale: 'Discrepancies between physical housing capacity, demographic growth laws, and official census records expose fabricated historical periods designed to cover up mass depopulation events and subsequent repopulation programs.' }
+        {
+          text: 'Subtract the weight of the masonry from the volume of the water table under the footings.',
+          isCorrect: false,
+          rationale: 'Block weight and the water table belong to the circuit, not to the opening division of people by ground.'
+        },
+        {
+          text: 'Add the currency moving through the banks to the floor area of the governance buildings.',
+          isCorrect: false,
+          rationale: 'Currency is the inverted flow, and adding it to floor area does not test a headcount against its ground.'
+        },
+        {
+          text: 'Multiply the deaths in the unsanitary years by the streets drawn on the historical maps.',
+          isCorrect: false,
+          rationale: 'Deaths and the drawn streets are later checks, and multiplying them is not the opening step.'
+        },
+        {
+          text: 'Divide the claimed total population by the physical land footprint assigned to that population.',
+          isCorrect: true,
+          rationale: 'The order of operations begins there: take the claimed population, divide by the ground, and measure the ground before reading a height.'
+        }
       ]
     }
   ]

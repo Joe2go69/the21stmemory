@@ -23,14 +23,14 @@
 
   <url>
     <loc>https://21stmemory.com/comics/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
   </url>
 
   <url>
     <loc>https://21stmemory.com/listen/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -51,7 +51,7 @@
 
   <url>
     <loc>https://21stmemory.com/news/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
   </url>
@@ -72,7 +72,7 @@
 
   <url>
     <loc>https://21stmemory.com/radio/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
   </url>
@@ -2718,7 +2718,7 @@
 
   <url>
     <loc>https://21stmemory.com/dive/revelations/population-math.html</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5595,7 +5595,7 @@
 
   <url>
     <loc>https://21stmemory.com/quiz/revelations/population-math.html</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -5939,6 +5939,13 @@
   <url>
     <loc>https://21stmemory.com/comics/lights-of-the-mind-camp.html</loc>
     <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://21stmemory.com/comics/londons-impossible-square-mile.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
