@@ -82,35 +82,35 @@
     },
     {
       "number": 3,
-      "question": "What specific function takes place within the External Dome designated as Silence?",
+      "question": "What is the Dome of Hiva known as?",
       "options": [
         {
           "label": "A",
-          "text": "Pre-subatomic engineering carried out through sound and harmonic light.",
-          "isCorrect": true,
-          "rationale": "Silence houses sound and harmonic light realms where pre-subatomic engineering and silent manifestation take place."
+          "text": "The Dome of Silence, where blueprint schematics are stored in complete stillness after testing.",
+          "isCorrect": false,
+          "rationale": "Silence is a separate external dome, and no storage function is assigned to it."
         },
         {
           "label": "B",
-          "text": "Mineral extraction carried out through buried copper veins in the planetary motherboard.",
-          "isCorrect": false,
-          "rationale": "Copper extraction is a physical disruption of receiving nodes, not the harmonic work housed in Silence."
+          "text": "The Dome of harmonics, a resonant dome of sound where tones were experimented with to generate form from frequency.",
+          "isCorrect": true,
+          "rationale": "Hiva is the Dome of harmonics: a resonant dome of sound, where tones were experimented with to generate form from frequency."
         },
         {
           "label": "C",
-          "text": "Volcanic pressure control carried out through the physical Terrarium Seal.",
+          "text": "The Dome of Portals, where all transit between the Great Dome and the external domes is routed.",
           "isCorrect": false,
-          "rationale": "Volcanic pressure regulation belongs to the physical Terrarium Seal, not to Silence."
+          "rationale": "Portals is a different dome name; Hiva's own designation is the Dome of harmonics."
         },
         {
           "label": "D",
-          "text": "High-thermal forging carried out through fire worlds and elemental core vibrations.",
+          "text": "The Terrarium Seal, the enclosure that caps Realm-3 and holds the shared Super-Ocean in place.",
           "isCorrect": false,
-          "rationale": "High-thermal forging belongs to Fire Worlds, while Silence houses sound and harmonic light realms."
+          "rationale": "The Terrarium Seal is the physical Great Dome over Realm-3, not an external dome at all."
         }
       ],
-      "hint": "Look at what this external Great Dome houses besides dense physical matter.",
-      "correctAnswer": "A"
+      "hint": "Look at the function attached to Hiva's name in the dome list.",
+      "correctAnswer": "B"
     },
     {
       "number": 4,
@@ -230,67 +230,67 @@
     },
     {
       "number": 8,
-      "question": "What specialized generative role do Aquatic Worlds serve within the External Domes?",
+      "question": "What defines the Aquatic Worlds inside the External Domes?",
       "options": [
         {
           "label": "A",
-          "text": "They supply electrolyte fluids and oceanic brine for initiating new biological lifeforms.",
+          "text": "Worlds with no land at all, comprised entirely of water, working with the other worlds through the 5 elements.",
           "isCorrect": true,
-          "rationale": "Aquatic worlds are comprised of electrolyte fluids and oceanic brine, ideal for initiating new biological lifeforms and elemental combinations."
+          "rationale": "Some of the external worlds are aquatic worlds with no land, and all of these worlds work together using the 5 elements."
         },
         {
           "label": "B",
-          "text": "They cool volcanic vents that regulate pressure under the physical Terrarium Seal.",
+          "text": "Worlds that supply electrolyte brine to the physical plane for initiating new biological lifeforms.",
           "isCorrect": false,
-          "rationale": "Volcanic pressure belongs to the physical Terrarium Seal, not to external aquatic worlds."
+          "rationale": "No brine supply line to the physical plane is described for the aquatic worlds."
         },
         {
           "label": "C",
-          "text": "They store buried mineral traces pulled from the physical Ley Line emission points.",
+          "text": "Worlds half covered by shallow seas, where semi-physical architecture is tested before use.",
           "isCorrect": false,
-          "rationale": "Aquatic worlds initiate biological lifeforms in brine, rather than storing mineral traces from Ley Line nodes."
+          "rationale": "The aquatic worlds have no land at all; the half-and-half mix describes semi-physical realms."
         },
         {
           "label": "D",
-          "text": "They form standing water walls that divide the five Great Domes from each other by spatial distance.",
+          "text": "Worlds of frozen ocean, held in stillness so their blueprints cannot drift or degrade.",
           "isCorrect": false,
-          "rationale": "Worlds inside the domes are separated by thought and frequency, and their oceans connect under ice boundaries."
+          "rationale": "No frozen storage function is described; the aquatic worlds are simply worlds with no land."
         }
       ],
-      "hint": "Consider which external environments are suited to starting new biological forms.",
+      "hint": "Look at how the aquatic worlds are described in the realm diversity passage.",
       "correctAnswer": "A"
     },
     {
       "number": 9,
-      "question": "What primary function do Fire Worlds fulfill within the testing structure of the External Domes?",
+      "question": "What are the Fire Worlds inside the External Domes?",
       "options": [
         {
           "label": "A",
-          "text": "They forge elemental core vibrations and drive energetic transformations.",
-          "isCorrect": true,
-          "rationale": "Fire worlds are high-energy thermal environments utilized to forge elemental core vibrations and drive energetic transformations."
+          "text": "Forge worlds that manufacture elemental core vibrations for export to the physical plane.",
+          "isCorrect": false,
+          "rationale": "No export of core vibrations is described; the fire worlds simply work with the rest through the 5 elements."
         },
         {
           "label": "B",
-          "text": "They send physical heat straight into the lower atmosphere of Realm-3.",
+          "text": "Testing chambers where failed blueprint schematics are burned away before redesign begins.",
           "isCorrect": false,
-          "rationale": "Fire worlds forge elemental core vibrations for blueprint work, rather than heating the atmosphere of Realm-3."
+          "rationale": "Failure does not occur in the light realms, so there are no failed schematics to burn away."
         },
         {
           "label": "C",
-          "text": "They form the outer shell of the supermassive Cube around every frequency band.",
+          "text": "Storage worlds where surplus solar plasma is held for the physical plane's volcanoes.",
           "isCorrect": false,
-          "rationale": "The Cube is the geometric container of creation, not a shell formed by Fire Worlds."
+          "rationale": "No plasma storage for volcanoes is described; that is not the fire worlds' stated role."
         },
         {
           "label": "D",
-          "text": "They burn discarded schematics left from tests that produced waste and delay.",
-          "isCorrect": false,
-          "rationale": "Failure, waste, or delay are impossible in these experiments, so Fire Worlds are not burning discarded tests."
+          "text": "High-energy thermal worlds that work together with the other external worlds using the 5 elements.",
+          "isCorrect": true,
+          "rationale": "Some of the external worlds are fire worlds, and they all work together using the 5 elements for the benefit of all life."
         }
       ],
-      "hint": "Look at the testing role assigned to the high-thermal environments.",
-      "correctAnswer": "A"
+      "hint": "Look at how the fire worlds are described in the realm diversity passage.",
+      "correctAnswer": "D"
     },
     {
       "number": 10,
@@ -602,35 +602,35 @@
     },
     {
       "number": 20,
-      "question": "Where are human souls native to?",
+      "question": "Who can enter Terra Incognita, the Celestial Lands inside the Great Dome?",
       "options": [
         {
           "label": "A",
-          "text": "The inverted physical plane far below.",
-          "isCorrect": false,
-          "rationale": "Souls are merely visiting the plane."
+          "text": "Only certain sols; no parasites can enter it, and no physical form can go in there at all.",
+          "isCorrect": true,
+          "rationale": "Terra Incognita is in the Great Dome, at our base; no parasites and no one else can go in there except certain sols, and a physical form cannot enter."
         },
         {
           "label": "B",
-          "text": "The external Dome of harmonics, Hiva.",
+          "text": "Every human sol, because all sols are native to the Celestial Lands and return there freely.",
           "isCorrect": false,
-          "rationale": "Hiva is an external dome; souls are native to Terra Incognita."
+          "rationale": "Entry is restricted to certain sols; the Celestial Lands are not open to every sol by right of origin."
         },
         {
           "label": "C",
-          "text": "The semi-physical testing grounds.",
+          "text": "The custodians, once they finish hacking the human sol and learn its indigo-light code.",
           "isCorrect": false,
-          "rationale": "Those are intermediate environments inside the domes."
+          "rationale": "The custodians' plan to hack the sol was a pipe dream; they cannot enter Terra Incognita."
         },
         {
           "label": "D",
-          "text": "The non-physical Celestial Lands at the heart of the Great Dome.",
-          "isCorrect": true,
-          "rationale": "Souls maintain a direct, living connection between human spiritual architecture and Terra Incognita, emphasizing that human souls are native to the Celestial Lands."
+          "text": "Any being with a physical vessel, provided it crosses through the Dome of Portals first.",
+          "isCorrect": false,
+          "rationale": "A physical form cannot go in there at all, by any route."
         }
       ],
-      "hint": "See Core Revelations.",
-      "correctAnswer": "D"
+      "hint": "Look at who is said to be able to go into the Celestial Lands.",
+      "correctAnswer": "A"
     },
     {
       "number": 21,

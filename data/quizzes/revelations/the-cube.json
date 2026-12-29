@@ -170,31 +170,31 @@
       "options": [
         {
           "label": "A",
-          "text": "From pure Source consciousness at the apex through successive aether upgrades to the physical plane at the bottom.",
-          "isCorrect": true,
-          "rationale": "It is the hierarchy of dimensions within the Cube that descends from pure Source consciousness at the apex through successive aether upgrades."
+          "text": "From Source consciousness at the center, expanding sideways through equal densities arranged in a ring.",
+          "isCorrect": false,
+          "rationale": "The stack is vertical and spiral, not a sideways ring of equal densities."
         },
         {
           "label": "B",
-          "text": "Outward into an infinite empty vacuum beyond the sealed enclosure of the Cube.",
+          "text": "From the highest light realm, descending in a straight vertical shaft with no spiral to the base.",
           "isCorrect": false,
-          "rationale": "The stack descends inside the enclosure, not outward."
+          "rationale": "The descent spirals like a spinal column; it is not a straight shaft."
         },
         {
           "label": "C",
-          "text": "From the physical plane at the bottom upward through the tiers to Source.",
-          "isCorrect": false,
-          "rationale": "The descent runs from Source down to the plane."
+          "text": "From pure Source consciousness at the apex, spiraling downward through successive densities to the physical plane at the bottom.",
+          "isCorrect": true,
+          "rationale": "The stack is a compressed spiral: Source at the top like the brain, densities as vertebrae spiraling down to the physical plane at the bottom."
         },
         {
           "label": "D",
-          "text": "Laterally across the membrane ecosystems spread over the supermassive plain.",
+          "text": "From the physical plane at the base, rising outward through successive densities into empty space beyond.",
           "isCorrect": false,
-          "rationale": "The ecosystems sit side by side at the base; the stack is vertical."
+          "rationale": "The descent runs from Source at the apex down to the physical plane, not upward from the base."
         }
       ],
-      "hint": "See the Key Terminology entry for Density Stack.",
-      "correctAnswer": "A"
+      "hint": "Look at the spinal image used for the stack's descent.",
+      "correctAnswer": "C"
     },
     {
       "number": 7,

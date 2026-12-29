@@ -210,35 +210,35 @@
     },
     {
       "number": 7,
-      "question": "Which picture matches a half-meter layer spread across the Amazon Basin?",
+      "question": "Which picture matches a half-meter layer of terra preta spread across the Amazon Basin?",
       "options": [
         {
           "label": "A",
-          "text": "Enough patches to match isolated 350-hectare dumps from a few thousand years.",
+          "text": "A river deposit of black silt laid down by seasonal flooding across the lowland forest floor alone.",
           "isCorrect": false,
-          "rationale": "The 350-hectare patch story is the academic account the volume measurement is set against."
+          "rationale": "The soil is man-made and self-regenerating, not a flood deposit of river silt."
         },
         {
           "label": "B",
-          "text": "Enough trees to match 417 million canopy giants cached by forest rodents.",
-          "isCorrect": false,
-          "rationale": "The 417 million figure counts Brazil nut trees, and rodent caching is rejected as the cause of that stand."
+          "text": "A volume of 3.50 trillion cubic meters of engineered soil, roughly 839 cubic miles in total.",
+          "isCorrect": true,
+          "rationale": "A half-meter average depth across 2.7 million square miles gives 3.50 trillion cubic meters, roughly 839 cubic miles."
         },
         {
           "label": "C",
-          "text": "Enough soil to fill Lake Michigan and still bury Texas under a foot of dirt.",
-          "isCorrect": true,
-          "rationale": "A half-meter depth equals 1,023 cubic miles of soil, a volume sufficient to fill Lake Michigan completely from floor to surface, with leftover dirt for Texas."
+          "text": "A scatter of 350-hectare patches around old villages, built up slowly from domestic compost heaps.",
+          "isCorrect": false,
+          "rationale": "The 350-hectare patches are the academic cover story the measurements refute, not the measured volume."
         },
         {
           "label": "D",
-          "text": "Enough shards to match 14 trillion 5-kilogram pots fired for a minimal 1% mix.",
+          "text": "A thin skin of charcoal dust a few centimeters deep, renewed each year by ordinary cooking fires.",
           "isCorrect": false,
-          "rationale": "Fourteen trillion pots is the 1% pottery count, not the picture of the half-meter soil volume."
+          "rationale": "The matrix averages half a meter deep and reaches 2 meters; it is not a shallow seasonal dusting."
         }
       ],
-      "hint": "Look at the volume comparisons in the Terra preta scale section.",
-      "correctAnswer": "C"
+      "hint": "Look at the volume arithmetic in the Terra preta scale section.",
+      "correctAnswer": "B"
     },
     {
       "number": 8,

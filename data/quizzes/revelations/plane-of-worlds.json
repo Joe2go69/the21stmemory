@@ -86,30 +86,30 @@
       "options": [
         {
           "label": "A",
-          "text": "Thermal generators that melt the peripheral ice around each world basin.",
+          "text": "They generate the ice walls by cooling the Super-Ocean at the rim of each world basin.",
           "isCorrect": false,
-          "rationale": "Ice walls are kept as barriers between basins, while volcanoes work as calibrated pressure valves."
+          "rationale": "The ice walls are peripheral barriers; volcanoes are not said to generate them."
         },
         {
           "label": "B",
-          "text": "Calibrated pressure valves that release the sub-surface thermal buildup.",
+          "text": "They regulate the pressure of the sealed system, as part of its living, breathing circuit.",
           "isCorrect": true,
-          "rationale": "Volcanoes function as calibrated pressure valves that release sub-surface thermal buildup inside the dome."
+          "rationale": "The terrarium is a living, breathing circuit within a sealed system, pressure regulated by volcanoes."
         },
         {
           "label": "C",
-          "text": "Random eruption outlets produced by chaotic accretion and tectonic collision.",
+          "text": "They vent the plane's excess aether into the Cube's higher densities on a fixed schedule.",
           "isCorrect": false,
-          "rationale": "Geological hardware is grown on purpose, and volcanoes function as calibrated pressure valves."
+          "rationale": "Pressure regulation is the volcanoes' stated job; no scheduled aether venting is described."
         },
         {
           "label": "D",
-          "text": "Intake vents that open the crystalline ceiling toward external space.",
+          "text": "They mark the nodal points where blueprint code returns from the external design domes.",
           "isCorrect": false,
-          "rationale": "The Great Dome locks a hermetically sealed terrarium, and volcanoes are calibrated pressure valves."
+          "rationale": "Blueprint code returns through telluric currents to ley line nodes, not through volcanoes."
         }
       ],
-      "hint": "Think about how a closed chamber lets off built-up heat from below.",
+      "hint": "Look at how the terrarium's pressure is described in the circuit passage.",
       "correctAnswer": "B"
     },
     {
@@ -146,35 +146,35 @@
     },
     {
       "number": 5,
-      "question": "How are the worlds, the ice boundaries, and the neighboring firmaments laid out?",
+      "question": "How are the worlds, the ice boundaries, and the oceans laid out on the plane?",
       "options": [
         {
           "label": "A",
-          "text": "Realm-3 charts that locate the focal amplification zone at the dome core.",
+          "text": "178 world habitats on one flat plain under the Great Dome, each with a sealed private ocean of its own.",
           "isCorrect": false,
-          "rationale": "Realm-3 is our focal habitat, one world among the 178 habitats under the Great Dome."
+          "rationale": "The oceans are all shared and interconnected below the ice walls, not sealed off world by world."
         },
         {
           "label": "B",
-          "text": "178 world habitats on the flat plane under the Great Dome, divided by ice boundaries, with neighboring firmaments beyond.",
-          "isCorrect": true,
-          "rationale": "The 178 habitats share the plane under the Great Dome, ice boundaries divide them, and neighboring firmaments stand beyond."
+          "text": "A single world habitat ringed by ice, with the other 177 habitats stacked in domes directly above it.",
+          "isCorrect": false,
+          "rationale": "The 178 worlds lie side by side on the plane; the stacking belongs to the domes inside the Cube."
         },
         {
           "label": "C",
-          "text": "Cube blueprints that trace the density strata stacked above the membrane.",
+          "text": "World habitats scattered through orbital space, linked only by the gravitational pull of the Great Dome.",
           "isCorrect": false,
-          "rationale": "The Cube is the dimensional stack, not the layout of the worlds and their ice boundaries."
+          "rationale": "The plane is non-orbital; the worlds rest on a continuous base under the Great Dome."
         },
         {
           "label": "D",
-          "text": "Terra Incognita charts that depict the celestial domains beside the plane.",
-          "isCorrect": false,
-          "rationale": "Terra Incognita names those celestial domains beside the plane, not the whole layout of the worlds."
+          "text": "178 world habitats on one flat plain under the Great Dome, divided by ice barriers, with all oceans shared beneath them.",
+          "isCorrect": true,
+          "rationale": "The worlds sit side by side on the flat plain under one Great Dome, separated by ice walls, and their oceans are all shared below the walls."
         }
       ],
-      "hint": "Count the habitats, then place the ice boundaries and what stands beyond them.",
-      "correctAnswer": "B"
+      "hint": "Look at the layout of habitats, ice barriers, and the shared ocean.",
+      "correctAnswer": "D"
     },
     {
       "number": 6,
@@ -274,67 +274,67 @@
     },
     {
       "number": 9,
-      "question": "Why do solid ice barriers stand between neighboring world basins?",
+      "question": "What stands between neighboring world basins on the flat plain?",
       "options": [
         {
           "label": "A",
-          "text": "They absorb thermal load rising off the brine of the underlying ocean.",
+          "text": "Calibrated pressure valves that keep each basin's atmosphere from collapsing into the next.",
           "isCorrect": false,
-          "rationale": "Volcanoes bleed thermal buildup, while ice walls keep neighboring atmospheres from collapsing into one another."
+          "rationale": "Volcanoes regulate the terrarium's pressure; the barriers between basins are ice, not valves."
         },
         {
           "label": "B",
-          "text": "They generate the electromagnetic field that holds the crystalline ceiling.",
+          "text": "Open water channels of the Super-Ocean flowing freely between each pair of neighboring basins.",
           "isCorrect": false,
-          "rationale": "The Great Dome is the ceiling, while ice walls keep atmospheres from collapsing into one another."
+          "rationale": "The Super-Ocean flows beneath the ice walls; it does not run as open channels between basins."
         },
         {
           "label": "C",
-          "text": "They store freshwater that supplies the clouds inside the sealed dome.",
+          "text": "Membrane gateways of pure frequency that sort travelers by resonance as they cross over.",
           "isCorrect": false,
-          "rationale": "Ice walls divide basins so localized atmospheres are kept from collapsing into one another."
+          "rationale": "No frequency-sorting gateways between basins are described; the separation is solid ice."
         },
         {
           "label": "D",
-          "text": "They keep each basin atmosphere and ecological frequency from collapsing together.",
+          "text": "Peripheral barriers of solid ice demarcating and separating the individual world basins.",
           "isCorrect": true,
-          "rationale": "Ice barriers prevent localized atmospheres and ecological frequencies of adjacent worlds from collapsing into one another."
+          "rationale": "Individual world basins are demarcated and separated by peripheral barriers of solid ice."
         }
       ],
-      "hint": "See the terrarium containment section for what the peripheral barriers keep apart.",
+      "hint": "Look at what demarcates one world basin from the next.",
       "correctAnswer": "D"
     },
     {
       "number": 10,
-      "question": "What does the shared marine circuit balance?",
+      "question": "What does the shared Super-Ocean do for the worlds of the Great Dome?",
       "options": [
         {
           "label": "A",
-          "text": "Atmospheric pressure within the dome envelope.",
+          "text": "It carries finalized programming code from the external domes down into each world's soil.",
           "isCorrect": false,
-          "rationale": "Pressure regulation is the volcanoes' valve function."
+          "rationale": "Programming code travels through telluric currents to the nodes, not through the ocean."
         },
         {
           "label": "B",
-          "text": "Ecological frequencies between adjacent basins.",
+          "text": "It generates the telluric currents that power the ley line network across the physical plane.",
           "isCorrect": false,
-          "rationale": "Keeping those separate is the ice walls' function."
+          "rationale": "The Super-Ocean is the shared water circuit; the telluric currents are a separate channel."
         },
         {
           "label": "C",
-          "text": "Sub-surface thermal buildup beneath the plane.",
-          "isCorrect": false,
-          "rationale": "Thermal buildup is released by the pressure valves."
+          "text": "It connects the oceans of all 178 worlds below the ice walls into one shared marine circuit.",
+          "isCorrect": true,
+          "rationale": "The oceans for the entire Great Dome are all shared, connected below the ice walls as one Super-Ocean."
         },
         {
           "label": "D",
-          "text": "Salinity, telluric currents, and energetic frequencies throughout all 178 worlds.",
-          "isCorrect": true,
-          "rationale": "It establishes a shared marine circuit that balances salinity, telluric currents, and energetic frequencies throughout all 178 worlds."
+          "text": "It balances the salinity of each world separately so no two oceans ever actually mix.",
+          "isCorrect": false,
+          "rationale": "The oceans are shared and interconnected, not kept separate world by world."
         }
       ],
-      "hint": "See Hydrological Connectivity and the Super-Ocean.",
-      "correctAnswer": "D"
+      "hint": "Look at what is said about the oceans of the entire Great Dome.",
+      "correctAnswer": "C"
     },
     {
       "number": 11,
@@ -690,22 +690,22 @@
     },
     {
       "number": 22,
-      "question": "True or False: Our localized habitat sits at the focal core in the primary nodal amplification zone designated as Realm-3.",
+      "question": "True or False: Realm-3, the Known Lands, sits in the very center of the Gateway's physical plain of existence.",
       "options": [
         {
           "label": "A",
           "text": "True",
           "isCorrect": true,
-          "rationale": "Our habitat occupies the primary nodal amplification zone designated as Realm-3, at the focal core of the Great Dome."
+          "rationale": "Realm-3 is in the very centre of the Gateway's physical plain of existence, at the epicentre of the toroidal field, where Mt. Meru, or Black Rock, stands."
         },
         {
           "label": "B",
           "text": "False",
           "isCorrect": false,
-          "rationale": "The schematics place our habitat in the primary nodal amplification zone designated as Realm-3."
+          "rationale": "Realm-3 is in the very centre of the physical plain; that centrality is why what happens here affects every other world."
         }
       ],
-      "hint": "Check the core revelations for the index given to our habitat at the focal core.",
+      "hint": "Look at where Realm-3 is placed on the physical plain.",
       "correctAnswer": "A"
     },
     {

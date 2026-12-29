@@ -242,22 +242,34 @@
     },
     {
       "number": 8,
-      "question": "True or False: 1,023 cubic miles of this soil is enough to fill Lake Michigan from its floor to its surface.",
+      "question": "What cubic-mile figure matches 3.50 trillion cubic meters of Miracle Soil across the basin?",
       "options": [
         {
           "label": "A",
-          "text": "True",
+          "text": "Roughly 839 cubic miles of engineered earth at the half-meter average depth.",
           "isCorrect": true,
-          "rationale": "1,023 cubic miles of soil is enough to completely fill Lake Michigan from its floor to its surface, which is the Lake Michigan-scale anomaly."
+          "rationale": "3.50 trillion cubic meters converts to roughly 839 cubic miles."
         },
         {
           "label": "B",
-          "text": "False",
+          "text": "Roughly 1,023 cubic miles of engineered earth at the half-meter average depth.",
           "isCorrect": false,
-          "rationale": "The report sets 1,023 cubic miles as enough to fill Lake Michigan from its floor to its surface, with dirt left over for Texas."
+          "rationale": "1,023 cubic miles does not match the 3.50 trillion cubic meter total; the two figures cannot both stand."
+        },
+        {
+          "label": "C",
+          "text": "Roughly 350 cubic miles of engineered earth at the half-meter average depth.",
+          "isCorrect": false,
+          "rationale": "350 is the hectare size of the academic patch story, not a cubic-mile volume for the basin."
+        },
+        {
+          "label": "D",
+          "text": "Roughly 2,700 cubic miles of engineered earth at the half-meter average depth.",
+          "isCorrect": false,
+          "rationale": "2,700 is the basin's area in thousands of square miles, not the soil's volume in cubic miles."
         }
       ],
-      "hint": "Look at the volumetric benchmark named for Lake Michigan.",
+      "hint": "Look at the volume figure stated with the 3.50 trillion cubic meter total.",
       "correctAnswer": "A"
     },
     {
@@ -390,35 +402,35 @@
     },
     {
       "number": 13,
-      "question": "To which epoch does the account trace this soil and the wider Living Garden?",
+      "question": "To which garden does the account trace this soil and the wider Living Garden?",
       "options": [
         {
           "label": "A",
-          "text": "A pre-inversion epoch older than the Atlantean/Lemurian collapse.",
-          "isCorrect": true,
-          "rationale": "The Living Garden and its soil are older than the Atlantean/Lemurian collapse, originating in a pre-inversion epoch rather than a recent post-collapse development."
+          "text": "A pre-inversion epoch older than the Atlantean and Lemurian collapse of the old world.",
+          "isCorrect": false,
+          "rationale": "No older-than-Atlantis dating is given for the soil; the account frames it as the bequeathed Tartarian garden."
         },
         {
           "label": "B",
-          "text": "The later age of legal capture, monetary usury, and academic distortions.",
+          "text": "A post-collapse planting laid out by primitive tribes after the last reset ended.",
           "isCorrect": false,
-          "rationale": "Legal capture, monetary usury, and academic distortions were installed later to obscure the history, not to build the soil."
+          "rationale": "The scale arithmetic rules out primitive tribal labor as the soil's origin."
         },
         {
           "label": "C",
-          "text": "A recent post-collapse development carried out by primitive tribes.",
+          "text": "A colonial-era plantation system introduced to the basin by European settlers.",
           "isCorrect": false,
-          "rationale": "The account says the soil is not a recent post-collapse development by primitive tribes."
+          "rationale": "The soil and garden long predate any colonial presence in the Americas."
         },
         {
           "label": "D",
-          "text": "A tribal working span of 2,000 to 7,000 years after the collapse.",
-          "isCorrect": false,
-          "rationale": "The 2,000 to 7,000 year span is the academic attribution the labor math is used to reject."
+          "text": "The pre-Tartarian garden bequeathed by the Tartarian brethren, still producing after several thousand years.",
+          "isCorrect": true,
+          "rationale": "The gardens are the pre-Tartarian plantings bequeathed by the Tartarian brethren, lasting several thousand years and still producing."
         }
       ],
-      "hint": "Look at the core passage on what came before the Atlantean/Lemurian collapse.",
-      "correctAnswer": "A"
+      "hint": "Look at the passage on the gardens the Tartarian brethren bequeathed.",
+      "correctAnswer": "D"
     },
     {
       "number": 14,
@@ -518,34 +530,34 @@
     },
     {
       "number": 17,
-      "question": "Which craft does the account place in the age when this soil was built, with a telepathic link to the planetary aether?",
+      "question": "What comparison opens the account of the gardens the Tartarian brethren bequeathed?",
       "options": [
         {
           "label": "A",
-          "text": "Later institutions of legal capture and monetary usury.",
+          "text": "High-density Taran vessels, linked telepathically to the planetary aether of the realm.",
           "isCorrect": false,
-          "rationale": "Legal capture and monetary usury were installed afterward to obscure the history, not to build the soil."
+          "rationale": "The Taran aether link belongs to other topics; it is not the comparison that opens the garden account."
         },
         {
           "label": "B",
-          "text": "Primitive small-tribe settlements, working their hearth fires.",
+          "text": "A modern allotment scheme, laid out with chemical fertilizer and industrial tilling.",
           "isCorrect": false,
-          "rationale": "Small-tribe hearth fires are the cover story; the age named here is that of high-density Taran vessels."
+          "rationale": "Chemical fertilizer and tilling are the modern entropic methods the soil makes unnecessary."
         },
         {
           "label": "C",
-          "text": "Modern crews running chemical fertilizers and destructive tilling.",
+          "text": "A wild jungle clearing, left untended until fruit trees seeded themselves there.",
           "isCorrect": false,
-          "rationale": "Chemical fertilizers and tilling are the modern entropic contrast, not the craft of the building age."
+          "rationale": "The garden was planted and engineered, not an untended clearing that seeded itself."
         },
         {
           "label": "D",
-          "text": "High-density Taran vessels, linked to the planetary aether.",
+          "text": "An average and bountiful allotment garden, set against gardens lasting several thousand years.",
           "isCorrect": true,
-          "rationale": "The soil was constructed in an age when high-density Taran vessels possessed full telepathic and technological connection to the planetary aether."
+          "rationale": "The account opens by setting an average allotment garden against the bequeathed gardens that lasted several thousand years."
         }
       ],
-      "hint": "Look at the broader-context passage on the age before legal capture.",
+      "hint": "Look at the opening comparison in the Amazon Garden account.",
       "correctAnswer": "D"
     },
     {
@@ -570,34 +582,34 @@
     },
     {
       "number": 19,
-      "question": "After the Lake Michigan picture, what second comparison shows the leftover volume?",
+      "question": "How deep does the matrix run at its deepest, and what is its average depth?",
       "options": [
         {
           "label": "A",
-          "text": "Enough dirt left to cover the basin again at a uniform depth of 6.6 feet.",
+          "text": "Six meters at its shallowest edge, thinning to half a meter only at the basin rim.",
           "isCorrect": false,
-          "rationale": "6.6 feet is the upper measured depth of the matrix, not the leftover comparison."
+          "rationale": "The deepest zones reach 2 meters, not six; the shallow average is half a meter, not the rim figure."
         },
         {
           "label": "B",
-          "text": "Enough dirt left to bury the entire state of Texas under a full foot of topsoil.",
+          "text": "Up to 2.0 meters (6.6 feet) at its deepest, averaging roughly half a meter across the basin.",
           "isCorrect": true,
-          "rationale": "After filling Lake Michigan, enough dirt remains to bury the entire state of Texas under a full foot of topsoil."
+          "rationale": "Terra preta is found up to 2 meters deep (6.6 feet) and averages roughly half a meter."
         },
         {
           "label": "C",
-          "text": "Enough dirt left to fill Lake Michigan a second time from floor to surface.",
+          "text": "A uniform 24 inches everywhere, with no deeper zones anywhere in the basin at all.",
           "isCorrect": false,
-          "rationale": "Filling Lake Michigan is the first picture; the leftover is a foot of topsoil over Texas."
+          "rationale": "The depth varies; it is not a uniform layer, and half a meter is about 20 inches, not 24."
         },
         {
           "label": "D",
-          "text": "Enough dirt left to pave the 350-hectare village patches with a foot of clay.",
+          "text": "A surface film of a few centimeters, deepening only inside the old village middens.",
           "isCorrect": false,
-          "rationale": "The leftover picture is the state of Texas under a full foot of topsoil, not the village patches."
+          "rationale": "The matrix is a continuous deep layer, not a shallow film confined to village refuse heaps."
         }
       ],
-      "hint": "Look at the second line of the volumetric comparison.",
+      "hint": "Look at the depth range stated beside the coverage figure.",
       "correctAnswer": "B"
     },
     {
@@ -634,35 +646,35 @@
     },
     {
       "number": 21,
-      "question": "What cubic-mile range does a half-meter layer across 2.7 million square miles produce?",
+      "question": "What total volume does a half-meter layer across 2.7 million square miles produce?",
       "options": [
         {
           "label": "A",
-          "text": "A volume of about 839 to 1,023 cubic miles of engineered earth.",
-          "isCorrect": true,
-          "rationale": "At a half-meter depth across 2.7 million square miles, the volume reaches 3.50 trillion cubic meters, or roughly 839 to 1,023 cubic miles of earth."
+          "text": "3.50 billion cubic meters of engineered earth spread across the whole basin.",
+          "isCorrect": false,
+          "rationale": "The total is trillion, not billion; the smaller figure belongs to the patch story's scale."
         },
         {
           "label": "B",
-          "text": "A volume of about 35 billion cubic meters of fired clay at the 1% baseline.",
+          "text": "839 trillion cubic meters of engineered earth spread across the whole basin.",
           "isCorrect": false,
-          "rationale": "35 billion cubic meters is the 1% fired-clay volume, not the cubic-mile range of the whole matrix."
+          "rationale": "839 is the cubic-mile conversion of the total, not a count of cubic meters."
         },
         {
           "label": "C",
-          "text": "A volume of about 350-hectare village patches treated as the whole layer.",
+          "text": "1,023 trillion cubic meters of engineered earth spread across the whole basin.",
           "isCorrect": false,
-          "rationale": "The 350-hectare patches are the minimized institutional picture, not the calculated cubic-mile range."
+          "rationale": "1,023 is a cubic-mile figure that does not match the cubic-meter total, not a cubic-meter count."
         },
         {
           "label": "D",
-          "text": "A volume of about 0.5 to 2.0 meters spread across the basin floor.",
-          "isCorrect": false,
-          "rationale": "0.5 to 2.0 meters is the depth range; the cubic-mile range is 839 to 1,023."
+          "text": "3.50 trillion cubic meters of engineered earth spread across the whole basin.",
+          "isCorrect": true,
+          "rationale": "The half-meter layer across the basin totals 3.50 trillion cubic meters, roughly 839 cubic miles."
         }
       ],
-      "hint": "Look at the cubic-mile range stated with the 3.50 trillion cubic meter figure.",
-      "correctAnswer": "A"
+      "hint": "Look at the cubic-meter total stated with the half-meter average depth.",
+      "correctAnswer": "D"
     },
     {
       "number": 22,
@@ -706,35 +718,35 @@
     },
     {
       "number": 24,
-      "question": "Which controls does the account say were installed later to obscure the realm's history?",
+      "question": "Which population figure does the manual-labor calculation use for the tribal workforce?",
       "options": [
         {
           "label": "A",
-          "text": "Hearth fires, compost heaps, and casual waste from small tribes.",
-          "isCorrect": false,
-          "rationale": "Hearth fires and casual waste are the charcoal cover story, not the later controls named in the broader context."
+          "text": "10 million people, the entire tribal population, working continuously without modern equipment.",
+          "isCorrect": true,
+          "rationale": "Even 10 million people working continuously would need 1.75 million years to lay the matrix by hand."
         },
         {
           "label": "B",
-          "text": "Legal capture, monetary usury, and academic distortions.",
-          "isCorrect": true,
-          "rationale": "The building age came long before legal capture, monetary usury, and academic distortions were installed to obscure the realm's true history."
+          "text": "10 thousand people, the population of a single large village on the river bank.",
+          "isCorrect": false,
+          "rationale": "The calculation uses the entire tribal population of the basin, not one village."
         },
         {
           "label": "C",
-          "text": "Wheelbarrows, 5-kilogram pots, and a 1% shard baseline.",
+          "text": "100 million people, the whole population of the continent in the modern era.",
           "isCorrect": false,
-          "rationale": "Those belong to the labor and pottery arithmetic, not to the controls installed to hide the history."
+          "rationale": "100 million is not the workforce figure used; the calculation uses 10 million people."
         },
         {
           "label": "D",
-          "text": "Chemical fertilizers, destructive tilling, and toxic pesticides.",
+          "text": "1.75 million people, one worker for every year the work is said to require.",
           "isCorrect": false,
-          "rationale": "Those are the tools of modern entropic farming, not the three controls named as later historical concealment."
+          "rationale": "1.75 million is the number of years the work would take, not the number of workers."
         }
       ],
-      "hint": "Look at the three controls named after the building age in the broader context.",
-      "correctAnswer": "B"
+      "hint": "Look at the population figure inside the 1.75 million year labor calculation.",
+      "correctAnswer": "A"
     },
     {
       "number": 25,

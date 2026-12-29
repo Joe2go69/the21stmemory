@@ -50,67 +50,67 @@
     },
     {
       "number": 2,
-      "question": "In the technological structure of the realm, what is the actual nature of Venus?",
+      "question": "What is Venus, in the technology of this realm?",
       "options": [
         {
           "label": "A",
-          "text": "A southern landmass resting beyond the Antarctic ice wall perimeter.",
+          "text": "A neighbouring world whose light reaches this plain across the ice wall.",
           "isCorrect": false,
-          "rationale": "Venus operates as the bright morning star projector within the realm, not as land beyond the ice wall."
+          "rationale": "Venus is projector technology inside this realm's display, not a neighbouring world."
         },
         {
           "label": "B",
-          "text": "An organic reflection of solar flares caught in high atmospheric ice crystals.",
+          "text": "A natural satellite whose reflected light the dome merely magnifies.",
           "isCorrect": false,
-          "rationale": "Venus is optical transmission hardware that projects the lunar image and celestial visual data."
+          "rationale": "The moon itself is a cast hologram; Venus is the projector technology behind it."
         },
         {
           "label": "C",
-          "text": "A physical satellite that orbits across the upper atmosphere grid.",
-          "isCorrect": false,
-          "rationale": "Venus is the 4th-density holographic projector apparatus, not an orbiting satellite."
+          "text": "Projector technology, the Bright Morning Star that casts the light of the moon.",
+          "isCorrect": true,
+          "rationale": "The light of the moon is cast via the Projector tech that we know of as Planet Venus, the Bright Morning Star."
         },
         {
           "label": "D",
-          "text": "A 4th-density holographic projector that casts the lunar image overhead.",
-          "isCorrect": true,
-          "rationale": "Venus is the 4th-density holographic projector apparatus that projects the lunar image and celestial visual data."
+          "text": "A station that harvests loosh from behind the lunar hologram at night.",
+          "isCorrect": false,
+          "rationale": "The station behind the hologram harvests loosh; Venus is the projector that casts the image."
         }
       ],
-      "hint": "Look at the hardware named with Lucifer in the overview.",
-      "correctAnswer": "D"
+      "hint": "Look at the name the passage gives the projector, beside Lucifer.",
+      "correctAnswer": "C"
     },
     {
       "number": 3,
-      "question": "What physical structure rests directly behind the projected hologram of the moon?",
+      "question": "What sits behind the lunar hologram?",
       "options": [
         {
           "label": "A",
-          "text": "A dense gas layer used for refracting solar radiation downward.",
+          "text": "A natural rocky satellite, darkened on the side facing away from the sun.",
           "isCorrect": false,
-          "rationale": "The masked object is a spherical space station, not a layer of atmospheric gas."
+          "rationale": "The rocky satellite is the taught picture; behind the hologram sits a spherical station."
         },
         {
           "label": "B",
-          "text": "A high-altitude transmitter used for Sky-Net surface overlays.",
+          "text": "A second projector, casting the stars that appear around the moon.",
           "isCorrect": false,
-          "rationale": "Sky-Net handles surface overlays, while a spherical space station sits behind the lunar image."
+          "rationale": "The stars belong to the dome display; the object behind the moon is the station."
         },
         {
           "label": "C",
-          "text": "A mobile, spherical space station used for harvesting loosh.",
-          "isCorrect": true,
-          "rationale": "Behind the projected lunar image is a physical, spherical space station utilized for harvesting loosh and managing soul memory."
+          "text": "A storage vault holding the records of the reset populations below.",
+          "isCorrect": false,
+          "rationale": "No vault is described there; the hidden object is the spherical space station."
         },
         {
           "label": "D",
-          "text": "A canopy boundary used for closing the optical environment overhead.",
-          "isCorrect": false,
-          "rationale": "The closed optical environment is the dome's role, not the object masked by the lunar image."
+          "text": "A spherical space station, which looks like a space station and nothing like a moon.",
+          "isCorrect": true,
+          "rationale": "If that hologram was not there, sometimes you would see a spherical space station in its place."
         }
       ],
-      "hint": "Look at what the lunar image is said to cover.",
-      "correctAnswer": "C"
+      "hint": "Look at what would be seen if the hologram were not there.",
+      "correctAnswer": "D"
     },
     {
       "number": 4,
@@ -246,63 +246,63 @@
       "options": [
         {
           "label": "A",
-          "text": "Infinite curiosity, abstract thinking, and metacognition.",
+          "text": "Curiosity, abstract thinking, and metacognition.",
           "isCorrect": true,
-          "rationale": "Human consciousness possesses innate prefrontal firmware traits, including infinite curiosity, abstract thinking, and metacognition, which the canopy is installed to neutralize."
+          "rationale": "Curiosity, abstract thinking, and metacognition are among the fifteen human attributes the parasites weaponized, and the dome works on curiosity above all."
         },
         {
           "label": "B",
           "text": "Parsec calculations, orbital trajectories, and expanding models.",
           "isCorrect": false,
-          "rationale": "Those are the calculations used to consume analytical energy, not the prefrontal firmware traits being neutralized."
+          "rationale": "Those are the decoy calculations used to consume analytical energy, not attributes of the population."
         },
         {
           "label": "C",
           "text": "Senescent holograms, environmental illusions, and overlays.",
           "isCorrect": false,
-          "rationale": "Those are Sky-Net displays, not the innate prefrontal firmware traits the canopy is built to captivate."
+          "rationale": "Those are parts of the display, not the innate human attributes the canopy is built to captivate."
         },
         {
           "label": "D",
           "text": "Skyward observations, containment measures, and records.",
           "isCorrect": false,
-          "rationale": "The neutralized traits are infinite curiosity, abstract thinking, and metacognition, not later institutional measures."
+          "rationale": "The attributes are curiosity, abstract thinking, and metacognition, not later institutional measures."
         }
       ],
-      "hint": "Recall the prefrontal firmware traits named for neutralization.",
+      "hint": "Recall the human attributes the parasites weaponized one by one.",
       "correctAnswer": "A"
     },
     {
       "number": 9,
-      "question": "How do the thermal properties of the projected moon's light compare with solar radiation?",
+      "question": "What does the moon normally look like, in this account?",
       "options": [
         {
           "label": "A",
-          "text": "The lunar light carries a warm reflection of solar radiation instead.",
+          "text": "A rocky sphere lit on one side by reflected light from the sun.",
           "isCorrect": false,
-          "rationale": "The projected moon provides a cold, self-illuminated light source on distinct thermal parameters from solar radiation."
+          "rationale": "That is the taught picture; the passage calls the moon a silvery glowing lens."
         },
         {
           "label": "B",
-          "text": "The lunar light amplifies solar heat through a concentrating lens above.",
-          "isCorrect": false,
-          "rationale": "The moon's light is a cold, self-illuminated source, not a lens that amplifies solar heat."
+          "text": "A silvery glowing lens, just like the sun is a glowing lens.",
+          "isCorrect": true,
+          "rationale": "Normally the moon is a silvery glowing lens just like the sun is."
         },
         {
           "label": "C",
-          "text": "The lunar light exhibits cold thermal parameters distinct from solar radiation.",
-          "isCorrect": true,
-          "rationale": "The projected moon provides a cold, self-illuminated light source that operates on distinct thermal parameters from solar radiation."
+          "text": "A green-tinted disc, held at that color by the projector settings.",
+          "isCorrect": false,
+          "rationale": "Green is the example of a color it could be made, not its normal appearance."
         },
         {
           "label": "D",
-          "text": "The lunar light displays the same infrared heat signature as solar rays.",
+          "text": "A dark station silhouette, visible whenever the sky is clear enough.",
           "isCorrect": false,
-          "rationale": "Lunar light operates on distinct thermal parameters from solar radiation, and it is self-illuminated rather than a solar copy."
+          "rationale": "The station is what the hologram hides; normally the lens is what shows."
         }
       ],
-      "hint": "Compare the moon's illumination with solar radiation.",
-      "correctAnswer": "C"
+      "hint": "Look at the normal appearance given in the moon passage.",
+      "correctAnswer": "B"
     },
     {
       "number": 10,
@@ -414,7 +414,7 @@
           "label": "B",
           "text": "The soul memory archive in the station.",
           "isCorrect": false,
-          "rationale": "The archive is managed by the station behind the moon."
+          "rationale": "Venus maintains the grand skyway illusion; the station behind the moon harvests loosh and is sometimes away serving other domes."
         },
         {
           "label": "C",
@@ -466,23 +466,23 @@
     },
     {
       "number": 15,
-      "question": "True or False: The projection Dome and Venus operate as 6th-density technology.",
+      "question": "True or False: The projectors that cover what the visual spectrum can pick up are 4th-density holographic projectors.",
       "options": [
         {
           "label": "A",
           "text": "True",
-          "isCorrect": false,
-          "rationale": "Both the canopy and Venus are 4th-density hardware, described as a 4th-density technological installation and optical transmission hardware."
+          "isCorrect": true,
+          "rationale": "They used many different types of 4th density holographic projectors, and we see this in front of our eyes daily."
         },
         {
           "label": "B",
           "text": "False",
-          "isCorrect": true,
-          "rationale": "The projection Dome is an advanced 4th-density technological installation, and Venus is the 4th-density optical transmission hardware."
+          "isCorrect": false,
+          "rationale": "The passage assigns the projectors to 4th density; the statement is true as written."
         }
       ],
-      "hint": "Check the density named for the canopy and for the lunar projector.",
-      "correctAnswer": "B"
+      "hint": "Check the density the passage assigns to the projectors themselves.",
+      "correctAnswer": "A"
     },
     {
       "number": 16,
@@ -518,54 +518,54 @@
     },
     {
       "number": 17,
-      "question": "What operational task is managed by the station hidden behind the moon?",
+      "question": "What work takes the spherical station away to other domes?",
       "options": [
         {
           "label": "A",
-          "text": "Refracting solar light into seasonal changes.",
+          "text": "Projecting the Milky Way for the other domes on a rotating schedule.",
           "isCorrect": false,
-          "rationale": "Seasonal refraction is not the station's job; it harvests loosh and manages soul memory."
+          "rationale": "The Milky Way is dome display content; the station's travel is for loosh harvest."
         },
         {
           "label": "B",
-          "text": "Harvesting loosh and managing soul memory.",
+          "text": "Harvesting loosh, using the same moon in a few other domes on the plain.",
           "isCorrect": true,
-          "rationale": "The spherical space station is utilized for harvesting loosh and managing soul memory behind the projected lunar image."
+          "rationale": "They used the same moon to harvest Loosh in a few other domes on the plain as well as this world here."
         },
         {
           "label": "C",
-          "text": "Generating pressure shifts across the firmament.",
+          "text": "Guarding the ocean portals at the gates of the neighbouring realms.",
           "isCorrect": false,
-          "rationale": "The station behind the lunar image is for harvesting loosh and managing soul memory, not pressure control."
+          "rationale": "The gates are guarded by created sea monsters, not by the station."
         },
         {
           "label": "D",
-          "text": "Deep-space coordinates for exploration craft.",
+          "text": "Regulating the pressure of the terrarium from above the firmament.",
           "isCorrect": false,
-          "rationale": "Deep space is a simulation; the station is utilized for harvesting loosh and managing soul memory."
+          "rationale": "Pressure regulation belongs to the volcanoes of the sealed system passage."
         }
       ],
-      "hint": "Review the core description of that station's work.",
+      "hint": "Look at why the moon is sometimes elsewhere.",
       "correctAnswer": "B"
     },
     {
       "number": 18,
-      "question": "True or False: According to the report, the projected moon provides a cold, self-illuminated light source operating on distinct thermal parameters from solar radiation.",
+      "question": "True or False: The moon could be made a luminous green light at the press of a button.",
       "options": [
         {
           "label": "A",
           "text": "True",
           "isCorrect": true,
-          "rationale": "It is a cold, self-illuminated light source that operates on distinct thermal parameters from solar radiation."
+          "rationale": "They could make the moon any color they desire — it could easily be made into a luminous green light, at the press of a button."
         },
         {
           "label": "B",
           "text": "False",
           "isCorrect": false,
-          "rationale": "That thermal contrast is exactly what the report states."
+          "rationale": "The passage states the color change is available at the press of a button."
         }
       ],
-      "hint": "See Detailed Mechanics and Key Elements.",
+      "hint": "Look at how much control the passage gives the projector over the moon's color.",
       "correctAnswer": "A"
     },
     {
@@ -718,7 +718,7 @@
     },
     {
       "number": 24,
-      "question": "What does understanding the projection Dome return to true-souled beings?",
+      "question": "What does understanding the projection Dome return to sols?",
       "options": [
         {
           "label": "A",
@@ -742,7 +742,7 @@
           "label": "D",
           "text": "Reclaiming spiritual sovereignty and breaking free from cosmological conditioning.",
           "isCorrect": true,
-          "rationale": "Understanding the projection Dome empowers true-souled beings to break free from cosmological conditioning and reclaim their inherent spiritual sovereignty."
+          "rationale": "Understanding the projection Dome empowers sols to break free from cosmological conditioning and reclaim their inherent spiritual sovereignty."
         }
       ],
       "hint": "Look at what is recovered when cosmological conditioning breaks.",
@@ -754,7 +754,7 @@
       "options": [
         {
           "label": "A",
-          "text": "Human awareness upward into imagined outer space.",
+          "text": "Human awareness upward into imagined outer space across the whole realm, sector by sector.",
           "isCorrect": false,
           "rationale": "That upward diversion is the illusion's own work."
         },

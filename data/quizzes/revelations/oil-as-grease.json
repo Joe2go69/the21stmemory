@@ -18,34 +18,34 @@
   "questions": [
     {
       "number": 1,
-      "question": "What does this fluid do for physical environments on the plane?",
+      "question": "What is oil, in the telling's own account of the physical plane?",
       "options": [
         {
           "label": "A",
-          "text": "It supplies a ready combustible stock kept for engines and burners.",
+          "text": "A combustible stock formed inside this world for engines and burners.",
           "isCorrect": false,
-          "rationale": "Combustion is what refinement makes later; the fluid first ensures friction reduction, thermal regulation, and structural equilibrium."
+          "rationale": "Combustion is what this world makes of it; the telling names oil itself the grease of planetary architecture."
         },
         {
           "label": "B",
-          "text": "It ensures friction reduction, thermal regulation, and structural equilibrium.",
+          "text": "The grease of planetary architecture, essential for all planets.",
           "isCorrect": true,
-          "rationale": "As a shared architectural component, its presence ensures the friction reduction, thermal regulation, and structural equilibrium necessary for all physical environments."
+          "rationale": "Oil is essential for all planets: it is the grease of planetary architecture, shared by the other worlds on the physical plane."
         },
         {
           "label": "C",
-          "text": "It supplies electrolyte currents that carry data across shared ocean networks.",
+          "text": "A data-carrying electrolyte fluid distributed by the shared oceans.",
           "isCorrect": false,
-          "rationale": "Ocean networks distribute data and electrolyte currents; the grease ensures friction reduction and thermal regulation."
+          "rationale": "The passage describes the oceans as shared and interconnected; it gives them no such cargo. Oil is the grease of planetary architecture."
         },
         {
           "label": "D",
-          "text": "It supplies a finite fossil reserve left by decaying Jurassic organisms.",
+          "text": "A finite fossil reserve left by decaying Jurassic organisms.",
           "isCorrect": false,
-          "rationale": "That is the false fossil story; the grease ensures friction reduction, thermal regulation, and structural equilibrium."
+          "rationale": "That is the cover story the telling rejects; oil is the grease of planetary architecture and cannot ever run out."
         }
       ],
-      "hint": "Look at the opening account of friction, heat, and balance.",
+      "hint": "Look at the phrase the telling itself uses for oil's role.",
       "correctAnswer": "B"
     },
     {
@@ -114,67 +114,67 @@
     },
     {
       "number": 4,
-      "question": "What framework holds this grease inside the physical plane?",
+      "question": "Oil is the grease of what, in the telling's own phrase?",
       "options": [
         {
           "label": "A",
-          "text": "A broader organic circuitboard fed by the shared conductive fluids.",
+          "text": "Planetary architecture — oil is essential for all planets in that role.",
           "isCorrect": true,
-          "rationale": "Oil functions as a primary structural element within a broader organic circuitboard, the living hardware of planetary architecture."
+          "rationale": "Oil is essential for all planets, its the grease of planetary architecture."
         },
         {
           "label": "B",
-          "text": "A closed heat dome run by repeating pressure cycles in the air.",
+          "text": "The reset machinery, which runs on oil burned during each repopulation.",
           "isCorrect": false,
-          "rationale": "The grease sits in a broader organic circuitboard, not in a closed atmospheric dome."
+          "rationale": "Resets are not the frame named; oil is the grease of planetary architecture."
         },
         {
           "label": "C",
-          "text": "A static rock mass whose mineral beds stay fixed in one place.",
+          "text": "The ice wall itself, which is coated in oil so the oceans can pass it.",
           "isCorrect": false,
-          "rationale": "Fluids circulate; the grease functions as a structural element within a broader organic circuitboard."
+          "rationale": "The wall is the route oil enters by, not the thing oil greases."
         },
         {
           "label": "D",
-          "text": "An isolated spinning globe sealed off from every single other world.",
+          "text": "The petrochemical industry, which the passage treats as the fluid's purpose.",
           "isCorrect": false,
-          "rationale": "The report rejects an isolated spinning globe; the grease functions within a broader organic circuitboard."
+          "rationale": "Petrochemicals are what this world makes from the oil; the grease role is planetary architecture."
         }
       ],
-      "hint": "Look at the living structure named beside the spinning-globe picture.",
+      "hint": "Look at the exact phrase the passage uses for what oil is essential to.",
       "correctAnswer": "A"
     },
     {
       "number": 5,
-      "question": "What do the shared ocean networks carry beside the grease layer?",
+      "question": "Beside oil, what else do the realms of the Great Dome share?",
       "options": [
         {
           "label": "A",
-          "text": "They soak up waste heat pouring out of drilling channels.",
+          "text": "Their firmament, divided into panels that each realm maintains separately.",
           "isCorrect": false,
-          "rationale": "Thermal regulation belongs to the grease; oceans distribute data and electrolyte currents."
+          "rationale": "The oceans are the shared system named beside oil; the firmament is not divided by realm."
         },
         {
           "label": "B",
-          "text": "They turn raw grease into petrol and diesel on their own.",
-          "isCorrect": false,
-          "rationale": "Refinement makes petrochemical compounds; oceans distribute data and electrolyte currents."
+          "text": "Their oceans, interconnected, with the Lands of Mars connected below the ice walls.",
+          "isCorrect": true,
+          "rationale": "All of these realms have vast oceans that are all interconnected, and the oceans for the entire Great Dome are all shared."
         },
         {
           "label": "C",
-          "text": "They carry data and electrolyte currents across adjacent realms.",
-          "isCorrect": true,
-          "rationale": "The ocean system distributes data and electrolyte currents across adjacent realms, while the oil layer lubricates and seals pathways."
+          "text": "Their projection domes, which rotate between realms on a shared schedule.",
+          "isCorrect": false,
+          "rationale": "The domes belong to the sky deception; the shared fluid system beside oil is the oceans."
         },
         {
           "label": "D",
-          "text": "They insulate metallic veins from charges in the ground.",
+          "text": "Their gate guards, who are posted in rotation to every realm's openings.",
           "isCorrect": false,
-          "rationale": "Oceans distribute data and electrolyte currents; they are not an insulating wrap on the veins."
+          "rationale": "The guards belong to the portal locations; the passage beside oil names the shared oceans."
         }
       ],
-      "hint": "Look at the fluid system paired with the oil layer under the boundary.",
-      "correctAnswer": "C"
+      "hint": "Look at the sentence immediately before the oil passage.",
+      "correctAnswer": "B"
     },
     {
       "number": 6,
@@ -184,7 +184,7 @@
           "label": "A",
           "text": "Mineral beds turn captured sunlight into fresh petroleum underground.",
           "isCorrect": false,
-          "rationale": "The grease is part of the creation template; its source lies outside enclosed local boundaries."
+          "rationale": "Nothing in the telling makes grease from sunlight in mineral beds; its source lies outside enclosed local boundaries."
         },
         {
           "label": "B",
@@ -202,7 +202,7 @@
           "label": "D",
           "text": "Drilling stirs the crust until new grease forms in the holes.",
           "isCorrect": false,
-          "rationale": "Drilling removes grease from distribution channels; the source lies outside enclosed local boundaries."
+          "rationale": "Drilling does not create grease; the source lies outside enclosed local boundaries."
         }
       ],
       "hint": "Consider where the source sits relative to the local boundary.",
@@ -210,35 +210,35 @@
     },
     {
       "number": 7,
-      "question": "What does mass drilling do during subsurface extraction?",
+      "question": "What does the running-out claim make possible, in this account?",
       "options": [
         {
           "label": "A",
-          "text": "It punctures natural distribution channels and pulls the fluid out of place.",
-          "isCorrect": true,
-          "rationale": "Mass drilling punctures the natural distribution channels of architectural grease, removing the fluid from its intended placement within the earth."
+          "text": "Lower output quotas, agreed between the worlds that share the fluid.",
+          "isCorrect": false,
+          "rationale": "No quotas are mentioned; the lie about running out supports price hikes."
         },
         {
           "label": "B",
-          "text": "It lays fresh protective coatings onto the surrounding mineral veins.",
+          "text": "A switch to synthetic substitutes, planned before the fluid gives out.",
           "isCorrect": false,
-          "rationale": "Harvesting strips coatings; extraction punctures the natural distribution channels."
+          "rationale": "The fluid cannot give out in this account; the claim exists to raise prices."
         },
         {
           "label": "C",
-          "text": "It sends fresh electrolyte currents down into the deep ocean paths.",
+          "text": "Public rationing, introduced while new reserves are quietly opened.",
           "isCorrect": false,
-          "rationale": "Oceans already carry those currents; extraction punctures the natural distribution channels."
+          "rationale": "Rationing is not the named payoff; price hikes are."
         },
         {
           "label": "D",
-          "text": "It cooks raw grease into a volatile combustible fuel while on site.",
-          "isCorrect": false,
-          "rationale": "That change belongs to refinement; extraction punctures the natural distribution channels."
+          "text": "Price hikes, charged on a scarcity that the fluid itself does not have.",
+          "isCorrect": true,
+          "rationale": "They just lie about it so that they can say it's running out — price hikes."
         }
       ],
-      "hint": "Look at the first stage of taking the fluid out of place.",
-      "correctAnswer": "A"
+      "hint": "Look at the reason the passage itself gives for the lie.",
+      "correctAnswer": "D"
     },
     {
       "number": 8,
@@ -274,195 +274,195 @@
     },
     {
       "number": 9,
-      "question": "What happens to nearby mineral deposits when the grease is harvested?",
+      "question": "What does this world hold, in the telling's account of oil supply?",
       "options": [
         {
           "label": "A",
-          "text": "The veins dissolve so extra built-up heat can leave the crust.",
+          "text": "A sealed deposit that drilling slowly empties from inside.",
           "isCorrect": false,
-          "rationale": "Grease does not dissolve the veins; harvesting disrupts the natural conductivity and thermal regulation of surrounding mineral deposits."
+          "rationale": "The telling denies the sealed deposit: oil is not contained within this planet."
         },
         {
           "label": "B",
-          "text": "The deposits split raw grease into separate combustible fuel portions.",
+          "text": "A reserve renewed by decaying remains beneath the crust.",
           "isCorrect": false,
-          "rationale": "Fuel conversion is industrial; harvesting disrupts the natural conductivity and thermal regulation of the deposits."
+          "rationale": "The telling rejects the remains account outright; that is the Jurassic cover story."
         },
         {
           "label": "C",
-          "text": "The veins filter raw grease before it passes the ice wall.",
+          "text": "A stock manufactured by refining plants across the realm.",
           "isCorrect": false,
-          "rationale": "The grease already flows beneath the ice wall; harvesting disrupts conductivity and thermal regulation of the deposits."
+          "rationale": "Refining makes petrochemical compounds out of the grease; it does not manufacture the supply."
         },
         {
           "label": "D",
-          "text": "Their natural conductivity and thermal regulation are both disrupted.",
+          "text": "No private stock; it sits on a flow entering under the ice wall.",
           "isCorrect": true,
-          "rationale": "When grease is harvested, the natural conductivity and thermal regulation of surrounding mineral deposits are disrupted."
+          "rationale": "Oil comes into this world under the ice wall itself, so the world holds no exhaustible stock of it; it sits on a flow."
         }
       ],
-      "hint": "Look at conductivity and heat in the hardware around the fluid.",
+      "hint": "Look at whether the world holds a stock of oil, or sits on a flow of it.",
       "correctAnswer": "D"
     },
     {
       "number": 10,
-      "question": "What does the underlying oil layer do for deep-ground pathways?",
+      "question": "Which origin for oil does the telling reject outright?",
       "options": [
         {
           "label": "A",
-          "text": "It breaks down organic matter that arrives from distant neighboring realms.",
+          "text": "A fluid shared in from the other worlds on the physical plane.",
           "isCorrect": false,
-          "rationale": "The grease is non-biological; it provides structural lubrication and seals deep-ground pathways."
+          "rationale": "That is the account the passage gives, not the origin it rejects."
         },
         {
           "label": "B",
-          "text": "It provides the structural lubrication and also seals deep-ground pathways.",
-          "isCorrect": true,
-          "rationale": "The underlying oil layer provides structural lubrication and seals deep-ground pathways beneath the ice wall."
+          "text": "The grease of planetary architecture, essential for all planets.",
+          "isCorrect": false,
+          "rationale": "That is the passage's own description of oil, not a rejected origin."
         },
         {
           "label": "C",
-          "text": "It stores charges blown inward by currents coming from the air.",
-          "isCorrect": false,
-          "rationale": "Electrolyte currents belong to the oceans; the oil layer provides structural lubrication and seals deep-ground pathways."
-        },
-        {
-          "label": "D",
-          "text": "It boils off as vapor intended to keep the whole realm humid.",
-          "isCorrect": false,
-          "rationale": "The layer stays a fluid seal; it provides structural lubrication and seals deep-ground pathways."
-        }
-      ],
-      "hint": "Look at the sealing job paired with lubrication.",
-      "correctAnswer": "B"
-    },
-    {
-      "number": 11,
-      "question": "When was this grease built into physical worlds?",
-      "options": [
-        {
-          "label": "A",
-          "text": "As part of the initial creation template for all worlds.",
+          "text": "Decomposed remains of the Jurassic period, formed into a finite deposit of this world.",
           "isCorrect": true,
-          "rationale": "Oil is grown and supplied as part of the initial creation template for all worlds."
-        },
-        {
-          "label": "B",
-          "text": "After ocean currents had already filled every mineral vein.",
-          "isCorrect": false,
-          "rationale": "The grease is not a later byproduct; it is grown and supplied as part of the initial creation template."
-        },
-        {
-          "label": "C",
-          "text": "During extinction events placed millions of years in the past.",
-          "isCorrect": false,
-          "rationale": "Those events belong to the fossil story; the grease is part of the initial creation template for all worlds."
+          "rationale": "Oil cant ever run out because it is NOT the decomposed remains of the Jurassic period that created it."
         },
         {
           "label": "D",
-          "text": "After the first drills opened holes beneath the perimeter.",
+          "text": "A supply entering this world under the ice wall itself.",
           "isCorrect": false,
-          "rationale": "Drilling removes grease; the fluid was grown and supplied as part of the initial creation template."
+          "rationale": "That is the passage's supply route, not the rejected fossil origin."
         }
       ],
-      "hint": "Think about whether it arrived with the original design or after a later age.",
-      "correctAnswer": "A"
-    },
-    {
-      "number": 12,
-      "question": "What does stripping the grease do to the living board?",
-      "options": [
-        {
-          "label": "A",
-          "text": "Shared ocean circulation under the ice wall comes to a full halt.",
-          "isCorrect": false,
-          "rationale": "Oceans keep distributing currents; removing grease strips essential protective coatings and fluid buffers."
-        },
-        {
-          "label": "B",
-          "text": "The ice wall melts from friction left without the grease layer.",
-          "isCorrect": false,
-          "rationale": "The report does not describe the wall melting; removal strips essential protective coatings and fluid buffers."
-        },
-        {
-          "label": "C",
-          "text": "It strips essential protective coatings and fluid buffers from the board.",
-          "isCorrect": true,
-          "rationale": "Board degradation removes architectural grease and strips the living organic circuitboard of its essential protective coatings and fluid buffers, impairing the natural harmonic function."
-        },
-        {
-          "label": "D",
-          "text": "Petrochemical compounds later turn themselves back into fresh raw grease.",
-          "isCorrect": false,
-          "rationale": "Refined fuel does not revert; removing grease strips essential protective coatings and fluid buffers."
-        }
-      ],
-      "hint": "Look at the stage that names coatings and fluid buffers.",
+      "hint": "Look at what the passage says oil is NOT made from.",
       "correctAnswer": "C"
     },
     {
-      "number": 13,
-      "question": "What wider break follows when grease is taken off the hardware?",
+      "number": 11,
+      "question": "With which other worlds is this world's oil shared?",
       "options": [
         {
           "label": "A",
-          "text": "Refined fuel slowly settles back into non-biological grease below.",
+          "text": "The five external Great Domes, whose worlds send oil down into this plane.",
           "isCorrect": false,
-          "rationale": "Fuel stays a combustible product; removal decouples local physical operations from higher-density harmonic networks."
+          "rationale": "The passage shares oil across the worlds on this physical plane; the external domes are a different frame."
         },
         {
           "label": "B",
-          "text": "Local operations decouple from higher density harmonic networks.",
-          "isCorrect": true,
-          "rationale": "Harvesting disrupts mineral deposits and further decouples local physical operations from higher-density harmonic networks."
+          "text": "Realm-2 alone, which supplies this world through its guarded gates.",
+          "isCorrect": false,
+          "rationale": "The supply enters under the ice wall and is shared across the physical plane, not routed through the gates."
         },
         {
           "label": "C",
-          "text": "Ocean networks under the perimeter stop their regular circulation.",
+          "text": "Each planet holds a private stock of oil of its own, apart from the rest.",
           "isCorrect": false,
-          "rationale": "Oceans still carry currents; removal decouples local physical operations from higher-density harmonic networks."
+          "rationale": "That is the contained-stock picture the passage denies outright."
         },
         {
           "label": "D",
-          "text": "The perimeter ice softens where friction has lost its buffer.",
-          "isCorrect": false,
-          "rationale": "Melting is not the claim; removal decouples local physical operations from higher-density harmonic networks."
+          "text": "The other worlds on the physical plane, in the same way the oceans are shared.",
+          "isCorrect": true,
+          "rationale": "The planets Oil is also shared by the other worlds on your physical plane."
         }
       ],
-      "hint": "Look at the link between local operations and higher-density networks.",
+      "hint": "Look at the first sentence of the oil passage.",
+      "correctAnswer": "D"
+    },
+    {
+      "number": 12,
+      "question": "What follows from oil being the grease of planetary architecture?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Burning it spends a working fluid of the architecture itself, not a private stock.",
+          "isCorrect": true,
+          "rationale": "Taking it out and burning it is treated in this archive as spending a part of the machine."
+        },
+        {
+          "label": "B",
+          "text": "Burning it is harmless, since grease plays no working part in the plane.",
+          "isCorrect": false,
+          "rationale": "Grease is named essential for all planets; it is a working part of the architecture."
+        },
+        {
+          "label": "C",
+          "text": "Burning it improves the architecture, by clearing space for fresh supply.",
+          "isCorrect": false,
+          "rationale": "No such improvement is claimed; the point is that a working fluid is being spent."
+        },
+        {
+          "label": "D",
+          "text": "Burning it is a local matter, since the fluid belongs to this world alone.",
+          "isCorrect": false,
+          "rationale": "The fluid is shared across the physical plane, so its use is not a local matter."
+        }
+      ],
+      "hint": "Look at how this chapter frames taking the grease out and burning it.",
+      "correctAnswer": "A"
+    },
+    {
+      "number": 13,
+      "question": "What kind of world does the shared-fluid picture disprove?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A flat plain whose realms share oceans beneath a bounding ice wall.",
+          "isCorrect": false,
+          "rationale": "That is the picture the passage supports, not the one it disproves."
+        },
+        {
+          "label": "B",
+          "text": "A self-contained globe holding fixed amounts of its own water and its own fuel.",
+          "isCorrect": true,
+          "rationale": "Both pass under the ice wall and both disprove a self-contained globe holding its own water and fuel in fixed amounts."
+        },
+        {
+          "label": "C",
+          "text": "A sealed terrarium of membrane worlds on one supermassive flat plain.",
+          "isCorrect": false,
+          "rationale": "That is the terrarium picture given in the same part of the telling."
+        },
+        {
+          "label": "D",
+          "text": "A plane whose architecture runs on grown components in the ground.",
+          "isCorrect": false,
+          "rationale": "That is the circuit board picture from the same cluster of passages."
+        }
+      ],
+      "hint": "Look at what both shared fluids, oil and ocean, argue against together.",
       "correctAnswer": "B"
     },
     {
       "number": 14,
-      "question": "What do intact ocean networks and the oil layer support together?",
+      "question": "How do the two great shared fluids of the plane compare?",
       "options": [
         {
           "label": "A",
-          "text": "They keep up routine industrial combustion across the realms.",
+          "text": "Both are made inside this world and exported to the realms beyond it.",
           "isCorrect": false,
-          "rationale": "Combustion spends the grease; intact fluids support natural portal travel and harmonic energy flow."
+          "rationale": "Both enter or connect from beyond the boundary; neither is a local export."
         },
         {
           "label": "B",
-          "text": "They keep up pressure held inside a spinning sphere model.",
+          "text": "Both are finite stocks that the treaty system was built to ration.",
           "isCorrect": false,
-          "rationale": "The sphere model is rejected; intact fluids support natural portal travel and harmonic energy flow."
+          "rationale": "Neither is finite in this account, and the treaty concerns the perimeter, not fluid rationing."
         },
         {
           "label": "C",
-          "text": "They keep up models of artificial energy shortage across realms.",
-          "isCorrect": false,
-          "rationale": "Shortage is the cover story; intact fluids maintain equilibrium for natural portal travel and harmonic energy flow."
+          "text": "Both pass under the ice wall and connect this world to the other realms.",
+          "isCorrect": true,
+          "rationale": "Oil is one of the two great shared fluids of the sealed plane, the other being the Super-Ocean; both pass under the ice wall."
         },
         {
           "label": "D",
-          "text": "They keep up natural portal travel and harmonic energy flow.",
-          "isCorrect": true,
-          "rationale": "Together these fluid systems maintain the physical equilibrium required for natural portal travel and harmonic energy flow."
+          "text": "Both are burned as fuel by the worlds that receive them along the way.",
+          "isCorrect": false,
+          "rationale": "The ocean is not burned, and oil's burning is this world's use, not the fluids' shared nature."
         }
       ],
-      "hint": "Look at travel and energy flow that depend on equilibrium.",
-      "correctAnswer": "D"
+      "hint": "Look at the route the two fluids share in the broader context.",
+      "correctAnswer": "C"
     },
     {
       "number": 15,
@@ -490,7 +490,7 @@
           "label": "D",
           "text": "It condenses out of ocean electrolyte currents running under the ice.",
           "isCorrect": false,
-          "rationale": "Oceans carry electrolyte currents; mainstream science asserts petroleum comes from ancient biological matter subjected to heat and pressure."
+          "rationale": "The telling describes the oceans as shared and interconnected, not as electrolyte currents; mainstream science asserts petroleum comes from ancient biological matter subjected to heat and pressure."
         }
       ],
       "hint": "Look at the heat-and-pressure account the report sets aside.",
@@ -536,28 +536,28 @@
           "label": "A",
           "text": "Research pushes farther into deeper wells under the ocean floors.",
           "isCorrect": false,
-          "rationale": "The point is to halt stripping; priorities move toward clean harmonic resonance, not deeper wells."
+          "rationale": "The point is not deeper wells; the shift is away from burning the architecture's own grease."
         },
         {
           "label": "B",
           "text": "The outer perimeter is sealed so more fluid cannot enter.",
           "isCorrect": false,
-          "rationale": "Flow under the ice wall is the supply; the shift is toward clean harmonic resonance and innate portal mobility."
+          "rationale": "Flow under the ice wall is the supply; the shift named is away from combustion, and no perimeter sealing is proposed."
         },
         {
           "label": "C",
-          "text": "Priorities move from combustion toward clean harmonic resonance.",
+          "text": "Priorities move away from burning the architecture's own grease.",
           "isCorrect": true,
-          "rationale": "Understanding this fluid shifts priorities away from destructive petrochemical combustion toward clean harmonic resonance and innate portal mobility."
+          "rationale": "Seeing oil as the grease of planetary architecture reframes the fuel economy: a civilization is burning a working fluid of its own architecture, not a private fuel stock."
         },
         {
           "label": "D",
           "text": "Work speeds up on making synthetic petrochemical compounds.",
           "isCorrect": false,
-          "rationale": "More synthetics would keep combustion; the shift is toward clean harmonic resonance and innate portal mobility."
+          "rationale": "More synthetics would keep combustion; the shift is away from burning the grease of the architecture."
         }
       ],
-      "hint": "Look at the closing note on burning versus another kind of resonance.",
+      "hint": "Look at the closing account of what the fuel economy really is.",
       "correctAnswer": "C"
     },
     {
@@ -586,7 +586,7 @@
           "label": "D",
           "text": "It is mixed from scratch inside large local industrial fuel plants.",
           "isCorrect": false,
-          "rationale": "Raw grease is supplied with the creation template; industry refines it into petrochemical compounds."
+          "rationale": "Industry refines the shared grease into petrochemical compounds; nothing in the telling supplies it through a creation template."
         }
       ],
       "hint": "Look at whether its makeup depends on die-offs or on the plane itself.",
@@ -626,66 +626,66 @@
     },
     {
       "number": 20,
-      "question": "How does raw architectural grease travel across the shared plane?",
+      "question": "Where does the supply route place the boundary of the oil system?",
       "options": [
         {
           "label": "A",
-          "text": "It flows on the subterranean and trans-boundary pathways as circulation.",
+          "text": "Outside this world, since the fluid enters from beyond its own ice wall.",
           "isCorrect": true,
-          "rationale": "The raw architectural grease flows along these subterranean and trans-boundary pathways, and this transport operates as a primary circulatory system for the entire physical plane."
+          "rationale": "The world does not hold a stock of oil, it sits on a flow of it."
         },
         {
           "label": "B",
-          "text": "It rides strong surface winds from one local realm into the next.",
+          "text": "Inside this world, at the deepest wells its drills have managed to reach.",
           "isCorrect": false,
-          "rationale": "The movement is underground; grease flows along subterranean and trans-boundary pathways as a primary circulatory system."
+          "rationale": "Drilling depth is not the boundary; the fluid comes in under the ice wall."
         },
         {
           "label": "C",
-          "text": "It waits inside sealed underground pockets until new drills connect them.",
+          "text": "At the refineries, where raw grease becomes petrol and diesel for use.",
           "isCorrect": false,
-          "rationale": "Drilling punctures channels; grease already flows along subterranean and trans-boundary pathways."
+          "rationale": "Refinement is a use of the fluid, not the boundary of its supply system."
         },
         {
           "label": "D",
-          "text": "It is carried in ocean tankers between the adjacent realms.",
+          "text": "At the 3 Gates, where the guarded passageways meter what flows in.",
           "isCorrect": false,
-          "rationale": "Oceans carry data and currents; grease flows along subterranean and trans-boundary pathways."
+          "rationale": "The Gates are seafaring passageways; oil enters under the wall itself, not through them."
         }
       ],
-      "hint": "Look at the pathways that feed each local realm.",
+      "hint": "Look at whether the world holds a stock of oil, or sits on a flow of it.",
       "correctAnswer": "A"
     },
     {
       "number": 21,
-      "question": "Which of these is NOT a named stage of harvesting architectural grease?",
+      "question": "Which of these is NOT claimed for oil in this account?",
       "options": [
         {
           "label": "A",
-          "text": "Removal that strips essential protective coatings and fluid buffers.",
+          "text": "It is shared by the other worlds on the physical plane, like the oceans.",
           "isCorrect": false,
-          "rationale": "Board degradation is a named stage that strips essential protective coatings and fluid buffers from the living organic circuitboard."
+          "rationale": "That sharing is claimed in the passage's first sentence."
         },
         {
           "label": "B",
-          "text": "Air condensation that drops fresh grease along the outer rim.",
+          "text": "It was formed inside this world from ancient remains over millions of years.",
           "isCorrect": true,
-          "rationale": "The named stages are subsurface extraction, refinement into petrochemicals, and board degradation, not condensation along the rim."
+          "rationale": "Oil is NOT the decomposed remains of the Jurassic period that created it — the formed-from-remains option is the rejected claim."
         },
         {
           "label": "C",
-          "text": "Processing that turns raw grease into volatile combustible fuel.",
+          "text": "It is the grease of planetary architecture, essential for all planets.",
           "isCorrect": false,
-          "rationale": "Refinement into petrochemicals is a named stage that converts a passive planetary lubricant into volatile combustible fuel."
+          "rationale": "That is the passage's central description of oil."
         },
         {
           "label": "D",
-          "text": "Mass drilling that punctures the natural distribution channels.",
+          "text": "It comes into this world under the ice wall itself, from outside it.",
           "isCorrect": false,
-          "rationale": "Subsurface extraction is a named stage: mass drilling punctures the natural distribution channels."
+          "rationale": "That supply route is claimed at the end of the passage."
         }
       ],
-      "hint": "Review the three stages that run from drilling to the living board.",
+      "hint": "Check each option against the single oil passage.",
       "correctAnswer": "B"
     },
     {
@@ -736,13 +736,13 @@
           "label": "A",
           "text": "True",
           "isCorrect": false,
-          "rationale": "Oceans distribute data and electrolyte currents; refinement converts raw grease into petrochemical compounds such as petrol and diesel."
+          "rationale": "Refinement converts raw grease into petrochemical compounds such as petrol and diesel; the oceans are the other shared fluid system."
         },
         {
           "label": "B",
           "text": "False",
           "isCorrect": true,
-          "rationale": "The ocean system distributes data and electrolyte currents, while industrial refinement produces petrochemical compounds such as petrol and diesel."
+          "rationale": "Industrial refinement produces petrochemical compounds such as petrol and diesel from the raw grease."
         }
       ],
       "hint": "Separate what the oceans carry from what refinement does to the grease.",
@@ -750,22 +750,22 @@
     },
     {
       "number": 25,
-      "question": "True or False: Halting the stripping and burning of planetary grease lets the plane keep its natural operational integrity.",
+      "question": "True or False: Oil cannot run out because it is not contained within this planet.",
       "options": [
         {
           "label": "A",
           "text": "True",
           "isCorrect": true,
-          "rationale": "Halting the aggressive stripping and burning of planetary grease allows the physical plane to retain its natural operational integrity."
+          "rationale": "It comes into this world under the icewall itself, therefore Oil is not contained within this planet."
         },
         {
           "label": "B",
           "text": "False",
           "isCorrect": false,
-          "rationale": "The report says halting that stripping and burning lets the plane retain its natural operational integrity."
+          "rationale": "That is the passage's own reasoning for why oil cannot ever run out."
         }
       ],
-      "hint": "Look at the closing note on what happens if the burning stops.",
+      "hint": "Look at the reason the passage gives for the endless supply.",
       "correctAnswer": "A"
     }
   ]

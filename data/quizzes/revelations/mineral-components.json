@@ -104,9 +104,9 @@
         },
         {
           "label": "D",
-          "text": "The deep subterranean root network of the Axis Mundi growing around in-situ mineral deposits.",
+          "text": "The deep subterranean root network of the Spirit Tree growing around in-situ mineral deposits.",
           "isCorrect": true,
-          "rationale": "Left in the ground, mineral clusters interface with the subterranean root network of the Axis Mundi for harmonic energy transfer."
+          "rationale": "The Spirit Tree's roots grow around the deposits, crystals and metals, forming the circuit's micro-component clusters."
         }
       ],
       "hint": "Look at the central root system that meets crystalline caves and mineral deposits in the crust.",
@@ -296,9 +296,9 @@
         },
         {
           "label": "D",
-          "text": "A reduction of spirituality and the severing of terrestrial grounding for the planetary motherboard.",
+          "text": "A reduction of spirituality, and a component missing from the Mother Board it was grown into.",
           "isCorrect": true,
-          "rationale": "Stripping these elements out of the ground directly causes a reduction of spirituality, severing the terrestrial grounding of the planetary motherboard."
+          "rationale": "Taking the components out is part of the necessary reduction of spirituality; each one removed is missing from the board."
         }
       ],
       "hint": "Reflect on the grounding of the planetary circuit once its internal conduits are removed.",
@@ -316,13 +316,13 @@
         },
         {
           "label": "B",
-          "text": "To harness infinite clean power and facilitate instant portal communication.",
+          "text": "They knew the components and the circuit, and placed their perfect architecture in exactly the right locations on the planet, over the traces and nodes where the circuit runs.",
           "isCorrect": true,
-          "rationale": "They deliberately sited harmonic architecture over these mineral traces and nodal intersections to harness infinite clean power and instant portal communication."
+          "rationale": "The Tartarians knew about the components and placed their perfect architecture in exactly the right locations, over the traces and nodes of the circuit."
         },
         {
           "label": "C",
-          "text": "To mine copper and gold more efficiently for commercial reserves in bank vaults.",
+          "text": "To mine copper and gold more efficiently for the commercial reserves that their merchants stored in the bank vaults of their trading cities.",
           "isCorrect": false,
           "rationale": "Tartarians used the hardware in place for clean power and portal communication, rather than extracting it for vaults."
         },
@@ -338,66 +338,66 @@
     },
     {
       "number": 11,
-      "question": "How much copper has industrial mining extracted from the Earth's crust over the past 10,000 years?",
+      "question": "Why is copper the clearest case of a component that belongs in the ground?",
       "options": [
         {
           "label": "A",
-          "text": "Approximately 70 million metric tons.",
-          "isCorrect": false,
-          "rationale": "The extracted mass is approximately 700 million metric tons of copper, not 70 million."
+          "text": "It was grown there for the same reason it is used above ground — electronics and circuitry — so copper in use above ground is copper missing from the board.",
+          "isCorrect": true,
+          "rationale": "The copper was grown in the ground for electronics and circuitry, the same reason it is used above ground."
         },
         {
           "label": "B",
-          "text": "Approximately 430 million metric tons.",
+          "text": "Because copper is a metal the parasites attached no monetary value to, it stayed where it was grown.",
           "isCorrect": false,
-          "rationale": "430 metres is the side of the hypothetical copper cube, while the tonnage is approximately 700 million metric tons."
+          "rationale": "The monetary value lure was attached to precious metals and gemstones generally; copper's case is its circuitry role."
         },
         {
           "label": "C",
-          "text": "Approximately 7 billion metric tons.",
+          "text": "Because copper dissolves in river water faster than gold, alluvial copper vanishes before it can ever be mined at all.",
           "isCorrect": false,
-          "rationale": "The stated extraction is approximately 700 million metric tons, not 7 billion."
+          "rationale": "Alluvial deposits concern gold and platinum grains; copper's case rests on its function in the circuit."
         },
         {
           "label": "D",
-          "text": "Approximately 700 million metric tons.",
-          "isCorrect": true,
-          "rationale": "Industrial mining has extracted approximately 700 million metric tons of copper from the Earth's crust."
+          "text": "Because the Tartarians used copper in their mirrors, and every mirror destroyed left its copper behind in the soil.",
+          "isCorrect": false,
+          "rationale": "Copper's stated ground role is electronics and circuitry for the whole board, not mirror-making alone."
         }
       ],
-      "hint": "Recall the total metric tonnage given with the mass extraction data.",
-      "correctAnswer": "D"
+      "hint": "Copper's above-ground use is the clue to its below-ground purpose.",
+      "correctAnswer": "A"
     },
     {
       "number": 12,
-      "question": "If all extracted copper were melted into a single solid cube, what would each side measure?",
+      "question": "What does a component in a bank vault represent, in this account?",
       "options": [
         {
           "label": "A",
-          "text": "A cube measuring about 430 metres on each side.",
+          "text": "A component missing from the board — extracted hardware the planetary circuit no longer has where it was grown to work.",
           "isCorrect": true,
-          "rationale": "If all 700 million metric tons of extracted copper were melted down into a single solid cube, it would measure a mere 430 metres on each side."
+          "rationale": "Extracted and vaulted components are hardware removed from the Mother Board they belong in."
         },
         {
           "label": "B",
-          "text": "A cube measuring about 700 metres on each side.",
+          "text": "A safeguard, because vault storage protects the metals from the weather that would erode them out of the veins.",
           "isCorrect": false,
-          "rationale": "700 million metric tons is the mass, while the single solid cube measures a mere 430 metres on each side."
+          "rationale": "Weathering makes alluvial deposits; vaulting is removal from the circuit, not protection of it."
         },
         {
           "label": "C",
-          "text": "A cube measuring about 1,200 metres on each side.",
+          "text": "A fair exchange, because the monetary value paid for the metal returns equal energy to the ground it came from.",
           "isCorrect": false,
-          "rationale": "The single solid cube measures a mere 430 metres on each side, not 1,200 metres."
+          "rationale": "The monetary value is the lure that causes the removal; nothing is returned to the ground."
         },
         {
           "label": "D",
-          "text": "A cube measuring about 10,000 metres on each side.",
+          "text": "A neutral act, because the circuit runs on aether alone and the metals are decorative markers of its paths.",
           "isCorrect": false,
-          "rationale": "10,000 years is the span of recorded mining history, while the cube measures a mere 430 metres on each side."
+          "rationale": "The metals are the circuit's working components — wires, leads and processors — not decoration."
         }
       ],
-      "hint": "Think about the cube that would result from consolidating the extracted copper.",
+      "hint": "Think of the vault from the Mother Board's point of view.",
       "correctAnswer": "A"
     },
     {
@@ -434,13 +434,13 @@
     },
     {
       "number": 14,
-      "question": "What has the removal of the copper mass crippled?",
+      "question": "What has the removal of copper from the ground damaged?",
       "options": [
         {
           "label": "A",
-          "text": "The ground-level circuit board needed for natural planetary electronics and free aetheric power distribution.",
+          "text": "The ground-level circuit board it was grown into: copper taken out of the ground is copper missing from the board.",
           "isCorrect": true,
-          "rationale": "It is crippling the ground-level circuit board needed for natural planetary electronics and free aetheric power distribution."
+          "rationale": "That copper is needed in the ground where it came from; it was grown there for electronics and circuitry."
         },
         {
           "label": "B",
@@ -498,34 +498,34 @@
     },
     {
       "number": 16,
-      "question": "What happens to the realm's operational capacity when precious minerals are extracted and locked in bank vaults?",
+      "question": "What does the account say about gold that can and cannot be seen?",
       "options": [
         {
           "label": "A",
-          "text": "The planetary computer becomes progressively non-functional and cannot process high-density downloads.",
+          "text": "There are many rocks that contain visible gold, and even more that contain invisible gold, which needs to be processed before you can even see it.",
           "isCorrect": true,
-          "rationale": "Locking the components in bank vaults renders the planetary computer progressively non-functional, so the realm cannot process high-density harmonic downloads."
+          "rationale": "Many rocks contain visible gold, and even more contain invisible gold that needs processing before it can be seen."
         },
         {
           "label": "B",
-          "text": "The removed pieces wirelessly transmit energy back to their original subterranean locations.",
+          "text": "Visible gold is found in riverbeds and invisible gold in magma, and the two kinds do not occur together in the same mining district.",
           "isCorrect": false,
-          "rationale": "The components have to stay in situ, and locking them in bank vaults renders the planetary computer progressively non-functional."
+          "rationale": "Invisible gold is the disseminated ore in ordinary-looking rock; the contrast is seen versus unseen, not river versus magma."
         },
         {
           "label": "C",
-          "text": "Tartarian structures automatically convert into battery stores once the nodes are emptied.",
+          "text": "Invisible gold is a banking term for vault holdings, while visible gold is the metal still sitting in its host rock.",
           "isCorrect": false,
-          "rationale": "Those buildings depended on mineral traces left in place, and vault storage leaves the planetary computer progressively non-functional."
+          "rationale": "Invisible gold is a property of the deposits themselves, not a banking term."
         },
         {
           "label": "D",
-          "text": "The Axis Mundi root system expands rapidly and grows synthetic replacement metals in the crust.",
+          "text": "Gold becomes invisible when it is left in the ground too long, which is why the parasites priced it for quick removal.",
           "isCorrect": false,
-          "rationale": "The roots grow around deposits that are already in the crust, and extraction leaves the planetary computer progressively non-functional."
+          "rationale": "The invisibility is how the metal sits in disseminated deposits, not an effect of time in the ground."
         }
       ],
-      "hint": "Consider the state of the circuit once its native components leave the ground.",
+      "hint": "One kind announces itself; the other hides in plain rock.",
       "correctAnswer": "A"
     },
     {
@@ -562,67 +562,67 @@
     },
     {
       "number": 18,
-      "question": "What environmental consequence follows when the planetary circuit board is stripped of its mineral hardware?",
+      "question": "What could this era almost be called, because of its reliance on copper?",
       "options": [
         {
           "label": "A",
-          "text": "Subterranean pressure falls and seismic cooling comes to a lasting stop.",
+          "text": "The Iron Age again, because iron frames the machines that carry the copper wiring of the modern surface world.",
           "isCorrect": false,
-          "rationale": "The stated consequence is loss of the capacity to clear environmental toxicity naturally, not an end to seismic cooling."
+          "rationale": "The metal named is copper: this civilization runs on it above ground."
         },
         {
           "label": "B",
-          "text": "Atmospheric aetheric energy condenses into solid copper wire at the telluric nodes.",
+          "text": "The Silicon Age again, because the chips of the modern world matter more than the metal that connects them together.",
           "isCorrect": false,
-          "rationale": "Stripping the hardware means the realm cannot clear environmental toxicity naturally, and aether does not condense into copper wire."
+          "rationale": "The account's line names copper, the metal the era runs on."
         },
         {
           "label": "C",
-          "text": "The realm neutralizes surface pollution on its own through the remaining tree roots.",
-          "isCorrect": false,
-          "rationale": "Without native metallic and crystalline components left in situ, the realm cannot clear environmental toxicity naturally."
+          "text": "The Copper Age again, because this civilization runs on copper above ground, the same metal grown in the ground for circuitry.",
+          "isCorrect": true,
+          "rationale": "You could almost call this era the Copper Age again; copper is needed in the ground for electronics and circuitry."
         },
         {
           "label": "D",
-          "text": "The realm loses its native capacity to clear environmental toxicity naturally.",
-          "isCorrect": true,
-          "rationale": "Without its native metallic and crystalline components left in situ, the realm cannot clear environmental toxicity naturally."
+          "text": "The Vault Age, because the defining act of the era is locking extracted metals away from the circuit that grew them.",
+          "isCorrect": false,
+          "rationale": "Vaulting is the lure's outcome; the era's name in the account comes from copper."
         }
       ],
-      "hint": "Reflect on a natural clearing function that depends on components left in the ground.",
-      "correctAnswer": "D"
+      "hint": "Name the metal this civilization runs on.",
+      "correctAnswer": "C"
     },
     {
       "number": 19,
-      "question": "What do the in-situ mineral clusters facilitate?",
+      "question": "How large are the Bushveld Complex's platinum sheets?",
       "options": [
         {
           "label": "A",
-          "text": "Commercial raw material supply for industry.",
+          "text": "They run in narrow fracture veins a few yards wide, chased through the mountains like the classic gold seams.",
           "isCorrect": false,
-          "rationale": "The components are spiritual hardware, not commercial supply."
+          "rationale": "Narrow veins are the hydrothermal pattern; the Bushveld sheets are massive and wide."
         },
         {
           "label": "B",
-          "text": "Economic commodity trading and vault storage.",
-          "isCorrect": false,
-          "rationale": "Trading and vaults are the lure's outcome, not the clusters' function."
+          "text": "Its massive, predictable sheets of platinum span hundreds of miles, behaving more like a layer cake than a narrow fracture vein.",
+          "isCorrect": true,
+          "rationale": "The Bushveld Complex in South Africa holds sheets spanning hundreds of miles, like a layer cake."
         },
         {
           "label": "C",
-          "text": "Ornamental jewelry and monetary exchange.",
+          "text": "They cover a single valley floor in South Africa, where the platinum grains settled after the rivers eroded the reefs.",
           "isCorrect": false,
-          "rationale": "Those uses render the planetary computer non-functional."
+          "rationale": "River-settled grains are alluvial deposits; the Bushveld is a magmatic reef of layered sheets."
         },
         {
           "label": "D",
-          "text": "Harmonic energy transfer and higher-density planetary communication.",
-          "isCorrect": true,
-          "rationale": "Left in situ within the ground, these mineral clusters interface with crystalline cave systems, telluric currents, and the subterranean root network."
+          "text": "They are scattered as microscopic particles through ordinary rock, so that no sheet can be measured at any scale.",
+          "isCorrect": false,
+          "rationale": "Scattered microscopic particles describe disseminated deposits, not the Bushveld's layered sheets."
         }
       ],
-      "hint": "See the Overview.",
-      "correctAnswer": "D"
+      "hint": "Think cake, not cracks.",
+      "correctAnswer": "B"
     },
     {
       "number": 20,

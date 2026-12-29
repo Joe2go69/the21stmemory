@@ -4,7 +4,7 @@
   "sourceId": "revelations",
   "topicTitle": "Organic Circuitboard",
   "title": "Organic Circuitboard",
-  "subtitle": "Test your understanding of Organic Circuitboard — the grown living motherboard, mineral conductors, Terra Preta, biological locks, and the Terrarium Seal.",
+  "subtitle": "Test your understanding of Organic Circuitboard — the grown living motherboard, the Spirit Tree's roots, mineral conductors, and the sealed terrarium system.",
   "totalQuestions": 25,
   "extractedAt": "2026-10-08T02:04:04.259Z",
   "reflection": {
@@ -42,63 +42,63 @@
       "options": [
         {
           "label": "A",
-          "text": "Disseminated Deposits — Microscopic metal particles evenly distributed throughout massive rock bodies, creating diffuse conductive matrices.",
+          "text": "Hydrothermal Deposits — Superheated, mineral-rich water forced through cracks and fissures, whose metals precipitate out as the fluid cools or drops in pressure.",
           "isCorrect": false,
-          "rationale": "This pairing matches the report's definition of “Disseminated Deposits”."
+          "rationale": "This pairing matches the report's definition of Hydrothermal Deposits."
         },
         {
           "label": "B",
-          "text": "Agouti — A specialized rainforest rodent possessing enamel-reinforced teeth capable of cracking fallen Brazil nut pods to propagate seeds.",
+          "text": "Mother Board — What the components form when left in the ground where they belong: a supermassive natural technology grown millions of years ago.",
           "isCorrect": false,
-          "rationale": "This pairing matches the report's definition of “Agouti”."
+          "rationale": "This pairing matches the report's definition of the Mother Board."
         },
         {
           "label": "C",
-          "text": "Terra Preta — A self-regenerating, biochar-infused living soil matrix created across the Amazon Basin to support high-yield agroforestry.",
+          "text": "Ley Lines — The lines that line and energize the natural micro-component clusters of the circuit, carrying aetheric energy through the network.",
           "isCorrect": false,
-          "rationale": "This pairing matches the report's definition of “Terra Preta”."
+          "rationale": "This pairing matches the report's definition of Ley Lines."
         },
         {
           "label": "D",
-          "text": "Spirit Tree — The vertical hierarchy of dimensional frequencies descending from Source Consciousness down to the 3rd-density physical realm.",
+          "text": "Terrarium Seal — The vertical hierarchy of dimensional frequencies descending from Source Consciousness down to the physical realm.",
           "isCorrect": true,
-          "rationale": "That description belongs to “Density Stack”. The report defines “Spirit Tree” as: The supermassive central biological antenna rooted at Mount Meru whose subterranean root system spans across the physical plane to route aetheric energy."
+          "rationale": "That description belongs to a density-stack framing. The report defines the Terrarium Seal as the sealed system the circuit runs inside, pressure regulated by volcanoes."
         }
       ],
-      "hint": "Three pairings match the report’s Key Terminology; one borrows another term’s description.",
+      "hint": "Three pairings match the report's Key Terminology; one borrows another subject's description.",
       "correctAnswer": "D"
     },
     {
       "number": 3,
-      "question": "What direct energetic impact results from widespread industrial copper extraction?",
+      "question": "Why did the parasites put a physical monetary value on precious metals and gemstones?",
       "options": [
         {
           "label": "A",
-          "text": "Accelerating the growth of magmatic reefs by depleting dissolved quartz in crustal fractures.",
-          "isCorrect": false,
-          "rationale": "Copper removal strips hardware traces from the crust and does not grow deep magmatic platinum sheets."
+          "text": "Because they want people to take them out of the ground for them, and taking them out is part of the necessary reduction of spirituality.",
+          "isCorrect": true,
+          "rationale": "The value was attached so people would remove the components themselves; the removal is part of the necessary reduction of spirituality."
         },
         {
           "label": "B",
-          "text": "Removing fundamental conductive wiring from the planetary motherboard and forcing surface civilization to rely on hazardous external power grids.",
-          "isCorrect": true,
-          "rationale": "Humanity has extracted copper from the crust and removed fundamental conductive wiring from the planetary motherboard."
+          "text": "Because the metals had become too heavy to transport in bulk, and pricing them was the practical way to ration their movement.",
+          "isCorrect": false,
+          "rationale": "Transport weight is not the reason given; the value is a lure fitted to the components so people dig them out."
         },
         {
           "label": "C",
-          "text": "Neutralizing subterranean telluric currents by over-saturating riverbed alluvial deposits.",
+          "text": "Because Tartarian builders had priced the metals first, and the parasites simply kept the pricing system they inherited.",
           "isCorrect": false,
-          "rationale": "Mining strips conductor traces from the earth rather than over-saturating riverbed alluvial gold traps."
+          "rationale": "The Tartarians placed their architecture to work with the circuit; the monetary value is the parasites' attachment, not a Tartarian inheritance."
         },
         {
           "label": "D",
-          "text": "Sealing volcanic pressure valves and preventing atmospheric aether from reaching deep root networks.",
+          "text": "Because the components stopped working in the ground, and selling them was the remaining use for failed spiritual hardware.",
           "isCorrect": false,
-          "rationale": "Volcanic vents regulate subterranean fluid pressure and are distinct from the extracted metal vein networks."
+          "rationale": "The components work where they were grown; removal is what breaks the circuit, piece by piece."
         }
       ],
-      "hint": "Think about what happens to a motherboard when its physical wiring traces are stripped away.",
-      "correctAnswer": "B"
+      "hint": "Ask who does the digging, and who benefits from it.",
+      "correctAnswer": "A"
     },
     {
       "number": 4,
@@ -154,99 +154,99 @@
     },
     {
       "number": 6,
-      "question": "What is Terra Preta?",
+      "question": "What does the aether do as it moves through the trees of the circuit?",
       "options": [
         {
           "label": "A",
-          "text": "A natural jungle soil formed by random accretion.",
-          "isCorrect": false,
-          "rationale": "The soil matrix was engineered, not randomly formed."
+          "text": "It connects to the trees and mountains to form a circuit, flowing down through the trees' antenna leaves and branches into the soil.",
+          "isCorrect": true,
+          "rationale": "The aether connects to the trees and mountains and flows down through the antenna leaves and branches into the soil."
         },
         {
           "label": "B",
-          "text": "A conductive matrix of disseminated metal particles.",
+          "text": "It pools on the surface of the leaves until rain washes it into the rivers, where it dissolves and loses its charge in the water.",
           "isCorrect": false,
-          "rationale": "That describes Disseminated Deposits in the crust."
+          "rationale": "The flow continues downward into the soil and deeper; it is not washed away or discharged by rain."
         },
         {
           "label": "C",
-          "text": "A self-regenerating, biochar-infused living soil matrix created across the Amazon Basin.",
-          "isCorrect": true,
-          "rationale": "Terra Preta is a self-regenerating, biochar-infused living soil matrix created across the Amazon Basin."
+          "text": "It is captured by the roots first and pushed upward into the branches, flowing from the deepest caves toward the sky.",
+          "isCorrect": false,
+          "rationale": "The direction given is downward: from the trees' leaves and branches into the soil, deeper and deeper."
         },
         {
           "label": "D",
-          "text": "A horizontal sheet of platinum group metals.",
+          "text": "It bypasses living trees altogether and travels through dead stone, which is why Tartarian masonry replaced forests.",
           "isCorrect": false,
-          "rationale": "That describes the Magmatic Reefs."
+          "rationale": "Living trees are the circuit's antennas; their leaves and branches are where the downward flow begins."
         }
       ],
-      "hint": "See the Key Terminology entry for Terra Preta.",
-      "correctAnswer": "C"
+      "hint": "Follow the direction of the flow, from the canopy down.",
+      "correctAnswer": "A"
     },
     {
       "number": 7,
-      "question": "What has copper extraction forced surface civilization to rely on?",
+      "question": "How are the civilizations of the sealed system described?",
       "options": [
         {
           "label": "A",
-          "text": "Self-sustaining spiritual technology.",
+          "text": "As a few hundred trading nations divided by oceans, languages and long distances across a curved and rotating planet.",
           "isCorrect": false,
-          "rationale": "Extraction disconnects civilization from that technology."
+          "rationale": "The system holds over 14,000 civilizations on one flat plain, separated by thought, not distance."
         },
         {
           "label": "B",
-          "text": "Hazardous external power grids.",
+          "text": "As over 14,000 separate and individual civilizations, all one people, separated by thought rather than by distance.",
           "isCorrect": true,
-          "rationale": "Extraction is removing fundamental conductive wiring from the planetary motherboard and forcing surface civilization to rely on hazardous external power grids."
+          "rationale": "The terrarium holds over 14,000 separate and individual civilizations, all one people, separated by thought, not distance."
         },
         {
           "label": "C",
-          "text": "Natural liquid channels and telluric currents.",
+          "text": "As isolated enclaves that lost contact with each other when the Spirit Tree was removed from the center of the plane.",
           "isCorrect": false,
-          "rationale": "Those are the board's own flows, not the forced reliance."
+          "rationale": "The civilizations are described as one people in a shared system, not as enclaves cut off by the Tree's removal."
         },
         {
           "label": "D",
-          "text": "Piezoelectric granite masonry circuits.",
+          "text": "As colonies planted by the parasites to staff the mining operations that strip the circuit board of its components.",
           "isCorrect": false,
-          "rationale": "The masonry taps the board; it is not what extraction forces reliance on."
+          "rationale": "The civilizations are highly evolved peoples of the sealed system, not parasite mining staff."
         }
       ],
-      "hint": "See Mineral Crust and Conductor Types.",
+      "hint": "Recall the number, and what separates them.",
       "correctAnswer": "B"
     },
     {
       "number": 8,
-      "question": "What is the Agouti capable of cracking?",
+      "question": "What do the Spirit Tree's roots do as they spread across the planet?",
       "options": [
         {
           "label": "A",
-          "text": "Coiled Brazil nut flower hoods.",
-          "isCorrect": false,
-          "rationale": "Prying the flower hood is the female orchid bees' role."
+          "text": "They grow around the mineral deposits, crystals and metals, forming natural micro-component clusters of organic technology.",
+          "isCorrect": true,
+          "rationale": "All over the planet the roots grow around the deposits, crystals and metals, forming the micro-component clusters."
         },
         {
           "label": "B",
-          "text": "Crushed terracotta pot shards.",
+          "text": "They dissolve the mineral deposits they touch, converting the metals into soil so the surface can be farmed safely.",
           "isCorrect": false,
-          "rationale": "The shards are soil components, not the agouti's task."
+          "rationale": "The deposits are components the roots grow around; dissolving them would strip the circuit, not complete it."
         },
         {
           "label": "C",
-          "text": "Fallen Brazil nut pods, to propagate seeds.",
-          "isCorrect": true,
-          "rationale": "It is a specialized rainforest rodent possessing enamel-reinforced teeth capable of cracking the pods."
+          "text": "They stop at the edge of each deposit, because metal blocks the root's signal and forces it to grow in another direction.",
+          "isCorrect": false,
+          "rationale": "The roots grow around the deposits as part of the circuit; the metals are components, not obstacles."
         },
         {
           "label": "D",
-          "text": "Hydrothermal crustal fissures.",
+          "text": "They carry extracted metals back down from the surface mines and rebury them in the caves where they first formed.",
           "isCorrect": false,
-          "rationale": "Fissures are where hydrothermal deposits form."
+          "rationale": "Nothing is carried back down; the harm is in the removal, and the roots' work is connection, not transport."
         }
       ],
-      "hint": "See the Key Terminology entry for Agouti.",
-      "correctAnswer": "C"
+      "hint": "Recall what the roots grow around, all over the planet.",
+      "correctAnswer": "A"
     },
     {
       "number": 9,
@@ -282,195 +282,195 @@
     },
     {
       "number": 10,
-      "question": "What unique botanical feature distinguishes the Peach Palm (Bactris gasipaes)?",
+      "question": "How deep does the circuit's flow reach below the surface?",
       "options": [
         {
           "label": "A",
-          "text": "It grows exclusively in high-altitude volcanic soils created by subterranean petroleum pressure valves.",
-          "isCorrect": false,
-          "rationale": "The peach palm was engineered for pre-Columbian agroforestry in the Amazonian living garden."
+          "text": "It finds its way deeper and deeper until it physically touches crystalline cave systems and multi-mineral crystalline composite deposits.",
+          "isCorrect": true,
+          "rationale": "The flow descends until it physically touches crystalline cave systems and multi-mineral crystalline composite material."
         },
         {
           "label": "B",
-          "text": "The Peach Palm is a fully domesticated palm lacking any wild evolutionary progenitor.",
-          "isCorrect": true,
-          "rationale": "The Peach Palm is a fully domesticated palm producing fatty acid fruit and black spined wood with no wild evolutionary progenitor."
+          "text": "It stops at the water table, because liquid water insulates the soil and prevents any charge from passing further down.",
+          "isCorrect": false,
+          "rationale": "Water is part of the circuit's data flow in the higher densities, not an insulator that ends the descent."
         },
         {
           "label": "C",
-          "text": "It secretes piezoelectric sap that enhances telluric conduction across surface water pathways.",
+          "text": "It reaches as far as the deepest tree roots, and below the roots the planet is inert stone with no part in the system.",
           "isCorrect": false,
-          "rationale": "Piezoelectric properties belong to quartz granite masonry rather than palm tree sap."
+          "rationale": "Below the roots the flow continues to crystalline cave systems and composite deposits across the planet."
         },
         {
           "label": "D",
-          "text": "It requires a three-way symbiotic lock involving specialized rodent teeth and single-day blooming flowers.",
+          "text": "It descends to the center of the planet and returns as heat, which is what drives the volcanoes that regulate pressure.",
           "isCorrect": false,
-          "rationale": "The three-way ecological lock applies to the Brazil nut tree rather than the peach palm."
+          "rationale": "Volcanoes regulate the terrarium's pressure, but the circuit flow's stated destination is the crystalline systems."
         }
       ],
-      "hint": "Consider its absence from the wild botanical record despite widespread cultivation.",
-      "correctAnswer": "B"
+      "hint": "Trace the flow past the soil and past the roots.",
+      "correctAnswer": "A"
     },
     {
       "number": 11,
-      "question": "To what region was Cain banished after severing his connection to the central vertical axis?",
+      "question": "What are waterfalls, rivers and streams in the higher densities?",
       "options": [
         {
           "label": "A",
-          "text": "The lower physical realm contained at the subterranean base of the central Spirit Tree.",
-          "isCorrect": false,
-          "rationale": "The base of the Spirit Tree links the Axis Mundi to subterranean root grids rather than outer exile."
+          "text": "They are rivers and streams of data.",
+          "isCorrect": true,
+          "rationale": "Waterfalls, rivers and streams are actually rivers and streams of data in the higher densities."
         },
         {
           "label": "B",
-          "text": "The subterranean fluid system located directly beneath the five external Great Domes.",
+          "text": "They are cooling channels that carry excess heat away from the motherboard's mineral components.",
           "isCorrect": false,
-          "rationale": "The subterranean fluid grid connects shared world domains and is distinct from the peripheral realm of exile."
+          "rationale": "Their higher-density nature is data flow, not cooling for the components."
         },
         {
           "label": "C",
-          "text": "The dense quartz granite masonry networks situated within Tartarian urban centers.",
+          "text": "They are boundary markers separating the membrane ecosystems from one another across the plain.",
           "isCorrect": false,
-          "rationale": "Tartarian masonry tapped into central ley lines and does not represent an outer zone of exile."
+          "rationale": "The ecosystems are separated by thought, not distance; the waters are data streams."
         },
         {
           "label": "D",
-          "text": "Cain was banished to the spinning outer boundary known as the Cain Periphery or the Land of Nod.",
-          "isCorrect": true,
-          "rationale": "Cain was banished to the spinning outer boundary after his sacrifice failed to ascend the vertical Axis Mundi."
+          "text": "They are drainage left over from the resets, carrying dissolved metals out of the circuit to the ocean.",
+          "isCorrect": false,
+          "rationale": "Nothing in the account makes the rivers a drain for the circuit's metals."
         }
       ],
-      "hint": "Recall the unstable outer boundary associated with horizontal smoke and departure from the vertical axis.",
-      "correctAnswer": "D"
+      "hint": "The waters carry something other than water, in the higher densities.",
+      "correctAnswer": "A"
     },
     {
       "number": 12,
-      "question": "What is the structural nature of The Cube within multi-dimensional spatial architecture?",
+      "question": "How are the worlds of the sealed system connected to one another?",
       "options": [
         {
           "label": "A",
-          "text": "The Cube is a central horizontal telluric grid linking 178 distinct surface ocean domains across Meru.",
-          "isCorrect": false,
-          "rationale": "The subterranean super-ocean links world domains while the Cube encloses the density stack."
+          "text": "They are spread out on one supermassive flat plain and connected via one shared Super-Ocean.",
+          "isCorrect": true,
+          "rationale": "The membrane ecosystems sit on one supermassive flat plain, all connected via one shared Super-Ocean."
         },
         {
           "label": "B",
-          "text": "The Cube is an Antarctic ice barrier holding atmospheric aether within a single isolated dome domain.",
+          "text": "Each world is sealed in its own separate ocean, and no water or aether passes between any two worlds.",
           "isCorrect": false,
-          "rationale": "The Antarctic ice wall forms the physical Terrarium Seal rather than the multi-dimensional Cube."
+          "rationale": "The worlds share one Super-Ocean and the same ether; separation is by thought, not by sealed oceans."
         },
         {
           "label": "C",
-          "text": "The Cube is a three-dimensional crustal layer composed exclusively of piezoelectric granite blocks.",
+          "text": "They are linked by the portal routes, which open between two worlds for a few seconds once each year.",
           "isCorrect": false,
-          "rationale": "Piezoelectric granite blocks are Tartarian building material rather than the dimensional framework enclosure."
+          "rationale": "Portals are personal travel within a world; the worlds themselves are connected by the shared ocean plain."
         },
         {
           "label": "D",
-          "text": "The Cube is the structural enclosure housing realms stacked across quadrillions of horizontal frequency bands.",
-          "isCorrect": true,
-          "rationale": "The Cube is the structural enclosure housing realms stacked across quadrillions of horizontal frequency bands."
+          "text": "They are stacked as separate planets in empty space, each with its own sun, moon and independent circuit board.",
+          "isCorrect": false,
+          "rationale": "The worlds share one plain, one ocean and one system; they are not separate planets in space."
         }
       ],
-      "hint": "Think of the macro enclosure housing quadrillions of horizontal frequency bands and the density stack.",
-      "correctAnswer": "D"
+      "hint": "Recall the shape of the terrarium and what runs between its worlds.",
+      "correctAnswer": "A"
     },
     {
       "number": 13,
-      "question": "What does the physical plane share with the 178 world domains?",
+      "question": "How is the pressure of the sealed terrarium system regulated?",
       "options": [
         {
           "label": "A",
-          "text": "A shared atmospheric aether canopy.",
+          "text": "By the lunar frequencies, which the parasites adjusted after the reset to hold the terrarium at a working pressure.",
           "isCorrect": false,
-          "rationale": "The sharing is subterranean — fluid system and energy grid."
+          "rationale": "The lunar change concerned the mirrors and brainwave functions; the terrarium's pressure is regulated by volcanoes."
         },
         {
           "label": "B",
-          "text": "A single Spirit Tree root system.",
+          "text": "By the ice wall, whose frozen mass compresses the air of the plain whenever the seasons turn across the realm.",
           "isCorrect": false,
-          "rationale": "The root system spans this plane, not the other domains."
+          "rationale": "The ice wall is not named as the pressure regulator; volcanoes regulate the terrarium's pressure."
         },
         {
           "label": "C",
-          "text": "The Becker Hagens nodal lattice map.",
-          "isCorrect": false,
-          "rationale": "The lattice maps this plane's nodes, not the inter-domain sharing."
+          "text": "By volcanoes, across the vast terrarium that the circuit runs inside.",
+          "isCorrect": true,
+          "rationale": "The circuit runs in a sealed system, a vast terrarium, pressure regulated by volcanoes."
         },
         {
           "label": "D",
-          "text": "A subterranean fluid system and energy grid.",
-          "isCorrect": true,
-          "rationale": "It shares a subterranean fluid system and energy grid with 178 distinct world domains inside The Cube."
+          "text": "By the root system of the Spirit Tree, which pumps air through the soil into the crystalline cave systems below.",
+          "isCorrect": false,
+          "rationale": "The roots grow around the deposits and carry the circuit; pressure regulation belongs to the volcanoes."
         }
       ],
-      "hint": "See Core Revelations.",
-      "correctAnswer": "D"
+      "hint": "Think about what a terrarium of this scale would vent through.",
+      "correctAnswer": "C"
     },
     {
       "number": 14,
-      "question": "How did Tartarian builders utilize the physical plane's living circuitry?",
+      "question": "How did the Tartarians use the planet's circuit in their building?",
       "options": [
         {
           "label": "A",
-          "text": "Tartarian builders erected piezoelectric quartz granite blocks set deep into water tables tapping into underlying ley lines to distribute wireless heating.",
+          "text": "They placed their perfect architecture in exactly the right locations on the planet, to work with the circuit.",
           "isCorrect": true,
-          "rationale": "Tartarian builders set piezoelectric quartz granite blocks deep into water tables over underlying ley lines."
+          "rationale": "The Tartarians knew the circuit and placed their perfect architecture in exactly the right locations to work with it."
         },
         {
           "label": "B",
-          "text": "Burning biochar and dissolved animal bones inside subterranean chambers to generate steam currents.",
+          "text": "They erected granite blocks deep into water tables to tap the ley lines and distribute wireless heating to their cities.",
           "isCorrect": false,
-          "rationale": "Biochar and bones are soil matrix components for agriculture and not fuel for architectural energy grids."
+          "rationale": "No block-and-water-table method is described; the Tartarians placed their architecture in the right locations on the circuit."
         },
         {
           "label": "C",
-          "text": "Mining platinum group magmatic reefs to build localized high-voltage energy transmission towers.",
+          "text": "They built their cities away from the deposits, so that mining traffic would not disturb the components in the ground.",
           "isCorrect": false,
-          "rationale": "Tartarians tapped wireless telluric currents without stripping metal reefs for high-voltage towers."
+          "rationale": "Their architecture was placed on the circuit's locations, not kept away from them."
         },
         {
           "label": "D",
-          "text": "Diverting riverbed alluvial gold into urban channels to create reflective electromagnetic shields.",
+          "text": "They copied the parasites' monetary system and sold building plots over the richest deposits to fund their temples.",
           "isCorrect": false,
-          "rationale": "Alluvial gold completes surface fluid circuits in nature rather than serving as urban electromagnetic shields."
+          "rationale": "The monetary value on the components is the parasites' lure, not a Tartarian building practice."
         }
       ],
-      "hint": "Consider the relationship between quartz granite masonry, subterranean water tables, and ley lines.",
+      "hint": "Recall where their architecture stood, in relation to the circuit.",
       "correctAnswer": "A"
     },
     {
       "number": 15,
-      "question": "What can individual consciousness reactivate by understanding the plane's layout?",
+      "question": "How does portal travel work within your own world, back home?",
       "options": [
         {
           "label": "A",
-          "text": "Industrial mining and resource stripping.",
+          "text": "You book passage on a vessel, cross the shared Super-Ocean, and arrive at the membrane of the world you named.",
           "isCorrect": false,
-          "rationale": "Mining is the attack on the board, not a reactivation."
+          "rationale": "Ocean travel is not the method; back home you open a portal and walk through it."
         },
         {
           "label": "B",
-          "text": "Pineal interface capabilities.",
-          "isCorrect": true,
-          "rationale": "Understanding the realm, individual consciousness can reactivate pineal interface capabilities."
+          "text": "You wait for a lunar alignment, then step through a cathedral doorway that the red mercury in its design has charged.",
+          "isCorrect": false,
+          "rationale": "Lunar alignment belongs to the mirror connections; portal travel runs on envisaging the location and the pineal gland."
         },
         {
           "label": "C",
-          "text": "Density suppression over nodal coordinates.",
+          "text": "You follow a ley line on foot until it reaches a node, where the line itself carries you the rest of the distance.",
           "isCorrect": false,
-          "rationale": "Suppression is the control measure consciousness bypasses."
+          "rationale": "The ley lines energize the circuit's clusters; they are not the vehicle for personal travel."
         },
         {
           "label": "D",
-          "text": "Dependence on hazardous external power grids.",
-          "isCorrect": false,
-          "rationale": "That dependence is what reactivation ends."
+          "text": "A portal spirals open roughly two meters from where you stand, and you are instantly where you envisaged, in less than a second.",
+          "isCorrect": true,
+          "rationale": "You envisage the location, the pineal gland takes care of the rest, and the portal opens about two meters away."
         }
       ],
-      "hint": "See Strategic Implications.",
-      "correctAnswer": "B"
+      "hint": "Recall the distance the portal opens at, and how long the trip takes.",
+      "correctAnswer": "D"
     },
     {
       "number": 16,
@@ -478,13 +478,13 @@
       "options": [
         {
           "label": "A",
-          "text": "The Terrarium Seal is the physical firmament and Antarctic ice wall enclosure containing distinct world domains.",
+          "text": "The Terrarium Seal is the sealed system the circuit runs inside: a vast terrarium, pressure regulated by volcanoes, its worlds spread on one supermassive flat plain and connected by one shared Super-Ocean.",
           "isCorrect": true,
-          "rationale": "The Terrarium Seal is the physical firmament and Antarctic ice wall enclosure containing 178 distinct world domains."
+          "rationale": "The report defines the Terrarium Seal as the sealed terrarium system: pressure regulated by volcanoes, worlds on one flat plain, one shared Super-Ocean."
         },
         {
           "label": "B",
-          "text": "The Disseminated Matrix linking deep subterranean root systems to the five Great Domes.",
+          "text": "The Disseminated Matrix linking deep subterranean root systems through the crystalline cave networks to the five Great Domes outside this one.",
           "isCorrect": false,
           "rationale": "Disseminated deposits are microscopic metal particles distributed throughout massive rock bodies."
         },
@@ -538,35 +538,35 @@
     },
     {
       "number": 18,
-      "question": "From what does the Density Stack descend?",
+      "question": "What is land sickness, in the circuitboard's account?",
       "options": [
         {
           "label": "A",
-          "text": "The Cain Periphery at the plane's outer boundary.",
-          "isCorrect": false,
-          "rationale": "The periphery is a location on the plane, not the stack's origin."
+          "text": "Crop blight, failing crops and trees dying — and it is all parasitic, for one reason or another.",
+          "isCorrect": true,
+          "rationale": "Land sickness is all parasitic: crop blight, failing crops, trees dying, all of it parasitic."
         },
         {
           "label": "B",
-          "text": "The Spirit Tree at Mount Meru.",
+          "text": "A natural aging of the soil that every healthy realm passes through once its trees reach full size.",
           "isCorrect": false,
-          "rationale": "The tree is the plane's central antenna, not the stack's source."
+          "rationale": "Land sickness is not natural aging; it is parasitic in every case given."
         },
         {
           "label": "C",
-          "text": "Quadrillions of horizontal frequency bands.",
+          "text": "The damage done when too many components are left in the ground and the board overheats with age.",
           "isCorrect": false,
-          "rationale": "The bands describe The Cube's stacking, not the descent's source."
+          "rationale": "Leaving components in the ground keeps the board whole; the blight is parasitic, not overheating."
         },
         {
           "label": "D",
-          "text": "Source Consciousness, down to the 3rd-density physical realm.",
-          "isCorrect": true,
-          "rationale": "It is aether, descending from Source Consciousness down to the 3rd-density physical realm."
+          "text": "A shortage of extracted copper in surface industry, which starves farms of wire and modern tools.",
+          "isCorrect": false,
+          "rationale": "Copper belongs in the ground; land sickness is blight and dying trees, not an industrial shortage."
         }
       ],
-      "hint": "See the Key Terminology entry for Density Stack.",
-      "correctAnswer": "D"
+      "hint": "The account gives land sickness one cause, stated flatly.",
+      "correctAnswer": "A"
     },
     {
       "number": 19,
@@ -634,11 +634,11 @@
     },
     {
       "number": 21,
-      "question": "How was every metal, mineral, crystal, and species placed into the crust?",
+      "question": "How were the metals, gems and minerals in the ground placed there?",
       "options": [
         {
           "label": "A",
-          "text": "Through random geological accretion over time.",
+          "text": "Through random geological accretion over time, as molten material cooled and settled into the crust in the ordinary course of the planet's formation.",
           "isCorrect": false,
           "rationale": "The report explicitly denies random accretion."
         },
@@ -650,9 +650,9 @@
         },
         {
           "label": "C",
-          "text": "As a functional electronic component, not through random geological accretion.",
+          "text": "They were placed there intentionally, by intelligent design, as the physical components of the spiritual technology that connects everything together.",
           "isCorrect": true,
-          "rationale": "Every metal, mineral, crystal, and biological species was placed into the realm's crust as a functional electronic component."
+          "rationale": "All of the metals, gems and minerals were placed intentionally by intelligent design, as physical components of spiritual technology."
         },
         {
           "label": "D",
@@ -666,131 +666,131 @@
     },
     {
       "number": 22,
-      "question": "What do the currents flowing through the living system maintain?",
+      "question": "What do the ley lines do in the circuit?",
       "options": [
         {
           "label": "A",
-          "text": "Field instability and spiritual decoupling.",
+          "text": "They carry the extracted metals from the mines to the vaults where the monetary system stores the realm's wealth.",
           "isCorrect": false,
-          "rationale": "Those are the effects of mining the board's hardware."
+          "rationale": "The ley lines belong to the living circuit in the ground, not to the transport of extracted metal."
         },
         {
           "label": "B",
-          "text": "Planetary resonance and multi-density consciousness expansion.",
+          "text": "They line and energize the natural micro-component clusters of the circuit, carrying aetheric energy through the network of nodes.",
           "isCorrect": true,
-          "rationale": "The currents flow through this living system to maintain planetary resonance and support multi-density consciousness expansion."
+          "rationale": "The ley lines line and energize the micro-component clusters, carrying the aetheric energy through the network."
         },
         {
           "label": "C",
-          "text": "Heat, radiation, and waste production.",
+          "text": "They mark the boundaries between the membrane ecosystems so that travelers can find their way across the plain.",
           "isCorrect": false,
-          "rationale": "Those are outputs of entropic technology, not the circuitry."
+          "rationale": "The ecosystems are separated by thought, not by marked boundaries, and the lines energize the circuit's clusters."
         },
         {
           "label": "D",
-          "text": "Dependence on external power grids.",
+          "text": "They channel river water down from the mountains into the crystalline cave systems beneath the mining districts.",
           "isCorrect": false,
-          "rationale": "The circuitry is self-sustaining, the opposite of that dependence."
+          "rationale": "Rivers are data in the higher densities; the ley lines' work is lining and energizing the component clusters."
         }
       ],
-      "hint": "See the Overview.",
+      "hint": "Follow a line to the clusters it serves.",
       "correctAnswer": "B"
     },
     {
       "number": 23,
-      "question": "What fundamental contrast exists between the Organic Circuitboard and modern entropic technology?",
+      "question": "What do the components form when they are left in the ground where they belong?",
       "options": [
         {
           "label": "A",
-          "text": "Entropic technology enhances planetary field resonance while the organic circuit causes systemic energy degradation.",
+          "text": "A reserve of precious metal that the realm's inhabitants can draw on whenever the above-ground technology fails.",
           "isCorrect": false,
-          "rationale": "Industrial stripping causes energetic degradation while the organic circuit maintains planetary resonance."
+          "rationale": "Left in place they form the Mother Board itself, not a reserve to be drawn on."
         },
         {
           "label": "B",
-          "text": "The organic circuit operates through artificial copper wiring whereas entropic technology utilizes living root networks.",
+          "text": "A sealed vault of spiritual hardware that stays inert until the Spirit Tree is grown again in its old position.",
           "isCorrect": false,
-          "rationale": "Copper wiring belongs to the external grid while the organic circuit uses mineral veins and root networks."
+          "rationale": "The components form a working Mother Board where they sit; they are not inert stock awaiting the Tree."
         },
         {
           "label": "C",
-          "text": "Entropic technology relies on telluric currents while the organic circuit requires external fuel combustion.",
-          "isCorrect": false,
-          "rationale": "The organic circuit uses telluric currents while entropic technology relies on external power grids."
+          "text": "A supermassive Mother Board, a natural technology grown millions of years ago for the realm's beings to evolve into.",
+          "isCorrect": true,
+          "rationale": "Left in situ, the components form part of a supermassive Mother Board, grown there millions of years ago to evolve into."
         },
         {
           "label": "D",
-          "text": "Rather than generating heat the organic circuitry completes a closed air-to-earth circuit.",
-          "isCorrect": true,
-          "rationale": "The organic circuitry completes a closed air-to-earth circuit rather than generating heat radiation or waste."
+          "text": "A network of mining claims whose value rises as more of the surrounding circuit is stripped and sold abroad.",
+          "isCorrect": false,
+          "rationale": "The monetary framing is the parasites' lure; in the ground, the components form the Mother Board."
         }
       ],
-      "hint": "Think about heat, radiation, and waste in the closed natural system versus artificial systems.",
-      "correctAnswer": "D"
+      "hint": "Think of the board as a whole, not of its pieces.",
+      "correctAnswer": "C"
     },
     {
       "number": 24,
-      "question": "What energetic restoration occurs when human consciousness reactivates pineal interface capabilities?",
+      "question": "What direction does portal travel take, back home?",
       "options": [
         {
           "label": "A",
-          "text": "The conductive copper extracted from the subterranean crustal veins is slowly returned to the ground, which repairs the damaged sections of the grid beneath the cities.",
-          "isCorrect": false,
-          "rationale": "Not what the report says. Pineal interface capabilities restore direct telluric field communication and alignment with the greater cosmic stack."
+          "text": "It is vertical: you enter the portal horizontally, but the travel itself goes up and down through the stacked domains inside the Cube.",
+          "isCorrect": true,
+          "rationale": "Travel back home is more of a vertical situation than a horizontal one, through the stacked domains inside the Cube."
         },
         {
           "label": "B",
-          "text": "Spirit Trees begin to grow again at the primary ley line grid nodes.",
+          "text": "It is horizontal: you move left and right across the surface of the plane until you reach the world you envisaged.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Pineal interface capabilities restore direct telluric field communication and alignment with the greater cosmic stack."
+          "rationale": "The account says travel is up and down, not left and right across the plane."
         },
         {
           "label": "C",
-          "text": "The horizontal spinning motion of the Cain Periphery around the outer domains comes to a halt.",
+          "text": "It follows the shared Super-Ocean, moving outward from the center of the plane toward the membrane at its edge.",
           "isCorrect": false,
-          "rationale": "Not what the report says. Pineal interface capabilities restore direct telluric field communication and alignment with the greater cosmic stack."
+          "rationale": "The ocean connects the worlds of the terrarium; portal travel itself is vertical."
         },
         {
           "label": "D",
-          "text": "The Organic Circuitboard bypasses artificial control structures, restoring direct communication with the telluric field.",
-          "isCorrect": true,
-          "rationale": "Pineal interface capabilities restore direct telluric field communication and alignment with the greater cosmic stack."
+          "text": "It spirals downward into the crystalline cave systems, then rises again at the destination's deposit cluster.",
+          "isCorrect": false,
+          "rationale": "The cave systems are part of the circuit in the ground, not the route of portal travel."
         }
       ],
-      "hint": "Consider how internal field communication bypasses artificial control structures.",
-      "correctAnswer": "D"
+      "hint": "You step in sideways; which way do you actually move?",
+      "correctAnswer": "A"
     },
     {
       "number": 25,
-      "question": "Through what does divine energy ascend and descend?",
+      "question": "What stands at the center of the circuit?",
       "options": [
         {
           "label": "A",
-          "text": "The Spirit Tree's canopy and branches.",
+          "text": "A crystalline cave system holding the largest deposit of multi-mineral composite material on the physical plane.",
           "isCorrect": false,
-          "rationale": "The tree draws aether; the ascension channel is the pillar."
+          "rationale": "The cave systems are where the circuit's flow reaches; the center holds the Spirit Tree at Mt Meru."
         },
         {
           "label": "B",
-          "text": "The Axis Mundi, the central vertical cosmic pillar.",
-          "isCorrect": true,
-          "rationale": "The Axis Mundi stands at the center of the physical plane, through which divine energy ascends and descends."
+          "text": "The Bushveld Complex, whose platinum sheets anchor the board at the middle of the physical plane of existence.",
+          "isCorrect": false,
+          "rationale": "The Bushveld is a deposit formation in South Africa, not the center of the plane."
         },
         {
           "label": "C",
-          "text": "The Cain Periphery's spinning boundary.",
+          "text": "The monetary vault system, placed at the center so the extracted components can be guarded around the clock.",
           "isCorrect": false,
-          "rationale": "The periphery is where connection to the axis was severed."
+          "rationale": "The vaults hold removed components; the center of the circuit is the Spirit Tree's place."
         },
         {
           "label": "D",
-          "text": "Telluric currents to planetary nodes.",
-          "isCorrect": false,
-          "rationale": "Telluric currents carry instructions horizontally through the board."
+          "text": "The Spirit Tree at Mt Meru, the main node on the entire physical plane's organic circuitry.",
+          "isCorrect": true,
+          "rationale": "The Spirit Tree at Mt Meru is the central node of the plane's organic circuitry, its roots covering most of the planet."
         }
       ],
-      "hint": "See the Key Terminology entry for Axis Mundi.",
-      "correctAnswer": "B"
+      "hint": "Name the main node of the whole board.",
+      "correctAnswer": "D"
     }
   ]
 }

@@ -4,12 +4,12 @@
   "sourceId": "revelations",
   "topicTitle": "Living Fabric",
   "title": "Living Fabric",
-  "subtitle": "Test your understanding of Living Fabric — stone structures that regulate climate, supply hot water, and preserve food through blueprint, numerical dimensions, and field orientation.",
+  "subtitle": "Test your understanding of Living Fabric — stone structures that regulate climate, supply hot water, and preserve food through orientation, blueprint, and numerical dimensions.",
   "totalQuestions": 25,
   "extractedAt": "2026-10-05T13:22:06.030Z",
   "reflection": {
     "title": "Reflection",
-    "body": "Living fabric shows that stone aligned to numerical proportions and energy nodes can warm rooms, deliver hot water, and preserve food without fuel, boilers, or mechanical cooling. Habitation built this way stands independent of centralized power grids and entropic infrastructure."
+    "body": "Living fabric shows that a building oriented the right way, with room dimensions held to a certain numerical standard, could warm itself, give instant hot water, and keep food from perishing — with virtually no maintenance. Habitation built this way did not depend on fuel, boilers, or a separate power network."
   },
   "relatedTopic": {
     "href": "/dive/revelations/living-fabric.html",
@@ -24,7 +24,7 @@
           "label": "A",
           "text": "True",
           "isCorrect": false,
-          "rationale": "False — that description belongs to “Entropic Technology”. The report defines “Living Fabric” as: The integrated, self-maintaining environmental conditioning and operational capabilities of stone structures that regulate ambient temperature, supply hot water, and prevent organic decay without mechanical systems."
+          "rationale": "False — that description belongs to “Entropic Technology”. The report defines “Living Fabric” as: The self-running behavior of a correctly built Tartarian stone building: self-warming, self-cooling, instant hot water, and food that does not perish, all from the building's orientation, blueprint, and numerical room dimensions."
         },
         {
           "label": "B",
@@ -44,7 +44,7 @@
           "label": "A",
           "text": "True",
           "isCorrect": false,
-          "rationale": "False — that description belongs to “Direct-Wall Tap”. The report defines “Organic Circuit Board” as: A technological paradigm wherein structural stone, numerical geometry, and spatial alignment act as conductive pathways for field energy."
+          "rationale": "False — that description belongs to “Direct-Wall Tap”. The report defines “Organic Circuit Board” as: An organic circuit-board version of what is now called technology, built into the structure itself rather than wired in afterwards."
         },
         {
           "label": "B",
@@ -62,19 +62,19 @@
       "options": [
         {
           "label": "A",
-          "text": "Spiritual Technology — A self-running, zero-maintenance system that operates in harmony with natural energy fields to provide physical utility while supporting biological health.",
+          "text": "Spiritual Technology — Tartarian technology as the transmission names it: free, extremely beneficial, and healing while it is used.",
           "isCorrect": false,
           "rationale": "This pairing matches the report's definition of “Spiritual Technology”."
         },
         {
           "label": "B",
-          "text": "Entropic Technology — The modern system of artificial power grids, mechanical boilers, and electromagnetic radiation reliant on continuous fuel, recurring costs, and destructive emissions.",
+          "text": "Entropic Technology — The modern replacement: expensive, dangerous technology that depends on fuel, pylons, substations, and paid maintenance.",
           "isCorrect": false,
           "rationale": "This pairing matches the report's definition of “Entropic Technology”."
         },
         {
           "label": "C",
-          "text": "Living Fabric — The integrated, self-maintaining environmental conditioning and operational capabilities of stone structures that regulate ambient temperature, supply hot water, and prevent organic decay without mechanical systems.",
+          "text": "Living Fabric — The self-running behavior of a correctly built Tartarian stone building: self-warming, self-cooling, instant hot water, and food that does not perish, all from the building's orientation, blueprint, and numerical room dimensions.",
           "isCorrect": false,
           "rationale": "This pairing matches the report's definition of “Living Fabric”."
         },
@@ -82,7 +82,7 @@
           "label": "D",
           "text": "Organic Circuit Board — A water delivery outlet embedded directly into solid stone masonry that provides immediate hot water without external boilers or visible pipework.",
           "isCorrect": true,
-          "rationale": "That description belongs to “Direct-Wall Tap”. The report defines “Organic Circuit Board” as: A technological paradigm wherein structural stone, numerical geometry, and spatial alignment act as conductive pathways for field energy."
+          "rationale": "That description belongs to “Direct-Wall Tap”. The report defines “Organic Circuit Board” as: An organic circuit-board version of what is now called technology, built into the structure itself rather than wired in afterwards."
         }
       ],
       "hint": "Three pairings match the report’s Key Terminology; one borrows another term’s description.",
@@ -102,7 +102,7 @@
           "label": "B",
           "text": "A mechanical pump system that draws pressurized cold water through insulated internal wall conduits.",
           "isCorrect": false,
-          "rationale": "Water flow relies on passive hydronic energy coupling rather than mechanical pumping systems."
+          "rationale": "The letters describe no pumps or pipework at all — just a tap embedded into the stone wall."
         },
         {
           "label": "C",
@@ -122,25 +122,25 @@
     },
     {
       "number": 5,
-      "question": "Which structural feature characterizes an aseptic stone recess?",
+      "question": "Which structural feature characterizes a stone recess in the parlour wall?",
       "options": [
         {
           "label": "A",
           "text": "A mechanically ventilated stone closet equipped with sub-zero refrigeration coils powered by subterranean currents.",
           "isCorrect": false,
-          "rationale": "Cooling occurs passively through geometric field establishment rather than mechanical refrigeration coils."
+          "rationale": "No refrigeration coils are described; the recess was simply cooler than the room itself."
         },
         {
           "label": "B",
           "text": "A sealed glass and metal cabinet built into internal walls that utilizes chemical desiccants to dry food.",
           "isCorrect": false,
-          "rationale": "These recesses maintain open access and rely on field geometry rather than sealed enclosures or chemical agents."
+          "rationale": "The recesses were open, with no door on them; no desiccants are mentioned."
         },
         {
           "label": "C",
-          "text": "An aseptic stone recess is a doorless alcove crafted into stone walls that naturally cools and preserves perishable food.",
+          "text": "A doorless recess in the stone wall that is naturally cooler than the room and keeps perishable food from perishing.",
           "isCorrect": true,
-          "rationale": "The open alcove cools and preserves perishable food by halting organic degradation."
+          "rationale": "The open recess was naturally cooler than the room, and food placed in it did not perish or go off."
         },
         {
           "label": "D",
@@ -149,7 +149,7 @@
           "rationale": "The alcoves lower internal temperatures and preserve freshness rather than heating or dehydrating food."
         }
       ],
-      "hint": "Think of an unsealed niche in masonry that prevents decay through geometric cooling fields.",
+      "hint": "Think of an open niche in the parlour wall, cooler than the room, with no door on it.",
       "correctAnswer": "C"
     },
     {
@@ -158,9 +158,9 @@
       "options": [
         {
           "label": "A",
-          "text": "Interior spaces remained fully warmed on sub-zero winter mornings without gathering firewood or lighting hearths.",
+          "text": "Interior spaces were warm on a winter morning without gathering firewood or lighting hearths.",
           "isCorrect": true,
-          "rationale": "The structures warmed themselves autonomously through their design schematics."
+          "rationale": "The building was already warm when she woke; the house seemed to warm itself."
         },
         {
           "label": "B",
@@ -176,73 +176,73 @@
         },
         {
           "label": "D",
-          "text": "Rooms maintained comfortable warmth only when external temperatures remained above freezing thresholds.",
+          "text": "Rooms stayed warm after the women lit fires in every room at dawn and kept them stoked all day long.",
           "isCorrect": false,
-          "rationale": "The self-warming capabilities operated effectively during sub-zero conditions."
+          "rationale": "No fires had to be lit; the building was already warm on the winter morning."
         }
       ],
-      "hint": "Consider how interior spaces responded to severe winter cold without fuel.",
+      "hint": "Consider how the building felt on a winter morning without fuel.",
       "correctAnswer": "A"
     },
     {
       "number": 7,
-      "question": "How is instantaneous hot water generated in living stone buildings?",
+      "question": "What did the young woman's letters say about the hot water in her building?",
       "options": [
         {
           "label": "A",
-          "text": "Natural field resonance instantly elevates fluid temperature as water flows through the activated stone substrate.",
+          "text": "Hot water came out immediately whenever the tap was turned, at any time of day or night, with no wait for heating time.",
           "isCorrect": true,
-          "rationale": "Deep stone footings connect with localized subterranean water tables so resonance heats the flow."
+          "rationale": "Correct — the letters describe instant hot water at any hour."
         },
         {
           "label": "B",
-          "text": "High-voltage electrical currents passed through wet stone blocks instantly boil incoming water supplies.",
+          "text": "Hot water was heated each morning in a shared boiler room and carried up to the rooms in insulated metal containers by staff.",
           "isCorrect": false,
-          "rationale": "The process is entirely passive and non-electrical, operating without high-voltage power."
+          "rationale": "The letters say she never saw any boiler or pipework at all."
         },
         {
           "label": "C",
-          "text": "Solar radiation absorbed by rooftop stone basins heats water before it descends through gravity feeds.",
+          "text": "Hot water ran for one scheduled hour each evening, after the building's furnace crew had stoked the basement furnace.",
           "isCorrect": false,
-          "rationale": "Heat generation occurs underground through footing circuits rather than rooftop solar radiation."
+          "rationale": "No furnace, crew, or schedule appears in the letters."
         },
         {
           "label": "D",
-          "text": "Subterranean steam vents are directly piped into internal masonry cavities behind every wall outlet.",
+          "text": "Hot water was available in the shared washroom at the end of the corridor, heated by a coal stove lit twice a day.",
           "isCorrect": false,
-          "rationale": "Water heating relies on field resonance in stone substrates rather than subterranean steam vents."
+          "rationale": "The tap she describes was embedded in the stone wall of the building itself."
         }
       ],
-      "hint": "Focus on the interaction between deep building foundations and natural groundwater resonance.",
+      "hint": "Recall what she wrote home about turning the hot tap on.",
       "correctAnswer": "A"
     },
     {
       "number": 8,
-      "question": "What condition was observed regarding perishable foods stored inside aseptic stone recesses?",
+      "question": "What condition was observed regarding perishable foods stored inside the stone recesses?",
       "options": [
         {
           "label": "A",
           "text": "Food items required airtight container seals to prevent rapid microbial spoilage within the alcoves.",
           "isCorrect": false,
-          "rationale": "Aseptic recesses preserve open, unsealed food items through localized preservation fields."
+          "rationale": "The recesses kept open, unsealed food from perishing; no airtight seals were needed."
         },
         {
           "label": "B",
-          "text": "Fresh produce retained its freshness for only a few hours longer than in standard ambient room air.",
+          "text": "Fresh produce retained its freshness for a few hours longer than it would have in standard ambient room air.",
           "isCorrect": false,
-          "rationale": "The preservation effect halts organic decay continuously, far exceeding standard room conditions."
+          "rationale": "The letters say the food did not perish or go off — far more than a few extra hours."
         },
         {
           "label": "C",
           "text": "Foodstuffs were dehydrated into shelf-stable forms due to continuous warm air circulation in the recess.",
           "isCorrect": false,
-          "rationale": "The alcoves maintain a cool, moisture-balanced environment that preserves freshness rather than dehydrating food."
+          "rationale": "The recess was naturally cooler than the room; no warm air circulation is described."
         },
         {
           "label": "D",
-          "text": "Highly perishable items remained completely fresh and unperishing inside these stone recesses.",
+          "text": "Highly perishable items did not perish or go off inside these stone recesses.",
           "isCorrect": true,
-          "rationale": "Milk, bread, and yoghurt stayed completely fresh inside open recesses without doors, seals, or mechanical cooling."
+          "rationale": "Milk, bread, and yoghurt did not perish or go off inside open recesses without doors or mechanical cooling."
         }
       ],
       "hint": "Recall how basic dairy and baked goods behaved in open-air stone alcoves.",
@@ -254,7 +254,7 @@
       "options": [
         {
           "label": "A",
-          "text": "It operated effectively only in temperate climates, failing during extreme summer heatwaves.",
+          "text": "It operated effectively in temperate climates, but failed during the extreme summer heatwaves the letters describe.",
           "isCorrect": false,
           "rationale": "The system successfully maintained cool interior temperatures even during extreme summer heat."
         },
@@ -272,9 +272,9 @@
         },
         {
           "label": "D",
-          "text": "This passive climate control provided complete thermal regulation over a century prior to the commercial development of modern air conditioning systems.",
+          "text": "This climate control worked in the building more than a hundred years before air conditioning was invented.",
           "isCorrect": true,
-          "rationale": "During extreme summer heat, internal temperatures remained cool and comfortable across all working spaces."
+          "rationale": "In the overbearing summer heat, the women worked in very comfortable temperatures inside the building, over 100 years before air conditioning systems were invented."
         }
       ],
       "hint": "Consider the timeline relationship between ancient stone climate control and 20th-century cooling systems.",
@@ -282,7 +282,7 @@
     },
     {
       "number": 10,
-      "question": "What primary structural factors govern thermal self-regulation in living stone buildings?",
+      "question": "What primary factors govern the self-running behavior of living stone buildings?",
       "options": [
         {
           "label": "A",
@@ -298,9 +298,9 @@
         },
         {
           "label": "C",
-          "text": "Cooling capabilities are governed by the geometric alignment and numerical proportions of the building.",
+          "text": "The buildings' locations, their orientation, and the numerical standard of their room dimensions.",
           "isCorrect": true,
-          "rationale": "Room dimensions designed to specific numerical standards allow the structure to process natural background fields continuously."
+          "rationale": "The transmission names locations, building principles, and Fibonacci-style schematic design; it gives no field-processing mechanism."
         },
         {
           "label": "D",
@@ -309,39 +309,39 @@
           "rationale": "Window orientation is secondary to the overall numerical geometry and mineral matrix of the building."
         }
       ],
-      "hint": "Think about mathematical design elements that process background energy fields.",
+      "hint": "Think about orientation, locations, and numerical dimensions.",
       "correctAnswer": "C"
     },
     {
       "number": 11,
-      "question": "What role does the piezoelectric stone matrix play during cold weather?",
+      "question": "What does the report say made the buildings' self-running behavior possible?",
       "options": [
         {
           "label": "A",
-          "text": "It generates localized friction heat by shifting stone blocks along micro-seams in the foundation.",
+          "text": "A network of concealed copper pipes carrying steam from a central municipal heating plant beneath the city streets.",
           "isCorrect": false,
-          "rationale": "Energy transduction is non-mechanical and does not involve physical movement or friction of stone blocks."
+          "rationale": "No pipes or central plant appear in the account."
         },
         {
           "label": "B",
-          "text": "It converts ambient humidity into thermal exhaust that warms interior air currents.",
+          "text": "Servants working in shifts through the night, stoking hidden furnaces and carrying heated water to the rooms above.",
           "isCorrect": false,
-          "rationale": "Warmth is generated by radiant energy distribution rather than humidity conversion."
+          "rationale": "The account stresses that no one had to be called in or sent to fix anything."
         },
         {
           "label": "C",
-          "text": "It acts as an electrical insulator that prevents subterranean cold from rising into living spaces.",
+          "text": "Thick walls and small windows that simply slowed the loss of heat from fires lit in every room each evening.",
           "isCorrect": false,
-          "rationale": "The matrix transduces energy to warm spaces rather than functioning merely as passive insulation."
+          "rationale": "The building was warm on a winter morning before any fire was lit."
         },
         {
           "label": "D",
-          "text": "The piezoelectric stone matrix absorbs and distributes radiant energy across internal spaces.",
+          "text": "The buildings' locations, their building principles, and the Fibonacci-style incorporation of their schematic design.",
           "isCorrect": true,
-          "rationale": "During cold seasons the matrix maintains uniform ambient warmth without fuel combustion."
+          "rationale": "Correct — those three things are what the transmission names."
         }
       ],
-      "hint": "Consider how energy is processed and emitted by the mineral structure in winter.",
+      "hint": "The transmission names three things, not a machine.",
       "correctAnswer": "D"
     },
     {
@@ -350,15 +350,15 @@
       "options": [
         {
           "label": "A",
-          "text": "The same mathematical geometry dissipates excess thermal energy.",
+          "text": "The women worked in very comfortable temperatures inside the building through the summer heat.",
           "isCorrect": true,
-          "rationale": "In summer conditions that geometry preserves a cool interior environment."
+          "rationale": "That is what the letters report for the overbearing heat of the summer months."
         },
         {
           "label": "B",
           "text": "Piezoresistive valves open automatically to release trapped cold air from foundation vaults.",
           "isCorrect": false,
-          "rationale": "Passive geometry regulates temperature without mechanical valves or moving components."
+          "rationale": "No valves are described; the letters simply report comfortable temperatures in summer."
         },
         {
           "label": "C",
@@ -370,7 +370,7 @@
           "label": "D",
           "text": "Subterranean water channels are flooded to submerge the lower floor walls in cold liquid.",
           "isCorrect": false,
-          "rationale": "Heat dissipation relies on structural field resonance rather than physically flooding lower floors."
+          "rationale": "No flooding of lower floors is described; the letters report comfortable temperatures."
         }
       ],
       "hint": "Recall how mathematical dimensions operate inversely when excess heat is present.",
@@ -378,7 +378,7 @@
     },
     {
       "number": 13,
-      "question": "How deep do heavy masonry footings extend to complete the hydronic coupling circuit?",
+      "question": "How deep do heavy masonry footings extend to complete the air-to-earth circuit?",
       "options": [
         {
           "label": "A",
@@ -400,7 +400,7 @@
         },
         {
           "label": "D",
-          "text": "Only to the frost line depth to prevent winter soil displacement.",
+          "text": "Down to the frost line depth, to prevent winter soil displacement under the walls of the building.",
           "isCorrect": false,
           "rationale": "Footings extend far deeper than standard frost lines to interact with groundwater networks."
         }
@@ -410,7 +410,7 @@
     },
     {
       "number": 14,
-      "question": "What completes the air-to-earth circuit required for continuous water heating?",
+      "question": "What completes the air-to-earth circuit the transmission describes?",
       "options": [
         {
           "label": "A",
@@ -442,66 +442,66 @@
     },
     {
       "number": 15,
-      "question": "Why do direct-wall taps require no internal plumbing networks or boilers?",
+      "question": "What had the young woman still never seen, despite the instant hot water?",
       "options": [
         {
           "label": "A",
-          "text": "Natural field resonance instantly elevates fluid temperature as water flows through the activated stone substrate without internal plumbing networks.",
+          "text": "Any type of boiler or pipework — just a tap embedded into the stone wall.",
           "isCorrect": true,
-          "rationale": "Direct-wall taps deliver continuous hot water without combustion chambers, heating cycles, or internal plumbing networks."
+          "rationale": "Correct — that is what she wrote to her mother in later letters."
         },
         {
           "label": "B",
-          "text": "Water is preheated in atmospheric collector tanks situated on the upper levels of the building.",
+          "text": "A written bill or meter reading for the water the building's residents used during their stay in the city.",
           "isCorrect": false,
-          "rationale": "Hot water arises directly from subterranean hydronic coupling, not rooftop tanks."
+          "rationale": "Billing is not what her letters remark on."
         },
         {
           "label": "C",
-          "text": "Chemical reactions between minerals in the stone wall and passing water generate rapid heat transfer.",
+          "text": "Another resident of the building, since each woman worked and lived in a separate wing of the complex.",
           "isCorrect": false,
-          "rationale": "Water heating is a field resonance phenomenon rather than a chemical reaction."
+          "rationale": "She lived and worked alongside about a dozen other young women."
         },
         {
           "label": "D",
-          "text": "High-frequency sound waves inside the stone conduits vibrate water molecules to produce steam.",
+          "text": "A window that opened, since the stone walls of the building were sealed shut against the winter cold.",
           "isCorrect": false,
-          "rationale": "Heating occurs through passive field coupling rather than acoustic vibrational steam generation."
+          "rationale": "Sealed windows are not mentioned in the letters."
         }
       ],
-      "hint": "Focus on how activated stone fields alter fluid temperature instantly.",
+      "hint": "Think about what she looked for and could not find.",
       "correctAnswer": "A"
     },
     {
       "number": 16,
-      "question": "How does the geometry of an aseptic stone recess stop food from decaying?",
+      "question": "What did the letters say about food placed in the recesses in the parlour wall?",
       "options": [
         {
           "label": "A",
-          "text": "It emits concentrated ultraviolet radiation from reflective mineral crystals embedded in the stone.",
+          "text": "Food dried out within a day or two, so the recesses were used for storing jars, crockery, and dry goods instead.",
           "isCorrect": false,
-          "rationale": "Preservation relies on a passive cooling field rather than ultraviolet radiation."
+          "rationale": "The letters describe perishables kept in the recesses."
         },
         {
           "label": "B",
-          "text": "It creates a complete vacuum within the alcove to suffocate bacteria and mold spores.",
+          "text": "Food kept well because the recesses were packed each morning with ice delivered from a merchant's ice wagon.",
           "isCorrect": false,
-          "rationale": "The alcove is open and doorless, operating without vacuum seals or pressure chambers."
+          "rationale": "No ice delivery appears in the account."
         },
         {
           "label": "C",
-          "text": "The aseptic stone recess establishes a localized cooling field that prevents microbial decomposition and halts organic decay.",
+          "text": "Items such as milk, bread, and yoghurt did not perish or go off, and the recess was naturally cooler than the room, with no door on it.",
           "isCorrect": true,
-          "rationale": "That precise geometry keeps perishable foodstuffs fresh inside open niches without mechanical refrigeration."
+          "rationale": "Correct — that is the anomaly she recounted to her mother."
         },
         {
           "label": "D",
-          "text": "It circulates dry ozone gas through porous stone tiles to sterilize stored food surfaces.",
+          "text": "Food kept well because the recesses were lined with salt and herbs, a preservation method the older residents taught the new arrivals.",
           "isCorrect": false,
-          "rationale": "Spoilage is prevented without chemical gases, ozone, or artificial sterilization mechanisms."
+          "rationale": "No salt lining or teaching appears in the letters."
         }
       ],
-      "hint": "Consider the localized thermal and environmental conditions created by the alcove's shape.",
+      "hint": "Milk, bread, and yoghurt are the items she names.",
       "correctAnswer": "C"
     },
     {
@@ -512,19 +512,19 @@
           "label": "A",
           "text": "Periodic re-coating of internal wall alcoves with organic sealants to preserve field conduction.",
           "isCorrect": false,
-          "rationale": "Stone matrices retain their field properties permanently without needing protective sealants."
+          "rationale": "No re-coating is described; virtually no maintenance was required ever again."
         },
         {
           "label": "B",
           "text": "Quarterly flushing of subterranean wall conduits with saline solutions to clear mineral buildup.",
           "isCorrect": false,
-          "rationale": "Natural field resonance keeps the system operating without flushing or cleaning solutions."
+          "rationale": "No flushing is described; virtually no maintenance was required ever again."
         },
         {
           "label": "C",
-          "text": "Living fabric architecture requires zero post-construction maintenance and the building functions indefinitely without external intervention.",
+          "text": "Virtually no maintenance — once built to the standard, the buildings ran themselves indefinitely.",
           "isCorrect": true,
-          "rationale": "Once aligned to specific numerical proportions on energy nodes, the building needs no ongoing utility inputs."
+          "rationale": "Once a building was oriented the right direction, with room dimensions to a certain numerical standard, there was virtually no maintenance required ever again."
         },
         {
           "label": "D",
@@ -560,9 +560,9 @@
         },
         {
           "label": "D",
-          "text": "Once correctly aligned to specific numerical proportions on energy nodes the building functions indefinitely.",
+          "text": "Once oriented in the right direction, with room dimensions held to a certain numerical standard, the building runs itself.",
           "isCorrect": true,
-          "rationale": "Correct alignment to specific numerical proportions on energy nodes is what lets the building run without external intervention."
+          "rationale": "Orientation and the numerical standard are what the transmission names."
         }
       ],
       "hint": "Recall the initial spatial and mathematical positioning required for stone structures.",
@@ -588,7 +588,7 @@
           "label": "C",
           "text": "Living fabric integrates stone structures into Ley Line networks and ground water tables.",
           "isCorrect": true,
-          "rationale": "That integration completes a closed-loop natural circuit."
+          "rationale": "The deep footings set along the ley lines completed the aetheric air-to-earth circuit."
         },
         {
           "label": "D",
@@ -597,7 +597,7 @@
           "rationale": "Energy coupling relies on subterranean water tables and Ley Lines, not volcanic steam."
         }
       ],
-      "hint": "Look for the natural energy channels and underground water sources that form a closed-loop circuit.",
+      "hint": "Look for the ley lines and the water table the deep footings reach.",
       "correctAnswer": "C"
     },
     {
@@ -606,9 +606,9 @@
       "options": [
         {
           "label": "A",
-          "text": "Broader city layouts organize these structures using Fibonacci schematics to distribute energy across urban centers.",
+          "text": "Buildings stood on the nodal lattice, and energy was moved between buildings on that lattice, as river water flows and is contained by a riverbank.",
           "isCorrect": true,
-          "rationale": "Fibonacci schematics distribute energy across urban centers while living fabric governs each room."
+          "rationale": "Ambient aetheric energy was moved between buildings on the nodal lattice grid, the ley lines and their tributaries."
         },
         {
           "label": "B",
@@ -629,7 +629,7 @@
           "rationale": "Urban layouts utilize geometric Fibonacci schematics rather than simple transportation grids."
         }
       ],
-      "hint": "Think of the mathematical sequence used to organize multi-building urban networks.",
+      "hint": "Think of the nodal lattice the buildings stood on.",
       "correctAnswer": "A"
     },
     {
@@ -658,7 +658,7 @@
           "label": "D",
           "text": "It requires extensive chemical refining of groundwater before internal distribution can occur.",
           "isCorrect": false,
-          "rationale": "Hydronic coupling processes natural water without chemical filtration or industrial refining."
+          "rationale": "No chemical refining is described; there was no boiler or pipework at all."
         }
       ],
       "hint": "Focus on what living stone architecture eliminates compared to modern utility grids.",
@@ -678,19 +678,19 @@
           "label": "B",
           "text": "It reduces indoor air humidity to near-zero levels, requiring artificial humidification systems.",
           "isCorrect": false,
-          "rationale": "Aseptic alcoves and living stone preserve natural moisture balance throughout interior spaces."
+          "rationale": "The recesses and living stone are not described as drying the air to near-zero."
         },
         {
           "label": "C",
-          "text": "Spiritual technology operates in harmony with natural energy fields to provide physical utility while supporting biological health.",
+          "text": "Spiritual technology is free, extremely beneficial, and healing while it is used.",
           "isCorrect": true,
-          "rationale": "Authentic structural engineering is inherently beneficial to human health."
+          "rationale": "That is the transmission's own contrast: spiritual technology heals the people who use it."
         },
         {
           "label": "D",
           "text": "It relies on radioactive mineral deposits within stone walls to generate ambient radiant heat.",
           "isCorrect": false,
-          "rationale": "Energy transduction utilizes natural background fields without harmful radioactive materials."
+          "rationale": "No radioactive deposits are described; the technology was spiritual — free, extremely beneficial, and healing in use."
         }
       ],
       "hint": "Consider how natural field harmony benefits living organisms.",
@@ -708,7 +708,7 @@
         },
         {
           "label": "B",
-          "text": "Human habitation can achieve absolute operational independence from centralized power grids, fuel supply chains, and mechanical utilities.",
+          "text": "Human habitation can run without dependence on centralized power grids, fuel supply chains, and mechanical utilities.",
           "isCorrect": true,
           "rationale": "Self-warming walls, boilerless hot water conduits, and doorless food preservation alcoves make that independence concrete."
         },
@@ -762,19 +762,19 @@
     },
     {
       "number": 25,
-      "question": "What transforms structural stone into an operational energy transducer in living fabric design?",
+      "question": "What made the stone buildings run themselves, in living fabric design?",
       "options": [
         {
           "label": "A",
           "text": "The chemical reaction between rainwater runoff and calcium deposits in outer masonry layers.",
           "isCorrect": false,
-          "rationale": "Field processing is a physical-geometric resonance phenomenon rather than a chemical breakdown of stone."
+          "rationale": "No chemical reaction is described as the source of the effect."
         },
         {
           "label": "B",
-          "text": "Structural stone and numerical geometry act as conductive pathways for field energy.",
+          "text": "Its orientation, its numerical room dimensions, and the Fibonacci-style incorporation of its schematic design.",
           "isCorrect": true,
-          "rationale": "Spatial alignment joins that stone and geometry so the organic circuit board transduces background energy fields into passive utility."
+          "rationale": "Those are the design features the transmission names; it gives no transducer mechanism beyond them."
         },
         {
           "label": "C",
@@ -786,10 +786,10 @@
           "label": "D",
           "text": "The installation of hidden mechanical gears that convert wind pressure into ambient wall heat.",
           "isCorrect": false,
-          "rationale": "Energy transduction operates without moving mechanical parts or wind gears."
+          "rationale": "No hidden gears are described."
         }
       ],
-      "hint": "Recall the core elements that define an organic circuit board.",
+      "hint": "Recall the design standard the transmission names.",
       "correctAnswer": "B"
     }
   ]

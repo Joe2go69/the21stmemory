@@ -146,35 +146,35 @@
     },
     {
       "number": 5,
-      "question": "Why is the raw fruit of the peach palm (Bactris gasipaes) toxic to humans?",
+      "question": "Why is the raw fruit of the peach palm (Bactris gasipaes) not eaten as it comes off the tree?",
       "options": [
         {
           "label": "A",
-          "text": "Calcium oxalate crystals that cause intense throat constriction until prolonged salted boiling neutralizes them.",
-          "isCorrect": true,
-          "rationale": "Defensive calcium oxalate crystals cause intense throat constriction unless neutralized by prolonged boiling in salted water."
+          "text": "A bitter alkaloid skin that dissolves after a single rinse in cold river water at harvest time.",
+          "isCorrect": false,
+          "rationale": "No alkaloid rinse is described; the preparation is a prolonged boil in salted water."
         },
         {
           "label": "B",
-          "text": "Marajá dust from the stripped trunk that causes intense throat constriction until the timber is soaked.",
+          "text": "Fermentation gases that build up inside the cluster and escape after a day in open sunlight.",
           "isCorrect": false,
-          "rationale": "Marajá is the dense timber under the spines. Raw fruit is toxic because of calcium oxalate crystals."
+          "rationale": "No fermentation step is described; the raw fruit's crystals are the problem to neutralize."
         },
         {
           "label": "C",
-          "text": "Palmito sap from the inner core that causes intense throat constriction until the basal shoots are cooked.",
+          "text": "A waxy coating that blocks digestion until the fruit is roasted over an open fire for an hour.",
           "isCorrect": false,
-          "rationale": "Palmito is the edible inner core. The throat burn is tied to calcium oxalate crystals in the raw fruit."
+          "rationale": "No roasting step is described; the fruit is rendered edible by boiling in salted water."
         },
         {
           "label": "D",
-          "text": "Trunk spines shed into the clusters that cause intense throat constriction until the needles are pulled out.",
-          "isCorrect": false,
-          "rationale": "The spines armor the trunk. The fruit's burn comes from calcium oxalate crystals, removed by boiling in salted water."
+          "text": "Calcium oxalate crystals in the raw fruit, neutralized only by boiling in salted water for one to two hours.",
+          "isCorrect": true,
+          "rationale": "The fruit cannot be eaten raw due to calcium oxalate crystals; it must be boiled in salted water for 1-2 hours."
         }
       ],
-      "hint": "Think about what is embedded in the raw fruit and what that does to the throat.",
-      "correctAnswer": "A"
+      "hint": "Think about what is embedded in the raw fruit and the salted boil that deals with it.",
+      "correctAnswer": "D"
     },
     {
       "number": 6,
@@ -422,35 +422,35 @@
     },
     {
       "number": 14,
-      "question": "Which cultural phenomenon travels alongside peach palm cultivation within the ancient American matrix?",
+      "question": "Which named cultures does the account place inside the older American matrix alongside the peach palm?",
       "options": [
         {
           "label": "A",
-          "text": "Caral-Supe coastal society moving with the palm as the first city on the Pacific shore.",
+          "text": "The Aztec Empire alone, which is credited with breeding the palm in its capital's gardens.",
           "isCorrect": false,
-          "rationale": "Caral-Supe is an intermediate survival point and an academic caption. The palm is tracked with Olmec colossal head culture."
+          "rationale": "The palm was domesticated by pre-Columbian cultures long before the Aztec Empire."
         },
         {
           "label": "B",
-          "text": "Olmec colossal head culture moving with the palm through the older civilisational matrix.",
-          "isCorrect": true,
-          "rationale": "Archaeological and botanical tracking shows Olmec colossal head culture and peach palm cultivation travel together."
+          "text": "Colonial Portuguese growers, who are credited with stabilizing the palm for export markets.",
+          "isCorrect": false,
+          "rationale": "The palm is a pre-Columbian domesticate, not a colonial export crop."
         },
         {
           "label": "C",
-          "text": "Hunter-gatherer bands moving with the palm through an unmanaged wilderness.",
-          "isCorrect": false,
-          "rationale": "The account rejects isolated hunter-gatherer bands in an unmanaged wilderness. The palm travels with Olmec colossal head culture."
+          "text": "The Olmecs of Mesoamerica and Caral-Supe on the Peruvian coast, as later points in a far older succession.",
+          "isCorrect": true,
+          "rationale": "Caral-Supe and the Olmecs are named as points within a continuous succession extending back tens of thousands of years."
         },
         {
           "label": "D",
-          "text": "Monoculture crews moving with the palm through cleared plantation rows in the basin.",
+          "text": "Olmec colossal head culture, said to travel together with peach palm cultivation through the matrix.",
           "isCorrect": false,
-          "rationale": "Cleared plantation rows are the modern pattern that fails. The palm is paired with Olmec colossal head culture."
+          "rationale": "No colossal-head link to the palm is given; the Olmecs enter as an early named civilization, not a traveling companion crop culture."
         }
       ],
-      "hint": "Look for the older American culture tracked together with this palm.",
-      "correctAnswer": "B"
+      "hint": "Look for the named cultures placed inside the continuous succession of advanced societies.",
+      "correctAnswer": "C"
     },
     {
       "number": 15,
