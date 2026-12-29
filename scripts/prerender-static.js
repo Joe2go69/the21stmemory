@@ -56,6 +56,63 @@ function esc(v) {
 }
 function readJson(rel) { return JSON.parse(read(rel)); }
 
+const QUIZ_STATIC_START = '<!-- prerender:quiz-static:start -->';
+const QUIZ_STATIC_END = '<!-- prerender:quiz-static:end -->';
+
+// Index just after the closing </div> of #quiz-root. Nested divs inside the
+// hero count, so a CRLF page cannot match an earlier </div> in the footer.
+function endOfQuizRoot(html) {
+  const open = html.indexOf('<div id="quiz-root"');
+  if (open === -1) return -1;
+  let i = html.indexOf('>', open);
+  if (i === -1) return -1;
+  i += 1;
+  let depth = 1;
+  while (depth > 0 && i < html.length) {
+    const nextOpen = html.indexOf('<div', i);
+    const nextClose = html.indexOf('</div>', i);
+    if (nextClose === -1) return -1;
+    const openIsDiv = nextOpen !== -1 && nextOpen < nextClose
+      && (html[nextOpen + 4] === '>' || /\s/.test(html[nextOpen + 4] || ''));
+    if (openIsDiv) {
+      depth += 1;
+      i = nextOpen + 4;
+    } else {
+      depth -= 1;
+      i = nextClose + 6;
+    }
+  }
+  return depth === 0 ? i : -1;
+}
+
+function removeQuizStaticBlock(html) {
+  const s = html.indexOf(QUIZ_STATIC_START);
+  const e = html.indexOf(QUIZ_STATIC_END, s);
+  if (s === -1 || e === -1) return html;
+  let end = e + QUIZ_STATIC_END.length;
+  if (html[end] === '\r') end += 1;
+  if (html[end] === '\n') end += 1;
+  const lineStart = html.lastIndexOf('\n', s) + 1;
+  return html.slice(0, lineStart) + html.slice(end);
+}
+
+// Markers belong on the line after #quiz-root. A Windows checkout stores the
+// quiz template as CRLF, while the shared footer is LF, so a search for the
+// first "</div>\n" used to land inside the footer.
+function ensureQuizStaticMarkers(html) {
+  const footer = html.indexOf('<footer class="site-footer">');
+  const marker = html.indexOf(QUIZ_STATIC_START);
+  if (marker !== -1 && footer !== -1 && marker > footer) html = removeQuizStaticBlock(html);
+  if (html.includes(QUIZ_STATIC_START)) return html;
+  const rootEnd = endOfQuizRoot(html);
+  if (rootEnd < 0) return null;
+  let at = rootEnd;
+  if (html[at] === '\r') at += 1;
+  if (html[at] === '\n') at += 1;
+  const nl = html.includes('\r\n') ? '\r\n' : '\n';
+  return html.slice(0, at) + `    ${QUIZ_STATIC_START}${QUIZ_STATIC_END}${nl}` + html.slice(at);
+}
+
 /** Replace (or insert) the block between markers. */
 function putBlock(html, name, content, insertBefore) {
   const start = `<!-- prerender:${name}:start -->`;
@@ -393,16 +450,9 @@ ${qs}
       ${reflection}
     </section>`;
       // Drop the old noscript notice: the static section carries the same intro.
-      html = html.replace(/[ \t]*<noscript>\s*<section class="noscript-notice quiz-noscript"[\s\S]*?<\/noscript>\n?/, '');
-      const anchor = /(<div id="quiz-root"[\s\S]*?<\/div>)\n/;
-      if (!html.includes('<!-- prerender:quiz-static:start -->')) {
-        const mm = anchor.exec(html);
-        if (!mm) throw new Error(`#quiz-root not found in ${rel}`);
-      }
-      if (!html.includes('<!-- prerender:quiz-static:start -->')) {
-        const mm = anchor.exec(html);
-        html = html.slice(0, mm.index + mm[0].length) + '    <!-- prerender:quiz-static:start --><!-- prerender:quiz-static:end -->\n' + html.slice(mm.index + mm[0].length);
-      }
+      html = html.replace(/[ \t]*<noscript>\s*<section class="noscript-notice quiz-noscript"[\s\S]*?<\/noscript>\r?\n?/, '');
+      html = ensureQuizStaticMarkers(html);
+      if (!html) throw new Error(`#quiz-root not found in ${rel}`);
       html = putBlock(html, 'quiz-static', block + '\n    ', null);
       if (!html.includes('<!-- prerender:quiz-static:start -->')) throw new Error('unreachable');
       save(rel, before, html);
@@ -425,4 +475,8 @@ async function main() {
   console.log(`prerender-static: codex.html, ${SERIES.length} series hubs, quizzes.html, ${q} quiz pages checked; ${written} file(s) updated`);
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+if (require.main === module) {
+  main().catch((e) => { console.error(e); process.exit(1); });
+}
+
+module.exports = { endOfQuizRoot, ensureQuizStaticMarkers, removeQuizStaticBlock };
