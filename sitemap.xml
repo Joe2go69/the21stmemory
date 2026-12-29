@@ -2851,7 +2851,7 @@
 
   <url>
     <loc>https://21stmemory.com/dive/revelations/spirit-tree.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5735,7 +5735,7 @@
 
   <url>
     <loc>https://21stmemory.com/quiz/revelations/spirit-tree.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -6058,6 +6058,13 @@
   <url>
     <loc>https://21stmemory.com/comics/the-suns-hidden-memory-trap.html</loc>
     <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://21stmemory.com/comics/the-wound-inside-mt-meru.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
