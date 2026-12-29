@@ -16,7 +16,7 @@
 
   <url>
     <loc>https://21stmemory.com/codex.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
@@ -65,7 +65,7 @@
 
   <url>
     <loc>https://21stmemory.com/quizzes.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
   </url>
@@ -107,7 +107,7 @@
 
   <url>
     <loc>https://21stmemory.com/series-breakdown.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
   </url>
@@ -1774,6 +1774,13 @@
   <url>
     <loc>https://21stmemory.com/dive/breakdown/pleiadian-line.html</loc>
     <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://21stmemory.com/dive/breakdown/pollarians.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4656,6 +4663,13 @@
   </url>
 
   <url>
+    <loc>https://21stmemory.com/quiz/breakdown/pollarians.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <url>
     <loc>https://21stmemory.com/quiz/breakdown/population-types.html</loc>
     <lastmod>2026-10-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -6023,6 +6037,13 @@
   <url>
     <loc>https://21stmemory.com/comics/the-price-of-a-traded-spark.html</loc>
     <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://21stmemory.com/comics/the-sleeping-crystal-house.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -968,10 +968,10 @@
             {
               "id": "pollarians",
               "title": "Pollarians",
-              "description": "Pollarians",
-              "topic_image": "images/breakdown/placeholder.webp",
-              "is_placeholder": true,
-              "added": "2026-10-14"
+              "description": "The Pollarians are ancient ET Sols woven from the Syrian-Lyran harmonic field, the grid architects who prepared the Known Lands for later solar seeds.",
+              "topic_image": "images/breakdown/pollarians.webp",
+              "is_placeholder": false,
+              "added": "2026-12-28T17:06:05-07:00"
             },
             {
               "id": "the-giants",

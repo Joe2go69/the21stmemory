@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T09:51:38.496Z",
-  "total": 411,
+  "generatedAt": "2026-12-29T00:16:28.867Z",
+  "total": 412,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "The final stages",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 139
+      "count": 140
     },
     {
       "id": "ascension",
@@ -3541,6 +3541,21 @@
       "diveHref": "dive/breakdown/pleiadian-line.html",
       "key": "breakdown/pleiadian-line",
       "order": 106
+    },
+    {
+      "id": "pollarians",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "The final stages",
+      "title": "Pollarians",
+      "subtitle": "Test your understanding of Pollarians — the crystalline grid architects who prepared the house for later solar seeds.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/pollarians.html",
+      "diveHref": "dive/breakdown/pollarians.html",
+      "key": "breakdown/pollarians",
+      "topicImage": "images/breakdown/pollarians.webp",
+      "order": 112
     },
     {
       "id": "population-types",

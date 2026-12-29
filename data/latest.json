@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "breakdown",
+      "topicId": "pollarians",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Pollarians",
+      "description": "The Pollarians are ancient ET Sols woven from the Syrian-Lyran harmonic field, the grid architects who prepared the Known Lands for later solar seeds.",
+      "topic_image": "images/breakdown/pollarians.webp",
+      "path": "dive/breakdown/pollarians.html",
+      "added": "2026-12-28T17:06:05-07:00"
+    },
+    {
       "sourceId": "revelations",
       "topicId": "population-math",
       "series": "A Brief Synopsis of Revelations",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/monatomic-gold.webp",
       "path": "dive/breakdown/monatomic-gold.html",
       "added": "2026-12-22T12:27:54-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "free-energy-architecture",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Free Energy Architecture",
-      "description": "Free energy architecture is buildings as resonators and cities as circuits, running on the energy the realm itself emits.",
-      "topic_image": "images/alice/free-energy-architecture.webp",
-      "path": "dive/alice/free-energy-architecture.html",
-      "added": "2026-12-22T08:54:09-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "pollarians",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Pollarians",
+      "description": "The Pollarians are ancient ET Sols woven from the Syrian-Lyran harmonic field, the grid architects who prepared the Known Lands for later solar seeds.",
+      "topic_image": "images/breakdown/pollarians.webp",
+      "path": "dive/breakdown/pollarians.html",
+      "added": "2026-12-28T17:06:05-07:00"
+    },
     {
       "sourceId": "revelations",
       "topicId": "population-math",
@@ -171,16 +181,6 @@
       "topic_image": "images/breakdown/pleiadian-line-title.webp",
       "path": "dive/breakdown/pleiadian-line.html",
       "added": "2026-12-25T23:57:26-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "oopa-artifacts",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Oopa Artifacts",
-      "description": "An Oopa is an out-of-place artifact left behind by a high-technology civilization that came before the present one, sitting in a world whose official story says it cannot exist.",
-      "topic_image": "images/alice/oopa-artifacts.webp",
-      "path": "dive/alice/oopa-artifacts.html",
-      "added": "2026-12-24T01:15:40-07:00"
     }
   ],
   "featured": [

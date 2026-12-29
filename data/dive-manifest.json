@@ -1804,9 +1804,9 @@
       "sourceId": "breakdown",
       "topicId": "pollarians",
       "path": "/dive/breakdown/pollarians.html",
-      "live": false,
+      "live": true,
       "title": "Pollarians",
-      "added": "2026-10-14"
+      "added": "2026-12-28T17:06:05-07:00"
     },
     {
       "sourceId": "breakdown",
