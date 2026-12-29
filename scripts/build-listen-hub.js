@@ -201,7 +201,7 @@ const html = `<!DOCTYPE html>
         { img: 'news-banner', eyebrow: '📰 News report', title: '21st Memory News', line: 'The news they buried →', href: '../news/' },
       ])}
       ${spotlightsHTML(randomCardHTML({ mode: 'audio', sub: 'Plays a random immersion from this page. No choosing \u2014 just press it and listen.', btn: 'Play random' }), recentCardHTML({ title: recent.title, sub: recent.series + ' \u00b7 Immersion' + (recent.duration ? ' \u00b7 ' + recent.duration : ''), img: ASSET_BASE + 'images/immersion-banner-800.webp', embed: recent.embed, btn: 'Play' }))}
-      ${songCardHTML(ASSET_BASE + 'data/soundtrack.json')}
+      ${songCardHTML()}
       <div data-hub-list>
       ${items.length > 2 ? filterHTML('Filter episodes…') : ''}
       ${sections || `<p class="text-mem-dim mb-12">No Immersion episodes yet — the first one is on its way.</p>`}
@@ -217,7 +217,7 @@ const html = `<!DOCTYPE html>
     <script src="${ASSET_BASE}assets/js/listen-marks.js?v=2" defer></script>
     <script src="${ASSET_BASE}assets/js/immersive-audio.js?v=3" defer></script>
     <script src="${ASSET_BASE}assets/js/hub-random.js?v=2" defer></script>
-    <script src="${ASSET_BASE}assets/js/song-player.js?v=6" defer></script>
+    <script src="${ASSET_BASE}assets/js/song-player.js?v=7" defer></script>
 </body>
 </html>
 `;

@@ -1,14 +1,16 @@
-// Random song corner player on the Listen hub (Joe, 2026-12-23).
-// Draws from data/soundtrack.json (fetched at runtime — updating that
-// file is all a new song needs). Plays through the YouTube IFrame API:
-// when a song ends it rolls into the next random one by itself, and the
-// "Another one" button skips at any time. If the API cannot load, it
-// falls back to a plain embed with postMessage controls (no auto-roll).
+// Random song corner player on the Listen hub (Joe, 2026-12-23;
+// playlists, 2026-12-29). Two cards share the one corner player: the
+// first draws from the full Soundtrack playlist on YouTube, the second
+// from the 432 Hz playlist. The player reads the playlists themselves
+// through the YouTube IFrame API, so a song joins the draw by being
+// added to the playlist — nothing on the site needs updating. A press
+// jumps to a random song in that card's playlist and the player keeps
+// rolling through it shuffled; "Another one" skips at any time. If the
+// API cannot load, it falls back to a plain playlist embed (which rolls
+// on by itself, in playlist order).
 (function () {
-  var card = document.querySelector('[data-song-card]');
-  if (!card) return;
-  var goBtn = card.querySelector('[data-song-go]');
-  var countEl = card.querySelector('[data-song-count]');
+  var cards = document.querySelectorAll('[data-song-card]');
+  if (!cards.length) return;
   var mini = document.querySelector('[data-mini]');
   var frameHost = mini.querySelector('[data-mini-frame]');
   var nowEl = mini.querySelector('[data-mini-now]');
@@ -21,33 +23,18 @@
     });
   });
   var posterEl = mini.querySelector('[data-mini-poster]');
-  function setSong(s) {
-    if (posterEl) posterEl.src = 'https://i.ytimg.com/vi/' + s.id + '/hqdefault.jpg';
+  function setSong(id, title) {
+    if (posterEl && id) posterEl.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
+    if (title) nowEl.textContent = title;
   }
 
-  var songs = null;
-  var last = -1;
   var player = null;       // YT.Player when the API is up
   var fallbackFrame = null; // plain iframe otherwise
-  var apiWanted = false;
+  var activeList = null;   // playlist id loaded (or loading) right now
+  var wantedList = null;   // playlist id asked for before the API was ready
+  var pendingJump = false; // jump to a random song once the list is cued
   var playing = false;
 
-  fetch(card.getAttribute('data-song-list'))
-    .then(function (r) { return r.json(); })
-    .then(function (list) {
-      if (Array.isArray(list) && list.length) {
-        songs = list;
-        if (countEl) countEl.textContent = String(list.length);
-      }
-    })
-    .catch(function () { /* button stays inert without the list */ });
-
-  function pick() {
-    var i;
-    do { i = Math.floor(Math.random() * songs.length); } while (songs.length > 1 && i === last);
-    last = i;
-    return songs[i];
-  }
   var btt = null;
   function show() {
     mini.hidden = false;
@@ -60,28 +47,47 @@
     pauseBtn.textContent = on ? '⏸' : '▶';
   }
 
+  function jumpRandom() {
+    var list = player.getPlaylist();
+    if (list && list.length) {
+      player.playVideoAt(Math.floor(Math.random() * list.length));
+    }
+  }
+
   // --- YouTube IFrame API path ---
   window.__songPlayerReady = function () {
     player = new YT.Player(frameHost, {
       width: '100%', height: '100%',
       playerVars: { autoplay: 0, rel: 0, playsinline: 1 },
       events: {
-        onReady: function () { if (apiWanted) drawViaApi(); },
+        onReady: function () {
+          if (wantedList) {
+            activeList = wantedList;
+            wantedList = null;
+            pendingJump = true;
+            player.cuePlaylist({ listType: 'playlist', list: activeList });
+          }
+        },
         onStateChange: function (e) {
-          if (e.data === YT.PlayerState.ENDED) { draw(); }
-          else if (e.data === YT.PlayerState.PLAYING) { setPlaying(true); }
+          if (e.data === YT.PlayerState.CUED) {
+            if (pendingJump) {
+              pendingJump = false;
+              player.setShuffle(true);
+              player.setLoop(true);
+              jumpRandom();
+            }
+          }
+          else if (e.data === YT.PlayerState.PLAYING) {
+            var d = player.getVideoData();
+            if (d) setSong(d.video_id, d.title);
+            setPlaying(true);
+          }
           else if (e.data === YT.PlayerState.PAUSED) { setPlaying(false); }
+          else if (e.data === YT.PlayerState.ENDED) { player.nextVideo(); }
         }
       }
     });
   };
-  function drawViaApi() {
-    var s = pick();
-    nowEl.textContent = s.title; setSong(s);
-    show();
-    player.loadVideoById(s.id);
-    setPlaying(true);
-  }
   function ensureApi() {
     if (player) return true;
     if (!document.querySelector('script[data-yt-api]')) {
@@ -95,15 +101,13 @@
         window.__songPlayerReady();
       };
       // API blocked/slow: fall back after 5 s
-      setTimeout(function () { if (!player && apiWanted) drawViaFallback(); }, 5000);
+      setTimeout(function () { if (!player && (wantedList || activeList)) drawViaFallback(wantedList || activeList); }, 5000);
     }
     return false;
   }
 
-  // --- Fallback: plain iframe + postMessage ---
-  function drawViaFallback() {
-    var s = pick();
-    nowEl.textContent = s.title; setSong(s);
+  // --- Fallback: plain playlist iframe + postMessage ---
+  function drawViaFallback(listId) {
     show();
     if (!fallbackFrame) {
       fallbackFrame = document.createElement('iframe');
@@ -113,7 +117,9 @@
       fallbackFrame.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0';
       frameHost.appendChild(fallbackFrame);
     }
-    fallbackFrame.src = 'https://www.youtube-nocookie.com/embed/' + s.id + '?autoplay=1&rel=0&enablejsapi=1';
+    activeList = listId;
+    nowEl.textContent = 'Soundtrack playlist';
+    fallbackFrame.src = 'https://www.youtube-nocookie.com/embed/videoseries?list=' + listId + '&autoplay=1&rel=0&enablejsapi=1';
     setPlaying(true);
   }
   function cmd(func) {
@@ -122,16 +128,32 @@
     }
   }
 
-  function draw() {
-    if (!songs) return;
-    if (player) { drawViaApi(); return; }
-    if (fallbackFrame) { drawViaFallback(); return; }
-    apiWanted = true;
-    if (!ensureApi()) { /* API loading; onReady or the fallback timer draws */ }
+  function draw(listId) {
+    if (!listId) return;
+    show();
+    if (fallbackFrame) { drawViaFallback(listId); return; }
+    if (player) {
+      if (listId !== activeList) {
+        activeList = listId;
+        pendingJump = true;
+        player.cuePlaylist({ listType: 'playlist', list: listId });
+      } else {
+        jumpRandom();
+      }
+      return;
+    }
+    wantedList = listId;
+    ensureApi();
   }
 
-  goBtn.addEventListener('click', draw);
-  nextBtn.addEventListener('click', draw);
+  cards.forEach(function (card) {
+    var btn = card.querySelector('[data-song-go]');
+    if (btn) btn.addEventListener('click', function () { draw(card.getAttribute('data-song-playlist')); });
+  });
+  nextBtn.addEventListener('click', function () {
+    if (player) { player.nextVideo(); }
+    else if (fallbackFrame) { cmd('nextVideo'); }
+  });
   pauseBtn.addEventListener('click', function () {
     if (player) { if (playing) player.pauseVideo(); else player.playVideo(); }
     else if (fallbackFrame) { cmd(playing ? 'pauseVideo' : 'playVideo'); setPlaying(!playing); }

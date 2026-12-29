@@ -72,20 +72,35 @@ function spotlightsHTML(random, recent) {
 module.exports.spotlightsHTML = spotlightsHTML;
 
 
-// Random song card + corner mini player (Joe, 2026-12-23): Listen hub
-// only. The player draws from data/soundtrack.json at runtime, so new
-// songs join the draw by updating that file alone — no rebuild needed.
+// Random song cards + corner mini player (Joe, 2026-12-23; playlists,
+// 2026-12-29): Listen hub only. Two cards share one mini player — the
+// first draws from the full Soundtrack playlist on YouTube, the second
+// from the 432 Hz playlist. The player reads the playlists themselves
+// at runtime, so a song joins the draw by being added to the playlist
+// (see the add-topic playbook, step 7) — no rebuild needed.
 // Behaviour lives in assets/js/song-player.js.
-function songCardHTML(listUrl) {
-  return `<div class="song-card" data-song-card data-song-list="${esc(listUrl)}">
+function songCardHTML() {
+  return `<div class="song-card" data-song-card data-song-playlist="PLa9Ptp346u_w">
       <div class="song-card__row">
         <div class="song-card__emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg></div>
         <div class="song-card__text">
           <p class="song-card__eyebrow">21st Memory Soundtrack</p>
           <p class="song-card__title">Play a random song</p>
-          <p class="song-card__sub">One press starts a random song in a small corner player. It plays while you scroll through the hub, and when it ends the next one starts by itself. Every song in the soundtrack is in the draw.</p>
+          <p class="song-card__sub">One press starts a random song from the full Soundtrack playlist in a small corner player. It plays while you scroll through the hub, and when it ends the next one starts by itself. Every song on the playlist is in the draw.</p>
         </div>
         <button type="button" class="song-card__btn" data-song-go><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><span>Play a song</span></button>
+      </div>
+    </div>
+    
+      <div class="song-card" data-song-card data-song-playlist="PLG0PhPA4APwk">
+      <div class="song-card__row">
+        <div class="song-card__emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg></div>
+        <div class="song-card__text">
+          <p class="song-card__eyebrow">21st Memory Soundtrack — 432 Hz</p>
+          <p class="song-card__title">Play a random 432 Hz song</p>
+          <p class="song-card__sub">One press starts a random song from the 432 Hz playlist in a small corner player. It plays while you scroll through the hub, and when it ends the next one starts by itself. Only the 432 Hz songs are in this draw.</p>
+        </div>
+        <button type="button" class="song-card__btn" data-song-go><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><span>Play 432 Hz</span></button>
       </div>
     </div>
     `;
