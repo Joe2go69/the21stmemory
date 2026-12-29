@@ -976,10 +976,10 @@
             {
               "id": "the-giants",
               "title": "The Giants",
-              "description": "The Giants",
-              "topic_image": "images/breakdown/placeholder.webp",
-              "is_placeholder": true,
-              "added": "2026-10-14"
+              "description": "The Giants are ancient Lyran-lineage guardians who have inhabited the realm since the beginning, watching from cloaked domes until humanity can meet them.",
+              "topic_image": "images/breakdown/the-giants.webp",
+              "is_placeholder": false,
+              "added": "2026-12-28T22:38:01-07:00"
             },
             {
               "id": "ikaij",

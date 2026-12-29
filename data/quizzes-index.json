@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T03:12:07.033Z",
-  "total": 412,
+  "generatedAt": "2026-12-29T05:50:09.785Z",
+  "total": 413,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "The final stages",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 140
+      "count": 141
     },
     {
       "id": "ascension",
@@ -4141,6 +4141,21 @@
       "key": "breakdown/the-first-72-hours",
       "topicImage": "images/breakdown/the-first-72-hours.webp",
       "order": 14
+    },
+    {
+      "id": "the-giants",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "The final stages",
+      "title": "The Giants",
+      "subtitle": "Test your understanding of The Giants — ancient Lyran-lineage guardians who watch from cloaked domes until humanity can meet them.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/the-giants.html",
+      "diveHref": "dive/breakdown/the-giants.html",
+      "key": "breakdown/the-giants",
+      "topicImage": "images/breakdown/the-giants.webp",
+      "order": 113
     },
     {
       "id": "the-homecoming",

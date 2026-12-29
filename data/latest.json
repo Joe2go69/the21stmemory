@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "breakdown",
+      "topicId": "the-giants",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "The Giants",
+      "description": "The Giants are ancient Lyran-lineage guardians who have inhabited the realm since the beginning, watching from cloaked domes until humanity can meet them.",
+      "topic_image": "images/breakdown/the-giants.webp",
+      "path": "dive/breakdown/the-giants.html",
+      "added": "2026-12-28T22:38:01-07:00"
+    },
+    {
       "sourceId": "revelations",
       "topicId": "spirit-tree",
       "series": "A Brief Synopsis of Revelations",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/spray-craft.webp",
       "path": "dive/breakdown/spray-craft.html",
       "added": "2026-12-23T10:51:51-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "evidence-of-resets",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Evidence of Resets",
-      "description": "Evidence of Resets is the seams a planned cull left behind, where the cleanup did not quite cover the giants, the buried cities, the kept buildings, the downgraded machines, and the children placed in emptied cities.",
-      "topic_image": "images/alice/evidence-of-resets.webp",
-      "path": "dive/alice/evidence-of-resets.html",
-      "added": "2026-12-22T18:21:37-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "the-giants",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "The Giants",
+      "description": "The Giants are ancient Lyran-lineage guardians who have inhabited the realm since the beginning, watching from cloaked domes until humanity can meet them.",
+      "topic_image": "images/breakdown/the-giants.webp",
+      "path": "dive/breakdown/the-giants.html",
+      "added": "2026-12-28T22:38:01-07:00"
+    },
     {
       "sourceId": "revelations",
       "topicId": "spirit-tree",
@@ -171,16 +181,6 @@
       "topic_image": "images/special-requests/occupancy-layers-and-the-false-rescue-title.webp",
       "path": "dive/special-requests/occupancy-layers-the-false-rescue.html",
       "added": "2026-12-26T21:01:25-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "who-sells-their-sol",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Who Sells Their Sol",
-      "description": "Who Sells Their Sol is the choice a true human sol makes when it trades its harmonic resonance to parasitic forces for power, money, fame, wealth, or immortality.",
-      "topic_image": "images/breakdown/who-sells-their-sol.webp",
-      "path": "dive/breakdown/who-sells-their-sol.html",
-      "added": "2026-12-26T16:55:00-07:00"
     }
   ],
   "featured": [
