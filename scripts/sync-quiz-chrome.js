@@ -63,8 +63,8 @@ function ensureCriticalPaint(html) {
   if (html.includes('<!-- Critical paint:')) return html;
 
   const markers = [
-    '    <link rel="preload" href="../../assets/css/main.min.css?v=38" as="style">',
-    '    <link rel="stylesheet" href="../../assets/css/main.min.css?v=38">',
+    '    <link rel="preload" href="../../assets/css/main.min.css?v=39" as="style">',
+    '    <link rel="stylesheet" href="../../assets/css/main.min.css?v=39">',
     '    <link rel="stylesheet" href="../../assets/css/quiz.css">',
   ];
   for (const marker of markers) {
