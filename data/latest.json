@@ -1,6 +1,16 @@
 {
   "recent": [
     {
+      "sourceId": "breakdown",
+      "topicId": "guy-fawkes-night",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Guy Fawkes Night",
+      "description": "Guy Fawkes Night is an annual emotional spell on a power node that burns the memory of truth and harvests fear and obedience through sound, light, and spectacle.",
+      "topic_image": "images/breakdown/guy-fawkes-night.webp",
+      "path": "dive/breakdown/guy-fawkes-night.html",
+      "added": "2026-12-30T21:29:18-07:00"
+    },
+    {
       "sourceId": "revelations",
       "topicId": "field-law",
       "series": "A Brief Synopsis of Revelations",
@@ -109,19 +119,19 @@
       "topic_image": "images/breakdown/fracture-of-tara.webp",
       "path": "dive/breakdown/fracture-of-tara.html",
       "added": "2026-12-23T18:49:11-07:00"
-    },
-    {
-      "sourceId": "alice",
-      "topicId": "mud-floods",
-      "series": "Following Alice in the Rabbit Hole",
-      "title": "Mud-floods",
-      "description": "A mud-flood is soil liquefaction by extraterrestrial energy-weapon technology, an engineered unmaking of the ground during a reset rather than a natural flood of water.",
-      "topic_image": "images/alice/mud-floods.webp",
-      "path": "dive/alice/mud-floods.html",
-      "added": "2026-12-23T15:20:28-07:00"
     }
   ],
   "shelf": [
+    {
+      "sourceId": "breakdown",
+      "topicId": "guy-fawkes-night",
+      "series": "Mega Breakdown Board Notes & Highlights",
+      "title": "Guy Fawkes Night",
+      "description": "Guy Fawkes Night is an annual emotional spell on a power node that burns the memory of truth and harvests fear and obedience through sound, light, and spectacle.",
+      "topic_image": "images/breakdown/guy-fawkes-night.webp",
+      "path": "dive/breakdown/guy-fawkes-night.html",
+      "added": "2026-12-30T21:29:18-07:00"
+    },
     {
       "sourceId": "revelations",
       "topicId": "field-law",
@@ -171,16 +181,6 @@
       "topic_image": "images/revelations/population-math.webp",
       "path": "dive/revelations/population-math.html",
       "added": "2026-12-28T02:40:23-07:00"
-    },
-    {
-      "sourceId": "breakdown",
-      "topicId": "sirius-a-and-b",
-      "series": "Mega Breakdown Board Notes & Highlights",
-      "title": "Sirius A and B",
-      "description": "Sirius A and Sirius B are two of the 178 World Cells inside the Great Dome, fertile lands built as crystalline temples where lion-hearted qualities were refined.",
-      "topic_image": "images/breakdown/sirius-a-and-b.webp",
-      "path": "dive/breakdown/sirius-a-and-b.html",
-      "added": "2026-12-27T22:52:34-07:00"
     }
   ],
   "featured": [

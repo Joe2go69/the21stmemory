@@ -1112,10 +1112,10 @@
             {
               "id": "guy-fawkes-night",
               "title": "Guy Fawkes Night",
-              "description": "Guy Fawkes Night",
-              "topic_image": "images/breakdown/placeholder.webp",
-              "is_placeholder": true,
-              "added": "2026-10-14"
+              "description": "Guy Fawkes Night is an annual emotional spell on a power node that burns the memory of truth and harvests fear and obedience through sound, light, and spectacle.",
+              "topic_image": "images/breakdown/guy-fawkes-night.webp",
+              "is_placeholder": false,
+              "added": "2026-12-30T21:29:18-07:00"
             }
           ]
         },

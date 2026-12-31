@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T12:02:47.699Z",
-  "total": 413,
+  "generatedAt": "2026-12-31T04:39:35.622Z",
+  "total": 414,
   "sources": [
     {
       "id": "revelations",
@@ -27,7 +27,7 @@
       "short": "The final stages",
       "desc": "Board-note deep dives on the grid, timelines, and the architecture of the shift.",
       "image": "images/breakdown-codex-card-960.webp",
-      "count": 141
+      "count": 142
     },
     {
       "id": "ascension",
@@ -2868,6 +2868,21 @@
       "key": "breakdown/ground-healers",
       "topicImage": "images/breakdown/ground-healers.webp",
       "order": 92
+    },
+    {
+      "id": "guy-fawkes-night",
+      "sourceId": "breakdown",
+      "sourceLabel": "Breakdown",
+      "sourceTitle": "Mega Breakdown Board Notes & Highlights",
+      "sourceShort": "The final stages",
+      "title": "Guy Fawkes Night",
+      "subtitle": "Test your understanding of Guy Fawkes Night — the November 5th spell, the fabricated plot, and the seasonal pivot.",
+      "questionCount": 25,
+      "href": "quiz/breakdown/guy-fawkes-night.html",
+      "diveHref": "dive/breakdown/guy-fawkes-night.html",
+      "key": "breakdown/guy-fawkes-night",
+      "topicImage": "images/breakdown/guy-fawkes-night.webp",
+      "order": 129
     },
     {
       "id": "hard-drive-framework",

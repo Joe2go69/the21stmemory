@@ -1464,6 +1464,13 @@
   </url>
 
   <url>
+    <loc>https://21stmemory.com/dive/breakdown/guy-fawkes-night.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://21stmemory.com/dive/breakdown/hard-drive-framework.html</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
@@ -4355,6 +4362,13 @@
   </url>
 
   <url>
+    <loc>https://21stmemory.com/quiz/breakdown/guy-fawkes-night.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <url>
     <loc>https://21stmemory.com/quiz/breakdown/hard-drive-framework.html</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
@@ -6044,6 +6058,13 @@
   <url>
     <loc>https://21stmemory.com/comics/the-financial-rescue-trap.html</loc>
     <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://21stmemory.com/comics/the-fire-that-burns-memory.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
